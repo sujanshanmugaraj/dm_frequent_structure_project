@@ -1,0 +1,17 @@
+{
+  "model_id": "model_4_company",
+  "classes": [
+    {"id": "C1", "name": "Employee"},
+    {"id": "C2", "name": "Department"},
+    {"id": "C3", "name": "Manager"},
+    {"id": "C4", "name": "Project"}
+  ],
+  "associations": [
+    {"id": "A1", "name": "works_in", "source": "C1", "target": "C2"},
+    {"id": "A2", "name": "manages", "source": "C3", "target": "C2"},
+    {"id": "A3", "name": "assigned_to", "source": "C1", "target": "C4"}
+  ],
+  "generalizations": [
+    {"id": "G1", "parent": "C1", "child": "C3"}
+  ]
+}

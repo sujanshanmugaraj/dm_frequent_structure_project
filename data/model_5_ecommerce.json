@@ -1,0 +1,26 @@
+{
+  "model_id": "complex_ecommerce",
+  "classes": [
+    {"id": "C1", "name": "User"},
+    {"id": "C2", "name": "Customer"},
+    {"id": "C3", "name": "Admin"},
+    {"id": "C4", "name": "Order"},
+    {"id": "C5", "name": "Product"},
+    {"id": "C6", "name": "Cart"},
+    {"id": "C7", "name": "Payment"},
+    {"id": "C8", "name": "Shipment"},
+    {"id": "C9", "name": "Review"}
+  ],
+  "associations": [
+    {"id": "A1", "name": "places", "source": "C2", "target": "C4"},
+    {"id": "A2", "name": "contains", "source": "C4", "target": "C5"},
+    {"id": "A3", "name": "adds_to", "source": "C2", "target": "C6"},
+    {"id": "A4", "name": "pays", "source": "C2", "target": "C7"},
+    {"id": "A5", "name": "ships", "source": "C8", "target": "C4"},
+    {"id": "A6", "name": "reviews", "source": "C2", "target": "C5"}
+  ],
+  "generalizations": [
+    {"id": "G1", "parent": "C1", "child": "C2"},
+    {"id": "G2", "parent": "C1", "child": "C3"}
+  ]
+}

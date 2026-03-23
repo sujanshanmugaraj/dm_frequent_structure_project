@@ -1,0 +1,25 @@
+{
+  "model_id": "complex_healthcare",
+  "classes": [
+    {"id": "C1", "name": "Person"},
+    {"id": "C2", "name": "Patient"},
+    {"id": "C3", "name": "Doctor"},
+    {"id": "C4", "name": "Appointment"},
+    {"id": "C5", "name": "Prescription"},
+    {"id": "C6", "name": "Medicine"},
+    {"id": "C7", "name": "Hospital"},
+    {"id": "C8", "name": "Bill"}
+  ],
+  "associations": [
+    {"id": "A1", "name": "consults", "source": "C2", "target": "C3"},
+    {"id": "A2", "name": "books", "source": "C2", "target": "C4"},
+    {"id": "A3", "name": "prescribes", "source": "C3", "target": "C5"},
+    {"id": "A4", "name": "contains", "source": "C5", "target": "C6"},
+    {"id": "A5", "name": "admitted_to", "source": "C2", "target": "C7"},
+    {"id": "A6", "name": "generates", "source": "C7", "target": "C8"}
+  ],
+  "generalizations": [
+    {"id": "G1", "parent": "C1", "child": "C2"},
+    {"id": "G2", "parent": "C1", "child": "C3"}
+  ]
+}

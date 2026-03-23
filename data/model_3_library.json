@@ -1,0 +1,15 @@
+{
+  "model_id": "model_3_library",
+  "classes": [
+    {"id": "C1", "name": "Member"},
+    {"id": "C2", "name": "Book"},
+    {"id": "C3", "name": "Librarian"},
+    {"id": "C4", "name": "Section"}
+  ],
+  "associations": [
+    {"id": "A1", "name": "borrows", "source": "C1", "target": "C2"},
+    {"id": "A2", "name": "manages", "source": "C3", "target": "C4"},
+    {"id": "A3", "name": "stored_in", "source": "C2", "target": "C4"}
+  ],
+  "generalizations": []
+}

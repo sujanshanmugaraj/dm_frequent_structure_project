@@ -1,0 +1,15 @@
+{
+  "model_id": "model_6_banking",
+  "classes": [
+    {"id": "C1", "name": "Customer"},
+    {"id": "C2", "name": "Account"},
+    {"id": "C3", "name": "Transaction"},
+    {"id": "C4", "name": "Manager"}
+  ],
+  "associations": [
+    {"id": "A1", "name": "owns", "source": "C1", "target": "C2"},
+    {"id": "A2", "name": "records", "source": "C2", "target": "C3"},
+    {"id": "A3", "name": "manages", "source": "C4", "target": "C2"}
+  ],
+  "generalizations": []
+}

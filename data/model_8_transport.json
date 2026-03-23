@@ -1,0 +1,15 @@
+{
+  "model_id": "model_8_transport",
+  "classes": [
+    {"id": "C1", "name": "Passenger"},
+    {"id": "C2", "name": "Ticket"},
+    {"id": "C3", "name": "Bus"},
+    {"id": "C4", "name": "Driver"}
+  ],
+  "associations": [
+    {"id": "A1", "name": "books", "source": "C1", "target": "C2"},
+    {"id": "A2", "name": "assigned_to", "source": "C4", "target": "C3"},
+    {"id": "A3", "name": "used_for", "source": "C2", "target": "C3"}
+  ],
+  "generalizations": []
+}
