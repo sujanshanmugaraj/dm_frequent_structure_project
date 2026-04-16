@@ -1,0 +1,158 @@
+{
+  "model_id": "ea_id-458248c1a047442cbef54869c42a7c89",
+  "classes": [
+    {
+      "id": "id-e98fd218ab4d44e19a83d0132c65745c",
+      "name": "Entity"
+    },
+    {
+      "id": "id-cb76c2f5fd184491b303528985b77d55",
+      "name": "Form"
+    },
+    {
+      "id": "id-4c403529f8094a53835838cf6b5ab4c1",
+      "name": "Subject Area"
+    },
+    {
+      "id": "id-35ab017b207d46b8a178ce9752a37959",
+      "name": "Business Event"
+    },
+    {
+      "id": "id-568e2672b1664d1db3f7b00aa7ebc343",
+      "name": "Business Interface"
+    },
+    {
+      "id": "id-484e104b83d34e069762b61bd8bcbb45",
+      "name": "Business Object"
+    },
+    {
+      "id": "id-23cdb80dec01488e91dfaccf1328722f",
+      "name": "Business Actor"
+    },
+    {
+      "id": "id-729bc0a29f934fcdabbe087b805e2a7c",
+      "name": "Product"
+    },
+    {
+      "id": "id-afded341316d49719ba38c994b7ce18e",
+      "name": "Business Role"
+    },
+    {
+      "id": "id-d0f560f093254ef68f2d3a81d81c01f9",
+      "name": "Business Interaction"
+    },
+    {
+      "id": "id-d16e95bcf19446b19e76832f7efef48f",
+      "name": "Business Function"
+    },
+    {
+      "id": "id-405097ee08004ca7a46a3479cbab94b7",
+      "name": "Representation"
+    },
+    {
+      "id": "id-1a6bc69519924108b61314ebaf069b65",
+      "name": "Contract"
+    },
+    {
+      "id": "id-8e03151758f54e9dbfc44d03a361760e",
+      "name": "Business Process"
+    },
+    {
+      "id": "id-e375cca98b0644ae8ffac80fd0808611",
+      "name": "Business Service"
+    },
+    {
+      "id": "id-226f6b070887401380696a4c8a649ebe",
+      "name": "Business Collaboration"
+    },
+    {
+      "id": "id-b38dbd6ea02545bf9ce616a4ce223689",
+      "name": "Role"
+    },
+    {
+      "id": "id-81dcc631e41944e494a19429d7651324",
+      "name": "Business Collaboration"
+    },
+    {
+      "id": "id-4f09b465a8a24a9ea2863b13783ac3d6",
+      "name": "Application Component"
+    },
+    {
+      "id": "id-ae5d6a6363a543559a349eec430254e7",
+      "name": "Application Service"
+    },
+    {
+      "id": "id-6d52b83b31f94e2ba0dc40fd07113bbf",
+      "name": "Control"
+    },
+    {
+      "id": "id-6442700719264c14a9bb8131428dcc5a",
+      "name": "Entity"
+    },
+    {
+      "id": "id-565a36b45eb1499b82bf6a8c9ddca04a",
+      "name": "Boundary"
+    },
+    {
+      "id": "id-b1e797713d51428dbe4570fc8852e2c6",
+      "name": "Application Event"
+    },
+    {
+      "id": "id-6ee002263df94198a2417f9b422ab662",
+      "name": "Node"
+    },
+    {
+      "id": "id-441762300b90445cafcc4b6b1115dec2",
+      "name": "Technology Event"
+    },
+    {
+      "id": "id-2340e7a3b5404db1a6533b55bd201407",
+      "name": "Artifact"
+    }
+  ],
+  "associations": [
+    {
+      "id": "id-5064bdff757a4aba86280485984bc678",
+      "name": "Serving",
+      "source": "id-b38dbd6ea02545bf9ce616a4ce223689",
+      "target": "id-565a36b45eb1499b82bf6a8c9ddca04a"
+    },
+    {
+      "id": "id-18ed39f71c284e9c9005f8cb222b6f12",
+      "name": "Serving",
+      "source": "id-441762300b90445cafcc4b6b1115dec2",
+      "target": "id-b1e797713d51428dbe4570fc8852e2c6"
+    },
+    {
+      "id": "id-155bc78efe794ee5b80a008c04203d2c",
+      "name": "Access",
+      "source": "id-6d52b83b31f94e2ba0dc40fd07113bbf",
+      "target": "id-6442700719264c14a9bb8131428dcc5a"
+    },
+    {
+      "id": "id-49c5ce787119477e9d965127cbe38eba",
+      "name": "Realization",
+      "source": "id-4f09b465a8a24a9ea2863b13783ac3d6",
+      "target": "id-ae5d6a6363a543559a349eec430254e7"
+    },
+    {
+      "id": "id-6bb6e34804064dd0b6cd764312c248bc",
+      "name": "Realization",
+      "source": "id-6d52b83b31f94e2ba0dc40fd07113bbf",
+      "target": "id-ae5d6a6363a543559a349eec430254e7"
+    },
+    {
+      "id": "id-a35952306a484c68b8b418d87f79afbc",
+      "name": "Realization",
+      "source": "id-2340e7a3b5404db1a6533b55bd201407",
+      "target": "id-4f09b465a8a24a9ea2863b13783ac3d6"
+    },
+    {
+      "id": "id-b38d32f8df4b4a308f14521d71d012a8",
+      "name": "Serving",
+      "source": "id-565a36b45eb1499b82bf6a8c9ddca04a",
+      "target": "id-6d52b83b31f94e2ba0dc40fd07113bbf"
+    }
+  ],
+  "generalizations": []
+}

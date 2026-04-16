@@ -1,0 +1,122 @@
+{
+  "model_id": "ea__KajGoH3tEeuCM8KqVoRWiA",
+  "classes": [
+    {
+      "id": "_Kajt4n3tEeuCM8KqVoRWiA",
+      "name": ""
+    },
+    {
+      "id": "_Kajt5H3tEeuCM8KqVoRWiA",
+      "name": "Collaboration"
+    },
+    {
+      "id": "_Kajt5n3tEeuCM8KqVoRWiA",
+      "name": "Serveur Web"
+    },
+    {
+      "id": "_Kajt6H3tEeuCM8KqVoRWiA",
+      "name": "Base de donn\u00e9es"
+    },
+    {
+      "id": "_Kajt6n3tEeuCM8KqVoRWiA",
+      "name": "Utilisateur"
+    },
+    {
+      "id": "_Kajt7H3tEeuCM8KqVoRWiA",
+      "name": "Administrateur"
+    },
+    {
+      "id": "_Kajt7n3tEeuCM8KqVoRWiA",
+      "name": "Stripe"
+    },
+    {
+      "id": "_Kajt8H3tEeuCM8KqVoRWiA",
+      "name": "Interaction"
+    },
+    {
+      "id": "_Kajt8n3tEeuCM8KqVoRWiA",
+      "name": "Process"
+    },
+    {
+      "id": "_Kajt9H3tEeuCM8KqVoRWiA",
+      "name": "Interaction"
+    },
+    {
+      "id": "_Kajt9n3tEeuCM8KqVoRWiA",
+      "name": "Services Tiers"
+    },
+    {
+      "id": "_Kajt-H3tEeuCM8KqVoRWiA",
+      "name": "facebook"
+    },
+    {
+      "id": "_Kajt-n3tEeuCM8KqVoRWiA",
+      "name": "API (Application Program Interface)"
+    },
+    {
+      "id": "_Kajt_H3tEeuCM8KqVoRWiA",
+      "name": "Google auth"
+    },
+    {
+      "id": "_Kajt_n3tEeuCM8KqVoRWiA",
+      "name": "PayPal"
+    },
+    {
+      "id": "_KajuAH3tEeuCM8KqVoRWiA",
+      "name": "Network"
+    },
+    {
+      "id": "_KajuAn3tEeuCM8KqVoRWiA",
+      "name": "Module Authentification"
+    },
+    {
+      "id": "_KajuBH3tEeuCM8KqVoRWiA",
+      "name": "Module Paiement"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_KajuBn3tEeuCM8KqVoRWiA",
+      "name": "Flow",
+      "source": "_Kajt6H3tEeuCM8KqVoRWiA",
+      "target": "_Kajt5n3tEeuCM8KqVoRWiA"
+    },
+    {
+      "id": "_KajuCH3tEeuCM8KqVoRWiA",
+      "name": "Flow",
+      "source": "_Kajt5n3tEeuCM8KqVoRWiA",
+      "target": "_Kajt6H3tEeuCM8KqVoRWiA"
+    },
+    {
+      "id": "_KajuCn3tEeuCM8KqVoRWiA",
+      "name": "Serving",
+      "source": "_Kajt6n3tEeuCM8KqVoRWiA",
+      "target": "_Kajt5n3tEeuCM8KqVoRWiA"
+    },
+    {
+      "id": "_KajuDH3tEeuCM8KqVoRWiA",
+      "name": "Flow",
+      "source": "_Kajt5n3tEeuCM8KqVoRWiA",
+      "target": "_Kajt-n3tEeuCM8KqVoRWiA"
+    },
+    {
+      "id": "_KajuDn3tEeuCM8KqVoRWiA",
+      "name": "Triggering",
+      "source": "_Kajt5n3tEeuCM8KqVoRWiA",
+      "target": "_Kajt-n3tEeuCM8KqVoRWiA"
+    },
+    {
+      "id": "_KajuEH3tEeuCM8KqVoRWiA",
+      "name": "Flow",
+      "source": "_Kajt-n3tEeuCM8KqVoRWiA",
+      "target": "_Kajt5n3tEeuCM8KqVoRWiA"
+    },
+    {
+      "id": "_KajuEn3tEeuCM8KqVoRWiA",
+      "name": "Serving",
+      "source": "_Kajt5n3tEeuCM8KqVoRWiA",
+      "target": "_Kajt6n3tEeuCM8KqVoRWiA"
+    }
+  ],
+  "generalizations": []
+}

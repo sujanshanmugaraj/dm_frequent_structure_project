@@ -1,0 +1,226 @@
+{
+  "model_id": "ea_d3654fb0-c160-41e9-bea1-4dcdb14adfe3",
+  "classes": [
+    {
+      "id": "id-8fe56eea-05ed-4c92-993b-aff6349552a5",
+      "name": "Postgres Database"
+    },
+    {
+      "id": "id-0424b7a3-14e8-4606-9d5d-3afb4d768bb9",
+      "name": "Redis Cache"
+    },
+    {
+      "id": "id-604a9680-4af3-4dda-8dc6-bc6240a003e7",
+      "name": "Google Cloud Storage"
+    },
+    {
+      "id": "e3db9e31-35c2-410e-a012-3de3a94470ee",
+      "name": "App Router"
+    },
+    {
+      "id": "e6ca4240-4b83-4730-bde3-208b1e6e0a1a",
+      "name": "Trip Controller"
+    },
+    {
+      "id": "id-8b72ed18-855f-4e58-aec4-970aa95c09ce",
+      "name": "Route Controller"
+    },
+    {
+      "id": "id-3b3f4353-c5fd-439e-91af-8774f64548ed",
+      "name": "Slack API"
+    },
+    {
+      "id": "bfb35a4a-36f2-430e-8e49-ef9102c7e171",
+      "name": "Google Maps API"
+    },
+    {
+      "id": "id-95a550ae-3034-42de-819e-bda5079336af",
+      "name": "Google Maps Service"
+    },
+    {
+      "id": "bb772daf-9df8-43f7-b20f-7c80a6e67b3e",
+      "name": "Tembea"
+    },
+    {
+      "id": "dce884e3-95b1-4c48-a074-9556df7aae07",
+      "name": "Manager Routes Router"
+    },
+    {
+      "id": "d763cf47-8eae-42b6-a424-4a2061252b59",
+      "name": "Manager Trip Router"
+    },
+    {
+      "id": "id-22921141-b8d0-400c-9b64-9b433b1b5228",
+      "name": "Ops Routes Router"
+    },
+    {
+      "id": "d36b85fe-5335-4572-9c51-d5eb958dcb7e",
+      "name": "Ops Trip Router"
+    },
+    {
+      "id": "fb029493-7dda-4b6e-bc1c-e7f83055cf6b",
+      "name": "Provider Routes Router"
+    },
+    {
+      "id": "id-3375d1e8-912d-4407-a259-2de4ef6e3f56",
+      "name": "Provider Trip Router"
+    },
+    {
+      "id": "id-110f0384-9f75-46cc-8a2b-2828f8ec4590",
+      "name": "Routes Router"
+    },
+    {
+      "id": "ab7cb0b3-f61a-4746-ab7a-87f179c69a73",
+      "name": "Trip Router"
+    },
+    {
+      "id": "id-21af6756-aa91-489b-a3b6-b32f0492e972",
+      "name": "User Routes Router"
+    },
+    {
+      "id": "c5bef369-2e45-4014-b41d-fc2e245162c0",
+      "name": "User Trip Router"
+    },
+    {
+      "id": "d0cf9539-af5f-4fae-964e-4dd19edefca3",
+      "name": "Slack Engine"
+    },
+    {
+      "id": "id-9244c014-59b1-4f0f-a0dc-36bff49f8cb8",
+      "name": "Middlewares"
+    },
+    {
+      "id": "af08ac7e-7c2c-4ebc-be46-136cd51f2666",
+      "name": "Distribution Network"
+    }
+  ],
+  "associations": [
+    {
+      "id": "ae31fa03-751a-4ee2-ba71-b0aa293432e2",
+      "name": "Flow",
+      "source": "d0cf9539-af5f-4fae-964e-4dd19edefca3",
+      "target": "ab7cb0b3-f61a-4746-ab7a-87f179c69a73"
+    },
+    {
+      "id": "id-50c34f51-adfd-4de8-94a0-f5a15d62b04a",
+      "name": "Flow",
+      "source": "d0cf9539-af5f-4fae-964e-4dd19edefca3",
+      "target": "id-110f0384-9f75-46cc-8a2b-2828f8ec4590"
+    },
+    {
+      "id": "id-9aa25831-b141-41da-afaa-71a10ba374aa",
+      "name": "Flow",
+      "source": "ab7cb0b3-f61a-4746-ab7a-87f179c69a73",
+      "target": "c5bef369-2e45-4014-b41d-fc2e245162c0"
+    },
+    {
+      "id": "id-1392ea58-3bcf-4d18-9a63-158aed1b0620",
+      "name": "Flow",
+      "source": "ab7cb0b3-f61a-4746-ab7a-87f179c69a73",
+      "target": "d763cf47-8eae-42b6-a424-4a2061252b59"
+    },
+    {
+      "id": "id-56a9b98e-0212-4432-8961-c44df5f2f533",
+      "name": "Flow",
+      "source": "ab7cb0b3-f61a-4746-ab7a-87f179c69a73",
+      "target": "id-3375d1e8-912d-4407-a259-2de4ef6e3f56"
+    },
+    {
+      "id": "id-46a8cf17-3516-4160-81c4-a4f39fa0c28c",
+      "name": "Flow",
+      "source": "ab7cb0b3-f61a-4746-ab7a-87f179c69a73",
+      "target": "d36b85fe-5335-4572-9c51-d5eb958dcb7e"
+    },
+    {
+      "id": "id-751f11dc-0917-4ce8-af75-cadc63485297",
+      "name": "Flow",
+      "source": "id-110f0384-9f75-46cc-8a2b-2828f8ec4590",
+      "target": "id-21af6756-aa91-489b-a3b6-b32f0492e972"
+    },
+    {
+      "id": "id-6a7fc50c-7af2-4f1a-9089-22b172975252",
+      "name": "Flow",
+      "source": "id-110f0384-9f75-46cc-8a2b-2828f8ec4590",
+      "target": "dce884e3-95b1-4c48-a074-9556df7aae07"
+    },
+    {
+      "id": "id-576fdfbd-e0d7-4bcc-95ee-d222bdf98b20",
+      "name": "Flow",
+      "source": "id-110f0384-9f75-46cc-8a2b-2828f8ec4590",
+      "target": "id-22921141-b8d0-400c-9b64-9b433b1b5228"
+    },
+    {
+      "id": "id-7b3b1586-363c-4ed2-b5d0-f2ae2558f93b",
+      "name": "Flow",
+      "source": "id-110f0384-9f75-46cc-8a2b-2828f8ec4590",
+      "target": "fb029493-7dda-4b6e-bc1c-e7f83055cf6b"
+    },
+    {
+      "id": "c87d4e40-69e3-4a81-97d5-d06c8a494add",
+      "name": "Realization",
+      "source": "af08ac7e-7c2c-4ebc-be46-136cd51f2666",
+      "target": "bb772daf-9df8-43f7-b20f-7c80a6e67b3e"
+    },
+    {
+      "id": "a999cdac-8b06-4b15-9d78-86a69bf5eef1",
+      "name": "Association",
+      "source": "bb772daf-9df8-43f7-b20f-7c80a6e67b3e",
+      "target": "id-9244c014-59b1-4f0f-a0dc-36bff49f8cb8"
+    },
+    {
+      "id": "b73fcd12-60de-4fb4-bdd0-5bde130c5350",
+      "name": "Realization",
+      "source": "id-9244c014-59b1-4f0f-a0dc-36bff49f8cb8",
+      "target": "e3db9e31-35c2-410e-a012-3de3a94470ee"
+    },
+    {
+      "id": "id-9308da67-dc91-4130-9daa-559c81ae79f9",
+      "name": "Flow",
+      "source": "e3db9e31-35c2-410e-a012-3de3a94470ee",
+      "target": "e6ca4240-4b83-4730-bde3-208b1e6e0a1a"
+    },
+    {
+      "id": "id-2316009e-ded8-491e-bfaa-c46570ff85f3",
+      "name": "Flow",
+      "source": "e3db9e31-35c2-410e-a012-3de3a94470ee",
+      "target": "id-8b72ed18-855f-4e58-aec4-970aa95c09ce"
+    },
+    {
+      "id": "id-921dbd97-e4eb-4865-b84f-8f1aadf810e1",
+      "name": "Association",
+      "source": "bb772daf-9df8-43f7-b20f-7c80a6e67b3e",
+      "target": "id-8fe56eea-05ed-4c92-993b-aff6349552a5"
+    },
+    {
+      "id": "id-792ec942-8452-493a-8a46-8dc0ea1a36c0",
+      "name": "Association",
+      "source": "bb772daf-9df8-43f7-b20f-7c80a6e67b3e",
+      "target": "id-0424b7a3-14e8-4606-9d5d-3afb4d768bb9"
+    },
+    {
+      "id": "id-28c9046a-c228-461a-be05-697fa846a267",
+      "name": "Flow",
+      "source": "bb772daf-9df8-43f7-b20f-7c80a6e67b3e",
+      "target": "bfb35a4a-36f2-430e-8e49-ef9102c7e171"
+    },
+    {
+      "id": "bdcf4c11-24fa-4d3a-8dd2-953e58972896",
+      "name": "Association",
+      "source": "bb772daf-9df8-43f7-b20f-7c80a6e67b3e",
+      "target": "id-604a9680-4af3-4dda-8dc6-bc6240a003e7"
+    },
+    {
+      "id": "id-16dafab0-eafc-4149-b54e-83dbf46ccfdd",
+      "name": "Flow",
+      "source": "bb772daf-9df8-43f7-b20f-7c80a6e67b3e",
+      "target": "id-3b3f4353-c5fd-439e-91af-8774f64548ed"
+    },
+    {
+      "id": "e1ebcd21-c879-4808-a38b-e1ea4bd930c7",
+      "name": "Association",
+      "source": "e3db9e31-35c2-410e-a012-3de3a94470ee",
+      "target": "d0cf9539-af5f-4fae-964e-4dd19edefca3"
+    }
+  ],
+  "generalizations": []
+}

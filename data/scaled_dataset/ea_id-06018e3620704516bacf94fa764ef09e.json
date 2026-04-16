@@ -1,0 +1,774 @@
+{
+  "model_id": "ea_id-06018e3620704516bacf94fa764ef09e",
+  "classes": [
+    {
+      "id": "id-6415c738a7f144fdaa0e86d8c1d46274",
+      "name": "Business Role"
+    },
+    {
+      "id": "id-7707380e4d4f40a7adae8ecb7f314c0f",
+      "name": "Operator"
+    },
+    {
+      "id": "id-5ae5fbc1b17b4e968ec0def8d25016a1",
+      "name": "Customer Support (Business Role)"
+    },
+    {
+      "id": "id-73bafd4722884493953ca53ebaca8475",
+      "name": "Deny Claim"
+    },
+    {
+      "id": "id-80dec94c96c844d8a9d858c6adbd8b8e",
+      "name": "Judge Claim"
+    },
+    {
+      "id": "id-8da4993d6f0d472cb462f938b4b443c2",
+      "name": "Pay Claim"
+    },
+    {
+      "id": "id-2c512cce3df04b0c8f6c1d20328c674d",
+      "name": "Visit Claimant"
+    },
+    {
+      "id": "id-35df9071621645869fa37ce5aa3e3e79",
+      "name": "Business Process"
+    },
+    {
+      "id": "id-cf3603fde27e4ecf884149758473ede5",
+      "name": "[Accounting] Register a Sale (Business Process)"
+    },
+    {
+      "id": "id-862d235365244c939dfcb943c6160b58",
+      "name": "[Sales] Make Sale (Business Process)"
+    },
+    {
+      "id": "id-40d3deb2fe654cc6860f3d41a70e9210",
+      "name": "Write Answer (Business Process)"
+    },
+    {
+      "id": "id-914e42a441774733b41f03f5b8fe9cdb",
+      "name": "Order (Business Object)"
+    },
+    {
+      "id": "id-618f8f1d77474ba095703071400050b0",
+      "name": "Business Object"
+    },
+    {
+      "id": "id-a7d23ecb46424088a08a04ba7568b94a",
+      "name": "Answer (Business Object)"
+    },
+    {
+      "id": "id-6473019230074c2d863a4aff32f3f850",
+      "name": "Business Interface"
+    },
+    {
+      "id": "id-fe0cf62aecac429a992d16ea48e17658",
+      "name": "Business Service"
+    },
+    {
+      "id": "id-417f31444e0245cea47c022a2772b71d",
+      "name": "Business Actor"
+    },
+    {
+      "id": "id-f7724182d1324ab1949a782e4747b2e2",
+      "name": "(Application Component)"
+    },
+    {
+      "id": "id-91dc364e2a004be68c5bb242403b480f",
+      "name": "(Application Function)"
+    },
+    {
+      "id": "id-f4f55ea1fb544ef3bdeaa6738ccfa816",
+      "name": "(Application Interface)"
+    },
+    {
+      "id": "id-614adf8930f34b34b27d76cbc24f670c",
+      "name": "(Application Service)"
+    },
+    {
+      "id": "id-95d051cd90bc4b97bba01bee1ad41d70",
+      "name": "(Data Object)"
+    },
+    {
+      "id": "id-4bfd3db49e9a4cb59dd539abd08f9553",
+      "name": "A (Application Component)"
+    },
+    {
+      "id": "id-447f2a66d500413d8ebe325c7468359d",
+      "name": "B (Application Component)"
+    },
+    {
+      "id": "id-f51e5e4587394052a81847066134afe5",
+      "name": "A (Application Function)"
+    },
+    {
+      "id": "id-1ce526f4f2e04b0890ee38ded5284d7c",
+      "name": "B (Application Function)"
+    },
+    {
+      "id": "id-ab6bd8c493ef4526806ab7d6e8c85f4a",
+      "name": "A (Application Service)"
+    },
+    {
+      "id": "id-1cfe8e9e7974415e8235f94a1301126e",
+      "name": "B (Application Service)"
+    },
+    {
+      "id": "id-01edd83c2c284328886fa6c34ff329f7",
+      "name": "[Sales System] Sales (Application Function)"
+    },
+    {
+      "id": "id-b4c3546d3d1c4c129e0fb49869470159",
+      "name": "[Accounting App] Accounting (Application Function)"
+    },
+    {
+      "id": "id-788d35a3b95e451a968ed94151724401",
+      "name": "[MS Word] Word Processing (Application Component)"
+    },
+    {
+      "id": "id-8aaefe54b45d4f72ac9c074a8a9dc431",
+      "name": "[MS Word] Editing (Application Function)"
+    },
+    {
+      "id": "id-d1f9cb5ccc384f19832cfef1f135c254",
+      "name": "Word Document (Data Object)"
+    },
+    {
+      "id": "id-770c0870a3124540ab45e9702a6e4935",
+      "name": "[MS Word] GUI (Application Interface)"
+    },
+    {
+      "id": "id-d8a7ddff4c3b4d90b01d87a43b9d8162",
+      "name": "[MS Word] Document Creation (Application Service)"
+    },
+    {
+      "id": "id-c15635256a0d425eba7c995ba264eca0",
+      "name": "ERP system"
+    },
+    {
+      "id": "id-81c3c60516d74e0ba15564124cf272a2",
+      "name": "Sales order registraton"
+    },
+    {
+      "id": "id-439be5c64a474d9f8971144cc89dc5e9",
+      "name": "Stock analysis"
+    },
+    {
+      "id": "id-f1a5dc52f1bc46808c34c9930845ff66",
+      "name": "Purchase orders generation"
+    },
+    {
+      "id": "id-52fe0a6ef85d4fe0b45fc9755d0ab7fc",
+      "name": "Production release registration"
+    },
+    {
+      "id": "id-e7977e9eb43640a5b17178c0bbb1d2e8",
+      "name": "Quality control fact registration"
+    },
+    {
+      "id": "id-8990e1d15be44174a524ace7888f9cfb",
+      "name": "Minimal stock counting"
+    },
+    {
+      "id": "id-7a6f19a2a9d341af9fbd7a55ea3bf9ed",
+      "name": "RnD projects planning"
+    },
+    {
+      "id": "id-79893d4a85674bc5aff9b81f2adae3c9",
+      "name": "Production planning"
+    },
+    {
+      "id": "id-02b90d6d4a8647ff985f66d31500024f",
+      "name": "Order Message (Artifact)"
+    },
+    {
+      "id": "id-93911eb7325b478c9a582623e64e3950",
+      "name": "Desktop or Laptop PC (Node)"
+    },
+    {
+      "id": "id-0f462b430f2d40899c1673df0051e9ca",
+      "name": "word.exe (Artifact)"
+    },
+    {
+      "id": "id-fca39cf95df749159e72f7a0599165c9",
+      "name": "foo.docx (Artifact)"
+    },
+    {
+      "id": "id-92d5682259db4926af10ad4f77f8148b",
+      "name": "Windows Binary Execution (Technology Function)"
+    },
+    {
+      "id": "id-1b2b3e1b7d7548a997cab0da8b34d358",
+      "name": "File System (Technology Function)"
+    },
+    {
+      "id": "id-ec47df9b1cd849578155d7acc5296dbd",
+      "name": "Windows Application Execution (Technology Service)"
+    },
+    {
+      "id": "id-056393c166b142f38a9a01d309e38f0f",
+      "name": "Windows File Storage (Technology Service)"
+    },
+    {
+      "id": "id-991b202a885d412283c9602e32de65c2",
+      "name": "Windows APIs (Technology Interface)"
+    },
+    {
+      "id": "id-e5e1b40edaf346aa8f0160debf98e26e",
+      "name": "Factory"
+    },
+    {
+      "id": "id-368a6f768697466b922327fb925a0990",
+      "name": "Assembly Line"
+    },
+    {
+      "id": "id-78b896f1454344bcad4571bb86f7e31b",
+      "name": "(Technology Interface)"
+    },
+    {
+      "id": "id-091e7ae7a13c474fbcf3de4b61a4c186",
+      "name": "Control Panel"
+    },
+    {
+      "id": "id-bcf0b06856cf4cb2a330d9b4a4b600e2",
+      "name": "Assemble Dalek"
+    },
+    {
+      "id": "id-497b0bfd6ed34ba8b945a28c3620cf9f",
+      "name": "Dalek"
+    },
+    {
+      "id": "id-61d8bfe081124ec7a2b8a596b66cc5ba",
+      "name": "Computer Module"
+    },
+    {
+      "id": "id-5cdec33d93da42ee93e89b8993aec98e",
+      "name": "Body"
+    },
+    {
+      "id": "id-f245e108dd794a038c8a1fe81c7ff47f",
+      "name": "(Node)"
+    },
+    {
+      "id": "id-a0a83d5f16574efa863eae42565a9a44",
+      "name": "(Technology Function)"
+    },
+    {
+      "id": "id-86fc1b6e59ca4635b966f1420bbacac2",
+      "name": "(Technology Service)"
+    },
+    {
+      "id": "id-78b06c49bf8e421dbb57bd8820b4de7f",
+      "name": "\"Data\" Bytes (Artifact)"
+    },
+    {
+      "id": "id-6665a03f5f824ac0b2b1195af2ff20aa",
+      "name": "\"Executable\" Bytes (Artifact)"
+    },
+    {
+      "id": "id-0d7aeea66f914bae891a08ba716c0f23",
+      "name": "Junction"
+    }
+  ],
+  "associations": [
+    {
+      "id": "id-e0ca3d6666e1458bb835c1079833cacc",
+      "name": "Realization",
+      "source": "id-c15635256a0d425eba7c995ba264eca0",
+      "target": "id-81c3c60516d74e0ba15564124cf272a2"
+    },
+    {
+      "id": "id-ef8233c57929481b91f72816532ebe7b",
+      "name": "Realization",
+      "source": "id-c15635256a0d425eba7c995ba264eca0",
+      "target": "id-439be5c64a474d9f8971144cc89dc5e9"
+    },
+    {
+      "id": "id-e0abe59923d64def85bc4bf0cf08df37",
+      "name": "Realization",
+      "source": "id-c15635256a0d425eba7c995ba264eca0",
+      "target": "id-f1a5dc52f1bc46808c34c9930845ff66"
+    },
+    {
+      "id": "id-d8365d16b6214414a32cca60e567d85f",
+      "name": "Realization",
+      "source": "id-c15635256a0d425eba7c995ba264eca0",
+      "target": "id-52fe0a6ef85d4fe0b45fc9755d0ab7fc"
+    },
+    {
+      "id": "id-d5eb0b04ba68431ca2b37dbde1083772",
+      "name": "Realization",
+      "source": "id-c15635256a0d425eba7c995ba264eca0",
+      "target": "id-e7977e9eb43640a5b17178c0bbb1d2e8"
+    },
+    {
+      "id": "id-4994bd1c48904524951dcdcdb19fe603",
+      "name": "Realization",
+      "source": "id-c15635256a0d425eba7c995ba264eca0",
+      "target": "id-8990e1d15be44174a524ace7888f9cfb"
+    },
+    {
+      "id": "id-181bf5fa1fde4cffbbb33393c5ce3280",
+      "name": "Realization",
+      "source": "id-c15635256a0d425eba7c995ba264eca0",
+      "target": "id-7a6f19a2a9d341af9fbd7a55ea3bf9ed"
+    },
+    {
+      "id": "id-97e2ac5a501e4246b02f11bff5c19fa7",
+      "name": "Realization",
+      "source": "id-c15635256a0d425eba7c995ba264eca0",
+      "target": "id-79893d4a85674bc5aff9b81f2adae3c9"
+    },
+    {
+      "id": "id-df247a26fd7b4d15b81cb6d9be968703",
+      "name": "Assignment",
+      "source": "id-f7724182d1324ab1949a782e4747b2e2",
+      "target": "id-91dc364e2a004be68c5bb242403b480f"
+    },
+    {
+      "id": "id-b798c2c9daa24df5b8a50fc333c1aa2d",
+      "name": "Access",
+      "source": "id-91dc364e2a004be68c5bb242403b480f",
+      "target": "id-95d051cd90bc4b97bba01bee1ad41d70"
+    },
+    {
+      "id": "id-8617b91c9921425b8c4b60dc35514dc6",
+      "name": "Realization",
+      "source": "id-91dc364e2a004be68c5bb242403b480f",
+      "target": "id-614adf8930f34b34b27d76cbc24f670c"
+    },
+    {
+      "id": "id-e221425423cc41ab913f78650eed4d31",
+      "name": "Composition",
+      "source": "id-f7724182d1324ab1949a782e4747b2e2",
+      "target": "id-f4f55ea1fb544ef3bdeaa6738ccfa816"
+    },
+    {
+      "id": "id-4d67d44830074be6876f3714d6cd8b23",
+      "name": "Assignment",
+      "source": "id-f4f55ea1fb544ef3bdeaa6738ccfa816",
+      "target": "id-614adf8930f34b34b27d76cbc24f670c"
+    },
+    {
+      "id": "id-55f2283800094789836c4ce43998d413",
+      "name": "Assignment",
+      "source": "id-6415c738a7f144fdaa0e86d8c1d46274",
+      "target": "id-35df9071621645869fa37ce5aa3e3e79"
+    },
+    {
+      "id": "id-128d536be01c4f7c834fe30c401cd712",
+      "name": "Composition",
+      "source": "id-6415c738a7f144fdaa0e86d8c1d46274",
+      "target": "id-6473019230074c2d863a4aff32f3f850"
+    },
+    {
+      "id": "id-c064f310623440f2934ceb983052f3de",
+      "name": "Assignment",
+      "source": "id-6473019230074c2d863a4aff32f3f850",
+      "target": "id-fe0cf62aecac429a992d16ea48e17658"
+    },
+    {
+      "id": "id-8547ffcde3fd4390b5e82b74b6e2eaf3",
+      "name": "Realization",
+      "source": "id-35df9071621645869fa37ce5aa3e3e79",
+      "target": "id-fe0cf62aecac429a992d16ea48e17658"
+    },
+    {
+      "id": "id-b15fb3012fb147628d710c1e8dde7e72",
+      "name": "Access",
+      "source": "id-35df9071621645869fa37ce5aa3e3e79",
+      "target": "id-618f8f1d77474ba095703071400050b0"
+    },
+    {
+      "id": "id-ae6327f9332e4a4c814e45c2137d5a45",
+      "name": "Assignment",
+      "source": "id-417f31444e0245cea47c022a2772b71d",
+      "target": "id-6415c738a7f144fdaa0e86d8c1d46274"
+    },
+    {
+      "id": "id-5e486395dc524260a1d808898081a571",
+      "name": "Realization",
+      "source": "id-95d051cd90bc4b97bba01bee1ad41d70",
+      "target": "id-618f8f1d77474ba095703071400050b0"
+    },
+    {
+      "id": "id-1e9974962c3e41bb928188923b777739",
+      "name": "Serving",
+      "source": "id-614adf8930f34b34b27d76cbc24f670c",
+      "target": "id-35df9071621645869fa37ce5aa3e3e79"
+    },
+    {
+      "id": "id-80f7c2aac4764a9a98d5487f7d434a8b",
+      "name": "Serving",
+      "source": "id-f4f55ea1fb544ef3bdeaa6738ccfa816",
+      "target": "id-6415c738a7f144fdaa0e86d8c1d46274"
+    },
+    {
+      "id": "id-aef067e6b3c643f4beb0c0fd1e1e92fe",
+      "name": "Assignment",
+      "source": "id-4bfd3db49e9a4cb59dd539abd08f9553",
+      "target": "id-f51e5e4587394052a81847066134afe5"
+    },
+    {
+      "id": "id-4979d36acc594afc9269f6d9733a7884",
+      "name": "Assignment",
+      "source": "id-447f2a66d500413d8ebe325c7468359d",
+      "target": "id-1ce526f4f2e04b0890ee38ded5284d7c"
+    },
+    {
+      "id": "id-c1d1173d357044b79f646140dd23affd",
+      "name": "Realization",
+      "source": "id-1ce526f4f2e04b0890ee38ded5284d7c",
+      "target": "id-1cfe8e9e7974415e8235f94a1301126e"
+    },
+    {
+      "id": "id-f331a41ecdc44bef80220b8236226778",
+      "name": "Realization",
+      "source": "id-f51e5e4587394052a81847066134afe5",
+      "target": "id-ab6bd8c493ef4526806ab7d6e8c85f4a"
+    },
+    {
+      "id": "id-f04b62e1f7134f7299df323936b71bb1",
+      "name": "Serving",
+      "source": "id-1cfe8e9e7974415e8235f94a1301126e",
+      "target": "id-f51e5e4587394052a81847066134afe5"
+    },
+    {
+      "id": "id-3046c546dcb4476aa3e877c6ab823cba",
+      "name": "Serving",
+      "source": "id-ab6bd8c493ef4526806ab7d6e8c85f4a",
+      "target": "id-35df9071621645869fa37ce5aa3e3e79"
+    },
+    {
+      "id": "id-596be83e640340749ffbaa346418614e",
+      "name": "Flow",
+      "source": "id-01edd83c2c284328886fa6c34ff329f7",
+      "target": "id-b4c3546d3d1c4c129e0fb49869470159"
+    },
+    {
+      "id": "id-b78a1c0173b547d19834f9c55182e8f6",
+      "name": "Realization",
+      "source": "id-01edd83c2c284328886fa6c34ff329f7",
+      "target": "id-862d235365244c939dfcb943c6160b58"
+    },
+    {
+      "id": "id-5639ba0e1e0b4080986db251aedfbc48",
+      "name": "Realization",
+      "source": "id-b4c3546d3d1c4c129e0fb49869470159",
+      "target": "id-cf3603fde27e4ecf884149758473ede5"
+    },
+    {
+      "id": "id-dc86e0700a40409db90dde5492b9ebcc",
+      "name": "Flow",
+      "source": "id-862d235365244c939dfcb943c6160b58",
+      "target": "id-cf3603fde27e4ecf884149758473ede5"
+    },
+    {
+      "id": "id-a48a3a45d2474a46b7c3a7ac3052cec3",
+      "name": "Access",
+      "source": "id-862d235365244c939dfcb943c6160b58",
+      "target": "id-914e42a441774733b41f03f5b8fe9cdb"
+    },
+    {
+      "id": "id-189194ab2802403bb1eefdd32fadf8d0",
+      "name": "Access",
+      "source": "id-cf3603fde27e4ecf884149758473ede5",
+      "target": "id-914e42a441774733b41f03f5b8fe9cdb"
+    },
+    {
+      "id": "id-d56e2d6396174216ba9ce120a8999673",
+      "name": "Realization",
+      "source": "id-02b90d6d4a8647ff985f66d31500024f",
+      "target": "id-914e42a441774733b41f03f5b8fe9cdb"
+    },
+    {
+      "id": "id-1a9c28ee91b54727a31401a6883c660d",
+      "name": "Serving",
+      "source": "id-86fc1b6e59ca4635b966f1420bbacac2",
+      "target": "id-91dc364e2a004be68c5bb242403b480f"
+    },
+    {
+      "id": "id-c6deb7de9d00436684f1e0bfa0138861",
+      "name": "Serving",
+      "source": "id-78b896f1454344bcad4571bb86f7e31b",
+      "target": "id-f7724182d1324ab1949a782e4747b2e2"
+    },
+    {
+      "id": "id-cee826bc92d54a2caca3d11de598adb2",
+      "name": "Assignment",
+      "source": "id-78b896f1454344bcad4571bb86f7e31b",
+      "target": "id-86fc1b6e59ca4635b966f1420bbacac2"
+    },
+    {
+      "id": "id-8a76905e9e0e4d09b8a7f0128c0e4f64",
+      "name": "Realization",
+      "source": "id-a0a83d5f16574efa863eae42565a9a44",
+      "target": "id-86fc1b6e59ca4635b966f1420bbacac2"
+    },
+    {
+      "id": "id-3b6b72431596478b8b36c0d8ec5515a0",
+      "name": "Composition",
+      "source": "id-f245e108dd794a038c8a1fe81c7ff47f",
+      "target": "id-78b896f1454344bcad4571bb86f7e31b"
+    },
+    {
+      "id": "id-b539df8233c44942ae16a01b3148d32f",
+      "name": "Assignment",
+      "source": "id-f245e108dd794a038c8a1fe81c7ff47f",
+      "target": "id-a0a83d5f16574efa863eae42565a9a44"
+    },
+    {
+      "id": "id-776cbbe8ad5344edb1f54ef0b871c341",
+      "name": "Access",
+      "source": "id-a0a83d5f16574efa863eae42565a9a44",
+      "target": "id-78b06c49bf8e421dbb57bd8820b4de7f"
+    },
+    {
+      "id": "id-2c425f1fc85b434abbc74dbd5f875255",
+      "name": "Realization",
+      "source": "id-6665a03f5f824ac0b2b1195af2ff20aa",
+      "target": "id-f7724182d1324ab1949a782e4747b2e2"
+    },
+    {
+      "id": "id-8026ddc9c25a4dd1bbc581792e1c518a",
+      "name": "Assignment",
+      "source": "id-f245e108dd794a038c8a1fe81c7ff47f",
+      "target": "id-6665a03f5f824ac0b2b1195af2ff20aa"
+    },
+    {
+      "id": "id-d9f8ad193ace4b55b8e7bf5346787b1b",
+      "name": "Assignment",
+      "source": "id-f245e108dd794a038c8a1fe81c7ff47f",
+      "target": "id-78b06c49bf8e421dbb57bd8820b4de7f"
+    },
+    {
+      "id": "id-1fc416006acd4e95b78d5b375a3ddd7d",
+      "name": "Realization",
+      "source": "id-78b06c49bf8e421dbb57bd8820b4de7f",
+      "target": "id-95d051cd90bc4b97bba01bee1ad41d70"
+    },
+    {
+      "id": "id-7a963b1664f2480da771c98306dd599f",
+      "name": "Assignment",
+      "source": "id-93911eb7325b478c9a582623e64e3950",
+      "target": "id-0f462b430f2d40899c1673df0051e9ca"
+    },
+    {
+      "id": "id-a2b8ce942e1a48bb9df00ce1a750f011",
+      "name": "Assignment",
+      "source": "id-93911eb7325b478c9a582623e64e3950",
+      "target": "id-fca39cf95df749159e72f7a0599165c9"
+    },
+    {
+      "id": "id-5ba9bca594fb43dd8e6ec2f5392d6d6d",
+      "name": "Assignment",
+      "source": "id-93911eb7325b478c9a582623e64e3950",
+      "target": "id-92d5682259db4926af10ad4f77f8148b"
+    },
+    {
+      "id": "id-910ec7cf270a4234858383d1479c22e8",
+      "name": "Assignment",
+      "source": "id-93911eb7325b478c9a582623e64e3950",
+      "target": "id-1b2b3e1b7d7548a997cab0da8b34d358"
+    },
+    {
+      "id": "id-94af0a2713f44c8a911163cd2b217547",
+      "name": "Realization",
+      "source": "id-92d5682259db4926af10ad4f77f8148b",
+      "target": "id-ec47df9b1cd849578155d7acc5296dbd"
+    },
+    {
+      "id": "id-a98899819db0463f94d5f884a295b29b",
+      "name": "Realization",
+      "source": "id-1b2b3e1b7d7548a997cab0da8b34d358",
+      "target": "id-056393c166b142f38a9a01d309e38f0f"
+    },
+    {
+      "id": "id-21eb5e44f87b4835bf4a0d0be9228ebe",
+      "name": "Assignment",
+      "source": "id-991b202a885d412283c9602e32de65c2",
+      "target": "id-ec47df9b1cd849578155d7acc5296dbd"
+    },
+    {
+      "id": "id-534da1de38724847bc4e16792f759700",
+      "name": "Assignment",
+      "source": "id-991b202a885d412283c9602e32de65c2",
+      "target": "id-056393c166b142f38a9a01d309e38f0f"
+    },
+    {
+      "id": "id-4484dcbc4dcb4136b8ccbcfffac2fb84",
+      "name": "Access",
+      "source": "id-92d5682259db4926af10ad4f77f8148b",
+      "target": "id-0f462b430f2d40899c1673df0051e9ca"
+    },
+    {
+      "id": "id-ce3c97b7db7f4863b55a19f756ad19a0",
+      "name": "Realization",
+      "source": "id-0f462b430f2d40899c1673df0051e9ca",
+      "target": "id-788d35a3b95e451a968ed94151724401"
+    },
+    {
+      "id": "id-3e6f9335cf024293bdc4b54fc140c85f",
+      "name": "Serving",
+      "source": "id-991b202a885d412283c9602e32de65c2",
+      "target": "id-788d35a3b95e451a968ed94151724401"
+    },
+    {
+      "id": "id-89d23470009b4f2eac388b4749724255",
+      "name": "Assignment",
+      "source": "id-788d35a3b95e451a968ed94151724401",
+      "target": "id-8aaefe54b45d4f72ac9c074a8a9dc431"
+    },
+    {
+      "id": "id-bffb9d9000ac4391a3449b9194f27e6c",
+      "name": "Access",
+      "source": "id-8aaefe54b45d4f72ac9c074a8a9dc431",
+      "target": "id-d1f9cb5ccc384f19832cfef1f135c254"
+    },
+    {
+      "id": "id-ae3c3619391b4000add947aef0078f1f",
+      "name": "Realization",
+      "source": "id-fca39cf95df749159e72f7a0599165c9",
+      "target": "id-d1f9cb5ccc384f19832cfef1f135c254"
+    },
+    {
+      "id": "id-95cc3dd359a042aebc8f40cce7eb4f00",
+      "name": "Composition",
+      "source": "id-788d35a3b95e451a968ed94151724401",
+      "target": "id-770c0870a3124540ab45e9702a6e4935"
+    },
+    {
+      "id": "id-436313e8dfd24d89932ea035354ff0ff",
+      "name": "Realization",
+      "source": "id-8aaefe54b45d4f72ac9c074a8a9dc431",
+      "target": "id-d8a7ddff4c3b4d90b01d87a43b9d8162"
+    },
+    {
+      "id": "id-00f96bb2dd4b4f42aa0a22b7113255b9",
+      "name": "Assignment",
+      "source": "id-770c0870a3124540ab45e9702a6e4935",
+      "target": "id-d8a7ddff4c3b4d90b01d87a43b9d8162"
+    },
+    {
+      "id": "id-72f215dfb48d4d1793b1936d54e51c91",
+      "name": "Serving",
+      "source": "id-770c0870a3124540ab45e9702a6e4935",
+      "target": "id-5ae5fbc1b17b4e968ec0def8d25016a1"
+    },
+    {
+      "id": "id-f94fe87d22614edc9f45f387d274e344",
+      "name": "Serving",
+      "source": "id-d8a7ddff4c3b4d90b01d87a43b9d8162",
+      "target": "id-40d3deb2fe654cc6860f3d41a70e9210"
+    },
+    {
+      "id": "id-179d091877224d9ea7ac951ea1a41741",
+      "name": "Assignment",
+      "source": "id-5ae5fbc1b17b4e968ec0def8d25016a1",
+      "target": "id-40d3deb2fe654cc6860f3d41a70e9210"
+    },
+    {
+      "id": "id-b18cd82c27eb4af5b83c303f8591d1a2",
+      "name": "Access",
+      "source": "id-40d3deb2fe654cc6860f3d41a70e9210",
+      "target": "id-a7d23ecb46424088a08a04ba7568b94a"
+    },
+    {
+      "id": "id-770fcd5ad6b04f0987d5825c764fb4c8",
+      "name": "Realization",
+      "source": "id-d1f9cb5ccc384f19832cfef1f135c254",
+      "target": "id-a7d23ecb46424088a08a04ba7568b94a"
+    },
+    {
+      "id": "id-b54c011647ed4a0087e9716419155251",
+      "name": "Serving",
+      "source": "id-ec47df9b1cd849578155d7acc5296dbd",
+      "target": "id-8aaefe54b45d4f72ac9c074a8a9dc431"
+    },
+    {
+      "id": "id-b6d849dfdb75424887e07de483b60b0c",
+      "name": "Serving",
+      "source": "id-056393c166b142f38a9a01d309e38f0f",
+      "target": "id-8aaefe54b45d4f72ac9c074a8a9dc431"
+    },
+    {
+      "id": "id-81343bf569d94b498484366ad553fc3a",
+      "name": "Access",
+      "source": "id-1b2b3e1b7d7548a997cab0da8b34d358",
+      "target": "id-fca39cf95df749159e72f7a0599165c9"
+    },
+    {
+      "id": "id-9224a7b28d894a9b80ed3906ab24b6d7",
+      "name": "Assignment",
+      "source": "id-e5e1b40edaf346aa8f0160debf98e26e",
+      "target": "id-7707380e4d4f40a7adae8ecb7f314c0f"
+    },
+    {
+      "id": "id-850157a4500c42e786e87bb744f0d3bb",
+      "name": "Assignment",
+      "source": "id-e5e1b40edaf346aa8f0160debf98e26e",
+      "target": "id-368a6f768697466b922327fb925a0990"
+    },
+    {
+      "id": "id-6e5f356e9d144816845bca633d0df865",
+      "name": "Serving",
+      "source": "id-091e7ae7a13c474fbcf3de4b61a4c186",
+      "target": "id-7707380e4d4f40a7adae8ecb7f314c0f"
+    },
+    {
+      "id": "id-8dbdaaf23a9e4460b0fb65d3dc8fc1f2",
+      "name": "Composition",
+      "source": "id-368a6f768697466b922327fb925a0990",
+      "target": "id-091e7ae7a13c474fbcf3de4b61a4c186"
+    },
+    {
+      "id": "id-0f920419d7f44eaaa2f93f27c0287b22",
+      "name": "Assignment",
+      "source": "id-368a6f768697466b922327fb925a0990",
+      "target": "id-bcf0b06856cf4cb2a330d9b4a4b600e2"
+    },
+    {
+      "id": "id-342c157462aa4ae882dc12afc4d6a3bd",
+      "name": "Access",
+      "source": "id-bcf0b06856cf4cb2a330d9b4a4b600e2",
+      "target": "id-61d8bfe081124ec7a2b8a596b66cc5ba"
+    },
+    {
+      "id": "id-40e266ced3e04f45a2f2c70fd96f01ac",
+      "name": "Access",
+      "source": "id-bcf0b06856cf4cb2a330d9b4a4b600e2",
+      "target": "id-5cdec33d93da42ee93e89b8993aec98e"
+    },
+    {
+      "id": "id-2ff37698e7ca4d11ac9dc59b8b6dd7a8",
+      "name": "Access",
+      "source": "id-bcf0b06856cf4cb2a330d9b4a4b600e2",
+      "target": "id-497b0bfd6ed34ba8b945a28c3620cf9f"
+    },
+    {
+      "id": "id-0a950626f1f042c19b88fe9adef446fb",
+      "name": "Triggering",
+      "source": "id-80dec94c96c844d8a9d858c6adbd8b8e",
+      "target": "id-0d7aeea66f914bae891a08ba716c0f23"
+    },
+    {
+      "id": "id-96fd8e1e7ca84b3ab31c7acd9c8ac43b",
+      "name": "Triggering",
+      "source": "id-0d7aeea66f914bae891a08ba716c0f23",
+      "target": "id-8da4993d6f0d472cb462f938b4b443c2"
+    },
+    {
+      "id": "id-71aa444efb6a4ea6ab8f02dc39557ace",
+      "name": "Triggering",
+      "source": "id-0d7aeea66f914bae891a08ba716c0f23",
+      "target": "id-73bafd4722884493953ca53ebaca8475"
+    },
+    {
+      "id": "id-7ea252923a8848eca023a2ac8fbfa0ed",
+      "name": "Triggering",
+      "source": "id-0d7aeea66f914bae891a08ba716c0f23",
+      "target": "id-2c512cce3df04b0c8f6c1d20328c674d"
+    }
+  ],
+  "generalizations": []
+}

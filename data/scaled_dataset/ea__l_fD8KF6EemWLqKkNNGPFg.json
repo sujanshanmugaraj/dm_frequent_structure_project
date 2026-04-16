@@ -1,0 +1,172 @@
+{
+  "model_id": "ea__l_fD8KF6EemWLqKkNNGPFg",
+  "classes": [
+    {
+      "id": "_xi93cIOoEDejvtqY8HCTDw",
+      "name": "AEM Author Server"
+    },
+    {
+      "id": "_zmo_YYOoEDejvtqY8HCTDw",
+      "name": "AEM Publish Servers Pool"
+    },
+    {
+      "id": "_1rdW0IOoEDejvtqY8HCTDw",
+      "name": "Web Users"
+    },
+    {
+      "id": "_FkynAYOpEDejvtqY8HCTDw",
+      "name": "AEM Editors"
+    },
+    {
+      "id": "_SCQNQYOpEDejvtqY8HCTDw",
+      "name": "Apache Web Server"
+    },
+    {
+      "id": "_e-VCIIOpEDejvtqY8HCTDw",
+      "name": "Resource"
+    },
+    {
+      "id": "_ixcHYIOpEDejvtqY8HCTDw",
+      "name": "Editors"
+    },
+    {
+      "id": "_q92vMYOpEDejvtqY8HCTDw",
+      "name": "AEM Java Bundle"
+    },
+    {
+      "id": "_wKVbIYOpEDejvtqY8HCTDw",
+      "name": "Service"
+    },
+    {
+      "id": "_zvAbwYOpEDejvtqY8HCTDw",
+      "name": "AEM Web Service Client (REST)"
+    },
+    {
+      "id": "_7JXUgYOpEDejvtqY8HCTDw",
+      "name": "AEM Web Service Client (REST)"
+    },
+    {
+      "id": "_C9q-UIOqEDejvtqY8HCTDw",
+      "name": "Process"
+    },
+    {
+      "id": "_EBz74IOqEDejvtqY8HCTDw",
+      "name": "TIM API Service"
+    },
+    {
+      "id": "_T9t-8YOqEDejvtqY8HCTDw",
+      "name": "Internet"
+    },
+    {
+      "id": "_ZGzYoYOqEDejvtqY8HCTDw",
+      "name": "Location"
+    },
+    {
+      "id": "_vFtqgYOrEDejvtqY8HCTDw",
+      "name": "Work Package"
+    },
+    {
+      "id": "_jvinAYOsEDejvtqY8HCTDw",
+      "name": "Apache Web Server / Dispatcher"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_6IBBsIOoEDejvtqY8HCTDw",
+      "name": "Triggering",
+      "source": "_xi93cIOoEDejvtqY8HCTDw",
+      "target": "_zmo_YYOoEDejvtqY8HCTDw"
+    },
+    {
+      "id": "_NKi3cYOpEDejvtqY8HCTDw",
+      "name": "Triggering",
+      "source": "_FkynAYOpEDejvtqY8HCTDw",
+      "target": "_xi93cIOoEDejvtqY8HCTDw"
+    },
+    {
+      "id": "_WpzAIoOpEDejvtqY8HCTDw",
+      "name": "Triggering",
+      "source": "_1rdW0IOoEDejvtqY8HCTDw",
+      "target": "_SCQNQYOpEDejvtqY8HCTDw"
+    },
+    {
+      "id": "_XCGLYYOpEDejvtqY8HCTDw",
+      "name": "Triggering",
+      "source": "_SCQNQYOpEDejvtqY8HCTDw",
+      "target": "_zmo_YYOoEDejvtqY8HCTDw"
+    },
+    {
+      "id": "_kyPhgIOpEDejvtqY8HCTDw",
+      "name": "Serving",
+      "source": "_ixcHYIOpEDejvtqY8HCTDw",
+      "target": "_xi93cIOoEDejvtqY8HCTDw"
+    },
+    {
+      "id": "_lvOHIYOpEDejvtqY8HCTDw",
+      "name": "Serving",
+      "source": "_xi93cIOoEDejvtqY8HCTDw",
+      "target": "_zmo_YYOoEDejvtqY8HCTDw"
+    },
+    {
+      "id": "_tzEBwYOpEDejvtqY8HCTDw",
+      "name": "Triggering",
+      "source": "_zmo_YYOoEDejvtqY8HCTDw",
+      "target": "_q92vMYOpEDejvtqY8HCTDw"
+    },
+    {
+      "id": "_7-BEkYOpEDejvtqY8HCTDw",
+      "name": "Triggering",
+      "source": "_q92vMYOpEDejvtqY8HCTDw",
+      "target": "_7JXUgYOpEDejvtqY8HCTDw"
+    },
+    {
+      "id": "_ie8zwYOqEDejvtqY8HCTDw",
+      "name": "Serving",
+      "source": "_SCQNQYOpEDejvtqY8HCTDw",
+      "target": "_1rdW0IOoEDejvtqY8HCTDw"
+    },
+    {
+      "id": "_2B29QYOrEDejvtqY8HCTDw",
+      "name": "Triggering",
+      "source": "_1rdW0IOoEDejvtqY8HCTDw",
+      "target": "_zmo_YYOoEDejvtqY8HCTDw"
+    },
+    {
+      "id": "_tEBDE4OsEDejvtqY8HCTDw",
+      "name": "Triggering",
+      "source": "_1rdW0IOoEDejvtqY8HCTDw",
+      "target": "_jvinAYOsEDejvtqY8HCTDw"
+    },
+    {
+      "id": "_tzIL0YOsEDejvtqY8HCTDw",
+      "name": "Triggering",
+      "source": "_jvinAYOsEDejvtqY8HCTDw",
+      "target": "_zmo_YYOoEDejvtqY8HCTDw"
+    },
+    {
+      "id": "_15WFA4OsEDejvtqY8HCTDw",
+      "name": "Serving",
+      "source": "_jvinAYOsEDejvtqY8HCTDw",
+      "target": "_1rdW0IOoEDejvtqY8HCTDw"
+    },
+    {
+      "id": "_DAfhcYOtEDejvtqY8HCTDw",
+      "name": "Triggering",
+      "source": "_zmo_YYOoEDejvtqY8HCTDw",
+      "target": "_jvinAYOsEDejvtqY8HCTDw"
+    },
+    {
+      "id": "_elw0UYOtEDejvtqY8HCTDw",
+      "name": "Serving",
+      "source": "_zmo_YYOoEDejvtqY8HCTDw",
+      "target": "_jvinAYOsEDejvtqY8HCTDw"
+    },
+    {
+      "id": "_-3A4ooRyEDeuq9uXhzH2fg",
+      "name": "Triggering",
+      "source": "_1rdW0IOoEDejvtqY8HCTDw",
+      "target": "_EBz74IOqEDejvtqY8HCTDw"
+    }
+  ],
+  "generalizations": []
+}

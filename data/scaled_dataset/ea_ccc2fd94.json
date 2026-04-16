@@ -1,0 +1,124 @@
+{
+  "model_id": "ea_ccc2fd94",
+  "classes": [
+    {
+      "id": "1af7979f",
+      "name": "Play film on-demand"
+    },
+    {
+      "id": "a53a0748",
+      "name": "Film"
+    },
+    {
+      "id": "45eba391",
+      "name": "Streaming web app"
+    },
+    {
+      "id": "13393c87",
+      "name": "Streaming Application"
+    },
+    {
+      "id": "961e97c0",
+      "name": "Streaming web app"
+    },
+    {
+      "id": "4e66f881",
+      "name": "Display catalogue"
+    },
+    {
+      "id": "2487aabb",
+      "name": "Display catalogue"
+    },
+    {
+      "id": "0246cc4f",
+      "name": "Play film"
+    },
+    {
+      "id": "96d3594d",
+      "name": "Mobile Streaming API"
+    },
+    {
+      "id": "29d82b34",
+      "name": "Account Management Authentication"
+    },
+    {
+      "id": "513bd1ca",
+      "name": "Authentication Process"
+    }
+  ],
+  "associations": [
+    {
+      "id": "529593d2",
+      "name": "Association",
+      "source": "a53a0748",
+      "target": "1af7979f"
+    },
+    {
+      "id": "d256b0d2",
+      "name": "Association",
+      "source": "1af7979f",
+      "target": "961e97c0"
+    },
+    {
+      "id": "f84f3015",
+      "name": "Assignment",
+      "source": "13393c87",
+      "target": "4e66f881"
+    },
+    {
+      "id": "5ab9c956",
+      "name": "Assignment",
+      "source": "13393c87",
+      "target": "2487aabb"
+    },
+    {
+      "id": "32235c0f",
+      "name": "Assignment",
+      "source": "13393c87",
+      "target": "0246cc4f"
+    },
+    {
+      "id": "244c55c0",
+      "name": "Realization",
+      "source": "13393c87",
+      "target": "1af7979f"
+    },
+    {
+      "id": "0246d856",
+      "name": "Composition",
+      "source": "13393c87",
+      "target": "961e97c0"
+    },
+    {
+      "id": "9e462191",
+      "name": "Association",
+      "source": "1af7979f",
+      "target": "96d3594d"
+    },
+    {
+      "id": "90c56634",
+      "name": "Composition",
+      "source": "13393c87",
+      "target": "96d3594d"
+    },
+    {
+      "id": "2df9259c",
+      "name": "Assignment",
+      "source": "29d82b34",
+      "target": "513bd1ca"
+    },
+    {
+      "id": "653c1ca2",
+      "name": "Serving",
+      "source": "29d82b34",
+      "target": "13393c87"
+    },
+    {
+      "id": "3bfd8110",
+      "name": "Serving",
+      "source": "13393c87",
+      "target": "29d82b34"
+    }
+  ],
+  "generalizations": []
+}

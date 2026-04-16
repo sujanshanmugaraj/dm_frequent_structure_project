@@ -1,15 +1,35 @@
 {
-  "model_id": "model_8_transport",
+  "model_id": "complex_transport_logistics",
   "classes": [
-    {"id": "C1", "name": "Passenger"},
-    {"id": "C2", "name": "Ticket"},
-    {"id": "C3", "name": "Bus"},
-    {"id": "C4", "name": "Driver"}
+    {"id": "C1", "name": "Person"},
+    {"id": "C2", "name": "Passenger"},
+    {"id": "C3", "name": "Driver"},
+    {"id": "C4", "name": "Vehicle"},
+    {"id": "C5", "name": "Bus"},
+    {"id": "C6", "name": "Ticket"},
+    {"id": "C7", "name": "Route"},
+    {"id": "C8", "name": "Station"},
+    {"id": "C9", "name": "Trip"},
+    {"id": "C10", "name": "MaintenanceRecord"},
+    {"id": "C11", "name": "Inspector"},
+    {"id": "C12", "name": "Schedule"}
   ],
   "associations": [
-    {"id": "A1", "name": "books", "source": "C1", "target": "C2"},
-    {"id": "A2", "name": "assigned_to", "source": "C4", "target": "C3"},
-    {"id": "A3", "name": "used_for", "source": "C2", "target": "C3"}
+    {"id": "A1", "name": "books", "source": "C2", "target": "C6"},
+    {"id": "A2", "name": "used_for", "source": "C6", "target": "C9"},
+    {"id": "A3", "name": "assigned_to", "source": "C3", "target": "C4"},
+    {"id": "A4", "name": "follows", "source": "C9", "target": "C7"},
+    {"id": "A5", "name": "starts_from", "source": "C7", "target": "C8"},
+    {"id": "A6", "name": "maintains", "source": "C10", "target": "C4"},
+    {"id": "A7", "name": "inspects", "source": "C11", "target": "C4"},
+    {"id": "A8", "name": "assigned_to", "source": "C12", "target": "C7"},
+    {"id": "A9", "name": "boards", "source": "C2", "target": "C9"},
+    {"id": "A10", "name": "operates", "source": "C3", "target": "C9"},
+    {"id": "A11", "name": "uses", "source": "C9", "target": "C4"}
   ],
-  "generalizations": []
+  "generalizations": [
+    {"id": "G1", "parent": "C1", "child": "C2"},
+    {"id": "G2", "parent": "C1", "child": "C3"},
+    {"id": "G3", "parent": "C4", "child": "C5"}
+  ]
 }

@@ -1,0 +1,182 @@
+{
+  "model_id": "ea_eda90c04",
+  "classes": [
+    {
+      "id": "3305b5c8",
+      "name": "Dhcp Server"
+    },
+    {
+      "id": "36c73938",
+      "name": "External firewall node 1"
+    },
+    {
+      "id": "58fb0910",
+      "name": "External Firewall Node 2"
+    },
+    {
+      "id": "586ecc06",
+      "name": "Firewall hearbeat"
+    },
+    {
+      "id": "06023e0e",
+      "name": "External switch"
+    },
+    {
+      "id": "4cae20ca",
+      "name": "DMZ switch"
+    },
+    {
+      "id": "bceff0fb",
+      "name": "DMZ network"
+    },
+    {
+      "id": "f4080b87",
+      "name": "Intranet switch"
+    },
+    {
+      "id": "338241ea",
+      "name": "Provider network"
+    },
+    {
+      "id": "51d35e07",
+      "name": "Intranet network"
+    },
+    {
+      "id": "cb24bb3a",
+      "name": "Web server"
+    },
+    {
+      "id": "d7816b42",
+      "name": "samba server"
+    },
+    {
+      "id": "f65760ff",
+      "name": "client"
+    },
+    {
+      "id": "c24fb632",
+      "name": "new node"
+    },
+    {
+      "id": "4cd48b51",
+      "name": "reference to interface"
+    }
+  ],
+  "associations": [
+    {
+      "id": "a91b8f61",
+      "name": "Association",
+      "source": "36c73938",
+      "target": "586ecc06"
+    },
+    {
+      "id": "32f151af",
+      "name": "Association",
+      "source": "586ecc06",
+      "target": "58fb0910"
+    },
+    {
+      "id": "cb4ba248",
+      "name": "Association",
+      "source": "58fb0910",
+      "target": "06023e0e"
+    },
+    {
+      "id": "3164d9d1",
+      "name": "Association",
+      "source": "06023e0e",
+      "target": "36c73938"
+    },
+    {
+      "id": "5dde9cc4",
+      "name": "Association",
+      "source": "06023e0e",
+      "target": "338241ea"
+    },
+    {
+      "id": "297db42d",
+      "name": "Association",
+      "source": "36c73938",
+      "target": "4cae20ca"
+    },
+    {
+      "id": "d5b1dc7f",
+      "name": "Association",
+      "source": "58fb0910",
+      "target": "f4080b87"
+    },
+    {
+      "id": "5b93a03d",
+      "name": "Association",
+      "source": "36c73938",
+      "target": "f4080b87"
+    },
+    {
+      "id": "56e834da",
+      "name": "Association",
+      "source": "58fb0910",
+      "target": "4cae20ca"
+    },
+    {
+      "id": "7b57f149",
+      "name": "Association",
+      "source": "4cae20ca",
+      "target": "cb24bb3a"
+    },
+    {
+      "id": "8eae1894",
+      "name": "Association",
+      "source": "bceff0fb",
+      "target": "4cae20ca"
+    },
+    {
+      "id": "b01d7c47",
+      "name": "Association",
+      "source": "f4080b87",
+      "target": "d7816b42"
+    },
+    {
+      "id": "dc15e498",
+      "name": "Association",
+      "source": "f4080b87",
+      "target": "f65760ff"
+    },
+    {
+      "id": "49a19155",
+      "name": "Association",
+      "source": "51d35e07",
+      "target": "f4080b87"
+    },
+    {
+      "id": "0bd9a715",
+      "name": "Realization",
+      "source": "f4080b87",
+      "target": "3305b5c8"
+    },
+    {
+      "id": "78785934",
+      "name": "Assignment",
+      "source": "cb24bb3a",
+      "target": "bceff0fb"
+    },
+    {
+      "id": "fa9945fc",
+      "name": "Assignment",
+      "source": "c24fb632",
+      "target": "bceff0fb"
+    },
+    {
+      "id": "d74db185",
+      "name": "Access",
+      "source": "f65760ff",
+      "target": "4cd48b51"
+    },
+    {
+      "id": "53e237de",
+      "name": "Access",
+      "source": "cb24bb3a",
+      "target": "4cd48b51"
+    }
+  ],
+  "generalizations": []
+}

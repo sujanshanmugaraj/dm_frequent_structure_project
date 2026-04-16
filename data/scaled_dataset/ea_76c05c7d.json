@@ -1,0 +1,386 @@
+{
+  "model_id": "ea_76c05c7d",
+  "classes": [
+    {
+      "id": "b3d53364",
+      "name": "User"
+    },
+    {
+      "id": "4548354d",
+      "name": "Business Role"
+    },
+    {
+      "id": "b4aa11c0",
+      "name": "Create Activity"
+    },
+    {
+      "id": "d815d90e",
+      "name": "Work on pc"
+    },
+    {
+      "id": "86306e6e",
+      "name": "User"
+    },
+    {
+      "id": "41da7a87",
+      "name": "Observer"
+    },
+    {
+      "id": "f84cfc52",
+      "name": "Monitoring user"
+    },
+    {
+      "id": "0a9dc7b6",
+      "name": "Create Event"
+    },
+    {
+      "id": "c2f47549",
+      "name": "Work on pc"
+    },
+    {
+      "id": "f5d3b321",
+      "name": "User view"
+    },
+    {
+      "id": "64d1ebf2",
+      "name": "View historical data"
+    },
+    {
+      "id": "d209b25e",
+      "name": "Application server program"
+    },
+    {
+      "id": "2b3f882d",
+      "name": "WCF service transaction User"
+    },
+    {
+      "id": "89a019d3",
+      "name": "Client program"
+    },
+    {
+      "id": "da8c7303",
+      "name": "Create hosting WCF service"
+    },
+    {
+      "id": "6272f2fc",
+      "name": "Monitoring user"
+    },
+    {
+      "id": "2cbeaf2d",
+      "name": "Send user information"
+    },
+    {
+      "id": "e9f31ce4",
+      "name": "Read and write from Database"
+    },
+    {
+      "id": "2e9c02ca",
+      "name": "Create monitoring events"
+    },
+    {
+      "id": "68ddf4ec",
+      "name": "Sqlite Database"
+    },
+    {
+      "id": "c9fff6f9",
+      "name": "Save user to DB"
+    },
+    {
+      "id": "7ee7c540",
+      "name": "View data"
+    },
+    {
+      "id": "10583bfd",
+      "name": "User PC"
+    },
+    {
+      "id": "fe037bf4",
+      "name": "Node"
+    },
+    {
+      "id": "3c136295",
+      "name": "LAN network"
+    },
+    {
+      "id": "aad60d45",
+      "name": "Application server"
+    },
+    {
+      "id": "9e8a2e1b",
+      "name": "Communication Path"
+    },
+    {
+      "id": "51f18126",
+      "name": "Client"
+    },
+    {
+      "id": "5abad87c",
+      "name": "ClientProgram"
+    },
+    {
+      "id": "cc1bb3d5",
+      "name": "Application server"
+    },
+    {
+      "id": "4cf01149",
+      "name": "User PC (copy)"
+    },
+    {
+      "id": "99f9ade3",
+      "name": "Communication Path (copy)"
+    },
+    {
+      "id": "f3b05776",
+      "name": "Application server program"
+    }
+  ],
+  "associations": [
+    {
+      "id": "d72d9706",
+      "name": "Serving",
+      "source": "b3d53364",
+      "target": "b4aa11c0"
+    },
+    {
+      "id": "cf54069a",
+      "name": "Realization",
+      "source": "b4aa11c0",
+      "target": "d815d90e"
+    },
+    {
+      "id": "5e327e8d",
+      "name": "Realization",
+      "source": "b3d53364",
+      "target": "d815d90e"
+    },
+    {
+      "id": "f67a7889",
+      "name": "Association",
+      "source": "10583bfd",
+      "target": "3c136295"
+    },
+    {
+      "id": "a0dab9d6",
+      "name": "Association",
+      "source": "aad60d45",
+      "target": "3c136295"
+    },
+    {
+      "id": "1e73ad51",
+      "name": "Composition",
+      "source": "51f18126",
+      "target": "10583bfd"
+    },
+    {
+      "id": "c9b42614",
+      "name": "Composition",
+      "source": "51f18126",
+      "target": "5abad87c"
+    },
+    {
+      "id": "33039e73",
+      "name": "Association",
+      "source": "51f18126",
+      "target": "3c136295"
+    },
+    {
+      "id": "d7526241",
+      "name": "Association",
+      "source": "cc1bb3d5",
+      "target": "3c136295"
+    },
+    {
+      "id": "cb77c72c",
+      "name": "Assignment",
+      "source": "d209b25e",
+      "target": "da8c7303"
+    },
+    {
+      "id": "bc181d6b",
+      "name": "Assignment",
+      "source": "89a019d3",
+      "target": "6272f2fc"
+    },
+    {
+      "id": "f657f2d5",
+      "name": "Assignment",
+      "source": "89a019d3",
+      "target": "2cbeaf2d"
+    },
+    {
+      "id": "d609c02e",
+      "name": "Realization",
+      "source": "2cbeaf2d",
+      "target": "2b3f882d"
+    },
+    {
+      "id": "3c951d9d",
+      "name": "Association",
+      "source": "89a019d3",
+      "target": "51f18126"
+    },
+    {
+      "id": "c0924493",
+      "name": "Realization",
+      "source": "da8c7303",
+      "target": "2b3f882d"
+    },
+    {
+      "id": "85cb233a",
+      "name": "Association",
+      "source": "d209b25e",
+      "target": "cc1bb3d5"
+    },
+    {
+      "id": "00e78fba",
+      "name": "Assignment",
+      "source": "d209b25e",
+      "target": "e9f31ce4"
+    },
+    {
+      "id": "1d2214a9",
+      "name": "Assignment",
+      "source": "d209b25e",
+      "target": "2e9c02ca"
+    },
+    {
+      "id": "dc1ce76b",
+      "name": "Serving",
+      "source": "2b3f882d",
+      "target": "d209b25e"
+    },
+    {
+      "id": "3575de70",
+      "name": "Serving",
+      "source": "b3d53364",
+      "target": "f84cfc52"
+    },
+    {
+      "id": "0368207f",
+      "name": "Serving",
+      "source": "41da7a87",
+      "target": "86306e6e"
+    },
+    {
+      "id": "e4129ff6",
+      "name": "Serving",
+      "source": "86306e6e",
+      "target": "41da7a87"
+    },
+    {
+      "id": "5337403b",
+      "name": "Triggering",
+      "source": "b3d53364",
+      "target": "c2f47549"
+    },
+    {
+      "id": "a130e7a8",
+      "name": "Association",
+      "source": "c2f47549",
+      "target": "b4aa11c0"
+    },
+    {
+      "id": "9e880dcf",
+      "name": "Triggering",
+      "source": "b4aa11c0",
+      "target": "89a019d3"
+    },
+    {
+      "id": "b8a7c863",
+      "name": "Association",
+      "source": "2b3f882d",
+      "target": "3c136295"
+    },
+    {
+      "id": "68fc7c0c",
+      "name": "Serving",
+      "source": "41da7a87",
+      "target": "0a9dc7b6"
+    },
+    {
+      "id": "e78db59d",
+      "name": "Flow",
+      "source": "0a9dc7b6",
+      "target": "f5d3b321"
+    },
+    {
+      "id": "43304820",
+      "name": "Triggering",
+      "source": "f5d3b321",
+      "target": "d209b25e"
+    },
+    {
+      "id": "4872ed48",
+      "name": "Serving",
+      "source": "41da7a87",
+      "target": "64d1ebf2"
+    },
+    {
+      "id": "7c34c0a6",
+      "name": "Triggering",
+      "source": "64d1ebf2",
+      "target": "d209b25e"
+    },
+    {
+      "id": "e3a01f54",
+      "name": "Triggering",
+      "source": "f84cfc52",
+      "target": "c2f47549"
+    },
+    {
+      "id": "6aa10631",
+      "name": "Realization",
+      "source": "cc1bb3d5",
+      "target": "d209b25e"
+    },
+    {
+      "id": "553c9023",
+      "name": "Serving",
+      "source": "cc1bb3d5",
+      "target": "d209b25e"
+    },
+    {
+      "id": "a04d71ab",
+      "name": "Serving",
+      "source": "51f18126",
+      "target": "89a019d3"
+    },
+    {
+      "id": "4486e72d",
+      "name": "Serving",
+      "source": "2cbeaf2d",
+      "target": "2b3f882d"
+    },
+    {
+      "id": "886d3f93",
+      "name": "Access",
+      "source": "2b3f882d",
+      "target": "68ddf4ec"
+    },
+    {
+      "id": "03e88958",
+      "name": "Access",
+      "source": "e9f31ce4",
+      "target": "68ddf4ec"
+    },
+    {
+      "id": "9430392b",
+      "name": "Access",
+      "source": "c9fff6f9",
+      "target": "68ddf4ec"
+    },
+    {
+      "id": "087833d9",
+      "name": "Flow",
+      "source": "2b3f882d",
+      "target": "c9fff6f9"
+    },
+    {
+      "id": "00daf5d6",
+      "name": "Assignment",
+      "source": "d209b25e",
+      "target": "7ee7c540"
+    }
+  ],
+  "generalizations": []
+}

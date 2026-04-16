@@ -1,0 +1,158 @@
+{
+  "model_id": "ea__4m0wMLJLEeuARqq-icHx7Q",
+  "classes": [
+    {
+      "id": "_6Y9lcJR5EDmqK_MSWx71Qg",
+      "name": "LOGIN"
+    },
+    {
+      "id": "_BG5dEJR6EDmqK_MSWx71Qg",
+      "name": "PRINCIPAL HOMEPAGE"
+    },
+    {
+      "id": "_CPv7gJR6EDmqK_MSWx71Qg",
+      "name": " FACULTY HOMEPAGE"
+    },
+    {
+      "id": "_C-Wt8JR6EDmqK_MSWx71Qg",
+      "name": "ADMIN HOME PAGE"
+    },
+    {
+      "id": "_HIaeIJR7EDmqK_MSWx71Qg",
+      "name": "APPLY LEAVE,VIEW PROFILE,VIEW TIMETABLE,VIEW LEAVE STATUS,VIEW SUBSTITUTE REQUEST"
+    },
+    {
+      "id": "_fX79MJR7EDmqK_MSWx71Qg",
+      "name": "ADD USER"
+    },
+    {
+      "id": "_kMqQcJR7EDmqK_MSWx71Qg",
+      "name": "REMOVE USER"
+    },
+    {
+      "id": "_7P5ikJR7EDmqK_MSWx71Qg",
+      "name": "NAVIGATOR"
+    },
+    {
+      "id": "_RN_xkJR8EDmqK_MSWx71Qg",
+      "name": "ACCEPT REQUEST"
+    },
+    {
+      "id": "_U2YNgJR8EDmqK_MSWx71Qg",
+      "name": "REJECT REQUEST"
+    },
+    {
+      "id": "_9E1OcJR8EDmqK_MSWx71Qg",
+      "name": "TIMETABLE UPDATED"
+    },
+    {
+      "id": "_ibHIYJR9EDmqK_MSWx71Qg",
+      "name": "TIMETABLE MUST BE SAME"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_Ep9UIJR6EDmqK_MSWx71Qg",
+      "name": "Serving",
+      "source": "_6Y9lcJR5EDmqK_MSWx71Qg",
+      "target": "_BG5dEJR6EDmqK_MSWx71Qg"
+    },
+    {
+      "id": "_F1kLoJR6EDmqK_MSWx71Qg",
+      "name": "Serving",
+      "source": "_6Y9lcJR5EDmqK_MSWx71Qg",
+      "target": "_CPv7gJR6EDmqK_MSWx71Qg"
+    },
+    {
+      "id": "_GvVsQJR6EDmqK_MSWx71Qg",
+      "name": "Serving",
+      "source": "_6Y9lcJR5EDmqK_MSWx71Qg",
+      "target": "_C-Wt8JR6EDmqK_MSWx71Qg"
+    },
+    {
+      "id": "_-0Xu4JR7EDmqK_MSWx71Qg",
+      "name": "Triggering",
+      "source": "_BG5dEJR6EDmqK_MSWx71Qg",
+      "target": "_7P5ikJR7EDmqK_MSWx71Qg"
+    },
+    {
+      "id": "__e0aEJR7EDmqK_MSWx71Qg",
+      "name": "Triggering",
+      "source": "_CPv7gJR6EDmqK_MSWx71Qg",
+      "target": "_7P5ikJR7EDmqK_MSWx71Qg"
+    },
+    {
+      "id": "_FtTVkJR8EDmqK_MSWx71Qg",
+      "name": "Triggering",
+      "source": "_7P5ikJR7EDmqK_MSWx71Qg",
+      "target": "_HIaeIJR7EDmqK_MSWx71Qg"
+    },
+    {
+      "id": "_mblJoJR8EDmqK_MSWx71Qg",
+      "name": "Association",
+      "source": "_BG5dEJR6EDmqK_MSWx71Qg",
+      "target": "_RN_xkJR8EDmqK_MSWx71Qg"
+    },
+    {
+      "id": "_nFkh0JR8EDmqK_MSWx71Qg",
+      "name": "Association",
+      "source": "_BG5dEJR6EDmqK_MSWx71Qg",
+      "target": "_U2YNgJR8EDmqK_MSWx71Qg"
+    },
+    {
+      "id": "_0Ob1gJR8EDmqK_MSWx71Qg",
+      "name": "Triggering",
+      "source": "_C-Wt8JR6EDmqK_MSWx71Qg",
+      "target": "_7P5ikJR7EDmqK_MSWx71Qg"
+    },
+    {
+      "id": "_4bnAkJR8EDmqK_MSWx71Qg",
+      "name": "Triggering",
+      "source": "_C-Wt8JR6EDmqK_MSWx71Qg",
+      "target": "_fX79MJR7EDmqK_MSWx71Qg"
+    },
+    {
+      "id": "_5Su10JR8EDmqK_MSWx71Qg",
+      "name": "Triggering",
+      "source": "_C-Wt8JR6EDmqK_MSWx71Qg",
+      "target": "_kMqQcJR7EDmqK_MSWx71Qg"
+    },
+    {
+      "id": "_OKMz8JR9EDmqK_MSWx71Qg",
+      "name": "Association",
+      "source": "_RN_xkJR8EDmqK_MSWx71Qg",
+      "target": "_9E1OcJR8EDmqK_MSWx71Qg"
+    },
+    {
+      "id": "_PqwAsJR9EDmqK_MSWx71Qg",
+      "name": "Triggering",
+      "source": "_fX79MJR7EDmqK_MSWx71Qg",
+      "target": "_9E1OcJR8EDmqK_MSWx71Qg"
+    },
+    {
+      "id": "_RDYnkJR9EDmqK_MSWx71Qg",
+      "name": "Triggering",
+      "source": "_kMqQcJR7EDmqK_MSWx71Qg",
+      "target": "_9E1OcJR8EDmqK_MSWx71Qg"
+    },
+    {
+      "id": "_nX39UJR9EDmqK_MSWx71Qg",
+      "name": "Association",
+      "source": "_HIaeIJR7EDmqK_MSWx71Qg",
+      "target": "_HIaeIJR7EDmqK_MSWx71Qg"
+    },
+    {
+      "id": "_qYl8UJR9EDmqK_MSWx71Qg",
+      "name": "Triggering",
+      "source": "_HIaeIJR7EDmqK_MSWx71Qg",
+      "target": "_ibHIYJR9EDmqK_MSWx71Qg"
+    },
+    {
+      "id": "_1X0qAJR9EDmqK_MSWx71Qg",
+      "name": "Association",
+      "source": "_U2YNgJR8EDmqK_MSWx71Qg",
+      "target": "_ibHIYJR9EDmqK_MSWx71Qg"
+    }
+  ],
+  "generalizations": []
+}

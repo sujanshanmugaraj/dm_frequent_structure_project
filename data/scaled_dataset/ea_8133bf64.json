@@ -1,0 +1,172 @@
+{
+  "model_id": "ea_8133bf64",
+  "classes": [
+    {
+      "id": "9a5e5281",
+      "name": "Web Service Application Operator"
+    },
+    {
+      "id": "2f735189",
+      "name": "Web Application User"
+    },
+    {
+      "id": "a14fbf62",
+      "name": "Web Service Consumer"
+    },
+    {
+      "id": "22858401",
+      "name": "Web Service Application"
+    },
+    {
+      "id": "3d70eac5",
+      "name": "Browser Content"
+    },
+    {
+      "id": "05eb4978",
+      "name": "Web Service API"
+    },
+    {
+      "id": "e084b3bb",
+      "name": "Web Service Consumer Program"
+    },
+    {
+      "id": "1697142d",
+      "name": "Web Service Application Platform"
+    },
+    {
+      "id": "58ce64bd",
+      "name": "Web Service Application Infrastructure"
+    },
+    {
+      "id": "aa54b1ac",
+      "name": "World Wide Web"
+    },
+    {
+      "id": "f2685436",
+      "name": "Browser Platform"
+    },
+    {
+      "id": "6d622aad",
+      "name": "Web Service Consumer Platform"
+    },
+    {
+      "id": "9d93483c",
+      "name": "Browser Infrastructure"
+    },
+    {
+      "id": "4997b36c",
+      "name": "Web Service Consumer Infrastructure"
+    }
+  ],
+  "associations": [
+    {
+      "id": "dfc2fee6",
+      "name": "Serving",
+      "source": "22858401",
+      "target": "2f735189"
+    },
+    {
+      "id": "479b0af2",
+      "name": "Association",
+      "source": "22858401",
+      "target": "9a5e5281"
+    },
+    {
+      "id": "8631290c",
+      "name": "Serving",
+      "source": "1697142d",
+      "target": "22858401"
+    },
+    {
+      "id": "97686e4e",
+      "name": "Serving",
+      "source": "58ce64bd",
+      "target": "1697142d"
+    },
+    {
+      "id": "bb10ab72",
+      "name": "Association",
+      "source": "9a5e5281",
+      "target": "2f735189"
+    },
+    {
+      "id": "8b85d11d",
+      "name": "Serving",
+      "source": "3d70eac5",
+      "target": "2f735189"
+    },
+    {
+      "id": "41672821",
+      "name": "Assignment",
+      "source": "05eb4978",
+      "target": "22858401"
+    },
+    {
+      "id": "f8aa4058",
+      "name": "Serving",
+      "source": "05eb4978",
+      "target": "e084b3bb"
+    },
+    {
+      "id": "66aee684",
+      "name": "Association",
+      "source": "9a5e5281",
+      "target": "a14fbf62"
+    },
+    {
+      "id": "ec13f961",
+      "name": "Association",
+      "source": "e084b3bb",
+      "target": "a14fbf62"
+    },
+    {
+      "id": "91318722",
+      "name": "Association",
+      "source": "aa54b1ac",
+      "target": "e084b3bb"
+    },
+    {
+      "id": "16d4d0ee",
+      "name": "Serving",
+      "source": "f2685436",
+      "target": "3d70eac5"
+    },
+    {
+      "id": "ec2e301c",
+      "name": "Serving",
+      "source": "6d622aad",
+      "target": "e084b3bb"
+    },
+    {
+      "id": "45c17502",
+      "name": "Association",
+      "source": "aa54b1ac",
+      "target": "58ce64bd"
+    },
+    {
+      "id": "26043a64",
+      "name": "Serving",
+      "source": "9d93483c",
+      "target": "f2685436"
+    },
+    {
+      "id": "13482336",
+      "name": "Association",
+      "source": "aa54b1ac",
+      "target": "9d93483c"
+    },
+    {
+      "id": "7173d211",
+      "name": "Serving",
+      "source": "4997b36c",
+      "target": "6d622aad"
+    },
+    {
+      "id": "4f3fbe8f",
+      "name": "Association",
+      "source": "aa54b1ac",
+      "target": "4997b36c"
+    }
+  ],
+  "generalizations": []
+}

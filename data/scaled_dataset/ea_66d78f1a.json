@@ -1,0 +1,394 @@
+{
+  "model_id": "ea_66d78f1a",
+  "classes": [
+    {
+      "id": "c6e2e4b1",
+      "name": "class context"
+    },
+    {
+      "id": "d0f4de0b",
+      "name": "context interface"
+    },
+    {
+      "id": "646e8695",
+      "name": "call algoritm on strategy instance"
+    },
+    {
+      "id": "ed888a60",
+      "name": "step"
+    },
+    {
+      "id": "b34720c3",
+      "name": "build part 1"
+    },
+    {
+      "id": "3456411e",
+      "name": "build part 3"
+    },
+    {
+      "id": "d7c4e06b",
+      "name": "build part 2"
+    },
+    {
+      "id": "5085039c",
+      "name": "class concrete strategy A"
+    },
+    {
+      "id": "23ba8f7d",
+      "name": "getResult A"
+    },
+    {
+      "id": "8f4c5976",
+      "name": "interface startegy"
+    },
+    {
+      "id": "8f16e3c4",
+      "name": "some algoritm (some data)"
+    },
+    {
+      "id": "cf7143f0",
+      "name": "build part 2"
+    },
+    {
+      "id": "bc9e585f",
+      "name": "build part 3"
+    },
+    {
+      "id": "b55b78b6",
+      "name": " instance A"
+    },
+    {
+      "id": "fd228b90",
+      "name": "create context, and put inside startegy"
+    },
+    {
+      "id": "9fd2feb9",
+      "name": "create subclass strategy"
+    },
+    {
+      "id": "b80c4db9",
+      "name": "get specific result A"
+    },
+    {
+      "id": "db250545",
+      "name": "call method"
+    },
+    {
+      "id": "e1faf3d3",
+      "name": "build part 1"
+    },
+    {
+      "id": "49069a8d",
+      "name": "build part 3"
+    },
+    {
+      "id": "148dcc8a",
+      "name": "build part 2"
+    },
+    {
+      "id": "c6f1dfd2",
+      "name": "builder B"
+    },
+    {
+      "id": "11eaf239",
+      "name": "getResult B"
+    },
+    {
+      "id": "e5b4b571",
+      "name": "some algoritm (some data)"
+    },
+    {
+      "id": "c7073df1",
+      "name": "step"
+    },
+    {
+      "id": "931cdf16",
+      "name": "step"
+    },
+    {
+      "id": "3336ea7c",
+      "name": "return some result"
+    },
+    {
+      "id": "2d31a015",
+      "name": "class concrete strategy B"
+    },
+    {
+      "id": "3eeda3a8",
+      "name": "some algoritm (some data)"
+    },
+    {
+      "id": "49f5aec7",
+      "name": "step"
+    },
+    {
+      "id": "65dc1853",
+      "name": "step"
+    },
+    {
+      "id": "aa8763b6",
+      "name": "return some result"
+    }
+  ],
+  "associations": [
+    {
+      "id": "7caa53b7",
+      "name": "Serving",
+      "source": "d0f4de0b",
+      "target": "db250545"
+    },
+    {
+      "id": "8d536a24",
+      "name": "Serving",
+      "source": "23ba8f7d",
+      "target": "b80c4db9"
+    },
+    {
+      "id": "02ff5fbc",
+      "name": "Flow",
+      "source": "fd228b90",
+      "target": "db250545"
+    },
+    {
+      "id": "b8f621a9",
+      "name": "Realization",
+      "source": "d0f4de0b",
+      "target": "646e8695"
+    },
+    {
+      "id": "23cea91f",
+      "name": "Assignment",
+      "source": "5085039c",
+      "target": "3456411e"
+    },
+    {
+      "id": "f3acd4e2",
+      "name": "Association",
+      "source": "8f4c5976",
+      "target": "8f16e3c4"
+    },
+    {
+      "id": "3d9786ab",
+      "name": "Flow",
+      "source": "646e8695",
+      "target": "ed888a60"
+    },
+    {
+      "id": "49aeae39",
+      "name": "Realization",
+      "source": "c6f1dfd2",
+      "target": "8f4c5976"
+    },
+    {
+      "id": "b08abf7b",
+      "name": "Realization",
+      "source": "d0f4de0b",
+      "target": "ed888a60"
+    },
+    {
+      "id": "af70d71a",
+      "name": "Realization",
+      "source": "5085039c",
+      "target": "8f4c5976"
+    },
+    {
+      "id": "996415ba",
+      "name": "Flow",
+      "source": "db250545",
+      "target": "b80c4db9"
+    },
+    {
+      "id": "c0f6e1af",
+      "name": "Assignment",
+      "source": "c6f1dfd2",
+      "target": "e1faf3d3"
+    },
+    {
+      "id": "9717044a",
+      "name": "Assignment",
+      "source": "5085039c",
+      "target": "b34720c3"
+    },
+    {
+      "id": "d0d011c5",
+      "name": "Assignment",
+      "source": "5085039c",
+      "target": "d7c4e06b"
+    },
+    {
+      "id": "f234ba9a",
+      "name": "Association",
+      "source": "8f4c5976",
+      "target": "bc9e585f"
+    },
+    {
+      "id": "9e8e53d7",
+      "name": "Assignment",
+      "source": "c6f1dfd2",
+      "target": "11eaf239"
+    },
+    {
+      "id": "503241f2",
+      "name": "Serving",
+      "source": "c6e2e4b1",
+      "target": "fd228b90"
+    },
+    {
+      "id": "2a02eee1",
+      "name": "Assignment",
+      "source": "c6f1dfd2",
+      "target": "148dcc8a"
+    },
+    {
+      "id": "194dc0c2",
+      "name": "Assignment",
+      "source": "c6e2e4b1",
+      "target": "d0f4de0b"
+    },
+    {
+      "id": "5d56c6d3",
+      "name": "Assignment",
+      "source": "5085039c",
+      "target": "23ba8f7d"
+    },
+    {
+      "id": "7130edcf",
+      "name": "Serving",
+      "source": "bc9e585f",
+      "target": "646e8695"
+    },
+    {
+      "id": "7873b6b7",
+      "name": "Serving",
+      "source": "cf7143f0",
+      "target": "ed888a60"
+    },
+    {
+      "id": "051241f0",
+      "name": "Assignment",
+      "source": "c6f1dfd2",
+      "target": "49069a8d"
+    },
+    {
+      "id": "31fed374",
+      "name": "Flow",
+      "source": "9fd2feb9",
+      "target": "fd228b90"
+    },
+    {
+      "id": "33332c86",
+      "name": "Association",
+      "source": "8f4c5976",
+      "target": "cf7143f0"
+    },
+    {
+      "id": "f57fb19c",
+      "name": "Access",
+      "source": "9fd2feb9",
+      "target": "b55b78b6"
+    },
+    {
+      "id": "0de6420e",
+      "name": "Association",
+      "source": "b55b78b6",
+      "target": "5085039c"
+    },
+    {
+      "id": "72ec1932",
+      "name": "Realization",
+      "source": "e5b4b571",
+      "target": "c7073df1"
+    },
+    {
+      "id": "2a2fb111",
+      "name": "Realization",
+      "source": "e5b4b571",
+      "target": "931cdf16"
+    },
+    {
+      "id": "905d72d3",
+      "name": "Flow",
+      "source": "c7073df1",
+      "target": "931cdf16"
+    },
+    {
+      "id": "ebf4d70e",
+      "name": "Composition",
+      "source": "e5b4b571",
+      "target": "3336ea7c"
+    },
+    {
+      "id": "1cceca09",
+      "name": "Flow",
+      "source": "931cdf16",
+      "target": "3336ea7c"
+    },
+    {
+      "id": "a9349469",
+      "name": "Flow",
+      "source": "646e8695",
+      "target": "8f16e3c4"
+    },
+    {
+      "id": "7314c98e",
+      "name": "Assignment",
+      "source": "5085039c",
+      "target": "e5b4b571"
+    },
+    {
+      "id": "b7d7a963",
+      "name": "Assignment",
+      "source": "2d31a015",
+      "target": "3eeda3a8"
+    },
+    {
+      "id": "1927a0fa",
+      "name": "Realization",
+      "source": "3eeda3a8",
+      "target": "49f5aec7"
+    },
+    {
+      "id": "cfd1de31",
+      "name": "Composition",
+      "source": "3eeda3a8",
+      "target": "aa8763b6"
+    },
+    {
+      "id": "78f4d923",
+      "name": "Realization",
+      "source": "3eeda3a8",
+      "target": "65dc1853"
+    },
+    {
+      "id": "82e44dcf",
+      "name": "Flow",
+      "source": "65dc1853",
+      "target": "aa8763b6"
+    },
+    {
+      "id": "7e6ce354",
+      "name": "Flow",
+      "source": "49f5aec7",
+      "target": "65dc1853"
+    },
+    {
+      "id": "4132d735",
+      "name": "Realization",
+      "source": "2d31a015",
+      "target": "8f4c5976"
+    },
+    {
+      "id": "35a1f4f3",
+      "name": "Aggregation",
+      "source": "c6e2e4b1",
+      "target": "8f4c5976"
+    },
+    {
+      "id": "af0b31d0",
+      "name": "Flow",
+      "source": "8f16e3c4",
+      "target": "e5b4b571"
+    }
+  ],
+  "generalizations": []
+}

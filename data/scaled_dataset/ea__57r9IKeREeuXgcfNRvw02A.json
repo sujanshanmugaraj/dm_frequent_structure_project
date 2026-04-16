@@ -1,0 +1,208 @@
+{
+  "model_id": "ea__57r9IKeREeuXgcfNRvw02A",
+  "classes": [
+    {
+      "id": "_6bhAgInAEDmOmLXeiJ3PjQ",
+      "name": "API Consumers"
+    },
+    {
+      "id": "_CTqogInBEDmOmLXeiJ3PjQ",
+      "name": "Web Site"
+    },
+    {
+      "id": "_DCW6gInBEDmOmLXeiJ3PjQ",
+      "name": "Mobil Device"
+    },
+    {
+      "id": "_DZircInBEDmOmLXeiJ3PjQ",
+      "name": "HR Management"
+    },
+    {
+      "id": "_JLmJoInBEDmOmLXeiJ3PjQ",
+      "name": "Web Application"
+    },
+    {
+      "id": "_85Vb4InCEDmJPrmLAgYdeQ",
+      "name": "DAL"
+    },
+    {
+      "id": "_7_ilwInFEDmJPrmLAgYdeQ",
+      "name": "Data Model"
+    },
+    {
+      "id": "_hwNVoInGEDmJPrmLAgYdeQ",
+      "name": "Unit Of Work"
+    },
+    {
+      "id": "_nE7XkInGEDmJPrmLAgYdeQ",
+      "name": "Repository Pattern"
+    },
+    {
+      "id": "_axG84InDEDmJPrmLAgYdeQ",
+      "name": "Logging"
+    },
+    {
+      "id": "_bBCPQInDEDmJPrmLAgYdeQ",
+      "name": "Caching"
+    },
+    {
+      "id": "_bQYS0InDEDmJPrmLAgYdeQ",
+      "name": "API Controller"
+    },
+    {
+      "id": "_-TMVUInDEDmJPrmLAgYdeQ",
+      "name": "Auth Service"
+    },
+    {
+      "id": "_qnfKQInEEDmJPrmLAgYdeQ",
+      "name": "Web API"
+    },
+    {
+      "id": "_zDge4InFEDmJPrmLAgYdeQ",
+      "name": "Business Logic"
+    },
+    {
+      "id": "_Cwt-oInGEDmJPrmLAgYdeQ",
+      "name": "Query Handler"
+    },
+    {
+      "id": "_Dz7vIInGEDmJPrmLAgYdeQ",
+      "name": "Command Handler"
+    },
+    {
+      "id": "_TaQjwInGEDmJPrmLAgYdeQ",
+      "name": "Validation Process"
+    },
+    {
+      "id": "_1auGgInIEDmJPrmLAgYdeQ",
+      "name": "SQL Server"
+    },
+    {
+      "id": "_7SLCEInIEDmJPrmLAgYdeQ",
+      "name": "Existing PMS"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_ewACEInIEDmJPrmLAgYdeQ",
+      "name": "Triggering",
+      "source": "_nE7XkInGEDmJPrmLAgYdeQ",
+      "target": "_Cwt-oInGEDmJPrmLAgYdeQ"
+    },
+    {
+      "id": "_oiUGIInHEDmJPrmLAgYdeQ",
+      "name": "Serving",
+      "source": "_Cwt-oInGEDmJPrmLAgYdeQ",
+      "target": "_TaQjwInGEDmJPrmLAgYdeQ"
+    },
+    {
+      "id": "_pmvXkInHEDmJPrmLAgYdeQ",
+      "name": "Triggering",
+      "source": "_Dz7vIInGEDmJPrmLAgYdeQ",
+      "target": "_TaQjwInGEDmJPrmLAgYdeQ"
+    },
+    {
+      "id": "_5nYJoInHEDmJPrmLAgYdeQ",
+      "name": "Triggering",
+      "source": "_TaQjwInGEDmJPrmLAgYdeQ",
+      "target": "_Dz7vIInGEDmJPrmLAgYdeQ"
+    },
+    {
+      "id": "_74yyoInHEDmJPrmLAgYdeQ",
+      "name": "Triggering",
+      "source": "_Cwt-oInGEDmJPrmLAgYdeQ",
+      "target": "_TaQjwInGEDmJPrmLAgYdeQ"
+    },
+    {
+      "id": "_8grSAInHEDmJPrmLAgYdeQ",
+      "name": "Triggering",
+      "source": "_TaQjwInGEDmJPrmLAgYdeQ",
+      "target": "_Cwt-oInGEDmJPrmLAgYdeQ"
+    },
+    {
+      "id": "_VHKfkInIEDmJPrmLAgYdeQ",
+      "name": "Triggering",
+      "source": "_Cwt-oInGEDmJPrmLAgYdeQ",
+      "target": "_bBCPQInDEDmJPrmLAgYdeQ"
+    },
+    {
+      "id": "_eRaooInIEDmJPrmLAgYdeQ",
+      "name": "Triggering",
+      "source": "_Cwt-oInGEDmJPrmLAgYdeQ",
+      "target": "_nE7XkInGEDmJPrmLAgYdeQ"
+    },
+    {
+      "id": "_m4YB8InJEDmJPrmLAgYdeQ",
+      "name": "Serving",
+      "source": "_Dz7vIInGEDmJPrmLAgYdeQ",
+      "target": "_hwNVoInGEDmJPrmLAgYdeQ"
+    },
+    {
+      "id": "_uBHRIInHEDmJPrmLAgYdeQ",
+      "name": "Triggering",
+      "source": "_bBCPQInDEDmJPrmLAgYdeQ",
+      "target": "_Cwt-oInGEDmJPrmLAgYdeQ"
+    },
+    {
+      "id": "_wGnlEInHEDmJPrmLAgYdeQ",
+      "name": "Triggering",
+      "source": "_bQYS0InDEDmJPrmLAgYdeQ",
+      "target": "_bBCPQInDEDmJPrmLAgYdeQ"
+    },
+    {
+      "id": "_1j-loInHEDmJPrmLAgYdeQ",
+      "name": "Triggering",
+      "source": "_bQYS0InDEDmJPrmLAgYdeQ",
+      "target": "_Dz7vIInGEDmJPrmLAgYdeQ"
+    },
+    {
+      "id": "_CDn9MInIEDmJPrmLAgYdeQ",
+      "name": "Triggering",
+      "source": "_-TMVUInDEDmJPrmLAgYdeQ",
+      "target": "_axG84InDEDmJPrmLAgYdeQ"
+    },
+    {
+      "id": "_Ckt4EInIEDmJPrmLAgYdeQ",
+      "name": "Triggering",
+      "source": "_axG84InDEDmJPrmLAgYdeQ",
+      "target": "_bQYS0InDEDmJPrmLAgYdeQ"
+    },
+    {
+      "id": "_G1dUgInIEDmJPrmLAgYdeQ",
+      "name": "Triggering",
+      "source": "_bBCPQInDEDmJPrmLAgYdeQ",
+      "target": "_6bhAgInAEDmOmLXeiJ3PjQ"
+    },
+    {
+      "id": "_LD2nkInIEDmJPrmLAgYdeQ",
+      "name": "Triggering",
+      "source": "_6bhAgInAEDmOmLXeiJ3PjQ",
+      "target": "_-TMVUInDEDmJPrmLAgYdeQ"
+    },
+    {
+      "id": "_27FGAInIEDmJPrmLAgYdeQ",
+      "name": "Serving",
+      "source": "_85Vb4InCEDmJPrmLAgYdeQ",
+      "target": "_1auGgInIEDmJPrmLAgYdeQ"
+    },
+    {
+      "id": "_37jEgInIEDmJPrmLAgYdeQ",
+      "name": "Serving",
+      "source": "_1auGgInIEDmJPrmLAgYdeQ",
+      "target": "_85Vb4InCEDmJPrmLAgYdeQ"
+    },
+    {
+      "id": "_9Us6gInIEDmJPrmLAgYdeQ",
+      "name": "Serving",
+      "source": "_7SLCEInIEDmJPrmLAgYdeQ",
+      "target": "_1auGgInIEDmJPrmLAgYdeQ"
+    },
+    {
+      "id": "_9zERgInIEDmJPrmLAgYdeQ",
+      "name": "Serving",
+      "source": "_1auGgInIEDmJPrmLAgYdeQ",
+      "target": "_7SLCEInIEDmJPrmLAgYdeQ"
+    }
+  ],
+  "generalizations": []
+}

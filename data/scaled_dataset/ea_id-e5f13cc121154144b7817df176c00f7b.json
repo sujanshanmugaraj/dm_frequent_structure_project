@@ -1,0 +1,230 @@
+{
+  "model_id": "ea_id-e5f13cc121154144b7817df176c00f7b",
+  "classes": [
+    {
+      "id": "id-1e7d1230037b49928fe88e629888bc16",
+      "name": "Pizza Delivery Service"
+    },
+    {
+      "id": "id-2eda353c048c443ebfcb5f5e4b531271",
+      "name": "Pizza"
+    },
+    {
+      "id": "id-c8e46c49860545b8866205a9f9fbf413",
+      "name": "Bread Sticks"
+    },
+    {
+      "id": "id-c8e895ce791e4379b8eca3aa96c9f33a",
+      "name": "Salad"
+    },
+    {
+      "id": "id-ba07c75fd5474aa7a2aa9eee82aabb90",
+      "name": "Chicken Wings"
+    },
+    {
+      "id": "id-3b32bcd6e9964543ab405604f89c93a9",
+      "name": "Customer Order"
+    },
+    {
+      "id": "id-901fcb854650496faef26384c65563d9",
+      "name": "Menu"
+    },
+    {
+      "id": "id-dd826f656cb44d0eb8e49e234d6574cb",
+      "name": "Order Taking Process"
+    },
+    {
+      "id": "id-e6e60f09698d461f823764f33412f313",
+      "name": "Customer Role"
+    },
+    {
+      "id": "id-2aeaf4e8f6644cc6bd4cd92edaa5f32c",
+      "name": "Pizza Delivery Role"
+    },
+    {
+      "id": "id-580f0bae28574f888d91a3dd48086a8e",
+      "name": "Pizza Cook Role"
+    },
+    {
+      "id": "id-85c9d14a495b45a3a915817c8cad62ea",
+      "name": "Dough Making Process"
+    },
+    {
+      "id": "id-c82dc96261a44c008cf6cae3e449d346",
+      "name": "Pizza Delivery Process"
+    },
+    {
+      "id": "id-9fbc284e36a04852ac93381f2de166b5",
+      "name": "Cooking Process"
+    },
+    {
+      "id": "id-f65e837d0345490fb964c97a0ffd40a1",
+      "name": "Cash Register Role"
+    },
+    {
+      "id": "id-106a7c8719fc44cda09ac19275d3d851",
+      "name": "Delivery and Payment Collaboration"
+    },
+    {
+      "id": "id-1028e8ce0cb2424e8fbdf4d25c6b4aca",
+      "name": "Order Taking Collaboration"
+    },
+    {
+      "id": "id-1f9bde9ec48b48958e7de48e7379079e",
+      "name": "Pizza Menu Item Description"
+    },
+    {
+      "id": "id-95d64a8e039642cb9be8251d35d099dd",
+      "name": "Bread Sticks Description"
+    },
+    {
+      "id": "id-5021b71eb0c84bd383b4547afc640f5f",
+      "name": "Salad Description"
+    },
+    {
+      "id": "id-e88f3c9ee0384a5c94b81ef2856d7b9c",
+      "name": "Chicken Wings Description"
+    }
+  ],
+  "associations": [
+    {
+      "id": "id-701bfcddeb084ed89098168cd27d760d",
+      "name": "Association",
+      "source": "id-2eda353c048c443ebfcb5f5e4b531271",
+      "target": "id-1f9bde9ec48b48958e7de48e7379079e"
+    },
+    {
+      "id": "id-143c1faa6b7242018482ad0bada31f53",
+      "name": "Access",
+      "source": "id-1e7d1230037b49928fe88e629888bc16",
+      "target": "id-3b32bcd6e9964543ab405604f89c93a9"
+    },
+    {
+      "id": "id-edc297df168443b8adc3d49275bb59dc",
+      "name": "Assignment",
+      "source": "id-f65e837d0345490fb964c97a0ffd40a1",
+      "target": "id-dd826f656cb44d0eb8e49e234d6574cb"
+    },
+    {
+      "id": "id-a50236c3c46249e596b109fd08ab0c32",
+      "name": "Assignment",
+      "source": "id-580f0bae28574f888d91a3dd48086a8e",
+      "target": "id-9fbc284e36a04852ac93381f2de166b5"
+    },
+    {
+      "id": "id-430798d34b51468c9672a13f788557e4",
+      "name": "Assignment",
+      "source": "id-580f0bae28574f888d91a3dd48086a8e",
+      "target": "id-85c9d14a495b45a3a915817c8cad62ea"
+    },
+    {
+      "id": "id-344379de95fa4137b930351dfbe7bf30",
+      "name": "Assignment",
+      "source": "id-2aeaf4e8f6644cc6bd4cd92edaa5f32c",
+      "target": "id-c82dc96261a44c008cf6cae3e449d346"
+    },
+    {
+      "id": "id-5ea94577729043fc87e0cb5392521011",
+      "name": "Aggregation",
+      "source": "id-1028e8ce0cb2424e8fbdf4d25c6b4aca",
+      "target": "id-f65e837d0345490fb964c97a0ffd40a1"
+    },
+    {
+      "id": "id-26fdb246b7604b3aa59dfc5cd9838628",
+      "name": "Aggregation",
+      "source": "id-1028e8ce0cb2424e8fbdf4d25c6b4aca",
+      "target": "id-e6e60f09698d461f823764f33412f313"
+    },
+    {
+      "id": "id-b4806011981441fbb85448e9ec7074d4",
+      "name": "Aggregation",
+      "source": "id-106a7c8719fc44cda09ac19275d3d851",
+      "target": "id-2aeaf4e8f6644cc6bd4cd92edaa5f32c"
+    },
+    {
+      "id": "id-f442cccadbe645979748786b687ad97b",
+      "name": "Aggregation",
+      "source": "id-106a7c8719fc44cda09ac19275d3d851",
+      "target": "id-e6e60f09698d461f823764f33412f313"
+    },
+    {
+      "id": "id-4bd8254d7fc644d1b4af7b7bdbb41c95",
+      "name": "Access",
+      "source": "id-dd826f656cb44d0eb8e49e234d6574cb",
+      "target": "id-3b32bcd6e9964543ab405604f89c93a9"
+    },
+    {
+      "id": "id-573a6e064691468e99496126ac6e0f05",
+      "name": "Association",
+      "source": "id-c8e46c49860545b8866205a9f9fbf413",
+      "target": "id-95d64a8e039642cb9be8251d35d099dd"
+    },
+    {
+      "id": "id-77e5acd8c3924819bd11539dc22ea6b1",
+      "name": "Association",
+      "source": "id-c8e895ce791e4379b8eca3aa96c9f33a",
+      "target": "id-5021b71eb0c84bd383b4547afc640f5f"
+    },
+    {
+      "id": "id-32e12436c2184cbaa424025bbffe20a5",
+      "name": "Association",
+      "source": "id-ba07c75fd5474aa7a2aa9eee82aabb90",
+      "target": "id-e88f3c9ee0384a5c94b81ef2856d7b9c"
+    },
+    {
+      "id": "id-50bc9c9547c34461991e17c8d91664af",
+      "name": "Access",
+      "source": "id-1e7d1230037b49928fe88e629888bc16",
+      "target": "id-901fcb854650496faef26384c65563d9"
+    },
+    {
+      "id": "id-f0764f9f2bb148938640811338b81ded",
+      "name": "Flow",
+      "source": "id-85c9d14a495b45a3a915817c8cad62ea",
+      "target": "id-2eda353c048c443ebfcb5f5e4b531271"
+    },
+    {
+      "id": "id-5cb9d832dcde4c68af05f844839b1e2e",
+      "name": "Flow",
+      "source": "id-9fbc284e36a04852ac93381f2de166b5",
+      "target": "id-2eda353c048c443ebfcb5f5e4b531271"
+    },
+    {
+      "id": "id-1b14432ddfcd4e44be6c5df3b45c3f8b",
+      "name": "Flow",
+      "source": "id-85c9d14a495b45a3a915817c8cad62ea",
+      "target": "id-9fbc284e36a04852ac93381f2de166b5"
+    },
+    {
+      "id": "id-9d2e27fd323e4a43ada224e3ad0a7cbe",
+      "name": "Triggering",
+      "source": "id-dd826f656cb44d0eb8e49e234d6574cb",
+      "target": "id-9fbc284e36a04852ac93381f2de166b5"
+    },
+    {
+      "id": "id-c5b7d5f3f8004dfd8e9c4683e60d5f05",
+      "name": "Flow",
+      "source": "id-9fbc284e36a04852ac93381f2de166b5",
+      "target": "id-c82dc96261a44c008cf6cae3e449d346"
+    },
+    {
+      "id": "id-45a260d4b73c4ff8aadf771babb5562e",
+      "name": "Flow",
+      "source": "id-85c9d14a495b45a3a915817c8cad62ea",
+      "target": "id-c8e46c49860545b8866205a9f9fbf413"
+    },
+    {
+      "id": "id-f9a7c7de360b498582eab8abf306e568",
+      "name": "Flow",
+      "source": "id-9fbc284e36a04852ac93381f2de166b5",
+      "target": "id-ba07c75fd5474aa7a2aa9eee82aabb90"
+    },
+    {
+      "id": "id-f14bc26c9d91489ca5f7c5574973e0ed",
+      "name": "Flow",
+      "source": "id-9fbc284e36a04852ac93381f2de166b5",
+      "target": "id-c8e46c49860545b8866205a9f9fbf413"
+    }
+  ],
+  "generalizations": []
+}

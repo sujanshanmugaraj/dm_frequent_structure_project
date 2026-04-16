@@ -1,0 +1,102 @@
+{
+  "model_id": "ea_2fa42151",
+  "classes": [
+    {
+      "id": "cb549248",
+      "name": "Client"
+    },
+    {
+      "id": "366280bd",
+      "name": "Representation"
+    },
+    {
+      "id": "9aa93260",
+      "name": "Representation"
+    },
+    {
+      "id": "6caf5088",
+      "name": "User"
+    },
+    {
+      "id": "3535745c",
+      "name": "Controllers"
+    },
+    {
+      "id": "62c3043e",
+      "name": "Model"
+    },
+    {
+      "id": "2e34083b",
+      "name": "Individual"
+    },
+    {
+      "id": "0a633c99",
+      "name": "Groups"
+    },
+    {
+      "id": "ba7d1323",
+      "name": "Entity"
+    },
+    {
+      "id": "255678c7",
+      "name": "Junction"
+    },
+    {
+      "id": "91ca0103",
+      "name": "Junction"
+    },
+    {
+      "id": "3bbfc127",
+      "name": "Junction"
+    },
+    {
+      "id": "c14e9d42",
+      "name": "Junction"
+    },
+    {
+      "id": "f6fa760a",
+      "name": "Junction"
+    },
+    {
+      "id": "9452fbaa",
+      "name": "Junction"
+    },
+    {
+      "id": "8f192154",
+      "name": "Junction"
+    },
+    {
+      "id": "cd50e2ce",
+      "name": "Junction"
+    },
+    {
+      "id": "5e5dae56",
+      "name": "Junction (copy)"
+    },
+    {
+      "id": "2154624b",
+      "name": "Junction (copy)"
+    }
+  ],
+  "associations": [
+    {
+      "id": "272ff3ed",
+      "name": "Triggering",
+      "source": "91ca0103",
+      "target": "255678c7"
+    },
+    {
+      "id": "3e9c3136",
+      "name": "Triggering",
+      "source": "255678c7",
+      "target": "3bbfc127"
+    },
+    {
+      "id": "05ab04ba",
+      "name": "Triggering",
+      "source": "3bbfc127",
+      "target": "c14e9d42"
+    }
+  ],
+  "generalizations": []
+}

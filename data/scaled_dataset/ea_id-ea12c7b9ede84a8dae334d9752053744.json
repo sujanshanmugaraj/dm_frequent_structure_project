@@ -1,0 +1,3060 @@
+{
+  "model_id": "ea_id-ea12c7b9ede84a8dae334d9752053744",
+  "classes": [
+    {
+      "id": "id-99627ba5da114587b88d03782e601862",
+      "name": "Kyvykkyys"
+    },
+    {
+      "id": "id-1088c5d395f645aab7eda35b6f9d118b",
+      "name": "Avustusten k\u00e4sittelij\u00e4"
+    },
+    {
+      "id": "id-a10510356c164d9997c96da2b037c044",
+      "name": "Avustushakemusten k\u00e4sittelij\u00e4"
+    },
+    {
+      "id": "id-e844e61ebd8d4f619cdbc7ddc40c2582",
+      "name": "Avustusasioinnin tekninen p\u00e4\u00e4k\u00e4ytt\u00e4j\u00e4"
+    },
+    {
+      "id": "id-69ab2bc1c65b4826bbc2177707d40e58",
+      "name": "Avustusp\u00e4\u00e4t\u00f6ksen valmistelija"
+    },
+    {
+      "id": "id-5e811221531f47dc9b20a2388f2aa43a",
+      "name": "Avustusp\u00e4\u00e4t\u00f6ksen tekij\u00e4"
+    },
+    {
+      "id": "id-05003bdaabaa4ec9a617190a9a393f9e",
+      "name": "Avustushakemuksen tekij\u00e4"
+    },
+    {
+      "id": "id-c58c895f4cba4a62af4b11f775a146b9",
+      "name": "Erityissuunnittelija"
+    },
+    {
+      "id": "id-4009dc9140554ab98b3d4ebfb1f597eb",
+      "name": "Laskuttaja"
+    },
+    {
+      "id": "id-0620cf49d2e4489d8951dfd2f9e78b3c",
+      "name": "Viestint\u00e4suunnittelija"
+    },
+    {
+      "id": "id-68d373d161d14efe975937066607a1b0",
+      "name": "Sopimusasiakas"
+    },
+    {
+      "id": "id-b4adcecdab3348458fcaf7d39c49772f",
+      "name": "Markkinointisuunnittelija"
+    },
+    {
+      "id": "id-a2cdbd7513284d159c3d1ed58df02855",
+      "name": "Avustuksen hakija"
+    },
+    {
+      "id": "id-fece6ee48b6c4e2b8873daccca5905ac",
+      "name": "Kontrolleri"
+    },
+    {
+      "id": "id-b56f3d08951545c0b3537090601649e8",
+      "name": "Avustuksen my\u00f6nt\u00e4j\u00e4"
+    },
+    {
+      "id": "id-6d2cd564d2e44955abbd43bfd3b85157",
+      "name": "Yhteisty\u00f6kumppani"
+    },
+    {
+      "id": "id-16b046d8d22d44038780432bdf12ec33",
+      "name": "Ty\u00f6vuorosuunittelija"
+    },
+    {
+      "id": "id-050d12e7be154348908014f65088a41c",
+      "name": "Asiakaspalvelija"
+    },
+    {
+      "id": "id-9bef7bce9a98456db392be7ae3251c4e",
+      "name": "Asiakas"
+    },
+    {
+      "id": "id-26c56c581c5a4d8fb8ee5dc92c1d2585",
+      "name": "Laskutusasiakas"
+    },
+    {
+      "id": "id-2c5cb7e38da2474297d7a69aff4e6a59",
+      "name": "API Gateway"
+    },
+    {
+      "id": "id-b9f621274704487ca347ea8efc03c066",
+      "name": "Hel.fi sis\u00e4iset palvelut"
+    },
+    {
+      "id": "id-f7a4693baec14802a6faf5b4c5b3483c",
+      "name": "Avustushakemuksen tiedoissa on puutteita"
+    },
+    {
+      "id": "id-0ff22dbcb50047aaa1850c6e64023821",
+      "name": "Uusi avustus halutaan julkaista haettavaksi"
+    },
+    {
+      "id": "id-bdc25a6cd7b3409f9b747fa1a992c104",
+      "name": "Avustuksen hakuaika p\u00e4\u00e4ttyy "
+    },
+    {
+      "id": "id-fd0f7d7a33d94742ba83784b2e62864c",
+      "name": "Haettavaksi tulee t\u00e4ysin uusi avustus"
+    },
+    {
+      "id": "id-222e59debbb3413abab67911088381c2",
+      "name": "Olemassaoleva avustus halutaan julkaista haettavaksi"
+    },
+    {
+      "id": "id-2cd0b9c9aa6a4917aa8965f599003c02",
+      "name": "Olemassa olevaa avustushakemuspohjaa halutaan p\u00e4ivitt\u00e4\u00e4"
+    },
+    {
+      "id": "id-64c2bf12687247c2b72314ca7644aae8",
+      "name": "Avustushakemukset on tallenettu asiointitietovarantoon"
+    },
+    {
+      "id": "id-8e813528ef0545088814f41f72928b53",
+      "name": "Avustus on haettavissa"
+    },
+    {
+      "id": "id-8a25c046d6404531bb28c1554376a67e",
+      "name": "Avustukset ovat valmiita p\u00e4\u00e4t\u00f6ksentekoon"
+    },
+    {
+      "id": "id-4390b214327b480a9375748057ad15ef",
+      "name": "Avustushakemus vastaanotettu"
+    },
+    {
+      "id": "id-1031fdf3fbee4dea809b8e8d975b582e",
+      "name": "Ilmoitus puutteista avustushakemuksessa"
+    },
+    {
+      "id": "id-49f6661942ff408b9e1e6cd4f8a861cd",
+      "name": "Olemassa oleva avustushakemuspohja on p\u00e4ivitetty"
+    },
+    {
+      "id": "id-dc0eaf9673ae452fb1a92583bc210415",
+      "name": "Hakija haluaa t\u00e4ydent\u00e4\u00e4 avustushakemuksen tietoja"
+    },
+    {
+      "id": "id-8c8993558f0140c693e8f9acd2fd619b",
+      "name": "Avustus julkaistaan haettavaksi"
+    },
+    {
+      "id": "id-597083b9acbb4bb6856505aedbb940db",
+      "name": "Avustusp\u00e4\u00e4t\u00f6kset on tehty"
+    },
+    {
+      "id": "id-e52d426a16cb4d04b51ae5a479afde06",
+      "name": "Asiakas haluaa asioida Helsingin kaupungin kanssa"
+    },
+    {
+      "id": "id-632c64bdbe86403b9184a247478a8b5a",
+      "name": "Asiakas haluaa k\u00e4ytt\u00e4\u00e4 Helsingin kaupungin tarjoamaa palvelua"
+    },
+    {
+      "id": "id-73608c0f8b2c48eabf43cef0df5b0181",
+      "name": "Prosessi"
+    },
+    {
+      "id": "id-c7a79629c0944108987b7fb7e9d66980",
+      "name": "Toimija"
+    },
+    {
+      "id": "id-6476fffe0cad483ca10e7c74ed8414ed",
+      "name": "Toimintaprosessi"
+    },
+    {
+      "id": "id-4cc416c259ef44b78bb654844f826888",
+      "name": "Toiminto"
+    },
+    {
+      "id": "id-43ad8f9b4e804cc6af8e10f8760f4601",
+      "name": "Rooli"
+    },
+    {
+      "id": "id-b28aedc1dae74c4780992a48d5009ed9",
+      "name": "Toiminnan palvelu"
+    },
+    {
+      "id": "id-1ac3d8db1f734e9d83b8a6298fcc317d",
+      "name": "Katsele omia asioita"
+    },
+    {
+      "id": "id-870b1288fab747a8983ee143b1d18bdd",
+      "name": "Aloita asiointi"
+    },
+    {
+      "id": "id-b6aac824b8f847ebb57bfdf91b12e28c",
+      "name": "Tarkasta avustushakemus"
+    },
+    {
+      "id": "id-5ee634547bb6421186109b15b9a7d4ee",
+      "name": "Asioi valtuutuksella"
+    },
+    {
+      "id": "id-ba5323a1bfc14e78aed575e74ffef12f",
+      "name": "Anna palautetta asioinnista"
+    },
+    {
+      "id": "id-d7f7676f1cc646808d83be0eb2b5e68d",
+      "name": "T\u00e4ydenn\u00e4 avustushakemuksen tietoja"
+    },
+    {
+      "id": "id-51daa1db28b249ec82b1139b35bae4b9",
+      "name": "Hae avustusta"
+    },
+    {
+      "id": "id-bb31257062fa4ead9686e7d785489360",
+      "name": "Tee p\u00e4\u00e4t\u00f6kset avustuksista"
+    },
+    {
+      "id": "id-e75e2f6d7a20446f9dd2bd8f58de9a31",
+      "name": "K\u00e4yt\u00e4 palvelua"
+    },
+    {
+      "id": "id-f7946eb6234348c58bc715aa37768cf1",
+      "name": "Pyyd\u00e4 palautetta palvelusta"
+    },
+    {
+      "id": "id-a5c0d55a2aed4b8d98553afc4674ba71",
+      "name": "Julkaise ilmoitus haettavasta avustuksesta viestint\u00e4kanaviin"
+    },
+    {
+      "id": "id-b9c312612d3041eab5f9b1e150f2064b",
+      "name": "L\u00e4het\u00e4 asiaan liittyv\u00e4 viesti"
+    },
+    {
+      "id": "id-998d6eab773a492289107ea9e9e49b04",
+      "name": "Julkaise hakukertakohtainen avustushakemuspohja"
+    },
+    {
+      "id": "id-1ddf891d0c8b4268b2b053c0f6047b13",
+      "name": "P\u00e4ivit\u00e4 olemassa olevaa avustushakemuspohjaa"
+    },
+    {
+      "id": "id-d5c7bef961684284af34e25ea9f66606",
+      "name": "Allekirjoita avustushakemus s\u00e4hk\u00f6isesti"
+    },
+    {
+      "id": "id-2f6380d1ef4944639a0f14a51f580376",
+      "name": "Maksa palvelu"
+    },
+    {
+      "id": "id-9d4ef96885d14e9aa907088592c9afda",
+      "name": "Valmistele hakukertakohtainen avustushakemuspohja"
+    },
+    {
+      "id": "id-df8829a44d914d0bba93590ad3024d7f",
+      "name": "Luo uusi avustustyyppikohtainen hakulomakepohja"
+    },
+    {
+      "id": "id-fd8bcfe24706490fa37661a952c792d0",
+      "name": "Anna palautetta palvelusta"
+    },
+    {
+      "id": "id-31fb31456e8f4dae9eff00f416d0c891",
+      "name": "Tunnistatudu vahvasti"
+    },
+    {
+      "id": "id-1b06cf61bba74801865a2cb327763f8c",
+      "name": "Tunnistaudu asiakkaaksi"
+    },
+    {
+      "id": "id-0d3e30e0b3c14a1e95a9a1d8e8386e6e",
+      "name": "Valmistele avustusp\u00e4\u00e4t\u00f6kset AHJO k\u00e4sittelyyn"
+    },
+    {
+      "id": "id-ecf06decbcd942178624a10d256cd580",
+      "name": "Ilmoittaudu palveluun"
+    },
+    {
+      "id": "id-90aed8b2bd2748169a097a861e216045",
+      "name": "Etsi asiointipalvelu"
+    },
+    {
+      "id": "id-00ad41d4aed74fc68a1fa3e92a6fa877",
+      "name": "K\u00e4sittele asia"
+    },
+    {
+      "id": "id-61c70adb29de4b28b39e89ca6deb2ac8",
+      "name": "Etsi palvelu"
+    },
+    {
+      "id": "id-b362e40af0dc4a3fac86f227f664e1f0",
+      "name": "Allekirjoita asiakirja"
+    },
+    {
+      "id": "id-08f123d0e7b044469978e7770dd044be",
+      "name": "Varaa palvelu"
+    },
+    {
+      "id": "id-9e15599bd9c24c7ca400a9888f5a735c",
+      "name": "Ilmoitus puuttuvista tiedoista avustushakemuksessa"
+    },
+    {
+      "id": "id-fd8ce62ceb194b3cbf5a6dfa355d9d39",
+      "name": "Ilmoitus haettavasta avustuksesta"
+    },
+    {
+      "id": "id-5929825040b743918cbd7da5f8332e79",
+      "name": "Julkaistu hakukertakohtainen avustushakemuspohja"
+    },
+    {
+      "id": "id-2064f62de4914b0485832ffe1c629a92",
+      "name": "Yrityksen puolesta-asiointivaltuutus"
+    },
+    {
+      "id": "id-41ebf9dd5ac548db94015b91f5c69325",
+      "name": "Vahvasti tunnistettu identiteetti"
+    },
+    {
+      "id": "id-09dda3304d21483aa98e629ad72c56a5",
+      "name": "Hakukertakohtainen avustushakemuspohja"
+    },
+    {
+      "id": "id-4e07f3ea0561465d87cdc4ab1560f384",
+      "name": "Vanha avustushakemus ja avustusp\u00e4\u00e4t\u00f6s"
+    },
+    {
+      "id": "id-2a44d25a6d974758a196518b365fd841",
+      "name": "Asiakas- ja hakukertakohtainen avustushakemus"
+    },
+    {
+      "id": "id-1f373d789179419894c85d4b3bf8d313",
+      "name": "Avustushakemuspohja"
+    },
+    {
+      "id": "id-a94c437a339941a8a5eaf910ffee580c",
+      "name": "S\u00e4hk\u00f6isesti allekirjoitettava avustushakemus"
+    },
+    {
+      "id": "id-cbd8408315764b709bd813336624455e",
+      "name": "Asiakas- ja hakukertakohtaiseen avustushakemukseen liittyv\u00e4 teht\u00e4v\u00e4"
+    },
+    {
+      "id": "id-bb3b68d1f4e34210b77842fd20c4d9a3",
+      "name": "Hakukertakohtainen avustushakemuspohja"
+    },
+    {
+      "id": "id-5fd483c0d86849d48993929abcd9fb09",
+      "name": "Olemassa oleva avustushakemuspohja"
+    },
+    {
+      "id": "id-16a10986b99e4fffaa3c0adc25e441d1",
+      "name": "T\u00e4ydennetty asiakas- ja hakukertakohtainen avustushakemus"
+    },
+    {
+      "id": "id-d8bed39bd46443969a89e3b6ca2fdcc5",
+      "name": "Henkil\u00f6asiakkaan puolesta-asiointivaltuutus"
+    },
+    {
+      "id": "id-40a0093762be4ed786af5a7e055646e2",
+      "name": "Puutteelinen asiakas- ja hakukertakohtainen avustushakemus"
+    },
+    {
+      "id": "id-188e798e6f6b491f85db0bc9645d4fca",
+      "name": "Julkaistava hakukertakohtainen avustushakemuspohja"
+    },
+    {
+      "id": "id-6a5e2042626242d6ba29ac52b68d012a",
+      "name": "Asiakkaan viestint\u00e4preferenssit"
+    },
+    {
+      "id": "id-64a81b92b5354fa6a8de8eaef1d21661",
+      "name": "S\u00e4hk\u00f6isesti allekirjoitettu avustushakemus"
+    },
+    {
+      "id": "id-26ebe4404ed94fd5aa5f0d3ec4178126",
+      "name": "P\u00e4ivitetty avustushakemuspohja"
+    },
+    {
+      "id": "id-2380111b40ca4c00bae440a97bb19df6",
+      "name": "Avustushakemusten k\u00e4sittelyyn liittyv\u00e4 teht\u00e4v\u00e4lista"
+    },
+    {
+      "id": "id-3cb6f0fcae1547369af69a379e3d8ba0",
+      "name": "Avustustyyppikohtainen avustushakemuspohja"
+    },
+    {
+      "id": "id-08d9a115f2cf4746a8034ee552672158",
+      "name": "Teht\u00e4v\u00e4n tilamuutos"
+    },
+    {
+      "id": "id-9d0ab807418245c3b1211a3b9182c718",
+      "name": "Avustushakemuspohja (Avustuksen my\u00f6nt\u00e4j\u00e4)"
+    },
+    {
+      "id": "id-8eb5217cff6e4a3ca7eabdbdf2ffa034",
+      "name": "Avustushakemuspohja (Virkailija)"
+    },
+    {
+      "id": "id-8fe0b55fd7614db38e70649b92cbdeec",
+      "name": "Avustushakemuspohja (Asiakas)"
+    },
+    {
+      "id": "id-a37e036141a54c5e8410d8bf090ec895",
+      "name": "Asiakastunnus"
+    },
+    {
+      "id": "id-6c673abb4eb84f3caf3d2ab67794ab55",
+      "name": "Sopimustenhallinta"
+    },
+    {
+      "id": "id-182ff0937e094876bc4f0452cf575637",
+      "name": "Kurssien ja tapahtumien hallinta"
+    },
+    {
+      "id": "id-6a73fd1e50f1414eba5e838aeb4eafb9",
+      "name": "Dokumenttien ja asiakirjojen hallinta"
+    },
+    {
+      "id": "id-9da8b201bf2c4040a2a72bb06b803c3a",
+      "name": "Henkil\u00f6asiakasprofiilien hallinta"
+    },
+    {
+      "id": "id-217873f900a34d5aa05ff6b2cf06ff5c",
+      "name": "S\u00e4hk\u00f6isen asioinnin hallinta"
+    },
+    {
+      "id": "id-288cc1716cff470f89c196a38f036130",
+      "name": "Asiakasprofiilipalvelut"
+    },
+    {
+      "id": "id-b8ec9be8dd304a2baee9aada6bf9220f",
+      "name": "KUVA s\u00e4hk\u00f6iset asiointipalvelut"
+    },
+    {
+      "id": "id-659a3d5c05244dd099423f0071dadacd",
+      "name": "KYMP s\u00e4hk\u00f6iset asiointipalvelut"
+    },
+    {
+      "id": "id-b4fac6b1f74a490ca32887027f5bd50a",
+      "name": "SOTE s\u00e4hk\u00f6iset asiointipalvelut"
+    },
+    {
+      "id": "id-032bc9f3a5b54ecb93b2cbd1dba638d1",
+      "name": "Yleiset asiointipalvelut"
+    },
+    {
+      "id": "id-288aa9e57bdf48f9a59f98c6d0a5d565",
+      "name": "Yhteydenottopalvelut"
+    },
+    {
+      "id": "id-40b4776c53c7432aa05fd477b5f62879",
+      "name": "Kurssi- ja tapahtumapalvelut"
+    },
+    {
+      "id": "id-b012e215661543e394c50e74187c33e8",
+      "name": "KASKO s\u00e4hk\u00f6iset asiointipalvelut"
+    },
+    {
+      "id": "id-5577669e27364ecbbd7e0a0efcc8881d",
+      "name": "Palveluiden ja toimipisteiden hallinta"
+    },
+    {
+      "id": "id-f08eb72c88034d3cbac4048a6da25c75",
+      "name": "Tuotteiden tilaamisen ja maksamisen hallinta"
+    },
+    {
+      "id": "id-a138c842396046f39c30ff3c9561ece9",
+      "name": "Yritys- ja yhteis\u00f6asiakasprofiilien hallinta"
+    },
+    {
+      "id": "id-e7b048ac3004452cb1bafb7ff3b680bf",
+      "name": "Palvelukohtaisen henkil\u00f6tietovarannon API"
+    },
+    {
+      "id": "id-119a8400e0b540e9b6b7a514b124b87e",
+      "name": "S\u00e4hk\u00f6inen allekirjoitus API"
+    },
+    {
+      "id": "id-2ff277bc176546b4a5834a28b1aae71c",
+      "name": "Helsinki-profiili API"
+    },
+    {
+      "id": "id-8b87dd9cb226474882a2779e2b7edd7b",
+      "name": "Ty\u00f6nohjausratkaisun API"
+    },
+    {
+      "id": "id-a935f7451b6b474c8f76d19e07beeabf",
+      "name": "Suomi.fi API"
+    },
+    {
+      "id": "id-9b0874821a1c49a28286f470a32bfeb2",
+      "name": "Kurssipalvelu"
+    },
+    {
+      "id": "id-a38a950690b7477ca8ca4ae99804df4d",
+      "name": "Allekirjoituspalvelu"
+    },
+    {
+      "id": "id-18fd0e238b884fcf8e3a3172b3fe2039",
+      "name": "Asiakaspalvelu"
+    },
+    {
+      "id": "id-70cbdddb61c24a66b6e65d4012ceb99e",
+      "name": "Omadata-palvelu"
+    },
+    {
+      "id": "id-4d52c9ef4cc7452d901abad1f88c9cb0",
+      "name": "Asiakasprofiilipalvelu"
+    },
+    {
+      "id": "id-213bc843a99140a0b5ba87cc19a818df",
+      "name": "Palvelukarttapalvelu"
+    },
+    {
+      "id": "id-12077245cfd947d895c1db1e4fd125d2",
+      "name": "\"Oma asiointi\" -palvelu"
+    },
+    {
+      "id": "id-1403eba25d8848e7a00f2576c3790b6d",
+      "name": "Ilmoittatumispalvelu"
+    },
+    {
+      "id": "id-e1da5a7a468c4ea5bc71faa11b0a2542",
+      "name": "Maksamispalvelu"
+    },
+    {
+      "id": "id-bd37632f84fa46069629b5f4ebefd44c",
+      "name": "Palautepalvelu"
+    },
+    {
+      "id": "id-770eca56d3c34e3b9e05de135f77189d",
+      "name": "Sovelluspalvelu"
+    },
+    {
+      "id": "id-79653b81dbe6472f9a63f4508a989b7e",
+      "name": "Virkailijapalvelu"
+    },
+    {
+      "id": "id-fe63e7dec7e9427d88cf120cd7fc6647",
+      "name": "S\u00e4hk\u00f6inen allekirjoitus API palvelu"
+    },
+    {
+      "id": "id-19b92f83a1f745d9bb445f5d8e06c40e",
+      "name": "Keskitetty hakupalvelu"
+    },
+    {
+      "id": "id-cc6720373dad467a8ade46dcbdd934f8",
+      "name": "Tilojen varauspalvelu"
+    },
+    {
+      "id": "id-b0c7342ab7354cfaa46f77225f8f7f6e",
+      "name": "Tapahtumapalvelu"
+    },
+    {
+      "id": "id-4ba0d103023040b99d24d22892aa588d",
+      "name": "Suosittelupalvelu"
+    },
+    {
+      "id": "id-bc80c3d6e5a743848091996620bcd5e7",
+      "name": "Helsinki-profiili API palvelu"
+    },
+    {
+      "id": "id-8e0941331d254ac4b58f94de658f3117",
+      "name": "Vikailmoituspalvelu"
+    },
+    {
+      "id": "id-b9ae487bdb5f4e4fb677b819d25d6b1a",
+      "name": "Verkkokauppapalvelu"
+    },
+    {
+      "id": "id-21897973d41043e4afe6a0309d8aef66",
+      "name": "Avustusten hakupalvelu"
+    },
+    {
+      "id": "id-034590b166c54401840257af0498ba50",
+      "name": "Tunnistautumispalvelu"
+    },
+    {
+      "id": "id-9b25baf3e50d43dc9dc64eec9519941d",
+      "name": "Asiointipalvelu"
+    },
+    {
+      "id": "id-fe52724fd38f48e48b14180dc60d6925",
+      "name": "L\u00e4het\u00e4 avustushakemuksen tietojen t\u00e4ydennyspyynt\u00f6"
+    },
+    {
+      "id": "id-54084fb720b2481caf8bddcf5f90ce35",
+      "name": "Tallenna asiakas- ja hakukertakohtainen avustushakemus"
+    },
+    {
+      "id": "id-da0685e4c449479d9414dbd8c29aa295",
+      "name": "Hae vanhat avustushakemukset ja p\u00e4\u00e4t\u00f6kset"
+    },
+    {
+      "id": "id-06824be885d74e9cbc1ab96d331dc0c9",
+      "name": "Muistuta asiasta"
+    },
+    {
+      "id": "id-2d24548a62b345c9938bb55a3f28b78c",
+      "name": "Asiointiratkaisu"
+    },
+    {
+      "id": "id-acbc202d81424a1fb6853a6ad27b86d0",
+      "name": "Asiointilomakkeiden hallintaratkaisu"
+    },
+    {
+      "id": "id-c73b608a0dfd42428c86fbfcce61ddae",
+      "name": "S\u00e4hk\u00f6inen allekirjoituspalvelu"
+    },
+    {
+      "id": "id-3582a9ac16fa4f978e85b450e1896c50",
+      "name": "Chat bot alusta"
+    },
+    {
+      "id": "id-8c67855e81bd45929b07753c82c6c3bd",
+      "name": "AHJO"
+    },
+    {
+      "id": "id-47c55977dd694811a767b15962e5dc38",
+      "name": "Termist\u00f6n ja taksonomian hallintaratkaisu"
+    },
+    {
+      "id": "id-ff19c7a4205342b3bc810178eaa7bc97",
+      "name": "Keskitetty tietovaranto"
+    },
+    {
+      "id": "id-6228347818454b489af780bab20ea01b",
+      "name": "Ohjelmistorobotiikka-alusta"
+    },
+    {
+      "id": "id-fb99b10c7bf54da38841bac2d23ead1a",
+      "name": "Tapahtumien hallintaratkaisu"
+    },
+    {
+      "id": "id-84c5cf54303041e99f963e074797be51",
+      "name": "Tuotteiden hallintaratkaisu"
+    },
+    {
+      "id": "id-aadad6859b554bb4a3a6edc4b103b731",
+      "name": "Asuntomyynti UI pohja"
+    },
+    {
+      "id": "id-946f89dc25544f3ebd7f0f9228c9dd5e",
+      "name": "Henkil\u00f6asiakkaan laajennettujen asiakastietojen hallintaratkaisu"
+    },
+    {
+      "id": "id-55d2c64001cd4062b2bd7b282ec4140c",
+      "name": "Dokumenttien hallintaratkaisu"
+    },
+    {
+      "id": "id-2f3d3b6bb014434c9f9cabd5b60326f7",
+      "name": "Tuotteiden hinnoitteluratkaisu"
+    },
+    {
+      "id": "id-a0a48b6b087e4a8ba9bd62527e602b85",
+      "name": "Sopimusten hallintaratkaisu"
+    },
+    {
+      "id": "id-eb25b5dd20844c868a62d651e4abcafb",
+      "name": "Suomi.fi"
+    },
+    {
+      "id": "id-0be6448876f8400d944917f0cad8419a",
+      "name": "Maksamisratkaisu"
+    },
+    {
+      "id": "id-fcc1c447cb4b45a381ea56fd4032d9e2",
+      "name": "Kulunhallinta- ja valvontaratkaisu"
+    },
+    {
+      "id": "id-40ea8c86e2b04b33bc88e287432cb825",
+      "name": "Helsinki-profiili"
+    },
+    {
+      "id": "id-cf2b9b694c004d7baa00f123ee482f75",
+      "name": "Lomakkeiden konfigurointi UI"
+    },
+    {
+      "id": "id-eb13b5a9bb824b9b95ff1cc39e4fadb1",
+      "name": "Asiakkaan  palvelukohtainen asiointitietovaranto"
+    },
+    {
+      "id": "id-cff77389a7404498810247144d616972",
+      "name": "Ty\u00f6nohjausratkaisu"
+    },
+    {
+      "id": "id-2c197a2fa298499d8c929781e72f7a66",
+      "name": "Verkkosivualusta"
+    },
+    {
+      "id": "id-50ad75effb424b1da3e2212db6e7e170",
+      "name": "Yritys- ja yhteis\u00f6asiakkaan laajennettujen asiakastietojen hallintaratkaisu"
+    },
+    {
+      "id": "id-4be53e5c27ec4f939a665c73f27cb1c5",
+      "name": "Tilatietojen hallintaratkaisu"
+    },
+    {
+      "id": "id-ab90718f15dd4777a6ae6acdcac060d3",
+      "name": "Palvelukohtainen henkil\u00f6tietovarantoratkaisu"
+    },
+    {
+      "id": "id-a7521b4aa5c94b20b5b130e2af08b8f7",
+      "name": "Ty\u00f6nkulkujen hallintaratkaisu"
+    },
+    {
+      "id": "id-7c16f01c507b4ca7969aa6d580f4234a",
+      "name": "Henkil\u00f6asiakkaan viestint\u00e4preferenssien hallintaratkaisu"
+    },
+    {
+      "id": "id-897797b0cb0d4c568742368d2082e033",
+      "name": "API federointi"
+    },
+    {
+      "id": "id-d32d8156b5a240eeb4085889876d2fa1",
+      "name": "Integraatioratkaisu"
+    },
+    {
+      "id": "id-3c635c3a405c4a97b0d56dd5df40b9da",
+      "name": "Asiakkkaan avutushakusmusten hallinta"
+    },
+    {
+      "id": "id-b110a4ae2c4d40cfb4b1e31586939af2",
+      "name": "Prosessilouhinta-alusta"
+    },
+    {
+      "id": "id-4fe51f43088e46369d2a303027999518",
+      "name": "Eheystunnisteiden generointiratkaisu"
+    },
+    {
+      "id": "id-c64b33d9099f48259252fcc85fdce6a4",
+      "name": "Teko\u00e4lyalusta"
+    },
+    {
+      "id": "id-410f0dc42f464a7e91432704bffc427f",
+      "name": "Keskitetty hakualusta"
+    },
+    {
+      "id": "id-0d9e85b61bc64313ab663c5fd66e39b3",
+      "name": "Ilmoittautumisten hallintaratkaisu"
+    },
+    {
+      "id": "id-f9ee5b3d54bf401d8d3af4a4b6797b7e",
+      "name": "Julkishallinnon integraatiot"
+    },
+    {
+      "id": "id-82fd821bf7d6480a9b7d61f3978bbaf5",
+      "name": "Varaamo UI pohja"
+    },
+    {
+      "id": "id-4eb1500bab39474aae696f85a4933548",
+      "name": "Digital Asset Management"
+    },
+    {
+      "id": "id-c030e417c22d44a2af00593bfa38a9c3",
+      "name": "Asiointilomakkeiden hallintaratkaisu"
+    },
+    {
+      "id": "id-e63a534621324ea9a4446192080bb280",
+      "name": "Palautek\u00e4sittelij\u00e4n UI pohja"
+    },
+    {
+      "id": "id-98a8df9af4e24fe687a8fe992cdc8c64",
+      "name": "Palkanlaskentaratkaisu"
+    },
+    {
+      "id": "id-01764ad5e74e49e6afd27d1d4213da32",
+      "name": "Kassaratkaisu"
+    },
+    {
+      "id": "id-feb55c4fd8764c4a868b339ea896691f",
+      "name": "Hel.fi etusivun pohja"
+    },
+    {
+      "id": "id-e12b6d6fda7f4780b1ad4fafffe95060",
+      "name": "Suomi.fi palveluv\u00e4yl\u00e4"
+    },
+    {
+      "id": "id-7360cbb745314aeaa72973703bb41749",
+      "name": "API julkaisu"
+    },
+    {
+      "id": "id-d20f95b136f340f1b1f4ef393f4d0f1b",
+      "name": "Henkil\u00f6asiakkaan luvitusten (suostumusten) hallintaratkaisu"
+    },
+    {
+      "id": "id-b8386a9a83414d8b981271a2a2ed9263",
+      "name": "Pitk\u00e4aikaisen s\u00e4ilytt\u00e4misen ratkaisu"
+    },
+    {
+      "id": "id-f3bd3890fe1a42c687b98ac51ff31e2e",
+      "name": "Her\u00e4tteiden hallintaratkaisu"
+    },
+    {
+      "id": "id-8de8f04750744451a64650430a28692e",
+      "name": "Hel.fi"
+    },
+    {
+      "id": "id-f1ae9d3d7d2942298fd8b438c3c041c1",
+      "name": "Asianhallintaratkaisu"
+    },
+    {
+      "id": "id-52bebdbb909a4f9cb895ca09bec17f7f",
+      "name": "Henkil\u00f6asiakkaan perusasiakastietojen hallintaratkaisu"
+    },
+    {
+      "id": "id-0eb8e93d74c9474aa7a7784e7511a770",
+      "name": "LinkedEvents"
+    },
+    {
+      "id": "id-2302eee2b4ec46369c65fdaf74573a3e",
+      "name": "Yritys- ja yhteis\u00f6asiakkaan perusasiakastietojen hallintaratkaisu"
+    },
+    {
+      "id": "id-0b4654d0061d4d3c8c2cbfd6639e2eac",
+      "name": "Kartta-aineistojen hallintaratkaisu"
+    },
+    {
+      "id": "id-c6f8b222dc8548ed9dd8b9de100f0004",
+      "name": "Toimipisteiden hallintaratkaisu"
+    },
+    {
+      "id": "id-21b2e372279b4f4cb44b2974a3945125",
+      "name": "Konttiajoalusta"
+    },
+    {
+      "id": "id-cfebcb1ee78349a9b137cabe4235062a",
+      "name": "Henkil\u00f6st\u00f6n hallintaratkaisu"
+    },
+    {
+      "id": "id-87a2d12d4e7b4178ba30564f706f6b18",
+      "name": "Indeksointiratkaisu"
+    },
+    {
+      "id": "id-ed23eed9d8c24173a46940f9c5dfe127",
+      "name": "Viestint\u00e4ratkaisu"
+    },
+    {
+      "id": "id-725bcf316d084dbcbb621ff1c3e43620",
+      "name": "Suositusten hallintaratkaisu"
+    },
+    {
+      "id": "id-760ac1d65b1541258bfbc51c929df8df",
+      "name": "Yritys- ja yhteis\u00f6asiakkaan valtuutusten hallintaratkaisu"
+    },
+    {
+      "id": "id-5a3e97823e1d4a89a753f6a91e56f3ec",
+      "name": "Tapahtuma UI pohja"
+    },
+    {
+      "id": "id-54da2b72ce7246b49f098868693971fd",
+      "name": "Virustorjuntartakaisu"
+    },
+    {
+      "id": "id-1f6030c62c5140e2a52bf47f7dd96bae",
+      "name": "Tilavarausten hallintaratkaisu"
+    },
+    {
+      "id": "id-b7fc276f158a47eb8daa295daf1e0a1f",
+      "name": "Henkil\u00f6asiakkaan valtuutusten hallintaratkaisu"
+    },
+    {
+      "id": "id-ffd16995015b4c8b8dd36be8844f1fbb",
+      "name": "Tilausten hallintaratkaisu"
+    },
+    {
+      "id": "id-16a003583d4d4cd09c2bb54f068d563c",
+      "name": "Henkil\u00f6asiakkaan tunnistautumisratkaisu (heikko)"
+    },
+    {
+      "id": "id-5b1b04cd0f7b4d96b8aea058093638b6",
+      "name": "Kurssien- ja tapahtumien suunnitteluratkaisu"
+    },
+    {
+      "id": "id-31e73267d27346448462b6babdf37029",
+      "name": "Aukiolotietojen hallintaratkaisu"
+    },
+    {
+      "id": "id-fe369e6307c445688f14e707637771a5",
+      "name": "Toimittajatietojen hallintaratkaisu"
+    },
+    {
+      "id": "id-fe01d8a553f74aa2b77b0e6a6ba6b7cc",
+      "name": "Hel.fi yhteinen hakukomponentti"
+    },
+    {
+      "id": "id-7d1e41c848264a649136a2523d07e10b",
+      "name": "Ostoskoriratkaisu"
+    },
+    {
+      "id": "id-fd6ba7ecbaa5490fa9cd21cf2885ec4a",
+      "name": "Sis\u00e4ll\u00f6nhallinta UI"
+    },
+    {
+      "id": "id-4ebbe3cef70f44748b5f22f65081f0bd",
+      "name": "Palauteratkaisu"
+    },
+    {
+      "id": "id-271b08a6c57a46a390606e96fe2f4e91",
+      "name": "Hel.fi hakukomponentti"
+    },
+    {
+      "id": "id-3f1d1c6eb95c43fb922b82a68604cc58",
+      "name": "Low-code/No-code kehitysalusta"
+    },
+    {
+      "id": "id-0e18e0c3252541dcbfc6d555eeb6d63b",
+      "name": "Toimipisterekisteri (TPR)"
+    },
+    {
+      "id": "id-1239a7b77a7d4040bcd10a861c8f7d75",
+      "name": "Henkil\u00f6asiakkaan kiinnostusten kohteiden hallintaratkaisu"
+    },
+    {
+      "id": "id-b7792b1dc2054c14b5cf99b45aa6faec",
+      "name": "Raportointiratkaisu"
+    },
+    {
+      "id": "id-62f319e66c1f40d480a218aab5ea0a52",
+      "name": "API Gateway"
+    },
+    {
+      "id": "id-82a312dc44eb43a28354966ea04304ff",
+      "name": "Omadata-ratkaisu"
+    },
+    {
+      "id": "id-53f113e0dfe74b8ab0ce5b28ccd6c9e2",
+      "name": "Ty\u00f6nohjausratkaisu"
+    },
+    {
+      "id": "id-db3aab54ea164763b779bbcda90feac7",
+      "name": "Helsinki-profiili UI pohja"
+    },
+    {
+      "id": "id-02d498071b5f4807b4eb6c1c412b6c93",
+      "name": "Omadata-API"
+    },
+    {
+      "id": "id-a2c2fb6a86f247ec975540448aba404d",
+      "name": "Avustusten valmisteluratkaisu"
+    },
+    {
+      "id": "id-33e0a039f2d74fe5bfc31d807cca145f",
+      "name": "Henkil\u00f6asiakkaan tunnistautumisratkaisu (vahva)"
+    },
+    {
+      "id": "id-5eed9aae8ad24914adfd21dcaedb3740",
+      "name": "Sovelluskomponentti"
+    },
+    {
+      "id": "id-2523f60b613047e7b1bcff4c96648299",
+      "name": "Palaute UI pohja"
+    },
+    {
+      "id": "id-afe3f9b191cd4cdba0021dbdc4613acd",
+      "name": "Avustusten hakupalvelu (sis\u00e4inen)"
+    },
+    {
+      "id": "id-c3492fa0e0d54142aa7d632f6657a19d",
+      "name": "Taloushallinnon ratkaisu"
+    },
+    {
+      "id": "id-f7c0fcc990e448efb999e71c62407f17",
+      "name": "Analytiikka-alusta"
+    },
+    {
+      "id": "id-6ff5b6b859d544fe97b65b955326cf3b",
+      "name": "Yritys- ja yhteis\u00f6asiakkaan tunnistautumisratkaisu (vahva)"
+    },
+    {
+      "id": "id-d4333f2b7f9a4e2391351e6fa0e6b21e",
+      "name": "Palvelukartta UI pohja"
+    },
+    {
+      "id": "id-e9008cb8dc3348d7a6d3b0212f71bda5",
+      "name": "YTJ"
+    },
+    {
+      "id": "id-f896b8e3ccfc46adbd2a0322cfd1308e",
+      "name": "Avustushakemus UI pohja"
+    },
+    {
+      "id": "id-621566b4b0df4584b96f05a463e4fec7",
+      "name": "Tiedonohjausratkaisu"
+    },
+    {
+      "id": "id-c0184f00979f49669a2937209e75b3ca",
+      "name": "Lokitusratkaisu"
+    },
+    {
+      "id": "id-5f65791e87314482b062bb368f47d9eb",
+      "name": "Palveluiden hallintaratkaisu"
+    },
+    {
+      "id": "id-540a2094bc2848ec89e354caef6ec8f8",
+      "name": "PDF/A muunnosratkaisu"
+    },
+    {
+      "id": "id-47d1bcfde77d44f49e920f7d72cba103",
+      "name": "Yritys- ja yhteis\u00f6asiakkaan viestint\u00e4preferenssien hallintaratkaisu"
+    },
+    {
+      "id": "id-abf1b526a413490ea25c0d34e01aa086",
+      "name": "Avustusten hakupalvelu"
+    },
+    {
+      "id": "id-bbbd1f3bf46e44378ffd5f5c18afe446",
+      "name": "Avustusk\u00e4sittelij\u00e4n UI pohja"
+    },
+    {
+      "id": "id-e310ce1805cb47808d7d27fe54419fd9",
+      "name": "Kurssien hallintaratkaisu"
+    },
+    {
+      "id": "id-c564ce4604344c1bb7f69a3ec1e15f99",
+      "name": "K\u00e4ytt\u00f6oikeuksien hallintaratkaisu"
+    },
+    {
+      "id": "id-2053b651596a4cd8bcc1a55b3003cab2",
+      "name": "Huonevarausten hallintaratkaisu"
+    },
+    {
+      "id": "id-3a46fd3a60bb4b4e8c074d8b1ee106ce",
+      "name": "S\u00e4hk\u00f6inen allekirjoitusratkaisu"
+    },
+    {
+      "id": "id-f21986235fcd4301a50535efbd660c3a",
+      "name": "Traficom"
+    },
+    {
+      "id": "id-5d5efefb4c474b609d6b5e20a507c728",
+      "name": "Ty\u00f6nohjausratkaisu"
+    },
+    {
+      "id": "id-b23f83e5f9814dd69407287375cefd4f",
+      "name": "Sovelluskomponentti"
+    },
+    {
+      "id": "id-0be233779c594aac98ec328a282524e8",
+      "name": "Sovellusprosessi"
+    },
+    {
+      "id": "id-69e824c9284e4a1c843435e1124c8e25",
+      "name": "Karttakomponentti"
+    },
+    {
+      "id": "id-f54a1dd7f86941669d8b64909e3bd0dc",
+      "name": "Saavutettavuus"
+    },
+    {
+      "id": "id-f0213fca0c9644b99e03ab629614707e",
+      "name": "Helsinki Design System  HDS"
+    },
+    {
+      "id": "id-f87e2b6a4e544127ad8a0caa5eb2a7cd",
+      "name": "Drupal-teema"
+    },
+    {
+      "id": "id-98e6dbaaf99a4f7f9a297e4d97f7a10e",
+      "name": "CookieConsent"
+    },
+    {
+      "id": "id-3fc3017d79ef4467802b0af1f3c66709",
+      "name": "API:en keskitetty julkaisu"
+    },
+    {
+      "id": "id-b9aa88249a624e1c95541e45db5563f5",
+      "name": "API:en federointi (tarvittaessa)"
+    },
+    {
+      "id": "id-ef2abb6d71ef4c2ea65b1e592294f138",
+      "name": "UI Lomakkeiden konfigurointi"
+    },
+    {
+      "id": "id-925d86fde8104cd09bb2636dc6dcf681",
+      "name": "Verkkosivujen sis\u00e4ll\u00f6nhallinta"
+    },
+    {
+      "id": "id-60c520c077ee4cf497fdfadbe1ee2978",
+      "name": "TBD (S\u00e4hk\u00f6inen allekirjoitus)"
+    },
+    {
+      "id": "id-41cf140d53984c5c8645ed2f16f4bf4b",
+      "name": "Keskitetty pilvialusta"
+    },
+    {
+      "id": "id-b2fbb1ca09364cafa8142751c95017bb",
+      "name": "Azure Cache for Redis"
+    },
+    {
+      "id": "id-a12165989e4949138d391e0d229a7499",
+      "name": "Azure/OpenShift"
+    },
+    {
+      "id": "id-7694b463111e4cd2a441ee52cbca0b94",
+      "name": "Varnish"
+    },
+    {
+      "id": "id-eab2619f1a464bc686c484ea123b1b68",
+      "name": "TBD (API:en keskitetty julkaisu)"
+    },
+    {
+      "id": "id-c9c790b9517447d58e7adb04daff7bd8",
+      "name": "React"
+    },
+    {
+      "id": "id-5729031173f447f09c26eafceee5fe32",
+      "name": "Elasticsearch"
+    },
+    {
+      "id": "id-e6a0950366d04133a20c7b242bb6e703",
+      "name": "Azure Database for MySQL"
+    },
+    {
+      "id": "id-e878532c375447c8b3d062e8b0d21b1b",
+      "name": "Django"
+    },
+    {
+      "id": "id-ea127be007214693a5d707fa67dd3411",
+      "name": "Drupal"
+    },
+    {
+      "id": "id-cb999234aab544d8bd6bfd17d06cf201",
+      "name": "Nginx"
+    },
+    {
+      "id": "id-5b5244b5defc451889ce789dac712c68",
+      "name": "Azure AD"
+    },
+    {
+      "id": "id-54e868e8a1fd4050af958f88835a9d71",
+      "name": "TBD (API:en federointi)"
+    },
+    {
+      "id": "id-1c06c28d59434884aff2f6a27c7a355a",
+      "name": "API  "
+    },
+    {
+      "id": "id-75e2eff7b35a40cd918a3759de284599",
+      "name": "Prosessimoottori"
+    },
+    {
+      "id": "id-a1767d6e46254f85818848e138092137",
+      "name": "API "
+    },
+    {
+      "id": "id-00a07d88b9f0487e8e96f6a72735d28f",
+      "name": "VeBS: Domain"
+    },
+    {
+      "id": "id-4119eae04ffb4a1fa57288da575c13a9",
+      "name": "API"
+    },
+    {
+      "id": "id-9521259c4f2e4be283c82d424c08757c",
+      "name": "Bizagi"
+    },
+    {
+      "id": "id-160cb771e26b401fb7e7817a990945f2",
+      "name": "API  "
+    },
+    {
+      "id": "id-79458cf5e7244858afdfdb33a6f13234",
+      "name": "Jaamme avoimesti omia ratkaisujamme ja tietoja my\u00f6s muille sek\u00e4 osallistumme yhteis\u00f6lliseen tekemiseen."
+    },
+    {
+      "id": "id-1185d7d329ea406886d82f19d5baefcb",
+      "name": "Palveluita tulee seurata ja valvoa sek\u00e4 kehitt\u00e4\u00e4 seurantatiedon pohjalta."
+    },
+    {
+      "id": "id-711da73f7a7243ffa569c615d95fc2b0",
+      "name": "Palvelut rakennetaan monikanavaisiksi, kest\u00e4v\u00e4ll\u00e4 tavalla olemassa olevaa hy\u00f6dynt\u00e4en, mahdollisimman modulaarisesti, toimintatapoja, tietoja, parhaita k\u00e4yt\u00e4nteit\u00e4 ja rajapintoja k\u00e4ytt\u00e4en, kaupungin ja sidosryhmien palvelukokonaisuudet asiakkaiden n\u00e4k\u00f6kulmista huomioiden."
+    },
+    {
+      "id": "id-00562a79351242d5a6a460d5efdd56f3",
+      "name": "Palvelukehitt\u00e4misell\u00e4 pyrit\u00e4\u00e4n ennakoimaan asiakkaiden palvelutarpeita. Helpotetaan palvelutarpeiden ja \u2013tarjonnan kohtaamista personointia ja digitalisaatiota hy\u00f6dynt\u00e4en."
+    },
+    {
+      "id": "id-2938dd9e91754bde9e2a9b2c0f959430",
+      "name": "Tiedonhallinnassa, datanhallinnassa ja tietoarkkitehtuurissa tulee tunnistaa tiedot, tietojen k\u00e4sittelyoikeudet, hallinnan vastuut ja vaatimukset yhteentoimivien kokonaispalveluiden toteuttamiseksi."
+    },
+    {
+      "id": "id-568caa69ecf84222a509592e0509873b",
+      "name": "K\u00e4yt\u00e4mme mahdollisimman paljon sovittuja, avoimia, yleisi\u00e4 standardeja, metodeja ja malleja ja perustelemme erityisratkaisumme selke\u00e4sti."
+    },
+    {
+      "id": "id-1e05304ba22b4725be00d3b0c95b3db7",
+      "name": "Digitaalisella palvelulla on tuoteomistajarooli. Tuoteomistajalla on esisijainen rooli tuotteen vision muodostamisessa, palvelun sidosryhmilt\u00e4 saatavien vaatimusten priorisoinnissa, kehitt\u00e4misess\u00e4, k\u00e4ytt\u00f6\u00f6noton tuen suunnittelussa ja yll\u00e4pidon j\u00e4rjest\u00e4misess\u00e4."
+    },
+    {
+      "id": "id-485e6ff41829465aa15f93d15839cc6a",
+      "name": "Palvelut muodostavat joustavan kokonaisuuden, jossa sek\u00e4 ostopalveluina hankitut ett\u00e4 omat palvelut t\u00e4ydent\u00e4v\u00e4t toinen toisiaan."
+    },
+    {
+      "id": "id-609dd21849c840c6a8d1b06eb67e39d7",
+      "name": "Uudelleenk\u00e4ytett\u00e4vien ja yhteisten osien k\u00e4yt\u00f6ss\u00e4 on huomioitava kaikkien osapuolten vaatimukset, sovitettava ne yhteen ja huomioitava verkostoituneiden ratkaisujen vaikutukset kuhunkin palveluun ja niiden riskeihin."
+    },
+    {
+      "id": "id-16acea298bcd4d92aaa6b62a0b788b3a",
+      "name": "Palveluja tuotetaan ja kehitet\u00e4\u00e4n jatkuvan kehitt\u00e4misen toimintamallilla, lakis\u00e4\u00e4ntely huomioiden, asiakkaita osallistaen ja palvelut selke\u00e4sti kuvaten. Asiakkaita ovat sek\u00e4 organisaation sis\u00e4iset, ett\u00e4 ulkoiset toimijat."
+    },
+    {
+      "id": "id-08f5c7b6cd8c44b3b1b6efbe2ecab23b",
+      "name": "Omistajuutta ei luovuteta tiedostamatta, vaan se sovitaan."
+    },
+    {
+      "id": "id-5f9302ed056b4fd3b5883a397201a913",
+      "name": "Palvelun omistajalla on t\u00e4rke\u00e4 rooli palvelun kehitt\u00e4misen ohjaamisessa, valta ja vastuu palvelun tavoitteidenmukaisessa kehitt\u00e4misess\u00e4 tulee olla omistajalla. Omistajalla on velvollisuus huolehtia palvelunsa taloudellisista resursseista ja kehitt\u00e4misen pysymisest\u00e4 \u201clinjassa\u201d sek\u00e4 huomioida riskit kaupungin n\u00e4k\u00f6kulmasta katsottuna (kokonaisoptimointi, tiedolla johtaminen)."
+    },
+    {
+      "id": "id-6e9a069cafa04767a9394f173714f570",
+      "name": "Kehitt\u00e4misess\u00e4 tulee arvioida muutosten vaikutus kaupunkikokonaisuuteen, palvelujen jatkuvuuteen ja luotettavuuteen. Kokonaisarkkitehtuuri ja tiedonhallintalain toimeenpano t\u00e4ydent\u00e4v\u00e4t toisiaan muutosten hallinnassa."
+    },
+    {
+      "id": "id-b2d5837e84894226a1fed6dda5b61c06",
+      "name": "Kaupungin palvelukehitt\u00e4misess\u00e4 ja ratkaisuvalinnoissa tulee huomioida palvelujen, prosessien, tiedon, tietoj\u00e4rjestelmien ja teknologioiden yhteentoimivuus, joilla varmistamme tietojen hallinnan ja siirrett\u00e4vyyden sek\u00e4 mahdollistamme palvelujen asiakasl\u00e4ht\u00f6isyyden."
+    },
+    {
+      "id": "id-cf56dc6e2e734518833710e41bf68648",
+      "name": "Omadata ja siirrett\u00e4vyys -Takaamme asiakkaalle oikeuden omien tietojensa katseluun, hallintaan ja siirt\u00e4miseen."
+    },
+    {
+      "id": "id-0a763685c7fb48898c1c6e0b5163f927",
+      "name": "Palvelujen kehitt\u00e4misen arvo asiakkaille; kehitett\u00e4vill\u00e4 ominaisuuksilla parannetaan palvelujen saavutettavuutta, k\u00e4ytett\u00e4vyytt\u00e4 ja hyv\u00e4\u00e4 asiakaskokemusta kokonaisuudessaan."
+    },
+    {
+      "id": "id-dfda578263b643f3ac273bd330cdd992",
+      "name": "Verkostoitumisella ja laadukkaalla dokumentaatiolla tuetaan yhdess\u00e4 oppimista, hiljaisen tiedon ja osaamisen kertymist\u00e4."
+    },
+    {
+      "id": "id-d477950c4daf4ed3adc4b64fcf82f39f",
+      "name": "Palvelut kehitet\u00e4\u00e4n lains\u00e4\u00e4d\u00e4nn\u00f6n ja hyv\u00e4n hallinnon puitteissa sek\u00e4 strategisia linjauksia noudattaen. Palvelujen kehitt\u00e4misess\u00e4 on huomioitava vaatimuksenmukaisuus ja riskit toiminnan, tietoturvan ja \u2013suojan, jatkuvuuden sek\u00e4 koko kaupungin palvelutarjoaman kannalta. H\u00e4iri\u00f6tilanteisiin on varauduttu."
+    },
+    {
+      "id": "id-52005880eb9e4573a218e229dded89ba",
+      "name": "Palvelujen kehitt\u00e4mist\u00e4 tehd\u00e4\u00e4n lains\u00e4\u00e4d\u00e4nn\u00f6n puitteissa mahdollisimman avoimesti ja viestint\u00e4\u00e4n k\u00e4ytet\u00e4\u00e4n julkisia kanavia aina, kun muutokset tulevat koskemaan asiakkaiden palveluja."
+    },
+    {
+      "id": "id-20bd613ed2b543a2a83c95b8812421a4",
+      "name": "TestRequirementbyMane"
+    },
+    {
+      "id": "id-50ce9716fce24c54ba4153f95f67a4cc",
+      "name": "Junction"
+    },
+    {
+      "id": "id-10ccb8ea81fa4bed974d732c7b41e588",
+      "name": "Junction"
+    },
+    {
+      "id": "id-18e4c3ce2a4f45ccb4d3fc78b73ef99d",
+      "name": "Junction"
+    },
+    {
+      "id": "id-a8f30b3c4ad34b9dbf9601fc59a22cc1",
+      "name": "Junction"
+    },
+    {
+      "id": "id-c41b8c623f9d47329813c96545dd8fe5",
+      "name": "Junction"
+    },
+    {
+      "id": "id-beddb0ae6ea549be968c7ff4493ab7b4",
+      "name": "Junction"
+    },
+    {
+      "id": "id-f7bfcd058a924ac1b46f49166be50354",
+      "name": "Junction"
+    },
+    {
+      "id": "id-0b4668d51ca342339d71745829d5fbf8",
+      "name": "Junction"
+    },
+    {
+      "id": "id-a5915b771afc4bc4a2184e581529fdef",
+      "name": "Junction"
+    },
+    {
+      "id": "id-79667d9b90da423292d4cc5523e7acf4",
+      "name": "Junction"
+    },
+    {
+      "id": "id-ae877bde92d943579fdf2c2315769321",
+      "name": "Junction"
+    },
+    {
+      "id": "id-9ff4892dc0464309b80f5ea7cc9fe927",
+      "name": "Junction"
+    },
+    {
+      "id": "id-3e1e70c8f14e49a49c4b9606fbb89a03",
+      "name": "Junction"
+    }
+  ],
+  "associations": [
+    {
+      "id": "id-ec03664355fa4b2797bd655d6603a954",
+      "name": "Access",
+      "source": "id-c030e417c22d44a2af00593bfa38a9c3",
+      "target": "id-188e798e6f6b491f85db0bc9645d4fca"
+    },
+    {
+      "id": "id-2e57f3c35c9a4e7db2bd516641035fb4",
+      "name": "Composition",
+      "source": "id-e6a0950366d04133a20c7b242bb6e703",
+      "target": "id-a12165989e4949138d391e0d229a7499"
+    },
+    {
+      "id": "id-89513baf04124d2983147b63d795c703",
+      "name": "Access",
+      "source": "id-54084fb720b2481caf8bddcf5f90ce35",
+      "target": "id-2a44d25a6d974758a196518b365fd841"
+    },
+    {
+      "id": "id-cd83f730fa8340c98451f28cbab75dc2",
+      "name": "Access",
+      "source": "id-cff77389a7404498810247144d616972",
+      "target": "id-2380111b40ca4c00bae440a97bb19df6"
+    },
+    {
+      "id": "id-91580c265b914b34843b40a5a5307c3b",
+      "name": "Triggering",
+      "source": "id-beddb0ae6ea549be968c7ff4493ab7b4",
+      "target": "id-1ac3d8db1f734e9d83b8a6298fcc317d"
+    },
+    {
+      "id": "id-b6f603075a484adabb79226661a07524",
+      "name": "Assignment",
+      "source": "id-69ab2bc1c65b4826bbc2177707d40e58",
+      "target": "id-0d3e30e0b3c14a1e95a9a1d8e8386e6e"
+    },
+    {
+      "id": "id-f90886675d0f4da6986dde3088ed30ac",
+      "name": "Realization",
+      "source": "id-3a46fd3a60bb4b4e8c074d8b1ee106ce",
+      "target": "id-119a8400e0b540e9b6b7a514b124b87e"
+    },
+    {
+      "id": "id-1f88a2b6ad3c457681c5642243b79a91",
+      "name": "Composition",
+      "source": "id-41cf140d53984c5c8645ed2f16f4bf4b",
+      "target": "id-a12165989e4949138d391e0d229a7499"
+    },
+    {
+      "id": "id-980acab6f616497f8020e8d6623f0720",
+      "name": "Serving",
+      "source": "id-9b0874821a1c49a28286f470a32bfeb2",
+      "target": "id-40b4776c53c7432aa05fd477b5f62879"
+    },
+    {
+      "id": "id-5db373d5c37643768a2e5fa2af08d9b1",
+      "name": "Triggering",
+      "source": "id-a8f30b3c4ad34b9dbf9601fc59a22cc1",
+      "target": "id-fd8bcfe24706490fa37661a952c792d0"
+    },
+    {
+      "id": "id-55d86d5eac3f4eb9bd65d255f9ff4b60",
+      "name": "Access",
+      "source": "id-31fb31456e8f4dae9eff00f416d0c891",
+      "target": "id-2064f62de4914b0485832ffe1c629a92"
+    },
+    {
+      "id": "id-60cfd35d6f7044c68f5cf5556ec346a8",
+      "name": "Triggering",
+      "source": "id-8a25c046d6404531bb28c1554376a67e",
+      "target": "id-bb31257062fa4ead9686e7d785489360"
+    },
+    {
+      "id": "id-a99a367fa53346b29b28b76961e03a6d",
+      "name": "Realization",
+      "source": "id-acbc202d81424a1fb6853a6ad27b86d0",
+      "target": "id-217873f900a34d5aa05ff6b2cf06ff5c"
+    },
+    {
+      "id": "id-7ac9de4b143746499c5cb5b6dec48ab1",
+      "name": "Realization",
+      "source": "id-c0184f00979f49669a2937209e75b3ca",
+      "target": "id-217873f900a34d5aa05ff6b2cf06ff5c"
+    },
+    {
+      "id": "id-2741f005edec42f48b04fc422ca2084c",
+      "name": "Triggering",
+      "source": "id-51daa1db28b249ec82b1139b35bae4b9",
+      "target": "id-31fb31456e8f4dae9eff00f416d0c891"
+    },
+    {
+      "id": "id-613f5100379b4aa3aaedd1ee536eaace",
+      "name": "Access",
+      "source": "id-da0685e4c449479d9414dbd8c29aa295",
+      "target": "id-a37e036141a54c5e8410d8bf090ec895"
+    },
+    {
+      "id": "id-70387ac6e37f4e72942c6a0672047a32",
+      "name": "Triggering",
+      "source": "id-beddb0ae6ea549be968c7ff4493ab7b4",
+      "target": "id-ae877bde92d943579fdf2c2315769321"
+    },
+    {
+      "id": "id-643c8f24dd764145a7bda6b1567adb49",
+      "name": "Realization",
+      "source": "id-84c5cf54303041e99f963e074797be51",
+      "target": "id-f08eb72c88034d3cbac4048a6da25c75"
+    },
+    {
+      "id": "id-e0006add71154dcd88fd74aedc9e97ef",
+      "name": "Access",
+      "source": "id-9d4ef96885d14e9aa907088592c9afda",
+      "target": "id-3cb6f0fcae1547369af69a379e3d8ba0"
+    },
+    {
+      "id": "id-e08ee48ecca24ab3a099835c3fa07f69",
+      "name": "Composition",
+      "source": "id-ab90718f15dd4777a6ae6acdcac060d3",
+      "target": "id-3c635c3a405c4a97b0d56dd5df40b9da"
+    },
+    {
+      "id": "id-9297463ea2b74dbfb6f1e12a55f21c2a",
+      "name": "Aggregation",
+      "source": "id-a12165989e4949138d391e0d229a7499",
+      "target": "id-5729031173f447f09c26eafceee5fe32"
+    },
+    {
+      "id": "id-83949e37ecfb45a8b4f09aa301a044aa",
+      "name": "Triggering",
+      "source": "id-222e59debbb3413abab67911088381c2",
+      "target": "id-9d4ef96885d14e9aa907088592c9afda"
+    },
+    {
+      "id": "id-d066ab91d1b746e09fa6058f6a94b762",
+      "name": "Access",
+      "source": "id-abf1b526a413490ea25c0d34e01aa086",
+      "target": "id-5929825040b743918cbd7da5f8332e79"
+    },
+    {
+      "id": "id-40cc72623f9e4ac3b7a28b1462621d5e",
+      "name": "Serving",
+      "source": "id-ef2abb6d71ef4c2ea65b1e592294f138",
+      "target": "id-2523f60b613047e7b1bcff4c96648299"
+    },
+    {
+      "id": "id-afb5a86689ad45b5be3e28aa1d888be8",
+      "name": "Access",
+      "source": "id-c030e417c22d44a2af00593bfa38a9c3",
+      "target": "id-1f373d789179419894c85d4b3bf8d313"
+    },
+    {
+      "id": "id-a9eb86ca2ab5409f84118df08c62d77e",
+      "name": "Realization",
+      "source": "id-7360cbb745314aeaa72973703bb41749",
+      "target": "id-62f319e66c1f40d480a218aab5ea0a52"
+    },
+    {
+      "id": "id-eefc393f28eb4298bdd10c4c1ef932a1",
+      "name": "Serving",
+      "source": "id-1403eba25d8848e7a00f2576c3790b6d",
+      "target": "id-40b4776c53c7432aa05fd477b5f62879"
+    },
+    {
+      "id": "id-d69b5cf1bdc0474f9ba87cdc2f7870dc",
+      "name": "Realization",
+      "source": "id-54e868e8a1fd4050af958f88835a9d71",
+      "target": "id-2c5cb7e38da2474297d7a69aff4e6a59"
+    },
+    {
+      "id": "id-8475fabef6ad45938f57e23dac35184e",
+      "name": "Serving",
+      "source": "id-21897973d41043e4afe6a0309d8aef66",
+      "target": "id-032bc9f3a5b54ecb93b2cbd1dba638d1"
+    },
+    {
+      "id": "id-81befd3a7a394da1a5f63605a05051fe",
+      "name": "Triggering",
+      "source": "id-b6aac824b8f847ebb57bfdf91b12e28c",
+      "target": "id-10ccb8ea81fa4bed974d732c7b41e588"
+    },
+    {
+      "id": "id-dcdcd50acfea4ed1a8c7d8dc740cf3b3",
+      "name": "Triggering",
+      "source": "id-2f6380d1ef4944639a0f14a51f580376",
+      "target": "id-ecf06decbcd942178624a10d256cd580"
+    },
+    {
+      "id": "id-9f6c58ff640d4bd8bd6fa61486e82571",
+      "name": "Composition",
+      "source": "id-a12165989e4949138d391e0d229a7499",
+      "target": "id-7694b463111e4cd2a441ee52cbca0b94"
+    },
+    {
+      "id": "id-3c4b509098644292b5b2139b11eb484c",
+      "name": "Access",
+      "source": "id-33e0a039f2d74fe5bfc31d807cca145f",
+      "target": "id-41ebf9dd5ac548db94015b91f5c69325"
+    },
+    {
+      "id": "id-698eb52131f243f4891409a463d41546",
+      "name": "Access",
+      "source": "id-8de8f04750744451a64650430a28692e",
+      "target": "id-fd8ce62ceb194b3cbf5a6dfa355d9d39"
+    },
+    {
+      "id": "id-81de99e821d94af9bad41e9626cd3176",
+      "name": "Assignment",
+      "source": "id-ea127be007214693a5d707fa67dd3411",
+      "target": "id-ef2abb6d71ef4c2ea65b1e592294f138"
+    },
+    {
+      "id": "id-85afd22fda054b0fb18fae4b9cf32689",
+      "name": "Realization",
+      "source": "id-1f6030c62c5140e2a52bf47f7dd96bae",
+      "target": "id-5577669e27364ecbbd7e0a0efcc8881d"
+    },
+    {
+      "id": "id-d7d5e6726d704f9fbe57388b89dfaeb9",
+      "name": "Access",
+      "source": "id-c030e417c22d44a2af00593bfa38a9c3",
+      "target": "id-5929825040b743918cbd7da5f8332e79"
+    },
+    {
+      "id": "id-7e0786af6ae84176b71bfb8302a0d528",
+      "name": "Triggering",
+      "source": "id-a5915b771afc4bc4a2184e581529fdef",
+      "target": "id-0d3e30e0b3c14a1e95a9a1d8e8386e6e"
+    },
+    {
+      "id": "id-a62897b284f64359b6fc24bdb1ee0771",
+      "name": "Access",
+      "source": "id-7c16f01c507b4ca7969aa6d580f4234a",
+      "target": "id-a37e036141a54c5e8410d8bf090ec895"
+    },
+    {
+      "id": "id-e82e03e27fe64114b852d8b7024dab31",
+      "name": "Serving",
+      "source": "id-8e0941331d254ac4b58f94de658f3117",
+      "target": "id-288aa9e57bdf48f9a59f98c6d0a5d565"
+    },
+    {
+      "id": "id-d0b0304f2ec5435085d29c201238d43e",
+      "name": "Realization",
+      "source": "id-c73b608a0dfd42428c86fbfcce61ddae",
+      "target": "id-6c673abb4eb84f3caf3d2ab67794ab55"
+    },
+    {
+      "id": "id-d830d8484210413c994afdd077eb79d7",
+      "name": "Realization",
+      "source": "id-eab2619f1a464bc686c484ea123b1b68",
+      "target": "id-2c5cb7e38da2474297d7a69aff4e6a59"
+    },
+    {
+      "id": "id-f266bae6f90d4b3791c876c6af63c9b6",
+      "name": "Access",
+      "source": "id-0b4668d51ca342339d71745829d5fbf8",
+      "target": "id-69e824c9284e4a1c843435e1124c8e25"
+    },
+    {
+      "id": "id-009620f82d5e4ae5a78fdb438e9c6e75",
+      "name": "Triggering",
+      "source": "id-e52d426a16cb4d04b51ae5a479afde06",
+      "target": "id-90aed8b2bd2748169a097a861e216045"
+    },
+    {
+      "id": "id-42f9e1bb68ad47fd9fe5863365290e00",
+      "name": "Composition",
+      "source": "id-1f373d789179419894c85d4b3bf8d313",
+      "target": "id-8fe0b55fd7614db38e70649b92cbdeec"
+    },
+    {
+      "id": "id-ec262f4d64264f5baa1a92414a0ddec1",
+      "name": "Access",
+      "source": "id-c030e417c22d44a2af00593bfa38a9c3",
+      "target": "id-5fd483c0d86849d48993929abcd9fb09"
+    },
+    {
+      "id": "id-74b44c6bd79043a294071519acefb881",
+      "name": "Assignment",
+      "source": "id-ea127be007214693a5d707fa67dd3411",
+      "target": "id-b9f621274704487ca347ea8efc03c066"
+    },
+    {
+      "id": "id-a5707b9f51a74aae9d8d9f17e048774b",
+      "name": "Triggering",
+      "source": "id-e75e2f6d7a20446f9dd2bd8f58de9a31",
+      "target": "id-a8f30b3c4ad34b9dbf9601fc59a22cc1"
+    },
+    {
+      "id": "id-13535be065ee4af79141d4b0193f9550",
+      "name": "Triggering",
+      "source": "id-4390b214327b480a9375748057ad15ef",
+      "target": "id-b6aac824b8f847ebb57bfdf91b12e28c"
+    },
+    {
+      "id": "id-444f5d49de684d3484ad338fe2e01053",
+      "name": "Realization",
+      "source": "id-a12165989e4949138d391e0d229a7499",
+      "target": "id-b2fbb1ca09364cafa8142751c95017bb"
+    },
+    {
+      "id": "id-3d708377f4084986aa8cfbb006f36dfa",
+      "name": "Realization",
+      "source": "id-540a2094bc2848ec89e354caef6ec8f8",
+      "target": "id-6c673abb4eb84f3caf3d2ab67794ab55"
+    },
+    {
+      "id": "id-6102c4a3bead48559cd3f534f21f8149",
+      "name": "Triggering",
+      "source": "id-fe52724fd38f48e48b14180dc60d6925",
+      "target": "id-1031fdf3fbee4dea809b8e8d975b582e"
+    },
+    {
+      "id": "id-298d7c70bc964233b86d2731e1bd2d06",
+      "name": "Association",
+      "source": "id-ea127be007214693a5d707fa67dd3411",
+      "target": "id-4eb1500bab39474aae696f85a4933548"
+    },
+    {
+      "id": "id-6935000ce33b478ba2c221f01fae678e",
+      "name": "Access",
+      "source": "id-d7f7676f1cc646808d83be0eb2b5e68d",
+      "target": "id-40a0093762be4ed786af5a7e055646e2"
+    },
+    {
+      "id": "id-68dc11679408471fb61f2c898b6149c9",
+      "name": "Association",
+      "source": "id-271b08a6c57a46a390606e96fe2f4e91",
+      "target": "id-ea127be007214693a5d707fa67dd3411"
+    },
+    {
+      "id": "id-96b75e32cc9f462db48e581ebc4aed08",
+      "name": "Triggering",
+      "source": "id-2cd0b9c9aa6a4917aa8965f599003c02",
+      "target": "id-1ddf891d0c8b4268b2b053c0f6047b13"
+    },
+    {
+      "id": "id-949b9343183745e3b09ff62785910df0",
+      "name": "Realization",
+      "source": "id-ffd16995015b4c8b8dd36be8844f1fbb",
+      "target": "id-f08eb72c88034d3cbac4048a6da25c75"
+    },
+    {
+      "id": "id-74d17517f88f474f852e2ddd050f425e",
+      "name": "Serving",
+      "source": "id-4ba0d103023040b99d24d22892aa588d",
+      "target": "id-288cc1716cff470f89c196a38f036130"
+    },
+    {
+      "id": "id-463576f32adc4704854a8816eac12a36",
+      "name": "Triggering",
+      "source": "id-1ddf891d0c8b4268b2b053c0f6047b13",
+      "target": "id-49f6661942ff408b9e1e6cd4f8a861cd"
+    },
+    {
+      "id": "id-61e1f892e9284f279b4b283894801037",
+      "name": "Access",
+      "source": "id-c73b608a0dfd42428c86fbfcce61ddae",
+      "target": "id-64a81b92b5354fa6a8de8eaef1d21661"
+    },
+    {
+      "id": "id-c31f8be50bef4ba49fd5316161a66907",
+      "name": "Realization",
+      "source": "id-b8386a9a83414d8b981271a2a2ed9263",
+      "target": "id-6c673abb4eb84f3caf3d2ab67794ab55"
+    },
+    {
+      "id": "id-906a5926c04c472bb46f3be45c66b211",
+      "name": "Triggering",
+      "source": "id-870b1288fab747a8983ee143b1d18bdd",
+      "target": "id-3e1e70c8f14e49a49c4b9606fbb89a03"
+    },
+    {
+      "id": "id-91e39d70155a4a8db5bde1705ca0a9a7",
+      "name": "Access",
+      "source": "id-51daa1db28b249ec82b1139b35bae4b9",
+      "target": "id-cbd8408315764b709bd813336624455e"
+    },
+    {
+      "id": "id-956ce983a9fa4e448ed8e3ec04c91de5",
+      "name": "Access",
+      "source": "id-acbc202d81424a1fb6853a6ad27b86d0",
+      "target": "id-a94c437a339941a8a5eaf910ffee580c"
+    },
+    {
+      "id": "id-acc9f7fd66f445feb858718113e27120",
+      "name": "Triggering",
+      "source": "id-31fb31456e8f4dae9eff00f416d0c891",
+      "target": "id-51daa1db28b249ec82b1139b35bae4b9"
+    },
+    {
+      "id": "id-f517d4a7716a4966b8766a2f1a508fdc",
+      "name": "Serving",
+      "source": "id-cc6720373dad467a8ade46dcbdd934f8",
+      "target": "id-032bc9f3a5b54ecb93b2cbd1dba638d1"
+    },
+    {
+      "id": "id-6603e2fa8afc40eda53a38265bde7e5b",
+      "name": "Realization",
+      "source": "id-73608c0f8b2c48eabf43cef0df5b0181",
+      "target": "id-99627ba5da114587b88d03782e601862"
+    },
+    {
+      "id": "id-aabb110fe946426e88a7cb8bbd54f894",
+      "name": "Realization",
+      "source": "id-4fe51f43088e46369d2a303027999518",
+      "target": "id-6a73fd1e50f1414eba5e838aeb4eafb9"
+    },
+    {
+      "id": "id-05a70befd4164eed96b8d14fe4247a95",
+      "name": "Triggering",
+      "source": "id-d7f7676f1cc646808d83be0eb2b5e68d",
+      "target": "id-4390b214327b480a9375748057ad15ef"
+    },
+    {
+      "id": "id-7ab59d07733c40e88b42e4e48310f5a9",
+      "name": "Realization",
+      "source": "id-40ea8c86e2b04b33bc88e287432cb825",
+      "target": "id-a935f7451b6b474c8f76d19e07beeabf"
+    },
+    {
+      "id": "id-389cdeb0e3204c4baf6e1d5249bc9c47",
+      "name": "Realization",
+      "source": "id-52bebdbb909a4f9cb895ca09bec17f7f",
+      "target": "id-6c673abb4eb84f3caf3d2ab67794ab55"
+    },
+    {
+      "id": "id-81edad52cb3a4d18ab28e10bfb98c4d8",
+      "name": "Realization",
+      "source": "id-5f65791e87314482b062bb368f47d9eb",
+      "target": "id-5577669e27364ecbbd7e0a0efcc8881d"
+    },
+    {
+      "id": "id-a98ab16cc58e4f7b8ede16bc1692382c",
+      "name": "Realization",
+      "source": "id-acbc202d81424a1fb6853a6ad27b86d0",
+      "target": "id-afe3f9b191cd4cdba0021dbdc4613acd"
+    },
+    {
+      "id": "id-12ddf07928144d9392c7e87fc38469a4",
+      "name": "Serving",
+      "source": "id-fd6ba7ecbaa5490fa9cd21cf2885ec4a",
+      "target": "id-925d86fde8104cd09bb2636dc6dcf681"
+    },
+    {
+      "id": "id-3cab6119617242ef83452077d123ec8a",
+      "name": "Access",
+      "source": "id-eb13b5a9bb824b9b95ff1cc39e4fadb1",
+      "target": "id-2a44d25a6d974758a196518b365fd841"
+    },
+    {
+      "id": "id-ac079271f79348af8252403f5d50e705",
+      "name": "Realization",
+      "source": "id-b23f83e5f9814dd69407287375cefd4f",
+      "target": "id-99627ba5da114587b88d03782e601862"
+    },
+    {
+      "id": "id-24128d91ce4f4463b2e015b50a0d9858",
+      "name": "Triggering",
+      "source": "id-b6aac824b8f847ebb57bfdf91b12e28c",
+      "target": "id-f7a4693baec14802a6faf5b4c5b3483c"
+    },
+    {
+      "id": "id-86fdd8683cb44516a400ca9a16b34641",
+      "name": "Assignment",
+      "source": "id-a10510356c164d9997c96da2b037c044",
+      "target": "id-a5c0d55a2aed4b8d98553afc4674ba71"
+    },
+    {
+      "id": "id-45f89c20e07e4466aeca2c629baeb373",
+      "name": "Realization",
+      "source": "id-16a003583d4d4cd09c2bb54f068d563c",
+      "target": "id-9da8b201bf2c4040a2a72bb06b803c3a"
+    },
+    {
+      "id": "id-d6c4093faf1740b8ba403a55ed6f8f7e",
+      "name": "Realization",
+      "source": "id-47d1bcfde77d44f49e920f7d72cba103",
+      "target": "id-a138c842396046f39c30ff3c9561ece9"
+    },
+    {
+      "id": "id-99ae9c9c8a184d019378ca5cc990605f",
+      "name": "Serving",
+      "source": "id-213bc843a99140a0b5ba87cc19a818df",
+      "target": "id-032bc9f3a5b54ecb93b2cbd1dba638d1"
+    },
+    {
+      "id": "id-233f0dc238764868978d656bb4f0658a",
+      "name": "Assignment",
+      "source": "id-5e811221531f47dc9b20a2388f2aa43a",
+      "target": "id-bb31257062fa4ead9686e7d785489360"
+    },
+    {
+      "id": "id-564b747ad34b43f79be2f3673f90a8c5",
+      "name": "Realization",
+      "source": "id-cff77389a7404498810247144d616972",
+      "target": "id-217873f900a34d5aa05ff6b2cf06ff5c"
+    },
+    {
+      "id": "id-ce4ebca5544544ce8742181186c4cd62",
+      "name": "Access",
+      "source": "id-fe52724fd38f48e48b14180dc60d6925",
+      "target": "id-9e15599bd9c24c7ca400a9888f5a735c"
+    },
+    {
+      "id": "id-4452e047700144f99e33eeb81d3e79be",
+      "name": "Access",
+      "source": "id-da0685e4c449479d9414dbd8c29aa295",
+      "target": "id-4e07f3ea0561465d87cdc4ab1560f384"
+    },
+    {
+      "id": "id-4a071cf22ded4e099806e302afc0ebfe",
+      "name": "Assignment",
+      "source": "id-05003bdaabaa4ec9a617190a9a393f9e",
+      "target": "id-31fb31456e8f4dae9eff00f416d0c891"
+    },
+    {
+      "id": "id-8a1d919a5878400785315bbbd65fc4a8",
+      "name": "Access",
+      "source": "id-c030e417c22d44a2af00593bfa38a9c3",
+      "target": "id-09dda3304d21483aa98e629ad72c56a5"
+    },
+    {
+      "id": "id-c12dea6c7dfd4a0f8e233d9e3541335a",
+      "name": "Realization",
+      "source": "id-ea127be007214693a5d707fa67dd3411",
+      "target": "id-fd6ba7ecbaa5490fa9cd21cf2885ec4a"
+    },
+    {
+      "id": "id-a78d64f3a22e475390aff0800ce291da",
+      "name": "Access",
+      "source": "id-d5c7bef961684284af34e25ea9f66606",
+      "target": "id-41ebf9dd5ac548db94015b91f5c69325"
+    },
+    {
+      "id": "id-d2f1bd4eb7794906bbeb520942cadfc6",
+      "name": "Triggering",
+      "source": "id-08f123d0e7b044469978e7770dd044be",
+      "target": "id-c41b8c623f9d47329813c96545dd8fe5"
+    },
+    {
+      "id": "id-e027d48c8a1443399d32afd3940e77e3",
+      "name": "Association",
+      "source": "id-bb31257062fa4ead9686e7d785489360",
+      "target": "id-f1ae9d3d7d2942298fd8b438c3c041c1"
+    },
+    {
+      "id": "id-450c1a826e574d01beaff99eaea67051",
+      "name": "Access",
+      "source": "id-abf1b526a413490ea25c0d34e01aa086",
+      "target": "id-40a0093762be4ed786af5a7e055646e2"
+    },
+    {
+      "id": "id-fc30b2f90736446191c88bd82d08b0f7",
+      "name": "Triggering",
+      "source": "id-ecf06decbcd942178624a10d256cd580",
+      "target": "id-e75e2f6d7a20446f9dd2bd8f58de9a31"
+    },
+    {
+      "id": "id-1eaf54547260427d87ef4c3e588e85bf",
+      "name": "Triggering",
+      "source": "id-c41b8c623f9d47329813c96545dd8fe5",
+      "target": "id-2f6380d1ef4944639a0f14a51f580376"
+    },
+    {
+      "id": "id-7999ef033c144fb081a27c5f31d57e89",
+      "name": "Access",
+      "source": "id-1ddf891d0c8b4268b2b053c0f6047b13",
+      "target": "id-26ebe4404ed94fd5aa5f0d3ec4178126"
+    },
+    {
+      "id": "id-5e342c26e0584932881f91828ffdf6a8",
+      "name": "Access",
+      "source": "id-ed23eed9d8c24173a46940f9c5dfe127",
+      "target": "id-9e15599bd9c24c7ca400a9888f5a735c"
+    },
+    {
+      "id": "id-64b6250dcb9f4c1481840c1fe48be61a",
+      "name": "Serving",
+      "source": "id-ea127be007214693a5d707fa67dd3411",
+      "target": "id-8de8f04750744451a64650430a28692e"
+    },
+    {
+      "id": "id-c4486656787b4aeeb344e580c5880109",
+      "name": "Access",
+      "source": "id-0b4668d51ca342339d71745829d5fbf8",
+      "target": "id-f54a1dd7f86941669d8b64909e3bd0dc"
+    },
+    {
+      "id": "id-1d5f88d7b2f04ef2b872719b32551126",
+      "name": "Assignment",
+      "source": "id-05003bdaabaa4ec9a617190a9a393f9e",
+      "target": "id-d5c7bef961684284af34e25ea9f66606"
+    },
+    {
+      "id": "id-9efac96ff1484ec48234ae3642c89a67",
+      "name": "Realization",
+      "source": "id-897797b0cb0d4c568742368d2082e033",
+      "target": "id-62f319e66c1f40d480a218aab5ea0a52"
+    },
+    {
+      "id": "id-bd54b436363747cbbddd28156f7326c4",
+      "name": "Aggregation",
+      "source": "id-a12165989e4949138d391e0d229a7499",
+      "target": "id-ea127be007214693a5d707fa67dd3411"
+    },
+    {
+      "id": "id-1ae1ee8fc19742a7a80f67b241817e7a",
+      "name": "Realization",
+      "source": "id-d20f95b136f340f1b1f4ef393f4d0f1b",
+      "target": "id-9da8b201bf2c4040a2a72bb06b803c3a"
+    },
+    {
+      "id": "id-9d6e608f8fdb43fd8fea8e58da0b3632",
+      "name": "Realization",
+      "source": "id-e310ce1805cb47808d7d27fe54419fd9",
+      "target": "id-182ff0937e094876bc4f0452cf575637"
+    },
+    {
+      "id": "id-a2119146227f41a988a7fdad0ec9eb7b",
+      "name": "Serving",
+      "source": "id-18fd0e238b884fcf8e3a3172b3fe2039",
+      "target": "id-288aa9e57bdf48f9a59f98c6d0a5d565"
+    },
+    {
+      "id": "id-47607eacc5894f3798ed2df34ed946a0",
+      "name": "Triggering",
+      "source": "id-a8f30b3c4ad34b9dbf9601fc59a22cc1",
+      "target": "id-f7946eb6234348c58bc715aa37768cf1"
+    },
+    {
+      "id": "id-d5c1f479ef84432db41824a07277c3fd",
+      "name": "Assignment",
+      "source": "id-1088c5d395f645aab7eda35b6f9d118b",
+      "target": "id-bb31257062fa4ead9686e7d785489360"
+    },
+    {
+      "id": "id-bb366d833bba477a90798d3e2f8e0b1d",
+      "name": "Triggering",
+      "source": "id-51daa1db28b249ec82b1139b35bae4b9",
+      "target": "id-4390b214327b480a9375748057ad15ef"
+    },
+    {
+      "id": "id-02e4172a8103456685c020c63fae6767",
+      "name": "Access",
+      "source": "id-abf1b526a413490ea25c0d34e01aa086",
+      "target": "id-16a10986b99e4fffaa3c0adc25e441d1"
+    },
+    {
+      "id": "id-5f2f21f8f04147a3948cdfe8ec7076a9",
+      "name": "Realization",
+      "source": "id-01764ad5e74e49e6afd27d1d4213da32",
+      "target": "id-f08eb72c88034d3cbac4048a6da25c75"
+    },
+    {
+      "id": "id-f58be1f154f84655881d53082589bbab",
+      "name": "Realization",
+      "source": "id-33e0a039f2d74fe5bfc31d807cca145f",
+      "target": "id-9da8b201bf2c4040a2a72bb06b803c3a"
+    },
+    {
+      "id": "id-181b807283344ff1babef0ad10ceed67",
+      "name": "Realization",
+      "source": "id-3a46fd3a60bb4b4e8c074d8b1ee106ce",
+      "target": "id-6a73fd1e50f1414eba5e838aeb4eafb9"
+    },
+    {
+      "id": "id-ec579973b5924ddcabebc65a815e266d",
+      "name": "Realization",
+      "source": "id-40ea8c86e2b04b33bc88e287432cb825",
+      "target": "id-2ff277bc176546b4a5834a28b1aae71c"
+    },
+    {
+      "id": "id-de282eaa353b495a9821bd5530102a06",
+      "name": "Triggering",
+      "source": "id-54084fb720b2481caf8bddcf5f90ce35",
+      "target": "id-64c2bf12687247c2b72314ca7644aae8"
+    },
+    {
+      "id": "id-e229df060eba485c90138866fca4ba15",
+      "name": "Realization",
+      "source": "id-ed23eed9d8c24173a46940f9c5dfe127",
+      "target": "id-217873f900a34d5aa05ff6b2cf06ff5c"
+    },
+    {
+      "id": "id-40e627a52a4c4b85882b6c35dd779db3",
+      "name": "Access",
+      "source": "id-0b4668d51ca342339d71745829d5fbf8",
+      "target": "id-98e6dbaaf99a4f7f9a297e4d97f7a10e"
+    },
+    {
+      "id": "id-a6ee7e857c7748798dd4995153f9d1dd",
+      "name": "Assignment",
+      "source": "id-05003bdaabaa4ec9a617190a9a393f9e",
+      "target": "id-51daa1db28b249ec82b1139b35bae4b9"
+    },
+    {
+      "id": "id-317854547d9c4533ae9798ad7135c7e7",
+      "name": "Realization",
+      "source": "id-a12165989e4949138d391e0d229a7499",
+      "target": "id-40ea8c86e2b04b33bc88e287432cb825"
+    },
+    {
+      "id": "id-3922e3b02c4649be85074cc4dc5aeed6",
+      "name": "Triggering",
+      "source": "id-df8829a44d914d0bba93590ad3024d7f",
+      "target": "id-0ff22dbcb50047aaa1850c6e64023821"
+    },
+    {
+      "id": "id-8faa2f4e283a43c78f37bbcd1400d38a",
+      "name": "Access",
+      "source": "id-a5c0d55a2aed4b8d98553afc4674ba71",
+      "target": "id-fd8ce62ceb194b3cbf5a6dfa355d9d39"
+    },
+    {
+      "id": "id-b858dec4a8314c27b88e3046970580a0",
+      "name": "Triggering",
+      "source": "id-dc0eaf9673ae452fb1a92583bc210415",
+      "target": "id-f7bfcd058a924ac1b46f49166be50354"
+    },
+    {
+      "id": "id-2108af0eab9548ae81d92510b58fc33b",
+      "name": "Serving",
+      "source": "id-b28aedc1dae74c4780992a48d5009ed9",
+      "target": "id-73608c0f8b2c48eabf43cef0df5b0181"
+    },
+    {
+      "id": "id-399ad89d4b5b40ce9c1f895468b7ba28",
+      "name": "Realization",
+      "source": "id-f3bd3890fe1a42c687b98ac51ff31e2e",
+      "target": "id-6c673abb4eb84f3caf3d2ab67794ab55"
+    },
+    {
+      "id": "id-d3838d705d8747a989c56df853f96790",
+      "name": "Access",
+      "source": "id-cff77389a7404498810247144d616972",
+      "target": "id-08d9a115f2cf4746a8034ee552672158"
+    },
+    {
+      "id": "id-502042a2376e4deeb5dec7c9c2119404",
+      "name": "Serving",
+      "source": "id-b9ae487bdb5f4e4fb677b819d25d6b1a",
+      "target": "id-032bc9f3a5b54ecb93b2cbd1dba638d1"
+    },
+    {
+      "id": "id-337d658a67d944c497ef2e03847ed19f",
+      "name": "Access",
+      "source": "id-acbc202d81424a1fb6853a6ad27b86d0",
+      "target": "id-64a81b92b5354fa6a8de8eaef1d21661"
+    },
+    {
+      "id": "id-f8e27bde975a4f73bb415c58765ff908",
+      "name": "Access",
+      "source": "id-9d4ef96885d14e9aa907088592c9afda",
+      "target": "id-1f373d789179419894c85d4b3bf8d313"
+    },
+    {
+      "id": "id-8d15360759be4a86b880ddd0cf7c4a28",
+      "name": "Triggering",
+      "source": "id-998d6eab773a492289107ea9e9e49b04",
+      "target": "id-8e813528ef0545088814f41f72928b53"
+    },
+    {
+      "id": "id-b3e177cbf3d34da5bb6f24d805ae6768",
+      "name": "Realization",
+      "source": "id-eb13b5a9bb824b9b95ff1cc39e4fadb1",
+      "target": "id-6c673abb4eb84f3caf3d2ab67794ab55"
+    },
+    {
+      "id": "id-d9e3da0b6184444fb7b893e7a44e7ad2",
+      "name": "Access",
+      "source": "id-eb13b5a9bb824b9b95ff1cc39e4fadb1",
+      "target": "id-4e07f3ea0561465d87cdc4ab1560f384"
+    },
+    {
+      "id": "id-1aaacfa621294b47b796b92a96e9fa69",
+      "name": "Triggering",
+      "source": "id-f7bfcd058a924ac1b46f49166be50354",
+      "target": "id-d7f7676f1cc646808d83be0eb2b5e68d"
+    },
+    {
+      "id": "id-2fa3c32bdc974dc09adbeebf894bfd11",
+      "name": "Realization",
+      "source": "id-acbc202d81424a1fb6853a6ad27b86d0",
+      "target": "id-abf1b526a413490ea25c0d34e01aa086"
+    },
+    {
+      "id": "id-e1ddf0d414d24badb8994deb00aebcf3",
+      "name": "Serving",
+      "source": "id-cf2b9b694c004d7baa00f123ee482f75",
+      "target": "id-ef2abb6d71ef4c2ea65b1e592294f138"
+    },
+    {
+      "id": "id-aded3494a49443deb96889f751b23099",
+      "name": "Triggering",
+      "source": "id-bdc25a6cd7b3409f9b747fa1a992c104",
+      "target": "id-a5915b771afc4bc4a2184e581529fdef"
+    },
+    {
+      "id": "id-db32258049b0488cadaa9c303380c70d",
+      "name": "Triggering",
+      "source": "id-b362e40af0dc4a3fac86f227f664e1f0",
+      "target": "id-18e4c3ce2a4f45ccb4d3fc78b73ef99d"
+    },
+    {
+      "id": "id-3458420029a6412289d57faff718bdec",
+      "name": "Realization",
+      "source": "id-725bcf316d084dbcbb621ff1c3e43620",
+      "target": "id-217873f900a34d5aa05ff6b2cf06ff5c"
+    },
+    {
+      "id": "id-d51caa211d664121b5b9292630bfa848",
+      "name": "Triggering",
+      "source": "id-8c8993558f0140c693e8f9acd2fd619b",
+      "target": "id-a5c0d55a2aed4b8d98553afc4674ba71"
+    },
+    {
+      "id": "id-53be746b78a54450a4f07d04cb449c4c",
+      "name": "Realization",
+      "source": "id-b28aedc1dae74c4780992a48d5009ed9",
+      "target": "id-99627ba5da114587b88d03782e601862"
+    },
+    {
+      "id": "id-03704be4e6e24504b3f323c9dbc2e6cc",
+      "name": "Triggering",
+      "source": "id-50ce9716fce24c54ba4153f95f67a4cc",
+      "target": "id-51daa1db28b249ec82b1139b35bae4b9"
+    },
+    {
+      "id": "id-33c383d0f7994f3088bcee1c0236e14b",
+      "name": "Access",
+      "source": "id-c73b608a0dfd42428c86fbfcce61ddae",
+      "target": "id-a94c437a339941a8a5eaf910ffee580c"
+    },
+    {
+      "id": "id-7e8f2c187e5348c9ad28eab8e471b6e3",
+      "name": "Realization",
+      "source": "id-52bebdbb909a4f9cb895ca09bec17f7f",
+      "target": "id-9da8b201bf2c4040a2a72bb06b803c3a"
+    },
+    {
+      "id": "id-9742d5a76c744e12964ae0871192cdd7",
+      "name": "Serving",
+      "source": "id-bd37632f84fa46069629b5f4ebefd44c",
+      "target": "id-288aa9e57bdf48f9a59f98c6d0a5d565"
+    },
+    {
+      "id": "id-72c3a1d5f931472e9b5b3e8ff205f8d3",
+      "name": "Access",
+      "source": "id-998d6eab773a492289107ea9e9e49b04",
+      "target": "id-5929825040b743918cbd7da5f8332e79"
+    },
+    {
+      "id": "id-fa7abdaf8d62482b89638640459666b0",
+      "name": "Serving",
+      "source": "id-4d52c9ef4cc7452d901abad1f88c9cb0",
+      "target": "id-288cc1716cff470f89c196a38f036130"
+    },
+    {
+      "id": "id-55cf6ad50faf4c5cab7ac23ffe7b5dd0",
+      "name": "Triggering",
+      "source": "id-51daa1db28b249ec82b1139b35bae4b9",
+      "target": "id-da0685e4c449479d9414dbd8c29aa295"
+    },
+    {
+      "id": "id-c1efbcec59224b8b9b6a8aac6aa6372e",
+      "name": "Assignment",
+      "source": "id-a10510356c164d9997c96da2b037c044",
+      "target": "id-998d6eab773a492289107ea9e9e49b04"
+    },
+    {
+      "id": "id-aaa55983a6b04e3f80ae15c4839018d1",
+      "name": "Realization",
+      "source": "id-5b1b04cd0f7b4d96b8aea058093638b6",
+      "target": "id-182ff0937e094876bc4f0452cf575637"
+    },
+    {
+      "id": "id-f5991527c34a469ebc36db3c6e3c68a0",
+      "name": "Access",
+      "source": "id-1ddf891d0c8b4268b2b053c0f6047b13",
+      "target": "id-5fd483c0d86849d48993929abcd9fb09"
+    },
+    {
+      "id": "id-365730c222554b358ab3d26dec621fb2",
+      "name": "Assignment",
+      "source": "id-a2cdbd7513284d159c3d1ed58df02855",
+      "target": "id-05003bdaabaa4ec9a617190a9a393f9e"
+    },
+    {
+      "id": "id-8358990f71ad456181c7f153b314937e",
+      "name": "Triggering",
+      "source": "id-da0685e4c449479d9414dbd8c29aa295",
+      "target": "id-51daa1db28b249ec82b1139b35bae4b9"
+    },
+    {
+      "id": "id-98394d53c1094193b8a5bdb6980db0ab",
+      "name": "Triggering",
+      "source": "id-3e1e70c8f14e49a49c4b9606fbb89a03",
+      "target": "id-b362e40af0dc4a3fac86f227f664e1f0"
+    },
+    {
+      "id": "id-9a006d483dfa4630af5edac6dd684894",
+      "name": "Association",
+      "source": "id-0d3e30e0b3c14a1e95a9a1d8e8386e6e",
+      "target": "id-a2c2fb6a86f247ec975540448aba404d"
+    },
+    {
+      "id": "id-dc78b44250ae45959a13f9552214746c",
+      "name": "Realization",
+      "source": "id-fb99b10c7bf54da38841bac2d23ead1a",
+      "target": "id-182ff0937e094876bc4f0452cf575637"
+    },
+    {
+      "id": "id-b97cdad1881249df98cee588b71bae34",
+      "name": "Realization",
+      "source": "id-2f3d3b6bb014434c9f9cabd5b60326f7",
+      "target": "id-f08eb72c88034d3cbac4048a6da25c75"
+    },
+    {
+      "id": "id-1207848bd1f34bd591b9d62124dc3ce7",
+      "name": "Realization",
+      "source": "id-3fc3017d79ef4467802b0af1f3c66709",
+      "target": "id-fe63e7dec7e9427d88cf120cd7fc6647"
+    },
+    {
+      "id": "id-5432d412f8584c7b9cd85089686211d8",
+      "name": "Realization",
+      "source": "id-0d9e85b61bc64313ab663c5fd66e39b3",
+      "target": "id-182ff0937e094876bc4f0452cf575637"
+    },
+    {
+      "id": "id-d37b50142f97430e99d9fb974ad90e8c",
+      "name": "Triggering",
+      "source": "id-9ff4892dc0464309b80f5ea7cc9fe927",
+      "target": "id-1b06cf61bba74801865a2cb327763f8c"
+    },
+    {
+      "id": "id-5edbd05ff50840ffaf0fb06036b2597b",
+      "name": "Realization",
+      "source": "id-946f89dc25544f3ebd7f0f9228c9dd5e",
+      "target": "id-9da8b201bf2c4040a2a72bb06b803c3a"
+    },
+    {
+      "id": "id-a8d4ef96633a43599e4f9abe161ca4f6",
+      "name": "Triggering",
+      "source": "id-9ff4892dc0464309b80f5ea7cc9fe927",
+      "target": "id-ba5323a1bfc14e78aed575e74ffef12f"
+    },
+    {
+      "id": "id-32cf1a0350824578bf079282445039a3",
+      "name": "Realization",
+      "source": "id-55d2c64001cd4062b2bd7b282ec4140c",
+      "target": "id-6c673abb4eb84f3caf3d2ab67794ab55"
+    },
+    {
+      "id": "id-898b27e30fc9431d9a910abfbb5583fb",
+      "name": "Realization",
+      "source": "id-0be6448876f8400d944917f0cad8419a",
+      "target": "id-f08eb72c88034d3cbac4048a6da25c75"
+    },
+    {
+      "id": "id-d16a227d0585455c84909ab1c6d82838",
+      "name": "Realization",
+      "source": "id-31e73267d27346448462b6babdf37029",
+      "target": "id-5577669e27364ecbbd7e0a0efcc8881d"
+    },
+    {
+      "id": "id-039e69a8ccef4f53936a4ddd7709a41f",
+      "name": "Access",
+      "source": "id-b6aac824b8f847ebb57bfdf91b12e28c",
+      "target": "id-2a44d25a6d974758a196518b365fd841"
+    },
+    {
+      "id": "id-1e4fcf211f7d462ebffa73f6ef2b435e",
+      "name": "Access",
+      "source": "id-6ff5b6b859d544fe97b65b955326cf3b",
+      "target": "id-2064f62de4914b0485832ffe1c629a92"
+    },
+    {
+      "id": "id-5eee196340a54bd1b9ee6736b7c3cf8b",
+      "name": "Composition",
+      "source": "id-a12165989e4949138d391e0d229a7499",
+      "target": "id-5b5244b5defc451889ce789dac712c68"
+    },
+    {
+      "id": "id-cb64657461074e1bbd918a96025bf691",
+      "name": "Triggering",
+      "source": "id-c41b8c623f9d47329813c96545dd8fe5",
+      "target": "id-ecf06decbcd942178624a10d256cd580"
+    },
+    {
+      "id": "id-3e27df5e78184bfbb7db1c2aaccffa03",
+      "name": "Realization",
+      "source": "id-6ff5b6b859d544fe97b65b955326cf3b",
+      "target": "id-a138c842396046f39c30ff3c9561ece9"
+    },
+    {
+      "id": "id-aebc11b75f674cb3acb64cfe661d3bcf",
+      "name": "Realization",
+      "source": "id-540a2094bc2848ec89e354caef6ec8f8",
+      "target": "id-6a73fd1e50f1414eba5e838aeb4eafb9"
+    },
+    {
+      "id": "id-428265bfa76e48c980ee2c42eee85b33",
+      "name": "Realization",
+      "source": "id-f3bd3890fe1a42c687b98ac51ff31e2e",
+      "target": "id-217873f900a34d5aa05ff6b2cf06ff5c"
+    },
+    {
+      "id": "id-d0c80039aeac4e898141ff8077d8c2af",
+      "name": "Triggering",
+      "source": "id-0d3e30e0b3c14a1e95a9a1d8e8386e6e",
+      "target": "id-8a25c046d6404531bb28c1554376a67e"
+    },
+    {
+      "id": "id-84e3cb4dfa5b4e039f12eb9b023f0e59",
+      "name": "Serving",
+      "source": "id-2ff277bc176546b4a5834a28b1aae71c",
+      "target": "id-bc80c3d6e5a743848091996620bcd5e7"
+    },
+    {
+      "id": "id-cb35e1dee7b045e2ac903dc182e60f9d",
+      "name": "Triggering",
+      "source": "id-18e4c3ce2a4f45ccb4d3fc78b73ef99d",
+      "target": "id-b9c312612d3041eab5f9b1e150f2064b"
+    },
+    {
+      "id": "id-b7e7ce13a31f4ca3a3dd2b6600b9868e",
+      "name": "Access",
+      "source": "id-cff77389a7404498810247144d616972",
+      "target": "id-cbd8408315764b709bd813336624455e"
+    },
+    {
+      "id": "id-0ea287a69a644a9098f2c60f87a9c4ca",
+      "name": "Realization",
+      "source": "id-eab2619f1a464bc686c484ea123b1b68",
+      "target": "id-3fc3017d79ef4467802b0af1f3c66709"
+    },
+    {
+      "id": "id-1d99e8086bcf4f7c9969821545098571",
+      "name": "Realization",
+      "source": "id-c9c790b9517447d58e7adb04daff7bd8",
+      "target": "id-b9f621274704487ca347ea8efc03c066"
+    },
+    {
+      "id": "id-2a11d3c93eea41c49408718fb49872a9",
+      "name": "Access",
+      "source": "id-c030e417c22d44a2af00593bfa38a9c3",
+      "target": "id-3cb6f0fcae1547369af69a379e3d8ba0"
+    },
+    {
+      "id": "id-3b68b06fd38441f5b3887dc38b4ec314",
+      "name": "Serving",
+      "source": "id-e1da5a7a468c4ea5bc71faa11b0a2542",
+      "target": "id-032bc9f3a5b54ecb93b2cbd1dba638d1"
+    },
+    {
+      "id": "id-449d4e4d47bb4cf98d2b286f9415bbba",
+      "name": "Access",
+      "source": "id-afe3f9b191cd4cdba0021dbdc4613acd",
+      "target": "id-2a44d25a6d974758a196518b365fd841"
+    },
+    {
+      "id": "id-bfdf81bad8044393829d1228542c9a92",
+      "name": "Access",
+      "source": "id-51daa1db28b249ec82b1139b35bae4b9",
+      "target": "id-2a44d25a6d974758a196518b365fd841"
+    },
+    {
+      "id": "id-4dc59078647646ad9a07901c95016e51",
+      "name": "Realization",
+      "source": "id-2302eee2b4ec46369c65fdaf74573a3e",
+      "target": "id-a138c842396046f39c30ff3c9561ece9"
+    },
+    {
+      "id": "id-e2837eef46174899a644a95a6e4d2e48",
+      "name": "Triggering",
+      "source": "id-90aed8b2bd2748169a097a861e216045",
+      "target": "id-9ff4892dc0464309b80f5ea7cc9fe927"
+    },
+    {
+      "id": "id-fda1f8d1ceaf47849ccf2dc0238acb54",
+      "name": "Triggering",
+      "source": "id-b6aac824b8f847ebb57bfdf91b12e28c",
+      "target": "id-bdc25a6cd7b3409f9b747fa1a992c104"
+    },
+    {
+      "id": "id-f5e789a4bd1040feb98c988f9e0463ad",
+      "name": "Access",
+      "source": "id-33e0a039f2d74fe5bfc31d807cca145f",
+      "target": "id-d8bed39bd46443969a89e3b6ca2fdcc5"
+    },
+    {
+      "id": "id-ebcb9920f28949e2aaafcf6b354361ef",
+      "name": "Serving",
+      "source": "id-12077245cfd947d895c1db1e4fd125d2",
+      "target": "id-288cc1716cff470f89c196a38f036130"
+    },
+    {
+      "id": "id-fa4a14cf076c46918adcc8b50cecb3b6",
+      "name": "Assignment",
+      "source": "id-b56f3d08951545c0b3537090601649e8",
+      "target": "id-1088c5d395f645aab7eda35b6f9d118b"
+    },
+    {
+      "id": "id-b21700143d414f2aad29fc16af7ae008",
+      "name": "Triggering",
+      "source": "id-51daa1db28b249ec82b1139b35bae4b9",
+      "target": "id-d5c7bef961684284af34e25ea9f66606"
+    },
+    {
+      "id": "id-33eb370627304e179d7576305f819295",
+      "name": "Access",
+      "source": "id-6ff5b6b859d544fe97b65b955326cf3b",
+      "target": "id-41ebf9dd5ac548db94015b91f5c69325"
+    },
+    {
+      "id": "id-cd3d6c9ed21b4f989780bb8375a80cc7",
+      "name": "Assignment",
+      "source": "id-b56f3d08951545c0b3537090601649e8",
+      "target": "id-a10510356c164d9997c96da2b037c044"
+    },
+    {
+      "id": "id-0e63da16744442c9b4be62361a0c1576",
+      "name": "Realization",
+      "source": "id-50ad75effb424b1da3e2212db6e7e170",
+      "target": "id-a138c842396046f39c30ff3c9561ece9"
+    },
+    {
+      "id": "id-5f7e531364f4424789162fa043ff121c",
+      "name": "Triggering",
+      "source": "id-9d4ef96885d14e9aa907088592c9afda",
+      "target": "id-8c8993558f0140c693e8f9acd2fd619b"
+    },
+    {
+      "id": "id-4ce7cf81871c44f7acfdae04f1218486",
+      "name": "Access",
+      "source": "id-b6aac824b8f847ebb57bfdf91b12e28c",
+      "target": "id-2380111b40ca4c00bae440a97bb19df6"
+    },
+    {
+      "id": "id-fb0964cba43d4af0b17bda20be27b198",
+      "name": "Triggering",
+      "source": "id-3e1e70c8f14e49a49c4b9606fbb89a03",
+      "target": "id-06824be885d74e9cbc1ab96d331dc0c9"
+    },
+    {
+      "id": "id-f0d8bac3a1fe4a27b5048342c3134541",
+      "name": "Realization",
+      "source": "id-b7fc276f158a47eb8daa295daf1e0a1f",
+      "target": "id-9da8b201bf2c4040a2a72bb06b803c3a"
+    },
+    {
+      "id": "id-33ae8b711ddd40acb00a1479eb0cd588",
+      "name": "Triggering",
+      "source": "id-d5c7bef961684284af34e25ea9f66606",
+      "target": "id-51daa1db28b249ec82b1139b35bae4b9"
+    },
+    {
+      "id": "id-c4483623e8b94dff818e48a0b7950def",
+      "name": "Serving",
+      "source": "id-034590b166c54401840257af0498ba50",
+      "target": "id-288cc1716cff470f89c196a38f036130"
+    },
+    {
+      "id": "id-7493ed251bb947f69dd7fb789b0a4da2",
+      "name": "Access",
+      "source": "id-0b4668d51ca342339d71745829d5fbf8",
+      "target": "id-f87e2b6a4e544127ad8a0caa5eb2a7cd"
+    },
+    {
+      "id": "id-e983f28ebb7942db919ed0fec1d139f8",
+      "name": "Triggering",
+      "source": "id-632c64bdbe86403b9184a247478a8b5a",
+      "target": "id-61c70adb29de4b28b39e89ca6deb2ac8"
+    },
+    {
+      "id": "id-e524d587a1514da8ada2e18dfa429e68",
+      "name": "Triggering",
+      "source": "id-ae877bde92d943579fdf2c2315769321",
+      "target": "id-870b1288fab747a8983ee143b1d18bdd"
+    },
+    {
+      "id": "id-10fdab0276df4d08a4755c94d708e774",
+      "name": "Serving",
+      "source": "id-70cbdddb61c24a66b6e65d4012ceb99e",
+      "target": "id-288cc1716cff470f89c196a38f036130"
+    },
+    {
+      "id": "id-4b8a933799ce47feac98618e91b7f829",
+      "name": "Serving",
+      "source": "id-b0c7342ab7354cfaa46f77225f8f7f6e",
+      "target": "id-40b4776c53c7432aa05fd477b5f62879"
+    },
+    {
+      "id": "id-02834f75f94b4fa6a166679bd5e9a214",
+      "name": "Access",
+      "source": "id-abf1b526a413490ea25c0d34e01aa086",
+      "target": "id-bb3b68d1f4e34210b77842fd20c4d9a3"
+    },
+    {
+      "id": "id-69158498fb0248f4903416dc20cec508",
+      "name": "Serving",
+      "source": "id-ef2abb6d71ef4c2ea65b1e592294f138",
+      "target": "id-aadad6859b554bb4a3a6edc4b103b731"
+    },
+    {
+      "id": "id-090baa1fb0344e128593e74b3bb48f19",
+      "name": "Access",
+      "source": "id-df8829a44d914d0bba93590ad3024d7f",
+      "target": "id-3cb6f0fcae1547369af69a379e3d8ba0"
+    },
+    {
+      "id": "id-afe1f35426734aeca1ad6d535562f620",
+      "name": "Association",
+      "source": "id-fe01d8a553f74aa2b77b0e6a6ba6b7cc",
+      "target": "id-ea127be007214693a5d707fa67dd3411"
+    },
+    {
+      "id": "id-265204f502aa4045b018d4f6ae011c95",
+      "name": "Serving",
+      "source": "id-ef2abb6d71ef4c2ea65b1e592294f138",
+      "target": "id-5a3e97823e1d4a89a753f6a91e56f3ec"
+    },
+    {
+      "id": "id-36e22a9d17144a2099beb8f048f37b46",
+      "name": "Triggering",
+      "source": "id-bb31257062fa4ead9686e7d785489360",
+      "target": "id-597083b9acbb4bb6856505aedbb940db"
+    },
+    {
+      "id": "id-58943332eca34e4491cef3cebb649db8",
+      "name": "Assignment",
+      "source": "id-a10510356c164d9997c96da2b037c044",
+      "target": "id-b6aac824b8f847ebb57bfdf91b12e28c"
+    },
+    {
+      "id": "id-be9e8485b8674acbabcb0f60b86f6ca5",
+      "name": "Assignment",
+      "source": "id-b56f3d08951545c0b3537090601649e8",
+      "target": "id-69ab2bc1c65b4826bbc2177707d40e58"
+    },
+    {
+      "id": "id-cd0f2fb24b65470e978fa975997c6db8",
+      "name": "Realization",
+      "source": "id-760ac1d65b1541258bfbc51c929df8df",
+      "target": "id-a138c842396046f39c30ff3c9561ece9"
+    },
+    {
+      "id": "id-d635941eee6d4264aa68e7182d45cc1b",
+      "name": "Association",
+      "source": "id-0e18e0c3252541dcbfc6d555eeb6d63b",
+      "target": "id-ea127be007214693a5d707fa67dd3411"
+    },
+    {
+      "id": "id-cadbc6945d9240dc9a96cb0f1e609562",
+      "name": "Triggering",
+      "source": "id-00ad41d4aed74fc68a1fa3e92a6fa877",
+      "target": "id-18e4c3ce2a4f45ccb4d3fc78b73ef99d"
+    },
+    {
+      "id": "id-7bce013863cc45018a8ebda4d1129c7c",
+      "name": "Realization",
+      "source": "id-82a312dc44eb43a28354966ea04304ff",
+      "target": "id-9da8b201bf2c4040a2a72bb06b803c3a"
+    },
+    {
+      "id": "id-342e5ce7c0b1440cb73235f55ad529df",
+      "name": "Assignment",
+      "source": "id-b56f3d08951545c0b3537090601649e8",
+      "target": "id-5e811221531f47dc9b20a2388f2aa43a"
+    },
+    {
+      "id": "id-81f361bc74bb4582a6636ef877653626",
+      "name": "Triggering",
+      "source": "id-f7a4693baec14802a6faf5b4c5b3483c",
+      "target": "id-fe52724fd38f48e48b14180dc60d6925"
+    },
+    {
+      "id": "id-7368fde9235a4c17affcb28ba2dc4f4a",
+      "name": "Serving",
+      "source": "id-119a8400e0b540e9b6b7a514b124b87e",
+      "target": "id-fe63e7dec7e9427d88cf120cd7fc6647"
+    },
+    {
+      "id": "id-f11e36c5a544488fa0be04022c90a95e",
+      "name": "Assignment",
+      "source": "id-ea127be007214693a5d707fa67dd3411",
+      "target": "id-925d86fde8104cd09bb2636dc6dcf681"
+    },
+    {
+      "id": "id-733820f6932241c8962479bbf1552a40",
+      "name": "Access",
+      "source": "id-fe52724fd38f48e48b14180dc60d6925",
+      "target": "id-a37e036141a54c5e8410d8bf090ec895"
+    },
+    {
+      "id": "id-4fb71b6cc4994bd795d30bf93d27615e",
+      "name": "Aggregation",
+      "source": "id-a12165989e4949138d391e0d229a7499",
+      "target": "id-cb999234aab544d8bd6bfd17d06cf201"
+    },
+    {
+      "id": "id-bafdec86a27a45d599c3ad06040b5d61",
+      "name": "Access",
+      "source": "id-d5c7bef961684284af34e25ea9f66606",
+      "target": "id-a94c437a339941a8a5eaf910ffee580c"
+    },
+    {
+      "id": "id-15b02bf305b94c95b4893494c0e00e68",
+      "name": "Access",
+      "source": "id-abf1b526a413490ea25c0d34e01aa086",
+      "target": "id-bb3b68d1f4e34210b77842fd20c4d9a3"
+    },
+    {
+      "id": "id-a6fa014344c2404b856bfff01bc85d30",
+      "name": "Realization",
+      "source": "id-fe369e6307c445688f14e707637771a5",
+      "target": "id-6c673abb4eb84f3caf3d2ab67794ab55"
+    },
+    {
+      "id": "id-3a8da2095679468baeef128f0943b8fa",
+      "name": "Association",
+      "source": "id-8c67855e81bd45929b07753c82c6c3bd",
+      "target": "id-ea127be007214693a5d707fa67dd3411"
+    },
+    {
+      "id": "id-79b829189e274a178257af5dc20e7f24",
+      "name": "Access",
+      "source": "id-d5c7bef961684284af34e25ea9f66606",
+      "target": "id-64a81b92b5354fa6a8de8eaef1d21661"
+    },
+    {
+      "id": "id-4ec8a9d7d5db403c990a1d7a9c324da2",
+      "name": "Access",
+      "source": "id-47d1bcfde77d44f49e920f7d72cba103",
+      "target": "id-a37e036141a54c5e8410d8bf090ec895"
+    },
+    {
+      "id": "id-7ef5eefa7f3e49b4bf1ef86de027b2b7",
+      "name": "Triggering",
+      "source": "id-3e1e70c8f14e49a49c4b9606fbb89a03",
+      "target": "id-00ad41d4aed74fc68a1fa3e92a6fa877"
+    },
+    {
+      "id": "id-d4d10c9559c24fd5a592dfa04651d80d",
+      "name": "Serving",
+      "source": "id-b23f83e5f9814dd69407287375cefd4f",
+      "target": "id-73608c0f8b2c48eabf43cef0df5b0181"
+    },
+    {
+      "id": "id-8b448a841cef444183a67a0ebf9b595d",
+      "name": "Realization",
+      "source": "id-fcc1c447cb4b45a381ea56fd4032d9e2",
+      "target": "id-5577669e27364ecbbd7e0a0efcc8881d"
+    },
+    {
+      "id": "id-a41cbb39a53b438b88d7c6b87a847956",
+      "name": "Realization",
+      "source": "id-3a46fd3a60bb4b4e8c074d8b1ee106ce",
+      "target": "id-6c673abb4eb84f3caf3d2ab67794ab55"
+    },
+    {
+      "id": "id-3ab2c1945a7840c3bde3ea7a53c66b82",
+      "name": "Realization",
+      "source": "id-54da2b72ce7246b49f098868693971fd",
+      "target": "id-217873f900a34d5aa05ff6b2cf06ff5c"
+    },
+    {
+      "id": "id-75924154102d41e084eaa5349a27dbe6",
+      "name": "Triggering",
+      "source": "id-06824be885d74e9cbc1ab96d331dc0c9",
+      "target": "id-18e4c3ce2a4f45ccb4d3fc78b73ef99d"
+    },
+    {
+      "id": "id-547d84dff25e41f2a33667edfe85f7da",
+      "name": "Realization",
+      "source": "id-3fc3017d79ef4467802b0af1f3c66709",
+      "target": "id-bc80c3d6e5a743848091996620bcd5e7"
+    },
+    {
+      "id": "id-83a956c6d03448de9bbcbe34b876d974",
+      "name": "Triggering",
+      "source": "id-acbc202d81424a1fb6853a6ad27b86d0",
+      "target": "id-54084fb720b2481caf8bddcf5f90ce35"
+    },
+    {
+      "id": "id-d03858c53edd4160bb7b41143638af45",
+      "name": "Triggering",
+      "source": "id-0ff22dbcb50047aaa1850c6e64023821",
+      "target": "id-9d4ef96885d14e9aa907088592c9afda"
+    },
+    {
+      "id": "id-ca95223da4544c5babea7cdd659be51f",
+      "name": "Realization",
+      "source": "id-acbc202d81424a1fb6853a6ad27b86d0",
+      "target": "id-c030e417c22d44a2af00593bfa38a9c3"
+    },
+    {
+      "id": "id-780b4efd1dfa46dd8ff8e31c31a37f18",
+      "name": "Aggregation",
+      "source": "id-1f373d789179419894c85d4b3bf8d313",
+      "target": "id-9d0ab807418245c3b1211a3b9182c718"
+    },
+    {
+      "id": "id-5a785937ad694a73823b25cdae843d0a",
+      "name": "Realization",
+      "source": "id-2053b651596a4cd8bcc1a55b3003cab2",
+      "target": "id-5577669e27364ecbbd7e0a0efcc8881d"
+    },
+    {
+      "id": "id-75c605bd010542b8919d5165d50758cd",
+      "name": "Access",
+      "source": "id-d7f7676f1cc646808d83be0eb2b5e68d",
+      "target": "id-16a10986b99e4fffaa3c0adc25e441d1"
+    },
+    {
+      "id": "id-ac71edcbec2548fcadfddaf429ef2331",
+      "name": "Serving",
+      "source": "id-19b92f83a1f745d9bb445f5d8e06c40e",
+      "target": "id-032bc9f3a5b54ecb93b2cbd1dba638d1"
+    },
+    {
+      "id": "id-48f320a0648947788762dc8ced73871c",
+      "name": "Access",
+      "source": "id-47d1bcfde77d44f49e920f7d72cba103",
+      "target": "id-6a5e2042626242d6ba29ac52b68d012a"
+    },
+    {
+      "id": "id-8e1c3cd80b4141c39033fba72521e222",
+      "name": "Triggering",
+      "source": "id-beddb0ae6ea549be968c7ff4493ab7b4",
+      "target": "id-5ee634547bb6421186109b15b9a7d4ee"
+    },
+    {
+      "id": "id-db2d67914fff4744b0f09b1504fb746b",
+      "name": "Assignment",
+      "source": "id-05003bdaabaa4ec9a617190a9a393f9e",
+      "target": "id-d7f7676f1cc646808d83be0eb2b5e68d"
+    },
+    {
+      "id": "id-11bb18aa47a8462e96ffd298f83f4f29",
+      "name": "Realization",
+      "source": "id-e878532c375447c8b3d062e8b0d21b1b",
+      "target": "id-b9f621274704487ca347ea8efc03c066"
+    },
+    {
+      "id": "id-4748763943174d02968d6070605ec463",
+      "name": "Access",
+      "source": "id-0b4668d51ca342339d71745829d5fbf8",
+      "target": "id-f0213fca0c9644b99e03ab629614707e"
+    },
+    {
+      "id": "id-5817a68807d84ebe9088c3a99c6989e7",
+      "name": "Access",
+      "source": "id-c73b608a0dfd42428c86fbfcce61ddae",
+      "target": "id-64a81b92b5354fa6a8de8eaef1d21661"
+    },
+    {
+      "id": "id-d33f56e03e4544dd99b0a7ccc0d7c451",
+      "name": "Serving",
+      "source": "id-ef2abb6d71ef4c2ea65b1e592294f138",
+      "target": "id-d4333f2b7f9a4e2391351e6fa0e6b21e"
+    },
+    {
+      "id": "id-3ba9b9f9b0814967a2f737cde23438e4",
+      "name": "Realization",
+      "source": "id-eb13b5a9bb824b9b95ff1cc39e4fadb1",
+      "target": "id-217873f900a34d5aa05ff6b2cf06ff5c"
+    },
+    {
+      "id": "id-34ae6b45819e4920bb5cc7719c1756fe",
+      "name": "Realization",
+      "source": "id-60c520c077ee4cf497fdfadbe1ee2978",
+      "target": "id-3a46fd3a60bb4b4e8c074d8b1ee106ce"
+    },
+    {
+      "id": "id-3c26fce01c514f3fa840d14fb610c349",
+      "name": "Access",
+      "source": "id-abf1b526a413490ea25c0d34e01aa086",
+      "target": "id-2a44d25a6d974758a196518b365fd841"
+    },
+    {
+      "id": "id-583d2ae181e047169088eae38250d917",
+      "name": "Realization",
+      "source": "id-55d2c64001cd4062b2bd7b282ec4140c",
+      "target": "id-6a73fd1e50f1414eba5e838aeb4eafb9"
+    },
+    {
+      "id": "id-037812c096ba424c803cc1f87599a71c",
+      "name": "Triggering",
+      "source": "id-fd0f7d7a33d94742ba83784b2e62864c",
+      "target": "id-df8829a44d914d0bba93590ad3024d7f"
+    },
+    {
+      "id": "id-2efbdf8bb67840e492f12ebf5bb16293",
+      "name": "Access",
+      "source": "id-c73b608a0dfd42428c86fbfcce61ddae",
+      "target": "id-a94c437a339941a8a5eaf910ffee580c"
+    },
+    {
+      "id": "id-53e0a7afe90c4a5d92204e296b4b100d",
+      "name": "Realization",
+      "source": "id-75e2eff7b35a40cd918a3759de284599",
+      "target": "id-00a07d88b9f0487e8e96f6a72735d28f"
+    },
+    {
+      "id": "id-bc3785910c4f4e30be5da70712906c3b",
+      "name": "Triggering",
+      "source": "id-8e813528ef0545088814f41f72928b53",
+      "target": "id-50ce9716fce24c54ba4153f95f67a4cc"
+    },
+    {
+      "id": "id-4a48e989a8cd4cd6be284c4026ac6ee9",
+      "name": "Realization",
+      "source": "id-cff77389a7404498810247144d616972",
+      "target": "id-6c673abb4eb84f3caf3d2ab67794ab55"
+    },
+    {
+      "id": "id-8f23bd0e65dc413bad39c4bf8ff08f43",
+      "name": "Serving",
+      "source": "id-ef2abb6d71ef4c2ea65b1e592294f138",
+      "target": "id-82fd821bf7d6480a9b7d61f3978bbaf5"
+    },
+    {
+      "id": "id-149e98254d9d426b8ce9cf7091d35cfa",
+      "name": "Access",
+      "source": "id-51daa1db28b249ec82b1139b35bae4b9",
+      "target": "id-41ebf9dd5ac548db94015b91f5c69325"
+    },
+    {
+      "id": "id-d791b9e3d034410fa3c8a48ee4e5fcf8",
+      "name": "Triggering",
+      "source": "id-1031fdf3fbee4dea809b8e8d975b582e",
+      "target": "id-f7bfcd058a924ac1b46f49166be50354"
+    },
+    {
+      "id": "id-11219821aa3f40338cd448f9a8fb12ec",
+      "name": "Assignment",
+      "source": "id-e844e61ebd8d4f619cdbc7ddc40c2582",
+      "target": "id-df8829a44d914d0bba93590ad3024d7f"
+    },
+    {
+      "id": "id-45850b852e074065a831b8702d853abf",
+      "name": "Access",
+      "source": "id-c030e417c22d44a2af00593bfa38a9c3",
+      "target": "id-26ebe4404ed94fd5aa5f0d3ec4178126"
+    },
+    {
+      "id": "id-a766fb1bd0de4101a278367b68213f5e",
+      "name": "Access",
+      "source": "id-998d6eab773a492289107ea9e9e49b04",
+      "target": "id-188e798e6f6b491f85db0bc9645d4fca"
+    },
+    {
+      "id": "id-92e2557052a842d0bab98875c39acc40",
+      "name": "Realization",
+      "source": "id-ea127be007214693a5d707fa67dd3411",
+      "target": "id-cf2b9b694c004d7baa00f123ee482f75"
+    },
+    {
+      "id": "id-a5f5ccb29188471b96c6ed7fd0ca0059",
+      "name": "Triggering",
+      "source": "id-5ee634547bb6421186109b15b9a7d4ee",
+      "target": "id-ae877bde92d943579fdf2c2315769321"
+    },
+    {
+      "id": "id-fd2c46de04254350b27ad87c2969311c",
+      "name": "Realization",
+      "source": "id-87a2d12d4e7b4178ba30564f706f6b18",
+      "target": "id-217873f900a34d5aa05ff6b2cf06ff5c"
+    },
+    {
+      "id": "id-8bcde1b426534d13a62f91289252cb8b",
+      "name": "Access",
+      "source": "id-31fb31456e8f4dae9eff00f416d0c891",
+      "target": "id-d8bed39bd46443969a89e3b6ca2fdcc5"
+    },
+    {
+      "id": "id-4c823ed9da3847a4aba8705d9f732c2e",
+      "name": "Access",
+      "source": "id-fe52724fd38f48e48b14180dc60d6925",
+      "target": "id-6a5e2042626242d6ba29ac52b68d012a"
+    },
+    {
+      "id": "id-9201f1450f344d5eb3d6c5a49b3d7dc5",
+      "name": "Triggering",
+      "source": "id-beddb0ae6ea549be968c7ff4493ab7b4",
+      "target": "id-ba5323a1bfc14e78aed575e74ffef12f"
+    },
+    {
+      "id": "id-382463f2149c42faa6aaf7b19b6ba189",
+      "name": "Realization",
+      "source": "id-7d1e41c848264a649136a2523d07e10b",
+      "target": "id-f08eb72c88034d3cbac4048a6da25c75"
+    },
+    {
+      "id": "id-9f468997cec44a22bd0795032aebdfbc",
+      "name": "Access",
+      "source": "id-51daa1db28b249ec82b1139b35bae4b9",
+      "target": "id-bb3b68d1f4e34210b77842fd20c4d9a3"
+    },
+    {
+      "id": "id-1ef874caac27480393a40afd8be98d91",
+      "name": "Realization",
+      "source": "id-c6f8b222dc8548ed9dd8b9de100f0004",
+      "target": "id-5577669e27364ecbbd7e0a0efcc8881d"
+    },
+    {
+      "id": "id-0e24caf846e6410c8ff831002ee362e7",
+      "name": "Composition",
+      "source": "id-cff77389a7404498810247144d616972",
+      "target": "id-acbc202d81424a1fb6853a6ad27b86d0"
+    },
+    {
+      "id": "id-99e39aa4fa5e4cc6ba5c548e60c0bda8",
+      "name": "Realization",
+      "source": "id-2302eee2b4ec46369c65fdaf74573a3e",
+      "target": "id-6c673abb4eb84f3caf3d2ab67794ab55"
+    },
+    {
+      "id": "id-578376cd0d34480cbc683188d7d8028b",
+      "name": "Realization",
+      "source": "id-62f319e66c1f40d480a218aab5ea0a52",
+      "target": "id-02d498071b5f4807b4eb6c1c412b6c93"
+    },
+    {
+      "id": "id-cf2c336401bf48aeb95393f6dea24fe9",
+      "name": "Triggering",
+      "source": "id-a5915b771afc4bc4a2184e581529fdef",
+      "target": "id-54084fb720b2481caf8bddcf5f90ce35"
+    },
+    {
+      "id": "id-b24ee668678b4bd7b3d685998c82f622",
+      "name": "Access",
+      "source": "id-9d4ef96885d14e9aa907088592c9afda",
+      "target": "id-09dda3304d21483aa98e629ad72c56a5"
+    },
+    {
+      "id": "id-9c41a50bbf7a4ed5a901605d741eded0",
+      "name": "Realization",
+      "source": "id-1239a7b77a7d4040bcd10a861c8f7d75",
+      "target": "id-9da8b201bf2c4040a2a72bb06b803c3a"
+    },
+    {
+      "id": "id-4c65c4f5d3c244b8a19d13cb7b0f7e46",
+      "name": "Realization",
+      "source": "id-54e868e8a1fd4050af958f88835a9d71",
+      "target": "id-b9aa88249a624e1c95541e45db5563f5"
+    },
+    {
+      "id": "id-6ff74167fb4a4850b1b4d291020f3bbd",
+      "name": "Triggering",
+      "source": "id-1b06cf61bba74801865a2cb327763f8c",
+      "target": "id-beddb0ae6ea549be968c7ff4493ab7b4"
+    },
+    {
+      "id": "id-7f31b9cfc262435285c6c2a9c1ff9535",
+      "name": "Composition",
+      "source": "id-1f373d789179419894c85d4b3bf8d313",
+      "target": "id-8eb5217cff6e4a3ca7eabdbdf2ffa034"
+    },
+    {
+      "id": "id-47759a19435d4571b3f4793eba5f5d8e",
+      "name": "Access",
+      "source": "id-b6aac824b8f847ebb57bfdf91b12e28c",
+      "target": "id-08d9a115f2cf4746a8034ee552672158"
+    },
+    {
+      "id": "id-3a019cf793d3414193d645d7258c21b4",
+      "name": "Access",
+      "source": "id-ea127be007214693a5d707fa67dd3411",
+      "target": "id-0b4668d51ca342339d71745829d5fbf8"
+    },
+    {
+      "id": "id-b6a1420470d84f2ea84ffa9087950a65",
+      "name": "Triggering",
+      "source": "id-8c8993558f0140c693e8f9acd2fd619b",
+      "target": "id-998d6eab773a492289107ea9e9e49b04"
+    },
+    {
+      "id": "id-41d6383a18c44ddb9ab4b07f80d1ff83",
+      "name": "Access",
+      "source": "id-eb13b5a9bb824b9b95ff1cc39e4fadb1",
+      "target": "id-a37e036141a54c5e8410d8bf090ec895"
+    },
+    {
+      "id": "id-53e0327cc6a14d1aaf5dfc29da235418",
+      "name": "Realization",
+      "source": "id-7c16f01c507b4ca7969aa6d580f4234a",
+      "target": "id-9da8b201bf2c4040a2a72bb06b803c3a"
+    },
+    {
+      "id": "id-f78cf45811bf4aa4a53c744ee582f19a",
+      "name": "Access",
+      "source": "id-31fb31456e8f4dae9eff00f416d0c891",
+      "target": "id-41ebf9dd5ac548db94015b91f5c69325"
+    },
+    {
+      "id": "id-7ed7529bc41f4ffc99fcd91949542fa7",
+      "name": "Flow",
+      "source": "id-eb25b5dd20844c868a62d651e4abcafb",
+      "target": "id-52bebdbb909a4f9cb895ca09bec17f7f"
+    },
+    {
+      "id": "id-da4d1bfcf5be45729cae12067a87dd70",
+      "name": "Association",
+      "source": "id-0eb8e93d74c9474aa7a7784e7511a770",
+      "target": "id-ea127be007214693a5d707fa67dd3411"
+    },
+    {
+      "id": "id-5aa16bd69c1149bea9ae5b6969f2ac1b",
+      "name": "Realization",
+      "source": "id-a7521b4aa5c94b20b5b130e2af08b8f7",
+      "target": "id-217873f900a34d5aa05ff6b2cf06ff5c"
+    },
+    {
+      "id": "id-ca8b3419e860430499978f0a3388a1c1",
+      "name": "Realization",
+      "source": "id-9521259c4f2e4be283c82d424c08757c",
+      "target": "id-00a07d88b9f0487e8e96f6a72735d28f"
+    },
+    {
+      "id": "id-c3080d5d55f74871b8211b5047e72f8d",
+      "name": "Triggering",
+      "source": "id-8e813528ef0545088814f41f72928b53",
+      "target": "id-51daa1db28b249ec82b1139b35bae4b9"
+    },
+    {
+      "id": "id-da1eb79ea22945a8859e0c18ecbc4af8",
+      "name": "Realization",
+      "source": "id-47c55977dd694811a767b15962e5dc38",
+      "target": "id-6a73fd1e50f1414eba5e838aeb4eafb9"
+    },
+    {
+      "id": "id-5922f1b0a1fa4f8e9cd98a96eef812b3",
+      "name": "Realization",
+      "source": "id-4fe51f43088e46369d2a303027999518",
+      "target": "id-6c673abb4eb84f3caf3d2ab67794ab55"
+    },
+    {
+      "id": "id-a97c9261657f43a88ffd5341c2748def",
+      "name": "Assignment",
+      "source": "id-a10510356c164d9997c96da2b037c044",
+      "target": "id-9d4ef96885d14e9aa907088592c9afda"
+    },
+    {
+      "id": "id-d32ad99f4cf744188a77bf7aed101773",
+      "name": "Association",
+      "source": "id-f87e2b6a4e544127ad8a0caa5eb2a7cd",
+      "target": "id-f0213fca0c9644b99e03ab629614707e"
+    },
+    {
+      "id": "id-0e89cb5cb6804d038ae02cbcd4d67105",
+      "name": "Access",
+      "source": "id-7c16f01c507b4ca7969aa6d580f4234a",
+      "target": "id-6a5e2042626242d6ba29ac52b68d012a"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "id-152330b3719a4e4e803056d629e78291",
+      "child": "id-f9ee5b3d54bf401d8d3af4a4b6797b7e",
+      "parent": "id-e12b6d6fda7f4780b1ad4fafffe95060"
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "model_id": "ea__5FRNcP3_Eeuj5cUC8m1erQ",
+  "classes": [
+    {
+      "id": "_5FTC6v3_Eeuj5cUC8m1erQ",
+      "name": "Requirements manager"
+    },
+    {
+      "id": "_5FTC7P3_Eeuj5cUC8m1erQ",
+      "name": "Requirements management (level of system (technical) requirements to the system, its subsystems or components: hardware and software)"
+    },
+    {
+      "id": "_5FTC7v3_Eeuj5cUC8m1erQ",
+      "name": "Development of functional requirements (text statements)"
+    },
+    {
+      "id": "_5FTC8P3_Eeuj5cUC8m1erQ",
+      "name": "Architecture definition"
+    },
+    {
+      "id": "_5FTC8v3_Eeuj5cUC8m1erQ",
+      "name": "Analysis of requirements to functions and definition of functional architecture"
+    },
+    {
+      "id": "_5FTC9v3_Eeuj5cUC8m1erQ",
+      "name": "Development of non-functional requirements"
+    },
+    {
+      "id": "_5FTC-P3_Eeuj5cUC8m1erQ",
+      "name": "Architecture definition"
+    },
+    {
+      "id": "_5FTC-v3_Eeuj5cUC8m1erQ",
+      "name": "Modular decomposition"
+    },
+    {
+      "id": "_5FTDCv3_Eeuj5cUC8m1erQ",
+      "name": "Stakeholders requirements specification to the product"
+    },
+    {
+      "id": "_5FTDDP3_Eeuj5cUC8m1erQ",
+      "name": "External stakeholder"
+    },
+    {
+      "id": "_5FTDDv3_Eeuj5cUC8m1erQ",
+      "name": "Functional diagram (grahical)"
+    },
+    {
+      "id": "_5FTDEP3_Eeuj5cUC8m1erQ",
+      "name": "Functional requirements"
+    },
+    {
+      "id": "_5FTDEv3_Eeuj5cUC8m1erQ",
+      "name": "Non-functional requirements"
+    },
+    {
+      "id": "_5FTDFP3_Eeuj5cUC8m1erQ",
+      "name": "Structural diagram"
+    },
+    {
+      "id": "_5FTDFv3_Eeuj5cUC8m1erQ",
+      "name": "Technical requirements specification to the product"
+    },
+    {
+      "id": "_6ZA2gOAtEDmMPJ4oPD9ffw",
+      "name": "Component"
+    },
+    {
+      "id": "_6zS-wOAtEDmMPJ4oPD9ffw",
+      "name": "Collaboration"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_5FTC9P3_Eeuj5cUC8m1erQ",
+      "name": "Triggering",
+      "source": "_5FTC8v3_Eeuj5cUC8m1erQ",
+      "target": "_5FTC7v3_Eeuj5cUC8m1erQ"
+    },
+    {
+      "id": "_5FTC_P3_Eeuj5cUC8m1erQ",
+      "name": "Association",
+      "source": "_5FTC-v3_Eeuj5cUC8m1erQ",
+      "target": "_5FTDFP3_Eeuj5cUC8m1erQ"
+    },
+    {
+      "id": "_5FTC_v3_Eeuj5cUC8m1erQ",
+      "name": "Association",
+      "source": "_5FTC8v3_Eeuj5cUC8m1erQ",
+      "target": "_5FTC6v3_Eeuj5cUC8m1erQ"
+    },
+    {
+      "id": "_5FTDAP3_Eeuj5cUC8m1erQ",
+      "name": "Association",
+      "source": "_5FTC8v3_Eeuj5cUC8m1erQ",
+      "target": "_5FTDDv3_Eeuj5cUC8m1erQ"
+    },
+    {
+      "id": "_5FTDAv3_Eeuj5cUC8m1erQ",
+      "name": "Triggering",
+      "source": "_5FTC7v3_Eeuj5cUC8m1erQ",
+      "target": "_5FTC9v3_Eeuj5cUC8m1erQ"
+    },
+    {
+      "id": "_5FTDBP3_Eeuj5cUC8m1erQ",
+      "name": "Association",
+      "source": "_5FTC7v3_Eeuj5cUC8m1erQ",
+      "target": "_5FTDEP3_Eeuj5cUC8m1erQ"
+    },
+    {
+      "id": "_5FTDBv3_Eeuj5cUC8m1erQ",
+      "name": "Association",
+      "source": "_5FTC9v3_Eeuj5cUC8m1erQ",
+      "target": "_5FTDEv3_Eeuj5cUC8m1erQ"
+    },
+    {
+      "id": "_5FTDCP3_Eeuj5cUC8m1erQ",
+      "name": "Triggering",
+      "source": "_5FTC9v3_Eeuj5cUC8m1erQ",
+      "target": "_5FTC-v3_Eeuj5cUC8m1erQ"
+    },
+    {
+      "id": "_5FTDGP3_Eeuj5cUC8m1erQ",
+      "name": "Flow",
+      "source": "_5FTDCv3_Eeuj5cUC8m1erQ",
+      "target": "_5FTC7P3_Eeuj5cUC8m1erQ"
+    },
+    {
+      "id": "_5FTDGv3_Eeuj5cUC8m1erQ",
+      "name": "Association",
+      "source": "_5FTDDP3_Eeuj5cUC8m1erQ",
+      "target": "_5FTDCv3_Eeuj5cUC8m1erQ"
+    },
+    {
+      "id": "_5FTDHP3_Eeuj5cUC8m1erQ",
+      "name": "Association",
+      "source": "_5FTC6v3_Eeuj5cUC8m1erQ",
+      "target": "_5FTC7v3_Eeuj5cUC8m1erQ"
+    },
+    {
+      "id": "_5FTDHv3_Eeuj5cUC8m1erQ",
+      "name": "Association",
+      "source": "_5FTC6v3_Eeuj5cUC8m1erQ",
+      "target": "_5FTC9v3_Eeuj5cUC8m1erQ"
+    },
+    {
+      "id": "_5FTDIP3_Eeuj5cUC8m1erQ",
+      "name": "Association",
+      "source": "_5FTC6v3_Eeuj5cUC8m1erQ",
+      "target": "_5FTC-v3_Eeuj5cUC8m1erQ"
+    },
+    {
+      "id": "_5FTDIv3_Eeuj5cUC8m1erQ",
+      "name": "Flow",
+      "source": "_5FTC7P3_Eeuj5cUC8m1erQ",
+      "target": "_5FTDFv3_Eeuj5cUC8m1erQ"
+    }
+  ],
+  "generalizations": []
+}

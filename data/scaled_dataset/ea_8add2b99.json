@@ -1,0 +1,100 @@
+{
+  "model_id": "ea_8add2b99",
+  "classes": [
+    {
+      "id": "6c2f82dd",
+      "name": "AAAAULL"
+    },
+    {
+      "id": "edf7d8ea",
+      "name": "Alumnos"
+    },
+    {
+      "id": "5b8631bd",
+      "name": "ExAlumnos"
+    },
+    {
+      "id": "556d30a2",
+      "name": "PAS"
+    },
+    {
+      "id": "9ae1bbf0",
+      "name": "PDI"
+    },
+    {
+      "id": "7d31c983",
+      "name": "Rol"
+    },
+    {
+      "id": "b65f8bb5",
+      "name": "Servicio"
+    },
+    {
+      "id": "1f312631",
+      "name": "Servicio 1"
+    },
+    {
+      "id": "d3c674ca",
+      "name": "Servicio 2"
+    },
+    {
+      "id": "ccac76fa",
+      "name": "Servicio 3"
+    },
+    {
+      "id": "96553c26",
+      "name": "Servidor Web Est\u00e1ndar"
+    },
+    {
+      "id": "3ea367ad",
+      "name": "Servidor Web Seguro"
+    },
+    {
+      "id": "4809670b",
+      "name": "http"
+    },
+    {
+      "id": "9b891862",
+      "name": "https"
+    },
+    {
+      "id": "cec8b374",
+      "name": "Infrastructure Service"
+    },
+    {
+      "id": "5cd237e1",
+      "name": "Infrastructure Service"
+    },
+    {
+      "id": "f5f50ddb",
+      "name": "Infrastructure Service"
+    },
+    {
+      "id": "58073a80",
+      "name": "Infrastructure Service"
+    },
+    {
+      "id": "19d066f0",
+      "name": "Infrastructure Service"
+    },
+    {
+      "id": "fbf1edc4",
+      "name": "Infrastructure Service"
+    }
+  ],
+  "associations": [
+    {
+      "id": "91ea7c5c",
+      "name": "Serving",
+      "source": "4809670b",
+      "target": "96553c26"
+    },
+    {
+      "id": "ffa1de67",
+      "name": "Serving",
+      "source": "9b891862",
+      "target": "3ea367ad"
+    }
+  ],
+  "generalizations": []
+}

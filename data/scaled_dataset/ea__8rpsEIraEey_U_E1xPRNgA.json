@@ -1,0 +1,290 @@
+{
+  "model_id": "ea__8rpsEIraEey_U_E1xPRNgA",
+  "classes": [
+    {
+      "id": "_EnbZEG0JEDqmzIHBoqH0nA",
+      "name": "Multicorp"
+    },
+    {
+      "id": "_F3y0wG0JEDqmzIHBoqH0nA",
+      "name": "Unit Alpha"
+    },
+    {
+      "id": "_HKdWgG0JEDqmzIHBoqH0nA",
+      "name": "Unit Beta"
+    },
+    {
+      "id": "_Jh-AcG0JEDqmzIHBoqH0nA",
+      "name": "Unit Gama"
+    },
+    {
+      "id": "_QKhBwG0JEDqmzIHBoqH0nA",
+      "name": "Diversificaci\u00f3n"
+    },
+    {
+      "id": "_UGHUoG0JEDqmzIHBoqH0nA",
+      "name": "Coordinaci\u00f3n"
+    },
+    {
+      "id": "_XGmDEG0JEDqmzIHBoqH0nA",
+      "name": "Replicaci\u00f3n"
+    },
+    {
+      "id": "_kQFB0G0JEDqmzIHBoqH0nA",
+      "name": "Unificaci\u00f3n"
+    },
+    {
+      "id": "_IG57MG0KEDqmzIHBoqH0nA",
+      "name": "SI Locales"
+    },
+    {
+      "id": "_K6h5YG0KEDqmzIHBoqH0nA",
+      "name": "SI Locales"
+    },
+    {
+      "id": "_MfSQsG0KEDqmzIHBoqH0nA",
+      "name": "SI Locales"
+    },
+    {
+      "id": "_WiQKcG0KEDqmzIHBoqH0nA",
+      "name": "API MANAGER"
+    },
+    {
+      "id": "_g7ICwG0KEDqmzIHBoqH0nA",
+      "name": "SI Locales"
+    },
+    {
+      "id": "_umJoUG0KEDqmzIHBoqH0nA",
+      "name": "Servidor Financiero"
+    },
+    {
+      "id": "_xsg8UG0KEDqmzIHBoqH0nA",
+      "name": "Cliente Financiero"
+    },
+    {
+      "id": "_zJTDYG0KEDqmzIHBoqH0nA",
+      "name": "Cliente Financiero"
+    },
+    {
+      "id": "_1_RK8G0KEDqmzIHBoqH0nA",
+      "name": "Cliente Financiero"
+    },
+    {
+      "id": "_o4R0oG0MEDqmzIHBoqH0nA",
+      "name": "L\u00edneas de productos"
+    },
+    {
+      "id": "_wKxK0G0MEDqmzIHBoqH0nA",
+      "name": "Restaurantes"
+    },
+    {
+      "id": "_0ulUQG0MEDqmzIHBoqH0nA",
+      "name": "Restaurantes"
+    },
+    {
+      "id": "_sd_hoG0NEDqmzIHBoqH0nA",
+      "name": "Cliente Marketing"
+    },
+    {
+      "id": "_uPCBcG0NEDqmzIHBoqH0nA",
+      "name": "Cliente Marketing"
+    },
+    {
+      "id": "_w6h-YG0NEDqmzIHBoqH0nA",
+      "name": "Cliente Marketing"
+    },
+    {
+      "id": "_CtNV0G0OEDqmzIHBoqH0nA",
+      "name": "Servidor Marketing"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_nPRW0G0JEDqmzIHBoqH0nA",
+      "name": "Association",
+      "source": "_EnbZEG0JEDqmzIHBoqH0nA",
+      "target": "_QKhBwG0JEDqmzIHBoqH0nA"
+    },
+    {
+      "id": "_oEfHkG0JEDqmzIHBoqH0nA",
+      "name": "Association",
+      "source": "_F3y0wG0JEDqmzIHBoqH0nA",
+      "target": "_UGHUoG0JEDqmzIHBoqH0nA"
+    },
+    {
+      "id": "_pbvOYG0JEDqmzIHBoqH0nA",
+      "name": "Association",
+      "source": "_HKdWgG0JEDqmzIHBoqH0nA",
+      "target": "_XGmDEG0JEDqmzIHBoqH0nA"
+    },
+    {
+      "id": "_qXqrIG0JEDqmzIHBoqH0nA",
+      "name": "Association",
+      "source": "_Jh-AcG0JEDqmzIHBoqH0nA",
+      "target": "_kQFB0G0JEDqmzIHBoqH0nA"
+    },
+    {
+      "id": "_5RjbEG0KEDqmzIHBoqH0nA",
+      "name": "Serving",
+      "source": "_F3y0wG0JEDqmzIHBoqH0nA",
+      "target": "_IG57MG0KEDqmzIHBoqH0nA"
+    },
+    {
+      "id": "_6HQUAG0KEDqmzIHBoqH0nA",
+      "name": "Serving",
+      "source": "_HKdWgG0JEDqmzIHBoqH0nA",
+      "target": "_K6h5YG0KEDqmzIHBoqH0nA"
+    },
+    {
+      "id": "_7WJwEG0KEDqmzIHBoqH0nA",
+      "name": "Serving",
+      "source": "_Jh-AcG0JEDqmzIHBoqH0nA",
+      "target": "_MfSQsG0KEDqmzIHBoqH0nA"
+    },
+    {
+      "id": "_9IkI4G0KEDqmzIHBoqH0nA",
+      "name": "Flow",
+      "source": "_IG57MG0KEDqmzIHBoqH0nA",
+      "target": "_xsg8UG0KEDqmzIHBoqH0nA"
+    },
+    {
+      "id": "_-jVdwG0KEDqmzIHBoqH0nA",
+      "name": "Flow",
+      "source": "_K6h5YG0KEDqmzIHBoqH0nA",
+      "target": "_zJTDYG0KEDqmzIHBoqH0nA"
+    },
+    {
+      "id": "__ufpUG0KEDqmzIHBoqH0nA",
+      "name": "Flow",
+      "source": "_MfSQsG0KEDqmzIHBoqH0nA",
+      "target": "_1_RK8G0KEDqmzIHBoqH0nA"
+    },
+    {
+      "id": "_CK6ocG0LEDqmzIHBoqH0nA",
+      "name": "Serving",
+      "source": "_xsg8UG0KEDqmzIHBoqH0nA",
+      "target": "_WiQKcG0KEDqmzIHBoqH0nA"
+    },
+    {
+      "id": "_GDMhkG0LEDqmzIHBoqH0nA",
+      "name": "Serving",
+      "source": "_zJTDYG0KEDqmzIHBoqH0nA",
+      "target": "_WiQKcG0KEDqmzIHBoqH0nA"
+    },
+    {
+      "id": "_HEgNkG0LEDqmzIHBoqH0nA",
+      "name": "Serving",
+      "source": "_1_RK8G0KEDqmzIHBoqH0nA",
+      "target": "_WiQKcG0KEDqmzIHBoqH0nA"
+    },
+    {
+      "id": "_MLyQcG0LEDqmzIHBoqH0nA",
+      "name": "Association",
+      "source": "_WiQKcG0KEDqmzIHBoqH0nA",
+      "target": "_umJoUG0KEDqmzIHBoqH0nA"
+    },
+    {
+      "id": "_PLxPoG0LEDqmzIHBoqH0nA",
+      "name": "Serving",
+      "source": "_EnbZEG0JEDqmzIHBoqH0nA",
+      "target": "_g7ICwG0KEDqmzIHBoqH0nA"
+    },
+    {
+      "id": "_TU4aEG0LEDqmzIHBoqH0nA",
+      "name": "Flow",
+      "source": "_g7ICwG0KEDqmzIHBoqH0nA",
+      "target": "_umJoUG0KEDqmzIHBoqH0nA"
+    },
+    {
+      "id": "_YerlcG0LEDqmzIHBoqH0nA",
+      "name": "Serving",
+      "source": "_EnbZEG0JEDqmzIHBoqH0nA",
+      "target": "_umJoUG0KEDqmzIHBoqH0nA"
+    },
+    {
+      "id": "_tYoaYG0MEDqmzIHBoqH0nA",
+      "name": "Aggregation",
+      "source": "_o4R0oG0MEDqmzIHBoqH0nA",
+      "target": "_F3y0wG0JEDqmzIHBoqH0nA"
+    },
+    {
+      "id": "_0Gq_sG0MEDqmzIHBoqH0nA",
+      "name": "Aggregation",
+      "source": "_wKxK0G0MEDqmzIHBoqH0nA",
+      "target": "_HKdWgG0JEDqmzIHBoqH0nA"
+    },
+    {
+      "id": "_3TbPkG0MEDqmzIHBoqH0nA",
+      "name": "Aggregation",
+      "source": "_0ulUQG0MEDqmzIHBoqH0nA",
+      "target": "_Jh-AcG0JEDqmzIHBoqH0nA"
+    },
+    {
+      "id": "_5SwDAG0MEDqmzIHBoqH0nA",
+      "name": "Realization",
+      "source": "_o4R0oG0MEDqmzIHBoqH0nA",
+      "target": "_UGHUoG0JEDqmzIHBoqH0nA"
+    },
+    {
+      "id": "_6GB6EG0MEDqmzIHBoqH0nA",
+      "name": "Realization",
+      "source": "_wKxK0G0MEDqmzIHBoqH0nA",
+      "target": "_XGmDEG0JEDqmzIHBoqH0nA"
+    },
+    {
+      "id": "_69MLkG0MEDqmzIHBoqH0nA",
+      "name": "Realization",
+      "source": "_0ulUQG0MEDqmzIHBoqH0nA",
+      "target": "_kQFB0G0JEDqmzIHBoqH0nA"
+    },
+    {
+      "id": "_XEKdUG0NEDqmzIHBoqH0nA",
+      "name": "Realization",
+      "source": "_F3y0wG0JEDqmzIHBoqH0nA",
+      "target": "_QKhBwG0JEDqmzIHBoqH0nA"
+    },
+    {
+      "id": "_ajqDAG0NEDqmzIHBoqH0nA",
+      "name": "Realization",
+      "source": "_HKdWgG0JEDqmzIHBoqH0nA",
+      "target": "_QKhBwG0JEDqmzIHBoqH0nA"
+    },
+    {
+      "id": "_btD7EG0NEDqmzIHBoqH0nA",
+      "name": "Realization",
+      "source": "_Jh-AcG0JEDqmzIHBoqH0nA",
+      "target": "_QKhBwG0JEDqmzIHBoqH0nA"
+    },
+    {
+      "id": "_0fWI8G0NEDqmzIHBoqH0nA",
+      "name": "Flow",
+      "source": "_IG57MG0KEDqmzIHBoqH0nA",
+      "target": "_sd_hoG0NEDqmzIHBoqH0nA"
+    },
+    {
+      "id": "_5TPVwG0NEDqmzIHBoqH0nA",
+      "name": "Flow",
+      "source": "_MfSQsG0KEDqmzIHBoqH0nA",
+      "target": "_w6h-YG0NEDqmzIHBoqH0nA"
+    },
+    {
+      "id": "_GAu8EG0OEDqmzIHBoqH0nA",
+      "name": "Association",
+      "source": "_umJoUG0KEDqmzIHBoqH0nA",
+      "target": "_CtNV0G0OEDqmzIHBoqH0nA"
+    },
+    {
+      "id": "_HBo_cG0OEDqmzIHBoqH0nA",
+      "name": "Association",
+      "source": "_CtNV0G0OEDqmzIHBoqH0nA",
+      "target": "_WiQKcG0KEDqmzIHBoqH0nA"
+    },
+    {
+      "id": "_yOjVkG0OEDqmzIHBoqH0nA",
+      "name": "Flow",
+      "source": "_K6h5YG0KEDqmzIHBoqH0nA",
+      "target": "_uPCBcG0NEDqmzIHBoqH0nA"
+    }
+  ],
+  "generalizations": []
+}

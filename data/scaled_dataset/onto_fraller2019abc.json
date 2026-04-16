@@ -1,0 +1,446 @@
+{
+  "model_id": "onto_fraller2019abc",
+  "classes": [
+    {
+      "id": "ygH2lH6GAqACAhin",
+      "name": "Unnamed"
+    },
+    {
+      "id": "6ioOlH6GAqACAhi1",
+      "name": "Unnamed"
+    },
+    {
+      "id": "SxUOlH6GAqACAhi_",
+      "name": "Unnamed"
+    },
+    {
+      "id": "wpqOlH6GAqACAhjY",
+      "name": "Unnamed"
+    },
+    {
+      "id": "H3OOlH6GAqACAhjv",
+      "name": "Unnamed"
+    },
+    {
+      "id": "GJpOlH6GAqACAhkG",
+      "name": "Unnamed"
+    },
+    {
+      "id": "IYp.lH6GAqACAhq8",
+      "name": "Unnamed"
+    },
+    {
+      "id": "l3F.lH6GAqACAhrL",
+      "name": "Unnamed"
+    },
+    {
+      "id": "LvxBlH6GAqACAht7",
+      "name": "Unnamed"
+    },
+    {
+      "id": "tCbhlH6GAqACAhw5",
+      "name": "Unnamed"
+    },
+    {
+      "id": "Q97hlH6GAqACAhxD",
+      "name": "Unnamed"
+    },
+    {
+      "id": "iLnhlH6GAqACAhxJ",
+      "name": "Unnamed"
+    },
+    {
+      "id": "v53hlH6GAqACAhxR",
+      "name": "Unnamed"
+    },
+    {
+      "id": "0KEFlH6GAqACAhzj",
+      "name": "Unnamed"
+    },
+    {
+      "id": "z4sFlH6GAqACAhz2",
+      "name": "Unnamed"
+    },
+    {
+      "id": "PwyFlH6GAqACAh0F",
+      "name": "Unnamed"
+    },
+    {
+      "id": "QY3FlH6GAqACAh1v",
+      "name": "Unnamed"
+    },
+    {
+      "id": "8bUllH6GAqACAh2K",
+      "name": "Unnamed"
+    },
+    {
+      "id": "LwOllH6GAqACAh3P",
+      "name": "Unnamed"
+    },
+    {
+      "id": "RgnVlH6GAqACAh73",
+      "name": "Unnamed"
+    },
+    {
+      "id": "RBA1lH6GAqACAh8E",
+      "name": "Unnamed"
+    },
+    {
+      "id": "OuT1lH6GAqACAh9Y",
+      "name": "Unnamed"
+    },
+    {
+      "id": "QarNlH6GAqACAh_2",
+      "name": "Unnamed"
+    },
+    {
+      "id": "mNi9lH6GAqACAiBf",
+      "name": "Unnamed"
+    },
+    {
+      "id": "9Pa9lH6GAqACAiBo",
+      "name": "Unnamed"
+    },
+    {
+      "id": "CyO9lH6GAqACAiB3",
+      "name": "Unnamed"
+    },
+    {
+      "id": "pcx9lH6GAqACAiCO",
+      "name": "Unnamed"
+    },
+    {
+      "id": "mwV9lH6GAqACAiCh",
+      "name": "Unnamed"
+    },
+    {
+      "id": "8TTDlH6GAqACAiGJ",
+      "name": "Unnamed"
+    },
+    {
+      "id": "MV4jlH6GAqACAiG7",
+      "name": "Unnamed"
+    },
+    {
+      "id": "HG2jlH6GAqACAiHW",
+      "name": "Unnamed"
+    },
+    {
+      "id": "i4JjlH6GAqACAiHy",
+      "name": "Unnamed"
+    },
+    {
+      "id": "0IlzlH6GAqACAiNU",
+      "name": "Unnamed"
+    },
+    {
+      "id": "UIsLlH6GAqACAiPN",
+      "name": "Unnamed"
+    },
+    {
+      "id": "De7LlH6GAqACAiRF",
+      "name": "Unnamed"
+    },
+    {
+      "id": "Or2rlH6GAqACAiSf",
+      "name": "Unnamed"
+    },
+    {
+      "id": "XhFblH6GAqACAiV6",
+      "name": "Unnamed"
+    },
+    {
+      "id": "KCA7lH6GAqACAiXi",
+      "name": "Unnamed"
+    },
+    {
+      "id": "m7I7lH6GAqACAiXz",
+      "name": "Unnamed"
+    }
+  ],
+  "associations": [
+    {
+      "id": "BsbOlH6GAqACAhkj",
+      "name": "inflow",
+      "source": "ygH2lH6GAqACAhin",
+      "target": "wpqOlH6GAqACAhjY"
+    },
+    {
+      "id": "EQsulH6GAqACAhlR",
+      "name": null,
+      "source": "wpqOlH6GAqACAhjY",
+      "target": "GJpOlH6GAqACAhkG"
+    },
+    {
+      "id": "9TqulH6GAqACAhly",
+      "name": null,
+      "source": "H3OOlH6GAqACAhjv",
+      "target": "GJpOlH6GAqACAhkG"
+    },
+    {
+      "id": "WpZulH6GAqACAhmO",
+      "name": "duality",
+      "source": "wpqOlH6GAqACAhjY",
+      "target": "H3OOlH6GAqACAhjv"
+    },
+    {
+      "id": "mkwelH6GAqACAhnE",
+      "name": "outflow",
+      "source": "H3OOlH6GAqACAhjv",
+      "target": "ygH2lH6GAqACAhin"
+    },
+    {
+      "id": "RAqelH6GAqACAhn7",
+      "name": "participation",
+      "source": "6ioOlH6GAqACAhi1",
+      "target": "SxUOlH6GAqACAhi_"
+    },
+    {
+      "id": "PCtelH6GAqACAho_",
+      "name": "provide",
+      "source": "6ioOlH6GAqACAhi1",
+      "target": "SxUOlH6GAqACAhi_"
+    },
+    {
+      "id": "ZYDelH6GAqACAhpL",
+      "name": "receive",
+      "source": "6ioOlH6GAqACAhi1",
+      "target": "SxUOlH6GAqACAhi_"
+    },
+    {
+      "id": "v3qBlH6GAqACAhtX",
+      "name": "duality",
+      "source": "IYp.lH6GAqACAhq8",
+      "target": "l3F.lH6GAqACAhrL"
+    },
+    {
+      "id": "7BVBlH6GAqACAhuK",
+      "name": null,
+      "source": "LvxBlH6GAqACAht7",
+      "target": "IYp.lH6GAqACAhq8"
+    },
+    {
+      "id": "GdNBlH6GAqACAhuS",
+      "name": null,
+      "source": "LvxBlH6GAqACAht7",
+      "target": "l3F.lH6GAqACAhrL"
+    },
+    {
+      "id": "1.ShlH6GAqACAhvc",
+      "name": "in-/outflow",
+      "source": "ygH2lH6GAqACAhin",
+      "target": "IYp.lH6GAqACAhq8"
+    },
+    {
+      "id": "HBZhlH6GAqACAhwK",
+      "name": "out-/inflow",
+      "source": "ygH2lH6GAqACAhin",
+      "target": "l3F.lH6GAqACAhrL"
+    },
+    {
+      "id": "KcjllH6GAqACAh4b",
+      "name": null,
+      "source": "QY3FlH6GAqACAh1v",
+      "target": "8bUllH6GAqACAh2K"
+    },
+    {
+      "id": "LiLllH6GAqACAh4l",
+      "name": null,
+      "source": "QY3FlH6GAqACAh1v",
+      "target": "LwOllH6GAqACAh3P"
+    },
+    {
+      "id": "haQVlH6GAqACAh5p",
+      "name": "composedOf",
+      "source": "LwOllH6GAqACAh3P",
+      "target": "8bUllH6GAqACAh2K"
+    },
+    {
+      "id": "bABVlH6GAqACAh6o",
+      "name": "composedOf",
+      "source": "8bUllH6GAqACAh2K",
+      "target": "8bUllH6GAqACAh2K"
+    },
+    {
+      "id": "Be.1lH6GAqACAh9C",
+      "name": "coordinated with",
+      "source": "RgnVlH6GAqACAh73",
+      "target": "RBA1lH6GAqACAh8E"
+    },
+    {
+      "id": "TdSNlH6GAqACAh.J",
+      "name": null,
+      "source": "OuT1lH6GAqACAh9Y",
+      "target": "RgnVlH6GAqACAh73"
+    },
+    {
+      "id": "h5KNlH6GAqACAh.V",
+      "name": null,
+      "source": "OuT1lH6GAqACAh9Y",
+      "target": "RBA1lH6GAqACAh8E"
+    },
+    {
+      "id": "B7otlH6GAqACAiAd",
+      "name": "credit",
+      "source": "6ioOlH6GAqACAhi1",
+      "target": "QarNlH6GAqACAh_2"
+    },
+    {
+      "id": "nVUtlH6GAqACAiAw",
+      "name": "debit",
+      "source": "6ioOlH6GAqACAhi1",
+      "target": "QarNlH6GAqACAh_2"
+    },
+    {
+      "id": "zVstlH6GAqACAiA8",
+      "name": "triggers posting",
+      "source": "6ioOlH6GAqACAhi1",
+      "target": "QarNlH6GAqACAh_2"
+    },
+    {
+      "id": "bNvjlH6GAqACAiIj",
+      "name": null,
+      "source": "i4JjlH6GAqACAiHy",
+      "target": "ygH2lH6GAqACAhin"
+    },
+    {
+      "id": "jtSTlH6GAqACAiJZ",
+      "name": "consumes",
+      "source": "HG2jlH6GAqACAiHW",
+      "target": "ygH2lH6GAqACAhin"
+    },
+    {
+      "id": "NQ5TlH6GAqACAiKD",
+      "name": null,
+      "source": "MV4jlH6GAqACAiG7",
+      "target": "LwOllH6GAqACAh3P"
+    },
+    {
+      "id": "vvlTlH6GAqACAiKN",
+      "name": "requires",
+      "source": "HG2jlH6GAqACAiHW",
+      "target": "LwOllH6GAqACAh3P"
+    },
+    {
+      "id": "jM9TlH6GAqACAiKj",
+      "name": null,
+      "source": "MV4jlH6GAqACAiG7",
+      "target": "HG2jlH6GAqACAiHW"
+    },
+    {
+      "id": "YDSzlH6GAqACAiMF",
+      "name": null,
+      "source": "i4JjlH6GAqACAiHy",
+      "target": "HG2jlH6GAqACAiHW"
+    },
+    {
+      "id": "tlbzlH6GAqACAiN4",
+      "name": "refers to",
+      "source": "0IlzlH6GAqACAiNU",
+      "target": "LwOllH6GAqACAh3P"
+    },
+    {
+      "id": "tl3zlH6GAqACAiOS",
+      "name": "capacity volume",
+      "source": "LwOllH6GAqACAh3P",
+      "target": "0IlzlH6GAqACAiNU"
+    },
+    {
+      "id": "cXvzlH6GAqACAiOc",
+      "name": "budgeted volume",
+      "source": "LwOllH6GAqACAh3P",
+      "target": "0IlzlH6GAqACAiNU"
+    },
+    {
+      "id": "XZgLlH6GAqACAiOm",
+      "name": "actual volume",
+      "source": "LwOllH6GAqACAh3P",
+      "target": "0IlzlH6GAqACAiNU"
+    },
+    {
+      "id": "UXBLlH6GAqACAiQE",
+      "name": "refers to",
+      "source": "UIsLlH6GAqACAiPN",
+      "target": "HG2jlH6GAqACAiHW"
+    },
+    {
+      "id": "mFZLlH6GAqACAiQU",
+      "name": "capacity activity level",
+      "source": "UIsLlH6GAqACAiPN",
+      "target": "HG2jlH6GAqACAiHW"
+    },
+    {
+      "id": "Ts1LlH6GAqACAiQm",
+      "name": "budgeted activity level",
+      "source": "UIsLlH6GAqACAiPN",
+      "target": "HG2jlH6GAqACAiHW"
+    },
+    {
+      "id": "vjjLlH6GAqACAiQ6",
+      "name": "actual activity level",
+      "source": "UIsLlH6GAqACAiPN",
+      "target": "HG2jlH6GAqACAiHW"
+    },
+    {
+      "id": "2f_LlH6GAqACAiRS",
+      "name": "has activity level",
+      "source": "De7LlH6GAqACAiRF",
+      "target": "UIsLlH6GAqACAiPN"
+    },
+    {
+      "id": "VfCrlH6GAqACAiR5",
+      "name": "has volume",
+      "source": "De7LlH6GAqACAiRF",
+      "target": "0IlzlH6GAqACAiNU"
+    },
+    {
+      "id": "IIzrlH6GAqACAiTV",
+      "name": "has expense",
+      "source": "De7LlH6GAqACAiRF",
+      "target": "Or2rlH6GAqACAiSf"
+    },
+    {
+      "id": "7FoblH6GAqACAiUb",
+      "name": "actual overhead expense",
+      "source": "mwV9lH6GAqACAiCh",
+      "target": "Or2rlH6GAqACAiSf"
+    },
+    {
+      "id": "dE8blH6GAqACAiUn",
+      "name": "budgeted overhead expense",
+      "source": "mwV9lH6GAqACAiCh",
+      "target": "Or2rlH6GAqACAiSf"
+    },
+    {
+      "id": "lBablH6GAqACAiU1",
+      "name": "refers to",
+      "source": "Or2rlH6GAqACAiSf",
+      "target": "mwV9lH6GAqACAiCh"
+    },
+    {
+      "id": "ASHblH6GAqACAiXE",
+      "name": "has data pool",
+      "source": "De7LlH6GAqACAiRF",
+      "target": "XhFblH6GAqACAiV6"
+    },
+    {
+      "id": "flT7lH6GAqACAiZW",
+      "name": "refers to",
+      "source": "KCA7lH6GAqACAiXi",
+      "target": "HG2jlH6GAqACAiHW"
+    },
+    {
+      "id": "eaAHlH6GAqACAiZu",
+      "name": "refers to",
+      "source": "m7I7lH6GAqACAiXz",
+      "target": "HG2jlH6GAqACAiHW"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "WCbDlH6GAqACAiGR",
+      "parent": "0KEFlH6GAqACAhzj",
+      "child": "8TTDlH6GAqACAiGJ"
+    }
+  ]
+}

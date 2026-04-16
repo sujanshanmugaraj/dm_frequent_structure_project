@@ -1,0 +1,188 @@
+{
+  "model_id": "ea_ea5dec98-1160-46c8-81eb-b940e99baaa1",
+  "classes": [
+    {
+      "id": "_fnk9ITsHEDaQfcpB0MHjlw",
+      "name": "HR Contracts"
+    },
+    {
+      "id": "_z4TEUTsHEDaQfcpB0MHjlw",
+      "name": "Contract"
+    },
+    {
+      "id": "_4DddMDsHEDaQfcpB0MHjlw",
+      "name": "Employment Contract"
+    },
+    {
+      "id": "_95I3ITsHEDaQfcpB0MHjlw",
+      "name": "Letter of Intent (LOI)"
+    },
+    {
+      "id": "_-TBWwTsHEDaQfcpB0MHjlw",
+      "name": "Non-disclosure Agreement (NDA)"
+    },
+    {
+      "id": "_-nntwTsHEDaQfcpB0MHjlw",
+      "name": "Project Contract"
+    },
+    {
+      "id": "_Q8QiwDsIEDaQfcpB0MHjlw",
+      "name": "Legal Contracts"
+    },
+    {
+      "id": "_RUk8ITsIEDaQfcpB0MHjlw",
+      "name": "Procurement Contracts"
+    },
+    {
+      "id": "_g1FcoTsIEDaQfcpB0MHjlw",
+      "name": "Memorandum of Understanding (MoU)"
+    },
+    {
+      "id": "_lkubkDsIEDaQfcpB0MHjlw",
+      "name": "Spare Parts Contract"
+    },
+    {
+      "id": "_BrOzQTsJEDaQfcpB0MHjlw",
+      "name": "SAP Employee Master"
+    },
+    {
+      "id": "_RpGlMDsJEDaQfcpB0MHjlw",
+      "name": "SAP HCM"
+    },
+    {
+      "id": "_yjKLcTsJEDaQfcpB0MHjlw",
+      "name": "HR CMS"
+    },
+    {
+      "id": "_gWvB0DsKEDaQfcpB0MHjlw",
+      "name": "Physical Contract"
+    },
+    {
+      "id": "_oNMAsTsKEDaQfcpB0MHjlw",
+      "name": "Process"
+    },
+    {
+      "id": "_jK8ZYTsLEDacUOSgnFJpfA",
+      "name": "SAP Outline Agreement"
+    },
+    {
+      "id": "_lj-GQTsLEDacUOSgnFJpfA",
+      "name": "SAP ECC"
+    },
+    {
+      "id": "_05bNUTsLEDacUOSgnFJpfA",
+      "name": "SAP Position"
+    },
+    {
+      "id": "_jKLu8TsMEDacUOSgnFJpfA",
+      "name": "Scanned contract storage"
+    },
+    {
+      "id": "_pDg-MDsqEDacUOSgnFJpfA",
+      "name": "Manage Employee Information"
+    },
+    {
+      "id": "_VWh-oFUzEDa21doYx47foA",
+      "name": "Event"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_g1HR0DsIEDaQfcpB0MHjlw",
+      "name": "Composition",
+      "source": "_Q8QiwDsIEDaQfcpB0MHjlw",
+      "target": "_g1FcoTsIEDaQfcpB0MHjlw"
+    },
+    {
+      "id": "_lkubnjsIEDaQfcpB0MHjlw",
+      "name": "Composition",
+      "source": "_RUk8ITsIEDaQfcpB0MHjlw",
+      "target": "_lkubkDsIEDaQfcpB0MHjlw"
+    },
+    {
+      "id": "_NqI1QjsJEDaQfcpB0MHjlw",
+      "name": "Realization",
+      "source": "_BrOzQTsJEDaQfcpB0MHjlw",
+      "target": "_4DddMDsHEDaQfcpB0MHjlw"
+    },
+    {
+      "id": "_YFHmYDsJEDaQfcpB0MHjlw",
+      "name": "Association",
+      "source": "_RpGlMDsJEDaQfcpB0MHjlw",
+      "target": "_BrOzQTsJEDaQfcpB0MHjlw"
+    },
+    {
+      "id": "_cQsO8zsJEDaQfcpB0MHjlw",
+      "name": "Composition",
+      "source": "_z4TEUTsHEDaQfcpB0MHjlw",
+      "target": "_fnk9ITsHEDaQfcpB0MHjlw"
+    },
+    {
+      "id": "_d6NxgzsJEDaQfcpB0MHjlw",
+      "name": "Composition",
+      "source": "_z4TEUTsHEDaQfcpB0MHjlw",
+      "target": "_Q8QiwDsIEDaQfcpB0MHjlw"
+    },
+    {
+      "id": "_jlVEwjsKEDaQfcpB0MHjlw",
+      "name": "Realization",
+      "source": "_gWvB0DsKEDaQfcpB0MHjlw",
+      "target": "_4DddMDsHEDaQfcpB0MHjlw"
+    },
+    {
+      "id": "_ql16IjsKEDaQfcpB0MHjlw",
+      "name": "Association",
+      "source": "_yjKLcTsJEDaQfcpB0MHjlw",
+      "target": "_gWvB0DsKEDaQfcpB0MHjlw"
+    },
+    {
+      "id": "_I9ywATsLEDacUOSgnFJpfA",
+      "name": "Composition",
+      "source": "_z4TEUTsHEDaQfcpB0MHjlw",
+      "target": "_RUk8ITsIEDaQfcpB0MHjlw"
+    },
+    {
+      "id": "_n8CJ0DsLEDacUOSgnFJpfA",
+      "name": "Association",
+      "source": "_lj-GQTsLEDacUOSgnFJpfA",
+      "target": "_jK8ZYTsLEDacUOSgnFJpfA"
+    },
+    {
+      "id": "_rtZioDsLEDacUOSgnFJpfA",
+      "name": "Realization",
+      "source": "_jK8ZYTsLEDacUOSgnFJpfA",
+      "target": "_-nntwTsHEDaQfcpB0MHjlw"
+    },
+    {
+      "id": "_s4F0IzsLEDacUOSgnFJpfA",
+      "name": "Realization",
+      "source": "_jK8ZYTsLEDacUOSgnFJpfA",
+      "target": "_lkubkDsIEDaQfcpB0MHjlw"
+    },
+    {
+      "id": "_Ovi2wjsMEDacUOSgnFJpfA",
+      "name": "Association",
+      "source": "_RpGlMDsJEDaQfcpB0MHjlw",
+      "target": "_05bNUTsLEDacUOSgnFJpfA"
+    },
+    {
+      "id": "_l8jI4TsMEDacUOSgnFJpfA",
+      "name": "Realization",
+      "source": "_yjKLcTsJEDaQfcpB0MHjlw",
+      "target": "_jKLu8TsMEDacUOSgnFJpfA"
+    },
+    {
+      "id": "_s1NHIzsqEDacUOSgnFJpfA",
+      "name": "Realization",
+      "source": "_RpGlMDsJEDaQfcpB0MHjlw",
+      "target": "_pDg-MDsqEDacUOSgnFJpfA"
+    },
+    {
+      "id": "_KrSmETsrEDacUOSgnFJpfA",
+      "name": "Association",
+      "source": "_BrOzQTsJEDaQfcpB0MHjlw",
+      "target": "_05bNUTsLEDacUOSgnFJpfA"
+    }
+  ],
+  "generalizations": []
+}

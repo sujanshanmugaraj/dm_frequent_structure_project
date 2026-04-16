@@ -1,0 +1,99 @@
+{
+  "model_id": "onto_genealogy2013",
+  "classes": [
+    {
+      "id": "1H_33OGFS_j2pM9i",
+      "name": "Unnamed"
+    },
+    {
+      "id": "DH_33OGFS_j2pM9k",
+      "name": "Unnamed"
+    },
+    {
+      "id": "LH_33OGFS_j2pM9m",
+      "name": "Unnamed"
+    },
+    {
+      "id": "LH_33OGFS_j2pM9n",
+      "name": "Unnamed"
+    },
+    {
+      "id": "rH_33OGFS_j2pM9o",
+      "name": "Unnamed"
+    },
+    {
+      "id": "bH_33OGFS_j2pM9p",
+      "name": "Unnamed"
+    },
+    {
+      "id": "7H_33OGFS_j2pM9q",
+      "name": "Unnamed"
+    },
+    {
+      "id": "vH_33OGFS_j2pM9s",
+      "name": "Unnamed"
+    }
+  ],
+  "associations": [
+    {
+      "id": "Iv_33OGFS_j2pM.d",
+      "name": "parentOf",
+      "source": "bH_33OGFS_j2pM9p",
+      "target": "rH_33OGFS_j2pM9o"
+    },
+    {
+      "id": "Mv_33OGFS_j2pM.p",
+      "name": null,
+      "source": "vH_33OGFS_j2pM9s",
+      "target": "bH_33OGFS_j2pM9p"
+    },
+    {
+      "id": "Cv_33OGFS_j2pM.5",
+      "name": null,
+      "source": "vH_33OGFS_j2pM9s",
+      "target": "rH_33OGFS_j2pM9o"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "cv_33OGFS_j2pM.z",
+      "parent": "7H_33OGFS_j2pM9q",
+      "child": "bH_33OGFS_j2pM9p"
+    },
+    {
+      "id": "iv_33OGFS_j2pM..",
+      "parent": "7H_33OGFS_j2pM9q",
+      "child": "rH_33OGFS_j2pM9o"
+    },
+    {
+      "id": "Sv_33OGFS_j2pM._",
+      "parent": "DH_33OGFS_j2pM9k",
+      "child": "LH_33OGFS_j2pM9n"
+    },
+    {
+      "id": "Sv_33OGFS_j2pM_A",
+      "parent": "bH_33OGFS_j2pM9p",
+      "child": "LH_33OGFS_j2pM9n"
+    },
+    {
+      "id": "yv_33OGFS_j2pM_B",
+      "parent": "7H_33OGFS_j2pM9q",
+      "child": "LH_33OGFS_j2pM9m"
+    },
+    {
+      "id": "yv_33OGFS_j2pM_C",
+      "parent": "7H_33OGFS_j2pM9q",
+      "child": "DH_33OGFS_j2pM9k"
+    },
+    {
+      "id": "yv_33OGFS_j2pM_D",
+      "parent": "bH_33OGFS_j2pM9p",
+      "child": "1H_33OGFS_j2pM9i"
+    },
+    {
+      "id": "qv_33OGFS_j2pM_J",
+      "parent": "LH_33OGFS_j2pM9m",
+      "child": "1H_33OGFS_j2pM9i"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "model_id": "ea__fgRHAFV7Eeuh5NpLcuE3vA",
+  "classes": [
+    {
+      "id": "_l51k8DeqEDmdb8wylykYCg",
+      "name": "Requirements manager"
+    },
+    {
+      "id": "_zcifgDerEDmdb8wylykYCg",
+      "name": "Requirements management (level of system (technical) requirements to the system, its subsystems or components: hardware and software)"
+    },
+    {
+      "id": "_NVn9YDesEDmdb8wylykYCg",
+      "name": "Development of functional requirements (text statements)"
+    },
+    {
+      "id": "_iz-VUDesEDmdb8wylykYCg",
+      "name": "Architecture definition"
+    },
+    {
+      "id": "_cwVCwDeqEDmdb8wylykYCg",
+      "name": "Analysis of requirements to functions and definition of functional architecture"
+    },
+    {
+      "id": "_9QyLUDesEDmdb8wylykYCg",
+      "name": "Development of non-functional requirements"
+    },
+    {
+      "id": "_NaQwUDetEDmdb8wylykYCg",
+      "name": "Architecture definition"
+    },
+    {
+      "id": "_Pe5hkDetEDmdb8wylykYCg",
+      "name": "Modular decomposition"
+    },
+    {
+      "id": "_0tX1QDerEDmdb8wylykYCg",
+      "name": "Stakeholders requirements specification to the product"
+    },
+    {
+      "id": "_42_WADerEDmdb8wylykYCg",
+      "name": "External stakeholder"
+    },
+    {
+      "id": "_WUvNcDesEDmdb8wylykYCg",
+      "name": "Functional diagram (grahical)"
+    },
+    {
+      "id": "_H0FyADetEDmdb8wylykYCg",
+      "name": "Functional requirements"
+    },
+    {
+      "id": "_LDIg4DetEDmdb8wylykYCg",
+      "name": "Non-functional requirements"
+    },
+    {
+      "id": "_UpbswDetEDmdb8wylykYCg",
+      "name": "Structural diagram"
+    },
+    {
+      "id": "_o2LS4DetEDmdb8wylykYCg",
+      "name": "Technical requirements specification to the product"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_28uzUDesEDmdb8wylykYCg",
+      "name": "Triggering",
+      "source": "_cwVCwDeqEDmdb8wylykYCg",
+      "target": "_NVn9YDesEDmdb8wylykYCg"
+    },
+    {
+      "id": "_cf_HYDevEDmdb8wylykYCg",
+      "name": "Association",
+      "source": "_Pe5hkDetEDmdb8wylykYCg",
+      "target": "_UpbswDetEDmdb8wylykYCg"
+    },
+    {
+      "id": "_VwlXgDesEDmdb8wylykYCg",
+      "name": "Association",
+      "source": "_cwVCwDeqEDmdb8wylykYCg",
+      "target": "_l51k8DeqEDmdb8wylykYCg"
+    },
+    {
+      "id": "_YFVoYDesEDmdb8wylykYCg",
+      "name": "Association",
+      "source": "_cwVCwDeqEDmdb8wylykYCg",
+      "target": "_WUvNcDesEDmdb8wylykYCg"
+    },
+    {
+      "id": "_B_YocDetEDmdb8wylykYCg",
+      "name": "Triggering",
+      "source": "_NVn9YDesEDmdb8wylykYCg",
+      "target": "_9QyLUDesEDmdb8wylykYCg"
+    },
+    {
+      "id": "_KB2DADetEDmdb8wylykYCg",
+      "name": "Association",
+      "source": "_NVn9YDesEDmdb8wylykYCg",
+      "target": "_H0FyADetEDmdb8wylykYCg"
+    },
+    {
+      "id": "_M31_wDetEDmdb8wylykYCg",
+      "name": "Association",
+      "source": "_9QyLUDesEDmdb8wylykYCg",
+      "target": "_LDIg4DetEDmdb8wylykYCg"
+    },
+    {
+      "id": "_W-k_MDetEDmdb8wylykYCg",
+      "name": "Triggering",
+      "source": "_9QyLUDesEDmdb8wylykYCg",
+      "target": "_Pe5hkDetEDmdb8wylykYCg"
+    },
+    {
+      "id": "_1NcccDerEDmdb8wylykYCg",
+      "name": "Flow",
+      "source": "_0tX1QDerEDmdb8wylykYCg",
+      "target": "_zcifgDerEDmdb8wylykYCg"
+    },
+    {
+      "id": "_6toukDerEDmdb8wylykYCg",
+      "name": "Association",
+      "source": "_42_WADerEDmdb8wylykYCg",
+      "target": "_0tX1QDerEDmdb8wylykYCg"
+    },
+    {
+      "id": "_2FwIADesEDmdb8wylykYCg",
+      "name": "Association",
+      "source": "_l51k8DeqEDmdb8wylykYCg",
+      "target": "_NVn9YDesEDmdb8wylykYCg"
+    },
+    {
+      "id": "_CfV64DetEDmdb8wylykYCg",
+      "name": "Association",
+      "source": "_l51k8DeqEDmdb8wylykYCg",
+      "target": "_9QyLUDesEDmdb8wylykYCg"
+    },
+    {
+      "id": "_X1gnMDetEDmdb8wylykYCg",
+      "name": "Association",
+      "source": "_l51k8DeqEDmdb8wylykYCg",
+      "target": "_Pe5hkDetEDmdb8wylykYCg"
+    },
+    {
+      "id": "_v86FADetEDmdb8wylykYCg",
+      "name": "Flow",
+      "source": "_zcifgDerEDmdb8wylykYCg",
+      "target": "_o2LS4DetEDmdb8wylykYCg"
+    }
+  ],
+  "generalizations": []
+}

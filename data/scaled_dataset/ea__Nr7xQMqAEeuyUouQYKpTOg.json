@@ -1,0 +1,102 @@
+{
+  "model_id": "ea__Nr7xQMqAEeuyUouQYKpTOg",
+  "classes": [
+    {
+      "id": "_VOyn8KyuEDmbu91hWdAQQA",
+      "name": "Object"
+    },
+    {
+      "id": "_hPxtkKyuEDmbu91hWdAQQA",
+      "name": "  dff fdff"
+    },
+    {
+      "id": "_oqEU4KyuEDmbu91hWdAQQA",
+      "name": "vvcv"
+    },
+    {
+      "id": "_85paUKyzEDmbu91hWdAQQA",
+      "name": "Junction"
+    },
+    {
+      "id": "_vsw7kKyuEDmbu91hWdAQQA",
+      "name": "vcv"
+    },
+    {
+      "id": "_00viAKyuEDmbu91hWdAQQA",
+      "name": "Grouping"
+    },
+    {
+      "id": "__MpXsKyzEDmbu91hWdAQQA",
+      "name": "Junction"
+    },
+    {
+      "id": "_Mymz4KywEDmbu91hWdAQQA",
+      "name": "Junction"
+    },
+    {
+      "id": "_P1yJoKyzEDmbu91hWdAQQA",
+      "name": "Junction"
+    },
+    {
+      "id": "_tos_0KyzEDmbu91hWdAQQA",
+      "name": "Process"
+    },
+    {
+      "id": "_9G2BcKy2EDmbu91hWdAQQA",
+      "name": "Function"
+    },
+    {
+      "id": "_5rpF4Ky2EDmbu91hWdAQQA",
+      "name": "Interface"
+    },
+    {
+      "id": "_7pFqAKy2EDmbu91hWdAQQA",
+      "name": "Interface"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_AdGS8Ky0EDmbu91hWdAQQA",
+      "name": "Flow",
+      "source": "__MpXsKyzEDmbu91hWdAQQA",
+      "target": "_85paUKyzEDmbu91hWdAQQA"
+    },
+    {
+      "id": "_-j_78Ky2EDmbu91hWdAQQA",
+      "name": "Serving",
+      "source": "_9G2BcKy2EDmbu91hWdAQQA",
+      "target": "_7pFqAKy2EDmbu91hWdAQQA"
+    },
+    {
+      "id": "_JKv8YKywEDmbu91hWdAQQA",
+      "name": "Association",
+      "source": "_hPxtkKyuEDmbu91hWdAQQA",
+      "target": "_hPxtkKyuEDmbu91hWdAQQA"
+    },
+    {
+      "id": "_QCLHMKywEDmbu91hWdAQQA",
+      "name": "Association",
+      "source": "_Mymz4KywEDmbu91hWdAQQA",
+      "target": "_hPxtkKyuEDmbu91hWdAQQA"
+    },
+    {
+      "id": "_UJ64UKyzEDmbu91hWdAQQA",
+      "name": "Flow",
+      "source": "_vsw7kKyuEDmbu91hWdAQQA",
+      "target": "_P1yJoKyzEDmbu91hWdAQQA"
+    },
+    {
+      "id": "_gENgEKyzEDmbu91hWdAQQA",
+      "name": "Association",
+      "source": "_vsw7kKyuEDmbu91hWdAQQA",
+      "target": "_hPxtkKyuEDmbu91hWdAQQA"
+    },
+    {
+      "id": "__70DcKy2EDmbu91hWdAQQA",
+      "name": "Serving",
+      "source": "_vsw7kKyuEDmbu91hWdAQQA",
+      "target": "_5rpF4Ky2EDmbu91hWdAQQA"
+    }
+  ],
+  "generalizations": []
+}

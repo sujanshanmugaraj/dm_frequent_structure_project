@@ -1,0 +1,202 @@
+{
+  "model_id": "ea__mLMasNrBEeu6V7qnWRg0WQ",
+  "classes": [
+    {
+      "id": "_mLO3Q9rBEeu6V7qnWRg0WQ",
+      "name": "CICS"
+    },
+    {
+      "id": "_mLO3RdrBEeu6V7qnWRg0WQ",
+      "name": "DBMS"
+    },
+    {
+      "id": "_mLO3R9rBEeu6V7qnWRg0WQ",
+      "name": "Message Queueing"
+    },
+    {
+      "id": "_mLO3SdrBEeu6V7qnWRg0WQ",
+      "name": "Messaging Service"
+    },
+    {
+      "id": "_mLO3S9rBEeu6V7qnWRg0WQ",
+      "name": "Claim Files Service"
+    },
+    {
+      "id": "_mLO3TdrBEeu6V7qnWRg0WQ",
+      "name": "Customer File Service"
+    },
+    {
+      "id": "_mLO3T9rBEeu6V7qnWRg0WQ",
+      "name": "Payment System"
+    },
+    {
+      "id": "_mLO3UdrBEeu6V7qnWRg0WQ",
+      "name": "Acceptance System"
+    },
+    {
+      "id": "_mLO3U9rBEeu6V7qnWRg0WQ",
+      "name": "Assessement System"
+    },
+    {
+      "id": "_mLO3VdrBEeu6V7qnWRg0WQ",
+      "name": "Customer Administration System"
+    },
+    {
+      "id": "_mLO3V9rBEeu6V7qnWRg0WQ",
+      "name": "Acceptance Service"
+    },
+    {
+      "id": "_mLO3WdrBEeu6V7qnWRg0WQ",
+      "name": "Assessement Service"
+    },
+    {
+      "id": "_mLO3W9rBEeu6V7qnWRg0WQ",
+      "name": "Customer Administration Service"
+    },
+    {
+      "id": "_mLO3XdrBEeu6V7qnWRg0WQ",
+      "name": "Damage Notification"
+    },
+    {
+      "id": "_mLO3X9rBEeu6V7qnWRg0WQ",
+      "name": "Accept and Register Claim"
+    },
+    {
+      "id": "_mLO3YdrBEeu6V7qnWRg0WQ",
+      "name": "Assess Claim"
+    },
+    {
+      "id": "_mLO3Y9rBEeu6V7qnWRg0WQ",
+      "name": "Pay Claim"
+    },
+    {
+      "id": "_mLO3ZdrBEeu6V7qnWRg0WQ",
+      "name": "Declaration Service"
+    },
+    {
+      "id": "_mLO3Z9rBEeu6V7qnWRg0WQ",
+      "name": "Payment Service"
+    },
+    {
+      "id": "_mLO3adrBEeu6V7qnWRg0WQ",
+      "name": "Mainframe"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_mLO3a9rBEeu6V7qnWRg0WQ",
+      "name": "Realization",
+      "source": "_mLO3R9rBEeu6V7qnWRg0WQ",
+      "target": "_mLO3SdrBEeu6V7qnWRg0WQ"
+    },
+    {
+      "id": "_mLO3bdrBEeu6V7qnWRg0WQ",
+      "name": "Realization",
+      "source": "_mLO3RdrBEeu6V7qnWRg0WQ",
+      "target": "_mLO3S9rBEeu6V7qnWRg0WQ"
+    },
+    {
+      "id": "_mLO3b9rBEeu6V7qnWRg0WQ",
+      "name": "Realization",
+      "source": "_mLO3RdrBEeu6V7qnWRg0WQ",
+      "target": "_mLO3TdrBEeu6V7qnWRg0WQ"
+    },
+    {
+      "id": "_mLO3cdrBEeu6V7qnWRg0WQ",
+      "name": "Serving",
+      "source": "_mLO3SdrBEeu6V7qnWRg0WQ",
+      "target": "_mLO3UdrBEeu6V7qnWRg0WQ"
+    },
+    {
+      "id": "_mLO3c9rBEeu6V7qnWRg0WQ",
+      "name": "Serving",
+      "source": "_mLO3S9rBEeu6V7qnWRg0WQ",
+      "target": "_mLO3UdrBEeu6V7qnWRg0WQ"
+    },
+    {
+      "id": "_mLO3ddrBEeu6V7qnWRg0WQ",
+      "name": "Serving",
+      "source": "_mLO3S9rBEeu6V7qnWRg0WQ",
+      "target": "_mLO3U9rBEeu6V7qnWRg0WQ"
+    },
+    {
+      "id": "_mLO3d9rBEeu6V7qnWRg0WQ",
+      "name": "Serving",
+      "source": "_mLO3TdrBEeu6V7qnWRg0WQ",
+      "target": "_mLO3VdrBEeu6V7qnWRg0WQ"
+    },
+    {
+      "id": "_mLO3edrBEeu6V7qnWRg0WQ",
+      "name": "Realization",
+      "source": "_mLO3UdrBEeu6V7qnWRg0WQ",
+      "target": "_mLO3V9rBEeu6V7qnWRg0WQ"
+    },
+    {
+      "id": "_mLO3e9rBEeu6V7qnWRg0WQ",
+      "name": "Realization",
+      "source": "_mLO3U9rBEeu6V7qnWRg0WQ",
+      "target": "_mLO3WdrBEeu6V7qnWRg0WQ"
+    },
+    {
+      "id": "_mLO3fdrBEeu6V7qnWRg0WQ",
+      "name": "Realization",
+      "source": "_mLO3VdrBEeu6V7qnWRg0WQ",
+      "target": "_mLO3W9rBEeu6V7qnWRg0WQ"
+    },
+    {
+      "id": "_mLO3f9rBEeu6V7qnWRg0WQ",
+      "name": "Serving",
+      "source": "_mLO3W9rBEeu6V7qnWRg0WQ",
+      "target": "_mLO3Y9rBEeu6V7qnWRg0WQ"
+    },
+    {
+      "id": "_mLO3gdrBEeu6V7qnWRg0WQ",
+      "name": "Serving",
+      "source": "_mLO3WdrBEeu6V7qnWRg0WQ",
+      "target": "_mLO3YdrBEeu6V7qnWRg0WQ"
+    },
+    {
+      "id": "_mLO3g9rBEeu6V7qnWRg0WQ",
+      "name": "Serving",
+      "source": "_mLO3V9rBEeu6V7qnWRg0WQ",
+      "target": "_mLO3X9rBEeu6V7qnWRg0WQ"
+    },
+    {
+      "id": "_mLO3hdrBEeu6V7qnWRg0WQ",
+      "name": "Realization",
+      "source": "_mLO3X9rBEeu6V7qnWRg0WQ",
+      "target": "_mLO3ZdrBEeu6V7qnWRg0WQ"
+    },
+    {
+      "id": "_mLO3h9rBEeu6V7qnWRg0WQ",
+      "name": "Realization",
+      "source": "_mLO3Y9rBEeu6V7qnWRg0WQ",
+      "target": "_mLO3Z9rBEeu6V7qnWRg0WQ"
+    },
+    {
+      "id": "_mLO3idrBEeu6V7qnWRg0WQ",
+      "name": "Triggering",
+      "source": "_mLO3X9rBEeu6V7qnWRg0WQ",
+      "target": "_mLO3YdrBEeu6V7qnWRg0WQ"
+    },
+    {
+      "id": "_mLO3i9rBEeu6V7qnWRg0WQ",
+      "name": "Triggering",
+      "source": "_mLO3YdrBEeu6V7qnWRg0WQ",
+      "target": "_mLO3Y9rBEeu6V7qnWRg0WQ"
+    },
+    {
+      "id": "_mLO3jdrBEeu6V7qnWRg0WQ",
+      "name": "Serving",
+      "source": "_mLO3T9rBEeu6V7qnWRg0WQ",
+      "target": "_mLO3UdrBEeu6V7qnWRg0WQ"
+    },
+    {
+      "id": "_mLO3j9rBEeu6V7qnWRg0WQ",
+      "name": "Triggering",
+      "source": "_mLO3XdrBEeu6V7qnWRg0WQ",
+      "target": "_mLO3X9rBEeu6V7qnWRg0WQ"
+    }
+  ],
+  "generalizations": []
+}

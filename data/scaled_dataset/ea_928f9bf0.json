@@ -1,0 +1,846 @@
+{
+  "model_id": "ea_928f9bf0",
+  "classes": [
+    {
+      "id": "0f6f55fa",
+      "name": "some process"
+    },
+    {
+      "id": "2a6e34a4",
+      "name": "find some data objects"
+    },
+    {
+      "id": "6bf30bd4",
+      "name": "update 1 object"
+    },
+    {
+      "id": "76b31ff5",
+      "name": "change some object some properties for update"
+    },
+    {
+      "id": "806cfd61",
+      "name": "some business logic on object"
+    },
+    {
+      "id": "9f5989f1",
+      "name": "class type 1"
+    },
+    {
+      "id": "a53a1e6a",
+      "name": "properties (corresponds to table columns)"
+    },
+    {
+      "id": "55656933",
+      "name": "some business logic function 1"
+    },
+    {
+      "id": "052f730b",
+      "name": "some business logic function 2"
+    },
+    {
+      "id": "a8100d78",
+      "name": "class type 2"
+    },
+    {
+      "id": "92e03a82",
+      "name": "class type 3"
+    },
+    {
+      "id": "2cb2d60a",
+      "name": "entity 1"
+    },
+    {
+      "id": "e3c623e1",
+      "name": "entity 2"
+    },
+    {
+      "id": "1a00e96c",
+      "name": "entity 3"
+    },
+    {
+      "id": "7e39b1cf",
+      "name": "class mapper 1"
+    },
+    {
+      "id": "e9833a37",
+      "name": "Create/insert (v_object)"
+    },
+    {
+      "id": "50ee8492",
+      "name": "SQL insert 1 empty row"
+    },
+    {
+      "id": "6f597523",
+      "name": "call update"
+    },
+    {
+      "id": "c636253c",
+      "name": "factory (props)"
+    },
+    {
+      "id": "9fb3be8a",
+      "name": "create obj and fill properties acording with input args"
+    },
+    {
+      "id": "594bf819",
+      "name": "return created object of type 'class type 1'"
+    },
+    {
+      "id": "caef4053",
+      "name": "Update (v_object)"
+    },
+    {
+      "id": "e822fdfb",
+      "name": "get props from v_object for use in update"
+    },
+    {
+      "id": "b43d6b4a",
+      "name": "SQL update entity 1 row statement"
+    },
+    {
+      "id": "8fcdd919",
+      "name": "Delete (id)"
+    },
+    {
+      "id": "48ab199d",
+      "name": "get id"
+    },
+    {
+      "id": "bbbecd74",
+      "name": "SQL delete entity 1 row statement"
+    },
+    {
+      "id": "9350bd83",
+      "name": "Read(id)"
+    },
+    {
+      "id": "9c2b6148",
+      "name": "SQL select entity 1 row statement"
+    },
+    {
+      "id": "676312ba",
+      "name": "return object of type 'class type 1'"
+    },
+    {
+      "id": "06c4ede1",
+      "name": "Find(parameters)"
+    },
+    {
+      "id": "c243a4a4",
+      "name": "SQL select entity 1 rows statement"
+    },
+    {
+      "id": "f0aead7f",
+      "name": "return array of objects of type 'class type 1'"
+    },
+    {
+      "id": "26eaa704",
+      "name": "class mapper 2"
+    },
+    {
+      "id": "f80f54c6",
+      "name": "class mapper 3"
+    },
+    {
+      "id": "02133c54",
+      "name": "foreign key to entity 1"
+    },
+    {
+      "id": "5fc64143",
+      "name": "variable (reference to object of class type 1)"
+    },
+    {
+      "id": "c23a8a9e",
+      "name": "Create (v_object)"
+    },
+    {
+      "id": "0922aab2",
+      "name": "SQL insert 2 empty row"
+    },
+    {
+      "id": "81ad28bd",
+      "name": "call update"
+    },
+    {
+      "id": "2326194a",
+      "name": "factory (props)"
+    },
+    {
+      "id": "1200857e",
+      "name": "create obj of type 2 and fill properties acording with input args"
+    },
+    {
+      "id": "985ecaae",
+      "name": "return created object of type 'class type 2'"
+    },
+    {
+      "id": "6a3032b8",
+      "name": "Update (v_object)"
+    },
+    {
+      "id": "78226563",
+      "name": "get props from v_object for use in update"
+    },
+    {
+      "id": "1295f749",
+      "name": "SQL update entity 2 row statement"
+    },
+    {
+      "id": "fec24c37",
+      "name": "Delete (id)"
+    },
+    {
+      "id": "48ed7a3b",
+      "name": "get id"
+    },
+    {
+      "id": "e3ec0b66",
+      "name": "SQL delete entity 2 row statement"
+    },
+    {
+      "id": "88c0f29c",
+      "name": "Read(id)"
+    },
+    {
+      "id": "7228d806",
+      "name": "SQL select entity 2 row statement"
+    },
+    {
+      "id": "bf9916c2",
+      "name": "return object of type 'class type 2' (with ref to obj 1 inside)"
+    },
+    {
+      "id": "b09f1bbf",
+      "name": "Find(parameters)"
+    },
+    {
+      "id": "d3679122",
+      "name": "SQL select entity 2 rows statement"
+    },
+    {
+      "id": "e24baa48",
+      "name": "return array of objects of type 'class type 2'"
+    },
+    {
+      "id": "357bbd91",
+      "name": "get ref to object of type 1 by FK"
+    },
+    {
+      "id": "03f3a7a0",
+      "name": "get refs to objects of type 1 by FK"
+    },
+    {
+      "id": "885a9b43",
+      "name": "get ref to object of type 1 by FK"
+    }
+  ],
+  "associations": [
+    {
+      "id": "3c53f486",
+      "name": "Flow",
+      "source": "c243a4a4",
+      "target": "f0aead7f"
+    },
+    {
+      "id": "3a1979d3",
+      "name": "Composition",
+      "source": "0f6f55fa",
+      "target": "76b31ff5"
+    },
+    {
+      "id": "4da10b1c",
+      "name": "Serving",
+      "source": "a8100d78",
+      "target": "26eaa704"
+    },
+    {
+      "id": "642a0649",
+      "name": "Composition",
+      "source": "e9833a37",
+      "target": "6f597523"
+    },
+    {
+      "id": "a102607e",
+      "name": "Access",
+      "source": "9c2b6148",
+      "target": "2cb2d60a"
+    },
+    {
+      "id": "2692f679",
+      "name": "Access",
+      "source": "55656933",
+      "target": "a53a1e6a"
+    },
+    {
+      "id": "904d8741",
+      "name": "Flow",
+      "source": "76b31ff5",
+      "target": "6bf30bd4"
+    },
+    {
+      "id": "5904123f",
+      "name": "Composition",
+      "source": "0f6f55fa",
+      "target": "2a6e34a4"
+    },
+    {
+      "id": "839079b4",
+      "name": "Association",
+      "source": "26eaa704",
+      "target": "e3c623e1"
+    },
+    {
+      "id": "29595f9d",
+      "name": "Flow",
+      "source": "2a6e34a4",
+      "target": "806cfd61"
+    },
+    {
+      "id": "12b1e90e",
+      "name": "Access",
+      "source": "8fcdd919",
+      "target": "2cb2d60a"
+    },
+    {
+      "id": "f3cdb663",
+      "name": "Serving",
+      "source": "55656933",
+      "target": "806cfd61"
+    },
+    {
+      "id": "74890386",
+      "name": "Composition",
+      "source": "8fcdd919",
+      "target": "bbbecd74"
+    },
+    {
+      "id": "4ff6c562",
+      "name": "Assignment",
+      "source": "7e39b1cf",
+      "target": "06c4ede1"
+    },
+    {
+      "id": "c881ee51",
+      "name": "Composition",
+      "source": "c636253c",
+      "target": "594bf819"
+    },
+    {
+      "id": "5364716a",
+      "name": "Composition",
+      "source": "caef4053",
+      "target": "b43d6b4a"
+    },
+    {
+      "id": "5717dc37",
+      "name": "Access",
+      "source": "b43d6b4a",
+      "target": "2cb2d60a"
+    },
+    {
+      "id": "2d895a10",
+      "name": "Composition",
+      "source": "0f6f55fa",
+      "target": "806cfd61"
+    },
+    {
+      "id": "f693570e",
+      "name": "Serving",
+      "source": "06c4ede1",
+      "target": "2a6e34a4"
+    },
+    {
+      "id": "785e6ecb",
+      "name": "Flow",
+      "source": "9fb3be8a",
+      "target": "594bf819"
+    },
+    {
+      "id": "51b52cf3",
+      "name": "Flow",
+      "source": "9c2b6148",
+      "target": "676312ba"
+    },
+    {
+      "id": "a71ca1e9",
+      "name": "Serving",
+      "source": "92e03a82",
+      "target": "f80f54c6"
+    },
+    {
+      "id": "45a0da99",
+      "name": "Association",
+      "source": "e3c623e1",
+      "target": "1a00e96c"
+    },
+    {
+      "id": "5bfeed37",
+      "name": "Composition",
+      "source": "06c4ede1",
+      "target": "c243a4a4"
+    },
+    {
+      "id": "8af0a431",
+      "name": "Composition",
+      "source": "0f6f55fa",
+      "target": "6bf30bd4"
+    },
+    {
+      "id": "60e25cbd",
+      "name": "Composition",
+      "source": "9350bd83",
+      "target": "676312ba"
+    },
+    {
+      "id": "6b6e87ee",
+      "name": "Access",
+      "source": "9f5989f1",
+      "target": "a53a1e6a"
+    },
+    {
+      "id": "64f57b60",
+      "name": "Assignment",
+      "source": "7e39b1cf",
+      "target": "c636253c"
+    },
+    {
+      "id": "a45f0b6e",
+      "name": "Serving",
+      "source": "caef4053",
+      "target": "6bf30bd4"
+    },
+    {
+      "id": "c3a9089a",
+      "name": "Access",
+      "source": "c243a4a4",
+      "target": "2cb2d60a"
+    },
+    {
+      "id": "577b370f",
+      "name": "Association",
+      "source": "f80f54c6",
+      "target": "1a00e96c"
+    },
+    {
+      "id": "55043bd0",
+      "name": "Access",
+      "source": "6f597523",
+      "target": "2cb2d60a"
+    },
+    {
+      "id": "8b9c8472",
+      "name": "Flow",
+      "source": "50ee8492",
+      "target": "6f597523"
+    },
+    {
+      "id": "d8541337",
+      "name": "Access",
+      "source": "76b31ff5",
+      "target": "a53a1e6a"
+    },
+    {
+      "id": "56feae4d",
+      "name": "Composition",
+      "source": "9350bd83",
+      "target": "9c2b6148"
+    },
+    {
+      "id": "77c734d9",
+      "name": "Assignment",
+      "source": "9f5989f1",
+      "target": "052f730b"
+    },
+    {
+      "id": "77935fa2",
+      "name": "Composition",
+      "source": "caef4053",
+      "target": "e822fdfb"
+    },
+    {
+      "id": "25586d25",
+      "name": "Composition",
+      "source": "c636253c",
+      "target": "9fb3be8a"
+    },
+    {
+      "id": "b37fcdbd",
+      "name": "Association",
+      "source": "2cb2d60a",
+      "target": "02133c54"
+    },
+    {
+      "id": "c8790c9f",
+      "name": "Flow",
+      "source": "48ab199d",
+      "target": "bbbecd74"
+    },
+    {
+      "id": "28679fdb",
+      "name": "Flow",
+      "source": "806cfd61",
+      "target": "76b31ff5"
+    },
+    {
+      "id": "052902b2",
+      "name": "Composition",
+      "source": "e9833a37",
+      "target": "50ee8492"
+    },
+    {
+      "id": "ce025979",
+      "name": "Assignment",
+      "source": "9f5989f1",
+      "target": "55656933"
+    },
+    {
+      "id": "dc66515a",
+      "name": "Assignment",
+      "source": "7e39b1cf",
+      "target": "8fcdd919"
+    },
+    {
+      "id": "9d33b2d6",
+      "name": "Composition",
+      "source": "06c4ede1",
+      "target": "f0aead7f"
+    },
+    {
+      "id": "2434a1fe",
+      "name": "Assignment",
+      "source": "7e39b1cf",
+      "target": "9350bd83"
+    },
+    {
+      "id": "21617a13",
+      "name": "Assignment",
+      "source": "7e39b1cf",
+      "target": "e9833a37"
+    },
+    {
+      "id": "b8e17e8e",
+      "name": "Assignment",
+      "source": "7e39b1cf",
+      "target": "caef4053"
+    },
+    {
+      "id": "0b0cfc14",
+      "name": "Flow",
+      "source": "e822fdfb",
+      "target": "b43d6b4a"
+    },
+    {
+      "id": "9decec43",
+      "name": "Composition",
+      "source": "8fcdd919",
+      "target": "48ab199d"
+    },
+    {
+      "id": "668f882d",
+      "name": "Composition",
+      "source": "e3c623e1",
+      "target": "02133c54"
+    },
+    {
+      "id": "99515123",
+      "name": "Access",
+      "source": "a8100d78",
+      "target": "5fc64143"
+    },
+    {
+      "id": "b60a56c7",
+      "name": "Serving",
+      "source": "9f5989f1",
+      "target": "7e39b1cf"
+    },
+    {
+      "id": "727142ab",
+      "name": "Association",
+      "source": "5fc64143",
+      "target": "9f5989f1"
+    },
+    {
+      "id": "2b763bc1",
+      "name": "Composition",
+      "source": "88c0f29c",
+      "target": "7228d806"
+    },
+    {
+      "id": "a91d5113",
+      "name": "Composition",
+      "source": "6a3032b8",
+      "target": "78226563"
+    },
+    {
+      "id": "5240948b",
+      "name": "Flow",
+      "source": "d3679122",
+      "target": "e24baa48"
+    },
+    {
+      "id": "b327c1b6",
+      "name": "Composition",
+      "source": "fec24c37",
+      "target": "e3ec0b66"
+    },
+    {
+      "id": "8561b7ee",
+      "name": "Flow",
+      "source": "0922aab2",
+      "target": "81ad28bd"
+    },
+    {
+      "id": "d85712ee",
+      "name": "Composition",
+      "source": "6a3032b8",
+      "target": "1295f749"
+    },
+    {
+      "id": "500d8013",
+      "name": "Composition",
+      "source": "c23a8a9e",
+      "target": "0922aab2"
+    },
+    {
+      "id": "e3639c82",
+      "name": "Composition",
+      "source": "2326194a",
+      "target": "1200857e"
+    },
+    {
+      "id": "1753945e",
+      "name": "Flow",
+      "source": "78226563",
+      "target": "1295f749"
+    },
+    {
+      "id": "d3e4d502",
+      "name": "Composition",
+      "source": "2326194a",
+      "target": "985ecaae"
+    },
+    {
+      "id": "7913d85a",
+      "name": "Flow",
+      "source": "1200857e",
+      "target": "985ecaae"
+    },
+    {
+      "id": "e0be3408",
+      "name": "Flow",
+      "source": "7228d806",
+      "target": "bf9916c2"
+    },
+    {
+      "id": "c1738605",
+      "name": "Composition",
+      "source": "b09f1bbf",
+      "target": "d3679122"
+    },
+    {
+      "id": "74b19564",
+      "name": "Composition",
+      "source": "fec24c37",
+      "target": "48ed7a3b"
+    },
+    {
+      "id": "08f7a3c3",
+      "name": "Flow",
+      "source": "48ed7a3b",
+      "target": "e3ec0b66"
+    },
+    {
+      "id": "a6dc644e",
+      "name": "Composition",
+      "source": "b09f1bbf",
+      "target": "e24baa48"
+    },
+    {
+      "id": "599bab54",
+      "name": "Composition",
+      "source": "88c0f29c",
+      "target": "bf9916c2"
+    },
+    {
+      "id": "c2a0fc96",
+      "name": "Composition",
+      "source": "c23a8a9e",
+      "target": "81ad28bd"
+    },
+    {
+      "id": "bb3c647e",
+      "name": "Assignment",
+      "source": "26eaa704",
+      "target": "c23a8a9e"
+    },
+    {
+      "id": "b53c3575",
+      "name": "Assignment",
+      "source": "26eaa704",
+      "target": "2326194a"
+    },
+    {
+      "id": "cbc59ac7",
+      "name": "Assignment",
+      "source": "26eaa704",
+      "target": "6a3032b8"
+    },
+    {
+      "id": "69547a64",
+      "name": "Assignment",
+      "source": "26eaa704",
+      "target": "fec24c37"
+    },
+    {
+      "id": "ab4eef90",
+      "name": "Assignment",
+      "source": "26eaa704",
+      "target": "88c0f29c"
+    },
+    {
+      "id": "a9056b12",
+      "name": "Assignment",
+      "source": "26eaa704",
+      "target": "b09f1bbf"
+    },
+    {
+      "id": "9396a9d6",
+      "name": "Association",
+      "source": "7e39b1cf",
+      "target": "2cb2d60a"
+    },
+    {
+      "id": "339ea931",
+      "name": "Composition",
+      "source": "88c0f29c",
+      "target": "357bbd91"
+    },
+    {
+      "id": "290a757a",
+      "name": "Flow",
+      "source": "357bbd91",
+      "target": "9350bd83"
+    },
+    {
+      "id": "e8d94756",
+      "name": "Flow",
+      "source": "7228d806",
+      "target": "357bbd91"
+    },
+    {
+      "id": "e594fff9",
+      "name": "Flow",
+      "source": "357bbd91",
+      "target": "bf9916c2"
+    },
+    {
+      "id": "81475d73",
+      "name": "Composition",
+      "source": "b09f1bbf",
+      "target": "03f3a7a0"
+    },
+    {
+      "id": "987e8dbc",
+      "name": "Flow",
+      "source": "d3679122",
+      "target": "03f3a7a0"
+    },
+    {
+      "id": "f5494a46",
+      "name": "Flow",
+      "source": "03f3a7a0",
+      "target": "e24baa48"
+    },
+    {
+      "id": "c23c65e6",
+      "name": "Flow",
+      "source": "03f3a7a0",
+      "target": "9350bd83"
+    },
+    {
+      "id": "36d8a89d",
+      "name": "Composition",
+      "source": "2326194a",
+      "target": "885a9b43"
+    },
+    {
+      "id": "0ec76707",
+      "name": "Flow",
+      "source": "1200857e",
+      "target": "885a9b43"
+    },
+    {
+      "id": "094507d0",
+      "name": "Flow",
+      "source": "885a9b43",
+      "target": "985ecaae"
+    },
+    {
+      "id": "59be7f97",
+      "name": "Flow",
+      "source": "885a9b43",
+      "target": "9350bd83"
+    },
+    {
+      "id": "b6aa356d",
+      "name": "Serving",
+      "source": "c636253c",
+      "target": "676312ba"
+    },
+    {
+      "id": "965f2cfb",
+      "name": "Serving",
+      "source": "f0aead7f",
+      "target": "676312ba"
+    },
+    {
+      "id": "9009cf22",
+      "name": "Serving",
+      "source": "2326194a",
+      "target": "bf9916c2"
+    },
+    {
+      "id": "a924960d",
+      "name": "Serving",
+      "source": "2326194a",
+      "target": "e24baa48"
+    },
+    {
+      "id": "af7e8f9b",
+      "name": "Flow",
+      "source": "676312ba",
+      "target": "c636253c"
+    },
+    {
+      "id": "ed3d9dac",
+      "name": "Flow",
+      "source": "f0aead7f",
+      "target": "c636253c"
+    },
+    {
+      "id": "4fc1e127",
+      "name": "Flow",
+      "source": "bf9916c2",
+      "target": "2326194a"
+    },
+    {
+      "id": "75d65d16",
+      "name": "Flow",
+      "source": "e24baa48",
+      "target": "2326194a"
+    },
+    {
+      "id": "284b4dd0",
+      "name": "Flow",
+      "source": "6f597523",
+      "target": "caef4053"
+    },
+    {
+      "id": "7983dc21",
+      "name": "Flow",
+      "source": "81ad28bd",
+      "target": "6a3032b8"
+    }
+  ],
+  "generalizations": []
+}

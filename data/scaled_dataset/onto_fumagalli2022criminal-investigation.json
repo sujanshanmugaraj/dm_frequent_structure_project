@@ -1,0 +1,118 @@
+{
+  "model_id": "onto_fumagalli2022criminal-investigation",
+  "classes": [
+    {
+      "id": "hGz35i6GAqACCxEC",
+      "name": "Unnamed"
+    },
+    {
+      "id": "sSL35i6GAqACCxEO",
+      "name": "Unnamed"
+    },
+    {
+      "id": "Ctr35i6GAqACCxEa",
+      "name": "Unnamed"
+    },
+    {
+      "id": "4c735i6GAqACCxEs",
+      "name": "Unnamed"
+    },
+    {
+      "id": "kAP35i6GAqACCxFA",
+      "name": "Unnamed"
+    },
+    {
+      "id": "Fwf35i6GAqACCxFY",
+      "name": "Unnamed"
+    },
+    {
+      "id": "LX_35i6GAqACCxFk",
+      "name": "Unnamed"
+    },
+    {
+      "id": "brgP5i6GAqACCxFw",
+      "name": "Unnamed"
+    },
+    {
+      "id": "JnQP5i6GAqACCxF8",
+      "name": "Unnamed"
+    },
+    {
+      "id": "_cNyUx6GAqACAwii",
+      "name": "Unnamed"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_Vwv5i6GAqACCxJf",
+      "name": "contributes to",
+      "source": "Ctr35i6GAqACCxEa",
+      "target": "Fwf35i6GAqACCxFY"
+    },
+    {
+      "id": "lQkv5i6GAqACCxKT",
+      "name": "involves suspect",
+      "source": "Fwf35i6GAqACCxFY",
+      "target": "kAP35i6GAqACCxFA"
+    },
+    {
+      "id": "V0Cv5i6GAqACCxLN",
+      "name": "is led by",
+      "source": "Fwf35i6GAqACCxFY",
+      "target": "LX_35i6GAqACCxFk"
+    },
+    {
+      "id": ".FOv5i6GAqACCxMy",
+      "name": "involves detective",
+      "source": "Fwf35i6GAqACCxFY",
+      "target": "sSL35i6GAqACCxEO"
+    },
+    {
+      "id": "hIgf5i6GAqACCxP0",
+      "name": "conducted by",
+      "source": "Ctr35i6GAqACCxEa",
+      "target": "sSL35i6GAqACCxEO"
+    },
+    {
+      "id": "DYJf5i6GAqACCxR1",
+      "name": "questions",
+      "source": "Ctr35i6GAqACCxEa",
+      "target": "4c735i6GAqACCxEs"
+    },
+    {
+      "id": "mGrf5i6GAqACCxT6",
+      "name": "involves witness",
+      "source": "Fwf35i6GAqACCxFY",
+      "target": "4c735i6GAqACCxEs"
+    },
+    {
+      "id": "gvUOUx6GAqACAwl0",
+      "name": "manages",
+      "source": "brgP5i6GAqACCxFw",
+      "target": "JnQP5i6GAqACCxF8"
+    },
+    {
+      "id": "krcOUx6GAqACAwl.",
+      "name": "teams up",
+      "source": "JnQP5i6GAqACCxF8",
+      "target": "JnQP5i6GAqACCxF8"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "4gzP5i6GAqACCxIs",
+      "parent": "sSL35i6GAqACCxEO",
+      "child": "LX_35i6GAqACCxFk"
+    },
+    {
+      "id": "ZZHyUx6GAqACAwjR",
+      "parent": "brgP5i6GAqACCxFw",
+      "child": "_cNyUx6GAqACAwii"
+    },
+    {
+      "id": "jHnyUx6GAqACAwjV",
+      "parent": "LX_35i6GAqACCxFk",
+      "child": "_cNyUx6GAqACAwii"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "model_id": "ea_25157e4d",
+  "classes": [
+    {
+      "id": "675ae068",
+      "name": "Decrypt"
+    },
+    {
+      "id": "dd755bd1",
+      "name": "Customer"
+    },
+    {
+      "id": "2271c78c",
+      "name": "Incoming order"
+    },
+    {
+      "id": "bba2bfb5",
+      "name": "Authenticate"
+    },
+    {
+      "id": "662a04f2",
+      "name": "De-Dup"
+    },
+    {
+      "id": "19969c4f",
+      "name": "Processing Customer Order"
+    },
+    {
+      "id": "7d573d0d",
+      "name": "Business Event"
+    },
+    {
+      "id": "9ffb5ff1",
+      "name": "Business Actor"
+    },
+    {
+      "id": "7cf7b72a",
+      "name": "\"Clean\" Order"
+    },
+    {
+      "id": "dac1cc19",
+      "name": ""
+    },
+    {
+      "id": "a561d768",
+      "name": "Business Service"
+    },
+    {
+      "id": "c9e577b5",
+      "name": "\"Clean\" Order"
+    },
+    {
+      "id": "317ccf09",
+      "name": "Order Placer"
+    },
+    {
+      "id": "87fcf0ef",
+      "name": "Placing an Order"
+    },
+    {
+      "id": "f9bbfa13",
+      "name": "Incoming"
+    },
+    {
+      "id": "78a5617d",
+      "name": "Incoming Order"
+    },
+    {
+      "id": "79110164",
+      "name": "Incoming Order"
+    },
+    {
+      "id": "62285a84",
+      "name": "Application Component"
+    },
+    {
+      "id": "bd501caf",
+      "name": "Incoming Order"
+    }
+  ],
+  "associations": [
+    {
+      "id": "1ff73a32",
+      "name": "Composition",
+      "source": "19969c4f",
+      "target": "675ae068"
+    },
+    {
+      "id": "2f64f37a",
+      "name": "Composition",
+      "source": "19969c4f",
+      "target": "bba2bfb5"
+    },
+    {
+      "id": "f23f859f",
+      "name": "Composition",
+      "source": "19969c4f",
+      "target": "662a04f2"
+    },
+    {
+      "id": "b01c9100",
+      "name": "Association",
+      "source": "dd755bd1",
+      "target": "2271c78c"
+    },
+    {
+      "id": "bef4e237",
+      "name": "Flow",
+      "source": "675ae068",
+      "target": "bba2bfb5"
+    },
+    {
+      "id": "24151746",
+      "name": "Flow",
+      "source": "bba2bfb5",
+      "target": "662a04f2"
+    },
+    {
+      "id": "2f67c375",
+      "name": "Triggering",
+      "source": "2271c78c",
+      "target": "675ae068"
+    },
+    {
+      "id": "0a276915",
+      "name": "Association",
+      "source": "dd755bd1",
+      "target": "2271c78c"
+    },
+    {
+      "id": "b73f6b9e",
+      "name": "Access",
+      "source": "19969c4f",
+      "target": "c9e577b5"
+    },
+    {
+      "id": "baa87fcf",
+      "name": "Assignment",
+      "source": "dd755bd1",
+      "target": "317ccf09"
+    },
+    {
+      "id": "570c4c87",
+      "name": "Serving",
+      "source": "87fcf0ef",
+      "target": "317ccf09"
+    },
+    {
+      "id": "619391af",
+      "name": "Association",
+      "source": "87fcf0ef",
+      "target": "79110164"
+    },
+    {
+      "id": "cfa56d73",
+      "name": "Association",
+      "source": "79110164",
+      "target": "675ae068"
+    },
+    {
+      "id": "18e702db",
+      "name": "Triggering",
+      "source": "87fcf0ef",
+      "target": "675ae068"
+    },
+    {
+      "id": "b819413d",
+      "name": "Flow",
+      "source": "87fcf0ef",
+      "target": "675ae068"
+    }
+  ],
+  "generalizations": []
+}

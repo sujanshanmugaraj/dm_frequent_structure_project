@@ -1,0 +1,512 @@
+{
+  "model_id": "ea_afc1a117",
+  "classes": [
+    {
+      "id": "c3fee181",
+      "name": "Chart"
+    },
+    {
+      "id": "081f8a17",
+      "name": "Chart generation"
+    },
+    {
+      "id": "406dc4cd",
+      "name": "Openseamap tile server"
+    },
+    {
+      "id": "4ce45d60",
+      "name": "Tileserver for base map"
+    },
+    {
+      "id": "7d31556d",
+      "name": "Chart generator tool"
+    },
+    {
+      "id": "83fc60e6",
+      "name": "Adhoc area extraction"
+    },
+    {
+      "id": "b801fe6b",
+      "name": "Area extraction tool"
+    },
+    {
+      "id": "cf42d051",
+      "name": "Base map tile generation"
+    },
+    {
+      "id": "16e208cd",
+      "name": "Base map tiles"
+    },
+    {
+      "id": "7c9e65fc",
+      "name": "Tile generator tool"
+    },
+    {
+      "id": "7efdd425",
+      "name": "Area extracts for predefined areas"
+    },
+    {
+      "id": "497a2eda",
+      "name": "Large sea datasets"
+    },
+    {
+      "id": "ead1d0cd",
+      "name": "openseamap planet"
+    },
+    {
+      "id": "dff146cf",
+      "name": "openstreetmap planet"
+    },
+    {
+      "id": "743c9b1f",
+      "name": "Predefined area extraction"
+    },
+    {
+      "id": "a1db8079",
+      "name": "Sea data extraction"
+    },
+    {
+      "id": "359ec1cc",
+      "name": "Sea datasets"
+    },
+    {
+      "id": "944f80a2",
+      "name": "Small sea datasets"
+    },
+    {
+      "id": "4c32e55e",
+      "name": "Sea data extractor"
+    },
+    {
+      "id": "49c7a21f",
+      "name": "Chart generators should have ways to work with handleable sized datasets"
+    },
+    {
+      "id": "f16f3475",
+      "name": "Seamark data is much smaller than the whole opensreetmap one"
+    },
+    {
+      "id": "e83e32ec",
+      "name": "Some data are not acceptable in openstreetmap"
+    },
+    {
+      "id": "fb6edaee",
+      "name": "Ad-hoc chart generation"
+    },
+    {
+      "id": "09df00f6",
+      "name": "chart definitions"
+    },
+    {
+      "id": "1af6dfb0",
+      "name": "Chart downloader interface"
+    },
+    {
+      "id": "ccee7062",
+      "name": "Interfaces for end-user"
+    },
+    {
+      "id": "16cb5d0f",
+      "name": "Predefined chart generation"
+    },
+    {
+      "id": "021e97da",
+      "name": "Predefined charts"
+    },
+    {
+      "id": "3724a358",
+      "name": "Web-based map"
+    },
+    {
+      "id": "94842c46",
+      "name": "Interfaces for mappers and developers"
+    },
+    {
+      "id": "92e8a182",
+      "name": "Openstreetmap editing interfaces"
+    },
+    {
+      "id": "b70767a1",
+      "name": "Rules and Symbols"
+    },
+    {
+      "id": "d277c00f",
+      "name": "Rules and symbols format"
+    },
+    {
+      "id": "4a33e94e",
+      "name": "Tile generation"
+    },
+    {
+      "id": "4c6b8e01",
+      "name": "Chart definition format"
+    },
+    {
+      "id": "dcb2dc32",
+      "name": "Area extraction interface"
+    },
+    {
+      "id": "f027e22a",
+      "name": "Openseamap planet and area file service"
+    },
+    {
+      "id": "6962385a",
+      "name": "Sea datasets interface"
+    },
+    {
+      "id": "2367b56a",
+      "name": "The mapper/developer should have ways to fix data/tools for all steps of generation"
+    }
+  ],
+  "associations": [
+    {
+      "id": "c924c7b8",
+      "name": "Access",
+      "source": "a1db8079",
+      "target": "dff146cf"
+    },
+    {
+      "id": "8564bf87",
+      "name": "Access",
+      "source": "a1db8079",
+      "target": "ead1d0cd"
+    },
+    {
+      "id": "23e463d9",
+      "name": "Composition",
+      "source": "359ec1cc",
+      "target": "944f80a2"
+    },
+    {
+      "id": "5835e819",
+      "name": "Composition",
+      "source": "359ec1cc",
+      "target": "497a2eda"
+    },
+    {
+      "id": "6becf4cb",
+      "name": "Access",
+      "source": "a1db8079",
+      "target": "944f80a2"
+    },
+    {
+      "id": "3d9d2bd3",
+      "name": "Access",
+      "source": "cf42d051",
+      "target": "dff146cf"
+    },
+    {
+      "id": "1565bc93",
+      "name": "Access",
+      "source": "cf42d051",
+      "target": "16e208cd"
+    },
+    {
+      "id": "f1d097a8",
+      "name": "Access",
+      "source": "4ce45d60",
+      "target": "16e208cd"
+    },
+    {
+      "id": "763f6a19",
+      "name": "Access",
+      "source": "743c9b1f",
+      "target": "ead1d0cd"
+    },
+    {
+      "id": "79cae223",
+      "name": "Access",
+      "source": "743c9b1f",
+      "target": "497a2eda"
+    },
+    {
+      "id": "ee1fb618",
+      "name": "Access",
+      "source": "f027e22a",
+      "target": "ead1d0cd"
+    },
+    {
+      "id": "6d81c137",
+      "name": "Access",
+      "source": "f027e22a",
+      "target": "497a2eda"
+    },
+    {
+      "id": "40826f02",
+      "name": "Access",
+      "source": "f027e22a",
+      "target": "7efdd425"
+    },
+    {
+      "id": "d44f8f4a",
+      "name": "Serving",
+      "source": "b801fe6b",
+      "target": "743c9b1f"
+    },
+    {
+      "id": "babc78fd",
+      "name": "Access",
+      "source": "743c9b1f",
+      "target": "7efdd425"
+    },
+    {
+      "id": "f1904942",
+      "name": "Serving",
+      "source": "4a33e94e",
+      "target": "406dc4cd"
+    },
+    {
+      "id": "2367cddd",
+      "name": "Serving",
+      "source": "83fc60e6",
+      "target": "4a33e94e"
+    },
+    {
+      "id": "7b208d4b",
+      "name": "Access",
+      "source": "83fc60e6",
+      "target": "ead1d0cd"
+    },
+    {
+      "id": "ac99d266",
+      "name": "Access",
+      "source": "83fc60e6",
+      "target": "497a2eda"
+    },
+    {
+      "id": "199cb927",
+      "name": "Serving",
+      "source": "b801fe6b",
+      "target": "83fc60e6"
+    },
+    {
+      "id": "df0a23ea",
+      "name": "Serving",
+      "source": "7c9e65fc",
+      "target": "4a33e94e"
+    },
+    {
+      "id": "96e9cf1d",
+      "name": "Access",
+      "source": "4a33e94e",
+      "target": "b70767a1"
+    },
+    {
+      "id": "626cb999",
+      "name": "Association",
+      "source": "d277c00f",
+      "target": "b70767a1"
+    },
+    {
+      "id": "93ec3e8b",
+      "name": "Serving",
+      "source": "dcb2dc32",
+      "target": "83fc60e6"
+    },
+    {
+      "id": "6d2e6b3f",
+      "name": "Serving",
+      "source": "dcb2dc32",
+      "target": "081f8a17"
+    },
+    {
+      "id": "f14e6fba",
+      "name": "Access",
+      "source": "081f8a17",
+      "target": "c3fee181"
+    },
+    {
+      "id": "e1744b13",
+      "name": "Serving",
+      "source": "406dc4cd",
+      "target": "081f8a17"
+    },
+    {
+      "id": "7b7afe3c",
+      "name": "Serving",
+      "source": "83fc60e6",
+      "target": "081f8a17"
+    },
+    {
+      "id": "d9a0a2d5",
+      "name": "Serving",
+      "source": "4ce45d60",
+      "target": "081f8a17"
+    },
+    {
+      "id": "a763786d",
+      "name": "Association",
+      "source": "6962385a",
+      "target": "359ec1cc"
+    },
+    {
+      "id": "9a7a5f44",
+      "name": "Access",
+      "source": "92e8a182",
+      "target": "dff146cf"
+    },
+    {
+      "id": "3365dc1f",
+      "name": "Serving",
+      "source": "94842c46",
+      "target": "92e8a182"
+    },
+    {
+      "id": "103dd74c",
+      "name": "Serving",
+      "source": "94842c46",
+      "target": "f027e22a"
+    },
+    {
+      "id": "1357f680",
+      "name": "Serving",
+      "source": "94842c46",
+      "target": "4ce45d60"
+    },
+    {
+      "id": "9dabc9a7",
+      "name": "Serving",
+      "source": "94842c46",
+      "target": "d277c00f"
+    },
+    {
+      "id": "58dab1cb",
+      "name": "Serving",
+      "source": "94842c46",
+      "target": "6962385a"
+    },
+    {
+      "id": "460b5da0",
+      "name": "Serving",
+      "source": "94842c46",
+      "target": "dcb2dc32"
+    },
+    {
+      "id": "522532de",
+      "name": "Serving",
+      "source": "94842c46",
+      "target": "406dc4cd"
+    },
+    {
+      "id": "e2bad0dc",
+      "name": "Serving",
+      "source": "7d31556d",
+      "target": "081f8a17"
+    },
+    {
+      "id": "a3a64b5e",
+      "name": "Serving",
+      "source": "406dc4cd",
+      "target": "3724a358"
+    },
+    {
+      "id": "f76ee7dd",
+      "name": "Serving",
+      "source": "94842c46",
+      "target": "4c6b8e01"
+    },
+    {
+      "id": "8075dd0b",
+      "name": "Association",
+      "source": "4c6b8e01",
+      "target": "09df00f6"
+    },
+    {
+      "id": "43695bd9",
+      "name": "Serving",
+      "source": "081f8a17",
+      "target": "16cb5d0f"
+    },
+    {
+      "id": "ea2e6609",
+      "name": "Access",
+      "source": "16cb5d0f",
+      "target": "09df00f6"
+    },
+    {
+      "id": "b7db2d5d",
+      "name": "Access",
+      "source": "16cb5d0f",
+      "target": "021e97da"
+    },
+    {
+      "id": "1bb9f80a",
+      "name": "Serving",
+      "source": "fb6edaee",
+      "target": "1af6dfb0"
+    },
+    {
+      "id": "e3b713b9",
+      "name": "Access",
+      "source": "1af6dfb0",
+      "target": "021e97da"
+    },
+    {
+      "id": "9f6ce1fc",
+      "name": "Serving",
+      "source": "081f8a17",
+      "target": "fb6edaee"
+    },
+    {
+      "id": "3eedda13",
+      "name": "Serving",
+      "source": "ccee7062",
+      "target": "3724a358"
+    },
+    {
+      "id": "bb4c2aaa",
+      "name": "Serving",
+      "source": "ccee7062",
+      "target": "1af6dfb0"
+    },
+    {
+      "id": "b9dcf743",
+      "name": "Access",
+      "source": "83fc60e6",
+      "target": "7efdd425"
+    },
+    {
+      "id": "d8511151",
+      "name": "Serving",
+      "source": "4c32e55e",
+      "target": "a1db8079"
+    },
+    {
+      "id": "0c498c14",
+      "name": "Association",
+      "source": "359ec1cc",
+      "target": "e83e32ec"
+    },
+    {
+      "id": "45b54cf5",
+      "name": "Association",
+      "source": "49c7a21f",
+      "target": "f027e22a"
+    },
+    {
+      "id": "52ce4fa7",
+      "name": "Association",
+      "source": "49c7a21f",
+      "target": "743c9b1f"
+    },
+    {
+      "id": "0ee11666",
+      "name": "Association",
+      "source": "f16f3475",
+      "target": "ead1d0cd"
+    },
+    {
+      "id": "b2dee21b",
+      "name": "Association",
+      "source": "49c7a21f",
+      "target": "7efdd425"
+    },
+    {
+      "id": "bd97ce9d",
+      "name": "Association",
+      "source": "2367b56a",
+      "target": "94842c46"
+    }
+  ],
+  "generalizations": []
+}

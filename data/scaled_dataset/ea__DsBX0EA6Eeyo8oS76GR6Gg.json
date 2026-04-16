@@ -1,0 +1,158 @@
+{
+  "model_id": "ea__DsBX0EA6Eeyo8oS76GR6Gg",
+  "classes": [
+    {
+      "id": "_PDtLACJoEDq0rvcQuAMlmA",
+      "name": "Work Package"
+    },
+    {
+      "id": "_QS3s0CJoEDq0rvcQuAMlmA",
+      "name": "-Desarrollador -Tecnico"
+    },
+    {
+      "id": "_SD1UICJoEDq0rvcQuAMlmA",
+      "name": "-Desarrollador -Tecnico"
+    },
+    {
+      "id": "_S0IvsCJoEDq0rvcQuAMlmA",
+      "name": "-Desarrollador -Tecnico"
+    },
+    {
+      "id": "_YCm_sCJoEDq0rvcQuAMlmA",
+      "name": "Scrum de scrum"
+    },
+    {
+      "id": "_u_vp0CJoEDq0rvcQuAMlmA",
+      "name": "Collaboration"
+    },
+    {
+      "id": "_fpYR4CJqEDq0rvcQuAMlmA",
+      "name": "Rendimiento"
+    },
+    {
+      "id": "_f4PNQCJqEDq0rvcQuAMlmA",
+      "name": "Seguridad"
+    },
+    {
+      "id": "_gHX1cCJqEDq0rvcQuAMlmA",
+      "name": "Calidad del producto"
+    },
+    {
+      "id": "_kKNYwCJqEDq0rvcQuAMlmA",
+      "name": "Actor"
+    },
+    {
+      "id": "_llwwwCJqEDq0rvcQuAMlmA",
+      "name": "Equipo 1"
+    },
+    {
+      "id": "_mZPcICJqEDq0rvcQuAMlmA",
+      "name": "Equipo 2"
+    },
+    {
+      "id": "_nIGtQCJqEDq0rvcQuAMlmA",
+      "name": "Equipo  3"
+    },
+    {
+      "id": "_JmAE0CJrEDq0rvcQuAMlmA",
+      "name": "Proteccion del producto"
+    },
+    {
+      "id": "_ELyCYCJsEDq0rvcQuAMlmA",
+      "name": "Reunion"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_icAccCJoEDq0rvcQuAMlmA",
+      "name": "Triggering",
+      "source": "_SD1UICJoEDq0rvcQuAMlmA",
+      "target": "_YCm_sCJoEDq0rvcQuAMlmA"
+    },
+    {
+      "id": "_n77o0CJoEDq0rvcQuAMlmA",
+      "name": "Association",
+      "source": "_S0IvsCJoEDq0rvcQuAMlmA",
+      "target": "_YCm_sCJoEDq0rvcQuAMlmA"
+    },
+    {
+      "id": "_pDo3wCJoEDq0rvcQuAMlmA",
+      "name": "Association",
+      "source": "_QS3s0CJoEDq0rvcQuAMlmA",
+      "target": "_YCm_sCJoEDq0rvcQuAMlmA"
+    },
+    {
+      "id": "_2kmQcCJqEDq0rvcQuAMlmA",
+      "name": "Triggering",
+      "source": "_llwwwCJqEDq0rvcQuAMlmA",
+      "target": "_SD1UICJoEDq0rvcQuAMlmA"
+    },
+    {
+      "id": "_2-LOECJqEDq0rvcQuAMlmA",
+      "name": "Triggering",
+      "source": "_mZPcICJqEDq0rvcQuAMlmA",
+      "target": "_S0IvsCJoEDq0rvcQuAMlmA"
+    },
+    {
+      "id": "_3U0McCJqEDq0rvcQuAMlmA",
+      "name": "Triggering",
+      "source": "_nIGtQCJqEDq0rvcQuAMlmA",
+      "target": "_QS3s0CJoEDq0rvcQuAMlmA"
+    },
+    {
+      "id": "_OTw0cCJrEDq0rvcQuAMlmA",
+      "name": "Triggering",
+      "source": "_JmAE0CJrEDq0rvcQuAMlmA",
+      "target": "_gHX1cCJqEDq0rvcQuAMlmA"
+    },
+    {
+      "id": "_QoX7YCJrEDq0rvcQuAMlmA",
+      "name": "Association",
+      "source": "_JmAE0CJrEDq0rvcQuAMlmA",
+      "target": "_gHX1cCJqEDq0rvcQuAMlmA"
+    },
+    {
+      "id": "_Sdj7YCJrEDq0rvcQuAMlmA",
+      "name": "Association",
+      "source": "_f4PNQCJqEDq0rvcQuAMlmA",
+      "target": "_mZPcICJqEDq0rvcQuAMlmA"
+    },
+    {
+      "id": "_8hJR8CJrEDq0rvcQuAMlmA",
+      "name": "Association",
+      "source": "_fpYR4CJqEDq0rvcQuAMlmA",
+      "target": "_llwwwCJqEDq0rvcQuAMlmA"
+    },
+    {
+      "id": "_-ElaoCJrEDq0rvcQuAMlmA",
+      "name": "Realization",
+      "source": "_fpYR4CJqEDq0rvcQuAMlmA",
+      "target": "_llwwwCJqEDq0rvcQuAMlmA"
+    },
+    {
+      "id": "_-77SUCJrEDq0rvcQuAMlmA",
+      "name": "Realization",
+      "source": "_f4PNQCJqEDq0rvcQuAMlmA",
+      "target": "_mZPcICJqEDq0rvcQuAMlmA"
+    },
+    {
+      "id": "__mkx0CJrEDq0rvcQuAMlmA",
+      "name": "Realization",
+      "source": "_gHX1cCJqEDq0rvcQuAMlmA",
+      "target": "_nIGtQCJqEDq0rvcQuAMlmA"
+    },
+    {
+      "id": "_Qm104CJsEDq0rvcQuAMlmA",
+      "name": "Association",
+      "source": "_YCm_sCJoEDq0rvcQuAMlmA",
+      "target": "_ELyCYCJsEDq0rvcQuAMlmA"
+    },
+    {
+      "id": "_WwhI4CJsEDq0rvcQuAMlmA",
+      "name": "Association",
+      "source": "_YCm_sCJoEDq0rvcQuAMlmA",
+      "target": "_ELyCYCJsEDq0rvcQuAMlmA"
+    }
+  ],
+  "generalizations": []
+}

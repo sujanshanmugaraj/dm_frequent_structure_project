@@ -1,0 +1,98 @@
+{
+  "id": "model_21_hospital",
+  "domain": "hospital",
+  "quality": "bad",
+  "classes": [
+    {
+      "id": "c1",
+      "name": "Person",
+      "stereotype": "Class"
+    },
+    {
+      "id": "c2",
+      "name": "Patient",
+      "stereotype": "Class"
+    },
+    {
+      "id": "c3",
+      "name": "Doctor",
+      "stereotype": "Class"
+    },
+    {
+      "id": "c4",
+      "name": "Nurse",
+      "stereotype": "Class"
+    },
+    {
+      "id": "c5",
+      "name": "Department",
+      "stereotype": "Class"
+    },
+    {
+      "id": "c6",
+      "name": "Appointment",
+      "stereotype": "Class"
+    },
+    {
+      "id": "c7",
+      "name": "Medicine",
+      "stereotype": "Class"
+    },
+    {
+      "id": "c8",
+      "name": "Treatment",
+      "stereotype": "Class"
+    }
+  ],
+  "associations": [
+    {
+      "id": "a1",
+      "name": "worksIn",
+      "source": "c3",
+      "target": "c5",
+      "sourceCardinality": "1",
+      "targetCardinality": "*"
+    },
+    {
+      "id": "a2",
+      "name": "schedules",
+      "source": "c2",
+      "target": "c6",
+      "sourceCardinality": "1",
+      "targetCardinality": "*"
+    },
+    {
+      "id": "a3",
+      "name": "attends",
+      "source": "c3",
+      "target": "c6",
+      "sourceCardinality": "1",
+      "targetCardinality": "*"
+    },
+    {
+      "id": "a4",
+      "name": "uses",
+      "source": "c8",
+      "target": "c7",
+      "sourceCardinality": "1",
+      "targetCardinality": "*"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "g1",
+      "general": "c1",
+      "specific": "c2"
+    },
+    {
+      "id": "g2",
+      "general": "c1",
+      "specific": "c3"
+    },
+    {
+      "id": "g3",
+      "general": "c1",
+      "specific": "c4"
+    }
+  ]
+}

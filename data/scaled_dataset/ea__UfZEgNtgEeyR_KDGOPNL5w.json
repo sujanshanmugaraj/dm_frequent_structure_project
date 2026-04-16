@@ -1,0 +1,206 @@
+{
+  "model_id": "ea__UfZEgNtgEeyR_KDGOPNL5w",
+  "classes": [
+    {
+      "id": "_TE2iYL2OEDqMfuugRfylRg",
+      "name": "Customer"
+    },
+    {
+      "id": "_VAH8QL2OEDqMfuugRfylRg",
+      "name": "WebShop checkout process"
+    },
+    {
+      "id": "_beZAML2OEDqMfuugRfylRg",
+      "name": "Registration"
+    },
+    {
+      "id": "_cqu3gL2OEDqMfuugRfylRg",
+      "name": "Order Payment"
+    },
+    {
+      "id": "_dtWyIL2OEDqMfuugRfylRg",
+      "name": "Order confirmation"
+    },
+    {
+      "id": "_W-efUL2OEDqMfuugRfylRg",
+      "name": "Account management"
+    },
+    {
+      "id": "_YT5aIL2OEDqMfuugRfylRg",
+      "name": "Payment"
+    },
+    {
+      "id": "_ZZSU4L2OEDqMfuugRfylRg",
+      "name": "Customer information"
+    },
+    {
+      "id": "_rAgqQL2OEDqMfuugRfylRg",
+      "name": "Registration"
+    },
+    {
+      "id": "_tcwqQL2OEDqMfuugRfylRg",
+      "name": "Login"
+    },
+    {
+      "id": "_uyV9IL2OEDqMfuugRfylRg",
+      "name": "CRM System"
+    },
+    {
+      "id": "_zUHfML2OEDqMfuugRfylRg",
+      "name": "Customer Data"
+    },
+    {
+      "id": "_0yLYoL2OEDqMfuugRfylRg",
+      "name": "Payment system"
+    },
+    {
+      "id": "_1qSFUL2OEDqMfuugRfylRg",
+      "name": "Payment processing"
+    },
+    {
+      "id": "_BZqdkL2PEDqMfuugRfylRg",
+      "name": "Database Tables"
+    },
+    {
+      "id": "_EAeHwL2PEDqMfuugRfylRg",
+      "name": "Database management"
+    },
+    {
+      "id": "_F_we8L2PEDqMfuugRfylRg",
+      "name": "Power Edge Server"
+    },
+    {
+      "id": "_H2fXEL2PEDqMfuugRfylRg",
+      "name": "Payment Cloud Provider"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_hDYSwL2OEDqMfuugRfylRg",
+      "name": "Triggering",
+      "source": "_beZAML2OEDqMfuugRfylRg",
+      "target": "_cqu3gL2OEDqMfuugRfylRg"
+    },
+    {
+      "id": "_hg3gAL2OEDqMfuugRfylRg",
+      "name": "Triggering",
+      "source": "_cqu3gL2OEDqMfuugRfylRg",
+      "target": "_dtWyIL2OEDqMfuugRfylRg"
+    },
+    {
+      "id": "_i08-EL2OEDqMfuugRfylRg",
+      "name": "Access",
+      "source": "_beZAML2OEDqMfuugRfylRg",
+      "target": "_ZZSU4L2OEDqMfuugRfylRg"
+    },
+    {
+      "id": "_lVIb0L2OEDqMfuugRfylRg",
+      "name": "Realization",
+      "source": "_beZAML2OEDqMfuugRfylRg",
+      "target": "_W-efUL2OEDqMfuugRfylRg"
+    },
+    {
+      "id": "_mqSQ4L2OEDqMfuugRfylRg",
+      "name": "Realization",
+      "source": "_cqu3gL2OEDqMfuugRfylRg",
+      "target": "_YT5aIL2OEDqMfuugRfylRg"
+    },
+    {
+      "id": "_oM1owL2OEDqMfuugRfylRg",
+      "name": "Serving",
+      "source": "_W-efUL2OEDqMfuugRfylRg",
+      "target": "_TE2iYL2OEDqMfuugRfylRg"
+    },
+    {
+      "id": "_oihk4L2OEDqMfuugRfylRg",
+      "name": "Serving",
+      "source": "_YT5aIL2OEDqMfuugRfylRg",
+      "target": "_TE2iYL2OEDqMfuugRfylRg"
+    },
+    {
+      "id": "_4pXsoL2OEDqMfuugRfylRg",
+      "name": "Realization",
+      "source": "_0yLYoL2OEDqMfuugRfylRg",
+      "target": "_1qSFUL2OEDqMfuugRfylRg"
+    },
+    {
+      "id": "_5XIKgL2OEDqMfuugRfylRg",
+      "name": "Serving",
+      "source": "_1qSFUL2OEDqMfuugRfylRg",
+      "target": "_cqu3gL2OEDqMfuugRfylRg"
+    },
+    {
+      "id": "_6zKDoL2OEDqMfuugRfylRg",
+      "name": "Serving",
+      "source": "_rAgqQL2OEDqMfuugRfylRg",
+      "target": "_beZAML2OEDqMfuugRfylRg"
+    },
+    {
+      "id": "_7UP-gL2OEDqMfuugRfylRg",
+      "name": "Serving",
+      "source": "_tcwqQL2OEDqMfuugRfylRg",
+      "target": "_beZAML2OEDqMfuugRfylRg"
+    },
+    {
+      "id": "_7zv98L2OEDqMfuugRfylRg",
+      "name": "Realization",
+      "source": "_uyV9IL2OEDqMfuugRfylRg",
+      "target": "_rAgqQL2OEDqMfuugRfylRg"
+    },
+    {
+      "id": "_8QchAL2OEDqMfuugRfylRg",
+      "name": "Realization",
+      "source": "_uyV9IL2OEDqMfuugRfylRg",
+      "target": "_tcwqQL2OEDqMfuugRfylRg"
+    },
+    {
+      "id": "_9D_d0L2OEDqMfuugRfylRg",
+      "name": "Access",
+      "source": "_uyV9IL2OEDqMfuugRfylRg",
+      "target": "_zUHfML2OEDqMfuugRfylRg"
+    },
+    {
+      "id": "_9-CrQL2OEDqMfuugRfylRg",
+      "name": "Realization",
+      "source": "_zUHfML2OEDqMfuugRfylRg",
+      "target": "_ZZSU4L2OEDqMfuugRfylRg"
+    },
+    {
+      "id": "_K41twL2PEDqMfuugRfylRg",
+      "name": "Assignment",
+      "source": "_F_we8L2PEDqMfuugRfylRg",
+      "target": "_EAeHwL2PEDqMfuugRfylRg"
+    },
+    {
+      "id": "_vismkL2PEDqMfuugRfylRg",
+      "name": "Realization",
+      "source": "_BZqdkL2PEDqMfuugRfylRg",
+      "target": "_zUHfML2OEDqMfuugRfylRg"
+    },
+    {
+      "id": "_xWSEEL2PEDqMfuugRfylRg",
+      "name": "Access",
+      "source": "_EAeHwL2PEDqMfuugRfylRg",
+      "target": "_BZqdkL2PEDqMfuugRfylRg"
+    },
+    {
+      "id": "_yWYPIL2PEDqMfuugRfylRg",
+      "name": "Serving",
+      "source": "_EAeHwL2PEDqMfuugRfylRg",
+      "target": "_uyV9IL2OEDqMfuugRfylRg"
+    },
+    {
+      "id": "_y-EhQL2PEDqMfuugRfylRg",
+      "name": "Serving",
+      "source": "_H2fXEL2PEDqMfuugRfylRg",
+      "target": "_0yLYoL2OEDqMfuugRfylRg"
+    },
+    {
+      "id": "_zlzPoL2PEDqMfuugRfylRg",
+      "name": "Serving",
+      "source": "_H2fXEL2PEDqMfuugRfylRg",
+      "target": "_uyV9IL2OEDqMfuugRfylRg"
+    }
+  ],
+  "generalizations": []
+}

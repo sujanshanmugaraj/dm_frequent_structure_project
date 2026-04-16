@@ -1,0 +1,980 @@
+{
+  "model_id": "ea_id-cb15537a-7007-4f84-857e-c80a835b2d4c",
+  "classes": [
+    {
+      "id": "id-448",
+      "name": "DMZ"
+    },
+    {
+      "id": "id-342",
+      "name": "Public internet"
+    },
+    {
+      "id": "id-240",
+      "name": "LAN"
+    },
+    {
+      "id": "id-11944",
+      "name": "Customer data transmission"
+    },
+    {
+      "id": "id-243",
+      "name": "Content management server"
+    },
+    {
+      "id": "id-344",
+      "name": "Customer PC"
+    },
+    {
+      "id": "id-694",
+      "name": "Employee PC"
+    },
+    {
+      "id": "id-449",
+      "name": "DBMS"
+    },
+    {
+      "id": "id-590",
+      "name": "External firewall"
+    },
+    {
+      "id": "id-591",
+      "name": "Internal firewall"
+    },
+    {
+      "id": "id-242",
+      "name": "Web server"
+    },
+    {
+      "id": "id-450",
+      "name": "Database server"
+    },
+    {
+      "id": "id-451",
+      "name": "Database tables"
+    },
+    {
+      "id": "id-11945",
+      "name": "Encrypted data records"
+    },
+    {
+      "id": "id-245",
+      "name": "Content repository"
+    },
+    {
+      "id": "id-7527",
+      "name": "Database encryption"
+    },
+    {
+      "id": "id-7716",
+      "name": "Anti-virus software"
+    },
+    {
+      "id": "id-6812",
+      "name": "Network partitioning"
+    },
+    {
+      "id": "id-6792",
+      "name": "Network filtering"
+    },
+    {
+      "id": "id-7579",
+      "name": "Database backup procedure"
+    },
+    {
+      "id": "id-7744",
+      "name": "CMS backup procedure"
+    },
+    {
+      "id": "id-175",
+      "name": "Content manager"
+    },
+    {
+      "id": "id-137",
+      "name": "Customer"
+    },
+    {
+      "id": "id-57",
+      "name": "Anybody"
+    },
+    {
+      "id": "id-138",
+      "name": "Authorized employee"
+    },
+    {
+      "id": "id-2041",
+      "name": "Retrieve customer file"
+    },
+    {
+      "id": "id-2337",
+      "name": "Authenticate content manager"
+    },
+    {
+      "id": "id-2294",
+      "name": "Retrieve claim file"
+    },
+    {
+      "id": "id-2042",
+      "name": "Update fields"
+    },
+    {
+      "id": "id-2043",
+      "name": "Store customer file"
+    },
+    {
+      "id": "id-2292",
+      "name": "Authenticate customer"
+    },
+    {
+      "id": "id-2293",
+      "name": "Select claim"
+    },
+    {
+      "id": "id-2264",
+      "name": "Authenticate employee"
+    },
+    {
+      "id": "id-2338",
+      "name": "Upload new content"
+    },
+    {
+      "id": "id-2437",
+      "name": "Browse public web site"
+    },
+    {
+      "id": "id-2335",
+      "name": "Adapt public web site information"
+    },
+    {
+      "id": "id-2045",
+      "name": "Update customer information"
+    },
+    {
+      "id": "id-2419",
+      "name": "Retrieve customer information"
+    },
+    {
+      "id": "id-2242",
+      "name": "Retrieve claim status"
+    },
+    {
+      "id": "id-6798",
+      "name": "Browser selection"
+    },
+    {
+      "id": "id-58",
+      "name": "Public web site information retrieval"
+    },
+    {
+      "id": "id-140",
+      "name": "Customer information retrieval"
+    },
+    {
+      "id": "id-672",
+      "name": "Customer information update"
+    },
+    {
+      "id": "id-176",
+      "name": "Public web site information adaptation"
+    },
+    {
+      "id": "id-219",
+      "name": "Claim status retrieval"
+    },
+    {
+      "id": "id-59",
+      "name": "Public web site information"
+    },
+    {
+      "id": "id-139",
+      "name": "Customer information"
+    },
+    {
+      "id": "id-218",
+      "name": "Transaction information"
+    },
+    {
+      "id": "id-684",
+      "name": "Data entry application"
+    },
+    {
+      "id": "id-336",
+      "name": "Web browser"
+    },
+    {
+      "id": "id-968",
+      "name": "Transaction database"
+    },
+    {
+      "id": "id-440",
+      "name": "Customer database"
+    },
+    {
+      "id": "id-231",
+      "name": "Content management system"
+    },
+    {
+      "id": "id-335",
+      "name": "Web hosting application"
+    },
+    {
+      "id": "id-685",
+      "name": "Data entry"
+    },
+    {
+      "id": "id-815",
+      "name": "Data retrieval"
+    },
+    {
+      "id": "id-6440",
+      "name": "End-to-end encryption"
+    },
+    {
+      "id": "id-7548",
+      "name": "Smartcard protection"
+    },
+    {
+      "id": "id-6768",
+      "name": "Password protection"
+    },
+    {
+      "id": "id-11950",
+      "name": "Customer data"
+    },
+    {
+      "id": "id-969",
+      "name": "Transaction data"
+    },
+    {
+      "id": "id-233",
+      "name": "Public web site content"
+    },
+    {
+      "id": "id-6737",
+      "name": "Customer site"
+    },
+    {
+      "id": "id-1164",
+      "name": "ArchiSurance Health Office"
+    },
+    {
+      "id": "id-6738",
+      "name": "Internal"
+    },
+    {
+      "id": "id-6736",
+      "name": "DMZ"
+    },
+    {
+      "id": "id-12140",
+      "name": "Junction"
+    },
+    {
+      "id": "id-9770",
+      "name": "Junction"
+    },
+    {
+      "id": "id-9738",
+      "name": "Junction"
+    }
+  ],
+  "associations": [
+    {
+      "id": "id-6793",
+      "name": "Association",
+      "source": "id-6792",
+      "target": "id-590"
+    },
+    {
+      "id": "id-4482",
+      "name": "Realization",
+      "source": "id-450",
+      "target": "id-968"
+    },
+    {
+      "id": "id-7745",
+      "name": "Association",
+      "source": "id-7744",
+      "target": "id-245"
+    },
+    {
+      "id": "id-248",
+      "name": "Assignment",
+      "source": "id-243",
+      "target": "id-245"
+    },
+    {
+      "id": "id-593",
+      "name": "Association",
+      "source": "id-590",
+      "target": "id-448"
+    },
+    {
+      "id": "id-454",
+      "name": "Assignment",
+      "source": "id-449",
+      "target": "id-451"
+    },
+    {
+      "id": "id-626",
+      "name": "Association",
+      "source": "id-242",
+      "target": "id-448"
+    },
+    {
+      "id": "id-7131",
+      "name": "Association",
+      "source": "id-448",
+      "target": "id-6812"
+    },
+    {
+      "id": "id-250",
+      "name": "Association",
+      "source": "id-243",
+      "target": "id-240"
+    },
+    {
+      "id": "id-350",
+      "name": "Realization",
+      "source": "id-344",
+      "target": "id-336"
+    },
+    {
+      "id": "id-595",
+      "name": "Association",
+      "source": "id-591",
+      "target": "id-240"
+    },
+    {
+      "id": "id-348",
+      "name": "Access",
+      "source": "id-242",
+      "target": "id-245"
+    },
+    {
+      "id": "id-592",
+      "name": "Association",
+      "source": "id-590",
+      "target": "id-342"
+    },
+    {
+      "id": "id-456",
+      "name": "Association",
+      "source": "id-450",
+      "target": "id-240"
+    },
+    {
+      "id": "id-7717",
+      "name": "Association",
+      "source": "id-7716",
+      "target": "id-694"
+    },
+    {
+      "id": "id-594",
+      "name": "Association",
+      "source": "id-448",
+      "target": "id-591"
+    },
+    {
+      "id": "id-620",
+      "name": "Association",
+      "source": "id-448",
+      "target": "id-242"
+    },
+    {
+      "id": "id-699",
+      "name": "Realization",
+      "source": "id-694",
+      "target": "id-684"
+    },
+    {
+      "id": "id-12153",
+      "name": "Realization",
+      "source": "id-451",
+      "target": "id-11950"
+    },
+    {
+      "id": "id-345",
+      "name": "Realization",
+      "source": "id-242",
+      "target": "id-335"
+    },
+    {
+      "id": "id-349",
+      "name": "Association",
+      "source": "id-342",
+      "target": "id-344"
+    },
+    {
+      "id": "id-7528",
+      "name": "Association",
+      "source": "id-7527",
+      "target": "id-451"
+    },
+    {
+      "id": "id-11981",
+      "name": "Realization",
+      "source": "id-11945",
+      "target": "id-11950"
+    },
+    {
+      "id": "id-6814",
+      "name": "Association",
+      "source": "id-6812",
+      "target": "id-448"
+    },
+    {
+      "id": "id-698",
+      "name": "Association",
+      "source": "id-694",
+      "target": "id-240"
+    },
+    {
+      "id": "id-249",
+      "name": "Realization",
+      "source": "id-243",
+      "target": "id-231"
+    },
+    {
+      "id": "id-251",
+      "name": "Realization",
+      "source": "id-245",
+      "target": "id-233"
+    },
+    {
+      "id": "id-6813",
+      "name": "Association",
+      "source": "id-240",
+      "target": "id-6812"
+    },
+    {
+      "id": "id-7587",
+      "name": "Association",
+      "source": "id-7579",
+      "target": "id-449"
+    },
+    {
+      "id": "id-7132",
+      "name": "Association",
+      "source": "id-6812",
+      "target": "id-240"
+    },
+    {
+      "id": "id-982",
+      "name": "Realization",
+      "source": "id-449",
+      "target": "id-968"
+    },
+    {
+      "id": "id-6794",
+      "name": "Association",
+      "source": "id-6792",
+      "target": "id-591"
+    },
+    {
+      "id": "id-11949",
+      "name": "Association",
+      "source": "id-240",
+      "target": "id-450"
+    },
+    {
+      "id": "id-453",
+      "name": "Realization",
+      "source": "id-449",
+      "target": "id-440"
+    },
+    {
+      "id": "id-4483",
+      "name": "Realization",
+      "source": "id-450",
+      "target": "id-440"
+    },
+    {
+      "id": "id-11982",
+      "name": "Assignment",
+      "source": "id-450",
+      "target": "id-11945"
+    },
+    {
+      "id": "id-11948",
+      "name": "Access",
+      "source": "id-11944",
+      "target": "id-11945"
+    },
+    {
+      "id": "id-452",
+      "name": "Assignment",
+      "source": "id-450",
+      "target": "id-449"
+    },
+    {
+      "id": "id-983",
+      "name": "Realization",
+      "source": "id-451",
+      "target": "id-969"
+    },
+    {
+      "id": "id-2298",
+      "name": "Triggering",
+      "source": "id-2292",
+      "target": "id-2293"
+    },
+    {
+      "id": "id-2340",
+      "name": "Composition",
+      "source": "id-2335",
+      "target": "id-2338"
+    },
+    {
+      "id": "id-323",
+      "name": "Realization",
+      "source": "id-2335",
+      "target": "id-176"
+    },
+    {
+      "id": "id-6799",
+      "name": "Association",
+      "source": "id-6798",
+      "target": "id-336"
+    },
+    {
+      "id": "id-2446",
+      "name": "Access",
+      "source": "id-2338",
+      "target": "id-59"
+    },
+    {
+      "id": "id-7436",
+      "name": "Association",
+      "source": "id-6798",
+      "target": "id-137"
+    },
+    {
+      "id": "id-442",
+      "name": "Realization",
+      "source": "id-2419",
+      "target": "id-140"
+    },
+    {
+      "id": "id-2091",
+      "name": "Access",
+      "source": "id-672",
+      "target": "id-139"
+    },
+    {
+      "id": "id-2073",
+      "name": "Triggering",
+      "source": "id-2041",
+      "target": "id-2042"
+    },
+    {
+      "id": "id-2438",
+      "name": "Access",
+      "source": "id-2437",
+      "target": "id-59"
+    },
+    {
+      "id": "id-2339",
+      "name": "Composition",
+      "source": "id-2335",
+      "target": "id-2337"
+    },
+    {
+      "id": "id-2424",
+      "name": "Composition",
+      "source": "id-2419",
+      "target": "id-2292"
+    },
+    {
+      "id": "id-2075",
+      "name": "Access",
+      "source": "id-2041",
+      "target": "id-139"
+    },
+    {
+      "id": "id-673",
+      "name": "Access",
+      "source": "id-2043",
+      "target": "id-139"
+    },
+    {
+      "id": "id-222",
+      "name": "Serving",
+      "source": "id-219",
+      "target": "id-137"
+    },
+    {
+      "id": "id-143",
+      "name": "Access",
+      "source": "id-140",
+      "target": "id-139"
+    },
+    {
+      "id": "id-2047",
+      "name": "Composition",
+      "source": "id-2045",
+      "target": "id-2042"
+    },
+    {
+      "id": "id-675",
+      "name": "Serving",
+      "source": "id-672",
+      "target": "id-138"
+    },
+    {
+      "id": "id-2074",
+      "name": "Triggering",
+      "source": "id-2042",
+      "target": "id-2043"
+    },
+    {
+      "id": "id-221",
+      "name": "Access",
+      "source": "id-219",
+      "target": "id-218"
+    },
+    {
+      "id": "id-178",
+      "name": "Serving",
+      "source": "id-176",
+      "target": "id-175"
+    },
+    {
+      "id": "id-144",
+      "name": "Serving",
+      "source": "id-140",
+      "target": "id-138"
+    },
+    {
+      "id": "id-179",
+      "name": "Access",
+      "source": "id-176",
+      "target": "id-59"
+    },
+    {
+      "id": "id-2365",
+      "name": "Triggering",
+      "source": "id-2337",
+      "target": "id-2338"
+    },
+    {
+      "id": "id-2422",
+      "name": "Triggering",
+      "source": "id-2292",
+      "target": "id-2041"
+    },
+    {
+      "id": "id-2046",
+      "name": "Composition",
+      "source": "id-2045",
+      "target": "id-2041"
+    },
+    {
+      "id": "id-2297",
+      "name": "Composition",
+      "source": "id-2242",
+      "target": "id-2294"
+    },
+    {
+      "id": "id-2295",
+      "name": "Composition",
+      "source": "id-2242",
+      "target": "id-2292"
+    },
+    {
+      "id": "id-61",
+      "name": "Serving",
+      "source": "id-58",
+      "target": "id-57"
+    },
+    {
+      "id": "id-2217",
+      "name": "Triggering",
+      "source": "id-2264",
+      "target": "id-2041"
+    },
+    {
+      "id": "id-785",
+      "name": "Realization",
+      "source": "id-2045",
+      "target": "id-672"
+    },
+    {
+      "id": "id-2048",
+      "name": "Composition",
+      "source": "id-2045",
+      "target": "id-2043"
+    },
+    {
+      "id": "id-2296",
+      "name": "Composition",
+      "source": "id-2242",
+      "target": "id-2293"
+    },
+    {
+      "id": "id-337",
+      "name": "Realization",
+      "source": "id-2437",
+      "target": "id-58"
+    },
+    {
+      "id": "id-2299",
+      "name": "Triggering",
+      "source": "id-2293",
+      "target": "id-2294"
+    },
+    {
+      "id": "id-2267",
+      "name": "Composition",
+      "source": "id-2045",
+      "target": "id-2264"
+    },
+    {
+      "id": "id-142",
+      "name": "Serving",
+      "source": "id-140",
+      "target": "id-137"
+    },
+    {
+      "id": "id-2300",
+      "name": "Access",
+      "source": "id-2294",
+      "target": "id-218"
+    },
+    {
+      "id": "id-60",
+      "name": "Access",
+      "source": "id-58",
+      "target": "id-59"
+    },
+    {
+      "id": "id-981",
+      "name": "Realization",
+      "source": "id-2242",
+      "target": "id-219"
+    },
+    {
+      "id": "id-4432",
+      "name": "Serving",
+      "source": "id-968",
+      "target": "id-815"
+    },
+    {
+      "id": "id-236",
+      "name": "Access",
+      "source": "id-231",
+      "target": "id-233"
+    },
+    {
+      "id": "id-446",
+      "name": "Serving",
+      "source": "id-336",
+      "target": "id-137"
+    },
+    {
+      "id": "id-6795",
+      "name": "Association",
+      "source": "id-6768",
+      "target": "id-336"
+    },
+    {
+      "id": "id-7551",
+      "name": "Association",
+      "source": "id-7548",
+      "target": "id-684"
+    },
+    {
+      "id": "id-12142",
+      "name": "Realization",
+      "source": "id-6768",
+      "target": "id-12140"
+    },
+    {
+      "id": "id-11983",
+      "name": "Serving",
+      "source": "id-684",
+      "target": "id-137"
+    },
+    {
+      "id": "id-692",
+      "name": "Realization",
+      "source": "id-11950",
+      "target": "id-139"
+    },
+    {
+      "id": "id-2436",
+      "name": "Realization",
+      "source": "id-815",
+      "target": "id-2437"
+    },
+    {
+      "id": "id-980",
+      "name": "Access",
+      "source": "id-335",
+      "target": "id-969"
+    },
+    {
+      "id": "id-7095",
+      "name": "Association",
+      "source": "id-335",
+      "target": "id-6440"
+    },
+    {
+      "id": "id-338",
+      "name": "Access",
+      "source": "id-335",
+      "target": "id-233"
+    },
+    {
+      "id": "id-12141",
+      "name": "Realization",
+      "source": "id-7548",
+      "target": "id-12140"
+    },
+    {
+      "id": "id-6769",
+      "name": "Association",
+      "source": "id-6440",
+      "target": "id-336"
+    },
+    {
+      "id": "id-2334",
+      "name": "Realization",
+      "source": "id-231",
+      "target": "id-2335"
+    },
+    {
+      "id": "id-12152",
+      "name": "Access",
+      "source": "id-440",
+      "target": "id-11950"
+    },
+    {
+      "id": "id-796",
+      "name": "Serving",
+      "source": "id-684",
+      "target": "id-138"
+    },
+    {
+      "id": "id-7133",
+      "name": "Association",
+      "source": "id-335",
+      "target": "id-6768"
+    },
+    {
+      "id": "id-787",
+      "name": "Aggregation",
+      "source": "id-685",
+      "target": "id-440"
+    },
+    {
+      "id": "id-322",
+      "name": "Realization",
+      "source": "id-233",
+      "target": "id-59"
+    },
+    {
+      "id": "id-2368",
+      "name": "Realization",
+      "source": "id-815",
+      "target": "id-2242"
+    },
+    {
+      "id": "id-7747",
+      "name": "Serving",
+      "source": "id-231",
+      "target": "id-175"
+    },
+    {
+      "id": "id-2336",
+      "name": "Realization",
+      "source": "id-685",
+      "target": "id-2045"
+    },
+    {
+      "id": "id-689",
+      "name": "Flow",
+      "source": "id-335",
+      "target": "id-336"
+    },
+    {
+      "id": "id-816",
+      "name": "Aggregation",
+      "source": "id-815",
+      "target": "id-336"
+    },
+    {
+      "id": "id-786",
+      "name": "Aggregation",
+      "source": "id-685",
+      "target": "id-684"
+    },
+    {
+      "id": "id-6797",
+      "name": "Association",
+      "source": "id-335",
+      "target": "id-6440"
+    },
+    {
+      "id": "id-2418",
+      "name": "Realization",
+      "source": "id-815",
+      "target": "id-2419"
+    },
+    {
+      "id": "id-7550",
+      "name": "Association",
+      "source": "id-6768",
+      "target": "id-684"
+    },
+    {
+      "id": "id-6796",
+      "name": "Association",
+      "source": "id-335",
+      "target": "id-6768"
+    },
+    {
+      "id": "id-817",
+      "name": "Aggregation",
+      "source": "id-815",
+      "target": "id-335"
+    },
+    {
+      "id": "id-1262",
+      "name": "Realization",
+      "source": "id-969",
+      "target": "id-218"
+    },
+    {
+      "id": "id-11986",
+      "name": "Access",
+      "source": "id-684",
+      "target": "id-11950"
+    },
+    {
+      "id": "id-690",
+      "name": "Flow",
+      "source": "id-335",
+      "target": "id-440"
+    },
+    {
+      "id": "id-4431",
+      "name": "Serving",
+      "source": "id-440",
+      "target": "id-815"
+    },
+    {
+      "id": "id-340",
+      "name": "Serving",
+      "source": "id-336",
+      "target": "id-57"
+    },
+    {
+      "id": "id-979",
+      "name": "Access",
+      "source": "id-968",
+      "target": "id-969"
+    }
+  ],
+  "generalizations": []
+}

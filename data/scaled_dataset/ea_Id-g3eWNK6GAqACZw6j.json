@@ -1,0 +1,368 @@
+{
+  "model_id": "ea_Id-g3eWNK6GAqACZw6j",
+  "classes": [
+    {
+      "id": "Id-1aZVwa6GAqACIQ6E",
+      "name": "Payment provider"
+    },
+    {
+      "id": "Id-4XaVwa6GAqACIQ5R",
+      "name": "Payment Verification Service"
+    },
+    {
+      "id": "Id-BX2Vwa6GAqACIQ5a",
+      "name": "Payment verification interface"
+    },
+    {
+      "id": "Id-5R1Vwa6GAqACIQ6R",
+      "name": "Cheapflight"
+    },
+    {
+      "id": "Id-OxgE2q6GAqACIRWD",
+      "name": "Kiosk Terminal"
+    },
+    {
+      "id": "Id-7mmg2q6GAqACIRPK",
+      "name": "Kiosk system"
+    },
+    {
+      "id": "Id-ajfI2q6GAqACIRVX",
+      "name": "Customer Agent"
+    },
+    {
+      "id": "Id-FgVI2q6GAqACIRUv",
+      "name": "Boarding pass"
+    },
+    {
+      "id": "Id-jD0Q2q6GAqACIRQb",
+      "name": "Online check-in"
+    },
+    {
+      "id": "Id-f1EQ2q6GAqACIRQI",
+      "name": "Self check-in"
+    },
+    {
+      "id": "Id-JLhg2q6GAqACIRPf",
+      "name": "KIosk checkin"
+    },
+    {
+      "id": "Id-ts__Wq6GAqACIRNj",
+      "name": "Departure Process"
+    },
+    {
+      "id": "Id-iAw7Wq6GAqACIRHM",
+      "name": "Check-in process"
+    },
+    {
+      "id": "Id-2wNA2q6GAqACIROI",
+      "name": "Baggage drop-off"
+    },
+    {
+      "id": "Id-gIPA2q6GAqACIROy",
+      "name": "Boarding"
+    },
+    {
+      "id": "Id-.7O_Wq6GAqACIRMj",
+      "name": "Ticket information"
+    },
+    {
+      "id": "Id-crHfWq6GAqACIRMN",
+      "name": "Data storage"
+    },
+    {
+      "id": "Id-yNnvWq6GAqACIRLM",
+      "name": "Linux Server"
+    },
+    {
+      "id": "Id-hq8fWq6GAqACIRLV",
+      "name": "DBMS"
+    },
+    {
+      "id": "Id-VxsvWq6GAqACIRKK",
+      "name": "PDF"
+    },
+    {
+      "id": "Id-I30vWq6GAqACIRKF",
+      "name": "SMS"
+    },
+    {
+      "id": "Id-Z1fXWq6GAqACIRIy",
+      "name": "e-Ticket"
+    },
+    {
+      "id": "Id-OVTXWq6GAqACIRIl",
+      "name": "Ticket"
+    },
+    {
+      "id": "Id-Zm.7Wq6GAqACIRIB",
+      "name": "Flight reservation"
+    },
+    {
+      "id": "Id-wNq7Wq6GAqACIRHo",
+      "name": "Seat reservation"
+    },
+    {
+      "id": "Id-pdjbWq6GAqACIRG1",
+      "name": "Reservation system"
+    },
+    {
+      "id": "Id-.2FrWq6GAqACIRGW",
+      "name": "Online booking"
+    },
+    {
+      "id": "Id-8kqrWq6GAqACIRGD",
+      "name": "Booking process"
+    },
+    {
+      "id": "Id-vbfLWq6GAqACIRFy",
+      "name": "Passenger"
+    },
+    {
+      "id": "Id-iJLU.q6GAqACIRt.",
+      "name": "Get reservation data"
+    },
+    {
+      "id": "Id-W0nlwa6GAqACIQ35",
+      "name": "CRM System"
+    },
+    {
+      "id": "Id-HAAVwa6GAqACIQ4E",
+      "name": "Customer data"
+    },
+    {
+      "id": "Id-gjsVwa6GAqACIQ4k",
+      "name": "Access customer data"
+    }
+  ],
+  "associations": [
+    {
+      "id": "Id-z2FrWq6GAqACIRGa",
+      "name": "Realization",
+      "source": "Id-8kqrWq6GAqACIRGD",
+      "target": "Id-.2FrWq6GAqACIRGW"
+    },
+    {
+      "id": "Id-k5VrWq6GAqACIRGn",
+      "name": "Serving",
+      "source": "Id-.2FrWq6GAqACIRGW",
+      "target": "Id-vbfLWq6GAqACIRFy"
+    },
+    {
+      "id": "Id-hxrbWq6GAqACIRG.",
+      "name": "Serving",
+      "source": "Id-Zm.7Wq6GAqACIRIB",
+      "target": "Id-8kqrWq6GAqACIRGD"
+    },
+    {
+      "id": "Id-kuY7Wq6GAqACIRHd",
+      "name": "Serving",
+      "source": "Id-wNq7Wq6GAqACIRHo",
+      "target": "Id-iAw7Wq6GAqACIRHM"
+    },
+    {
+      "id": "Id-9fW7Wq6GAqACIRH5",
+      "name": "Realization",
+      "source": "Id-pdjbWq6GAqACIRG1",
+      "target": "Id-wNq7Wq6GAqACIRHo"
+    },
+    {
+      "id": "Id-6zR7Wq6GAqACIRIT",
+      "name": "Realization",
+      "source": "Id-pdjbWq6GAqACIRG1",
+      "target": "Id-Zm.7Wq6GAqACIRIB"
+    },
+    {
+      "id": "Id-23E3Wq6GAqACIRI_",
+      "name": "Realization",
+      "source": "Id-Z1fXWq6GAqACIRIy",
+      "target": "Id-OVTXWq6GAqACIRIl"
+    },
+    {
+      "id": "Id-IhIPWq6GAqACIRJR",
+      "name": "Access",
+      "source": "Id-8kqrWq6GAqACIRGD",
+      "target": "Id-OVTXWq6GAqACIRIl"
+    },
+    {
+      "id": "Id-c3kPWq6GAqACIRJf",
+      "name": "Access",
+      "source": "Id-vbfLWq6GAqACIRFy",
+      "target": "Id-OVTXWq6GAqACIRIl"
+    },
+    {
+      "id": "Id-JlVPWq6GAqACIRJ8",
+      "name": "Access",
+      "source": "Id-pdjbWq6GAqACIRG1",
+      "target": "Id-Z1fXWq6GAqACIRIy"
+    },
+    {
+      "id": "Id-qzCvWq6GAqACIRKo",
+      "name": "Realization",
+      "source": "Id-I30vWq6GAqACIRKF",
+      "target": "Id-OVTXWq6GAqACIRIl"
+    },
+    {
+      "id": "Id-K2yvWq6GAqACIRK6",
+      "name": "Realization",
+      "source": "Id-VxsvWq6GAqACIRKK",
+      "target": "Id-OVTXWq6GAqACIRIl"
+    },
+    {
+      "id": "Id-sQSfWq6GAqACIRLa",
+      "name": "Assignment",
+      "source": "Id-yNnvWq6GAqACIRLM",
+      "target": "Id-hq8fWq6GAqACIRLV"
+    },
+    {
+      "id": "Id-4zlfWq6GAqACIRL.",
+      "name": "Serving",
+      "source": "Id-crHfWq6GAqACIRMN",
+      "target": "Id-pdjbWq6GAqACIRG1"
+    },
+    {
+      "id": "Id-b7vfWq6GAqACIRMa",
+      "name": "Realization",
+      "source": "Id-hq8fWq6GAqACIRLV",
+      "target": "Id-crHfWq6GAqACIRMN"
+    },
+    {
+      "id": "Id-E6B_Wq6GAqACIRMw",
+      "name": "Realization",
+      "source": "Id-.7O_Wq6GAqACIRMj",
+      "target": "Id-Z1fXWq6GAqACIRIy"
+    },
+    {
+      "id": "Id-QaF_Wq6GAqACIRNY",
+      "name": "Access",
+      "source": "Id-hq8fWq6GAqACIRLV",
+      "target": "Id-.7O_Wq6GAqACIRMj"
+    },
+    {
+      "id": "Id-wmCA2q6GAqACIRN2",
+      "name": "Composition",
+      "source": "Id-ts__Wq6GAqACIRNj",
+      "target": "Id-iAw7Wq6GAqACIRHM"
+    },
+    {
+      "id": "Id-Va9A2q6GAqACIROV",
+      "name": "Composition",
+      "source": "Id-ts__Wq6GAqACIRNj",
+      "target": "Id-2wNA2q6GAqACIROI"
+    },
+    {
+      "id": "Id-KIfA2q6GAqACIRO2",
+      "name": "Composition",
+      "source": "Id-ts__Wq6GAqACIRNj",
+      "target": "Id-gIPA2q6GAqACIROy"
+    },
+    {
+      "id": "Id-Qrhg2q6GAqACIRPj",
+      "name": "Realization",
+      "source": "Id-7mmg2q6GAqACIRPK",
+      "target": "Id-JLhg2q6GAqACIRPf"
+    },
+    {
+      "id": "Id-ohtg2q6GAqACIRP0",
+      "name": "Serving",
+      "source": "Id-JLhg2q6GAqACIRPf",
+      "target": "Id-iAw7Wq6GAqACIRHM"
+    },
+    {
+      "id": "Id-aNEQ2q6GAqACIRQM",
+      "name": "Realization",
+      "source": "Id-iAw7Wq6GAqACIRHM",
+      "target": "Id-f1EQ2q6GAqACIRQI"
+    },
+    {
+      "id": "Id-wj0Q2q6GAqACIRQf",
+      "name": "Realization",
+      "source": "Id-iAw7Wq6GAqACIRHM",
+      "target": "Id-jD0Q2q6GAqACIRQb"
+    },
+    {
+      "id": "Id-TM8Q2q6GAqACIRQ0",
+      "name": "Serving",
+      "source": "Id-f1EQ2q6GAqACIRQI",
+      "target": "Id-vbfLWq6GAqACIRFy"
+    },
+    {
+      "id": "Id-_CCQ2q6GAqACIRRA",
+      "name": "Serving",
+      "source": "Id-jD0Q2q6GAqACIRQb",
+      "target": "Id-vbfLWq6GAqACIRFy"
+    },
+    {
+      "id": "Id-pAoI2q6GAqACIRUN",
+      "name": "Access",
+      "source": "Id-iAw7Wq6GAqACIRHM",
+      "target": "Id-OVTXWq6GAqACIRIl"
+    },
+    {
+      "id": "Id-_gVI2q6GAqACIRUz",
+      "name": "Access",
+      "source": "Id-iAw7Wq6GAqACIRHM",
+      "target": "Id-FgVI2q6GAqACIRUv"
+    },
+    {
+      "id": "Id-AhDI2q6GAqACIRVM",
+      "name": "Access",
+      "source": "Id-vbfLWq6GAqACIRFy",
+      "target": "Id-FgVI2q6GAqACIRUv"
+    },
+    {
+      "id": "Id-ERYo2q6GAqACIRVo",
+      "name": "Assignment",
+      "source": "Id-ajfI2q6GAqACIRVX",
+      "target": "Id-2wNA2q6GAqACIROI"
+    },
+    {
+      "id": "Id-wSJU.q6GAqACIRtd",
+      "name": "Realization",
+      "source": "Id-OxgE2q6GAqACIRWD",
+      "target": "Id-7mmg2q6GAqACIRPK"
+    },
+    {
+      "id": "Id-.JLU.q6GAqACIRuC",
+      "name": "Association",
+      "source": "Id-pdjbWq6GAqACIRG1",
+      "target": "Id-iJLU.q6GAqACIRt."
+    },
+    {
+      "id": "Id-PLbU.q6GAqACIRuT",
+      "name": "Serving",
+      "source": "Id-iJLU.q6GAqACIRt.",
+      "target": "Id-7mmg2q6GAqACIRPK"
+    },
+    {
+      "id": "Id-RgAVwa6GAqACIQ4J",
+      "name": "Access",
+      "source": "Id-W0nlwa6GAqACIQ35",
+      "target": "Id-HAAVwa6GAqACIQ4E"
+    },
+    {
+      "id": "Id-ajsVwa6GAqACIQ4o",
+      "name": "Association",
+      "source": "Id-W0nlwa6GAqACIQ35",
+      "target": "Id-gjsVwa6GAqACIQ4k"
+    },
+    {
+      "id": "Id-DoiVwa6GAqACIQ4_",
+      "name": "Serving",
+      "source": "Id-gjsVwa6GAqACIQ4k",
+      "target": "Id-pdjbWq6GAqACIRG1"
+    },
+    {
+      "id": "Id-9FBVwa6GAqACIQ5n",
+      "name": "Serving",
+      "source": "Id-BX2Vwa6GAqACIQ5a",
+      "target": "Id-pdjbWq6GAqACIRG1"
+    },
+    {
+      "id": "Id-B8JVwa6GAqACIQ57",
+      "name": "Serving",
+      "source": "Id-4XaVwa6GAqACIQ5R",
+      "target": "Id-Zm.7Wq6GAqACIRIB"
+    }
+  ],
+  "generalizations": []
+}

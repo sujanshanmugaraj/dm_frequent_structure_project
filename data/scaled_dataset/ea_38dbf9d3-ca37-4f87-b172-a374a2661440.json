@@ -1,0 +1,205 @@
+{
+  "model_id": "ea_38dbf9d3-ca37-4f87-b172-a374a2661440",
+  "classes": [
+    {
+      "id": "3fd26618-3a9b-4042-9d5d-9ba9134220da",
+      "name": "System-to-be "
+    },
+    {
+      "id": "5e629813-80b8-4d0d-bea9-701ec1275564",
+      "name": "Problem Domain "
+    },
+    {
+      "id": "dda0ffa2-3ecf-4649-a5a5-f33651984354",
+      "name": "System-as-is "
+    },
+    {
+      "id": "7e7654b0-de8c-441e-9ecd-5c175d941fb2",
+      "name": "Students"
+    },
+    {
+      "id": "a110e5ac-4a10-4e59-9110-c3bd39e7dad8",
+      "name": "Student well-being concerns "
+    },
+    {
+      "id": "4875480e-db5b-4f64-8913-a18ad912c2f2",
+      "name": "Improving the tracking and overall undestanding of a student's well-being"
+    },
+    {
+      "id": "8daf0cbb-8bf0-4762-aae5-b18fd3b3c9bb",
+      "name": "Provide students with better resources for managing their own personal well-being "
+    },
+    {
+      "id": "dbfe2d8f-5d15-460c-ba76-eca421b0ad2a",
+      "name": "Collate data from surveys to form an understanding of a studen's current well-being"
+    },
+    {
+      "id": "145fe141-20da-4cc1-9d56-c5722fce5cc5",
+      "name": "Provide students with information to track wellbeing"
+    },
+    {
+      "id": "425da265-4fca-4345-9e7f-0b6a9ead70fb",
+      "name": "Scalability to handle large numbers of students"
+    },
+    {
+      "id": "90e76edb-7f4d-4479-af04-7ece6d573549",
+      "name": "Support multiple platforms"
+    },
+    {
+      "id": "1306ea2a-4602-457f-9371-a87c55c064ff",
+      "name": "Have survey and response data be stored in a database"
+    },
+    {
+      "id": "0160c396-7cfd-46d8-9d22-dd2833df4206",
+      "name": "Health expert"
+    },
+    {
+      "id": "920eae67-37b6-42d8-b30e-a7ece4f73a45",
+      "name": ""
+    },
+    {
+      "id": "c2c06375-bcf9-46c2-9017-3b65ac916dfb",
+      "name": "Lecturers/University staff"
+    },
+    {
+      "id": "2a9097f9-ccdd-4e7a-8af9-3cba3ebdfc1e",
+      "name": "Web based application"
+    },
+    {
+      "id": "0d7ec3ab-f6c6-4e9e-a6b3-566398ed1cee",
+      "name": "Android application"
+    }
+  ],
+  "associations": [
+    {
+      "id": "8ce4f208-97b2-474e-a627-097fb5c3e944",
+      "name": "Realization",
+      "source": "3fd26618-3a9b-4042-9d5d-9ba9134220da",
+      "target": "145fe141-20da-4cc1-9d56-c5722fce5cc5"
+    },
+    {
+      "id": "cbd11f39-e7fc-42ba-a199-462871c2e34a",
+      "name": "Realization",
+      "source": "3fd26618-3a9b-4042-9d5d-9ba9134220da",
+      "target": "425da265-4fca-4345-9e7f-0b6a9ead70fb"
+    },
+    {
+      "id": "77dbac72-2de0-4659-8d45-dd1a35010a7d",
+      "name": "Realization",
+      "source": "3fd26618-3a9b-4042-9d5d-9ba9134220da",
+      "target": "90e76edb-7f4d-4479-af04-7ece6d573549"
+    },
+    {
+      "id": "28ce257f-9ad0-48f9-b196-b91c0063d242",
+      "name": "Realization",
+      "source": "3fd26618-3a9b-4042-9d5d-9ba9134220da",
+      "target": "1306ea2a-4602-457f-9371-a87c55c064ff"
+    },
+    {
+      "id": "2a39c6a9-53eb-4ca6-916b-0316f50c9357",
+      "name": "Realization",
+      "source": "145fe141-20da-4cc1-9d56-c5722fce5cc5",
+      "target": "dbfe2d8f-5d15-460c-ba76-eca421b0ad2a"
+    },
+    {
+      "id": "f4f136bf-87eb-4f4b-8a83-d2a4c7f69e80",
+      "name": "Realization",
+      "source": "425da265-4fca-4345-9e7f-0b6a9ead70fb",
+      "target": "dbfe2d8f-5d15-460c-ba76-eca421b0ad2a"
+    },
+    {
+      "id": "3149f604-019f-46fb-8bd1-64021bba36fb",
+      "name": "Realization",
+      "source": "90e76edb-7f4d-4479-af04-7ece6d573549",
+      "target": "dbfe2d8f-5d15-460c-ba76-eca421b0ad2a"
+    },
+    {
+      "id": "1b1c709d-8ca5-4392-86b7-666d9ad9b22f",
+      "name": "Realization",
+      "source": "1306ea2a-4602-457f-9371-a87c55c064ff",
+      "target": "dbfe2d8f-5d15-460c-ba76-eca421b0ad2a"
+    },
+    {
+      "id": "7d028c7b-63ba-4a53-8a8c-2e137ae363cc",
+      "name": "Realization",
+      "source": "dbfe2d8f-5d15-460c-ba76-eca421b0ad2a",
+      "target": "8daf0cbb-8bf0-4762-aae5-b18fd3b3c9bb"
+    },
+    {
+      "id": "1581c99c-bd7d-44f4-a9cc-e357ff559e9f",
+      "name": "Association",
+      "source": "4875480e-db5b-4f64-8913-a18ad912c2f2",
+      "target": "8daf0cbb-8bf0-4762-aae5-b18fd3b3c9bb"
+    },
+    {
+      "id": "00982f67-2f7c-4552-b5c9-5bca4a4095d8",
+      "name": "Association",
+      "source": "7e7654b0-de8c-441e-9ecd-5c175d941fb2",
+      "target": "a110e5ac-4a10-4e59-9110-c3bd39e7dad8"
+    },
+    {
+      "id": "67bccdb9-2439-4ac0-a2f6-77a1b9cd41a9",
+      "name": "Association",
+      "source": "a110e5ac-4a10-4e59-9110-c3bd39e7dad8",
+      "target": "4875480e-db5b-4f64-8913-a18ad912c2f2"
+    },
+    {
+      "id": "17b991ea-f004-4f16-8c0e-01e414f6f377",
+      "name": "Association",
+      "source": "5e629813-80b8-4d0d-bea9-701ec1275564",
+      "target": "a110e5ac-4a10-4e59-9110-c3bd39e7dad8"
+    },
+    {
+      "id": "41d687cb-e107-4124-9bbf-d5298d46bbb9",
+      "name": "Association",
+      "source": "4875480e-db5b-4f64-8913-a18ad912c2f2",
+      "target": "dda0ffa2-3ecf-4649-a5a5-f33651984354"
+    },
+    {
+      "id": "ddd66920-e516-476a-9d55-d6a40f711165",
+      "name": "Association",
+      "source": "0160c396-7cfd-46d8-9d22-dd2833df4206",
+      "target": "a110e5ac-4a10-4e59-9110-c3bd39e7dad8"
+    },
+    {
+      "id": "cfb66c82-da8e-4660-9cbd-22f63945be59",
+      "name": "Association",
+      "source": "c2c06375-bcf9-46c2-9017-3b65ac916dfb",
+      "target": "a110e5ac-4a10-4e59-9110-c3bd39e7dad8"
+    },
+    {
+      "id": "e5fa0fd1-7191-418b-ac30-c5aa6be88b14",
+      "name": "Realization",
+      "source": "3fd26618-3a9b-4042-9d5d-9ba9134220da",
+      "target": "2a9097f9-ccdd-4e7a-8af9-3cba3ebdfc1e"
+    },
+    {
+      "id": "dbbc2292-4a93-4fb2-8c5d-c2949e21e02e",
+      "name": "Realization",
+      "source": "3fd26618-3a9b-4042-9d5d-9ba9134220da",
+      "target": "0d7ec3ab-f6c6-4e9e-a6b3-566398ed1cee"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "a86f8c10-65d8-4ba8-957e-c1e7c6f1f802",
+      "child": "3fd26618-3a9b-4042-9d5d-9ba9134220da",
+      "parent": "5e629813-80b8-4d0d-bea9-701ec1275564"
+    },
+    {
+      "id": "73d2aa9e-07c8-48a9-9997-483bb72be5d9",
+      "child": "dda0ffa2-3ecf-4649-a5a5-f33651984354",
+      "parent": "5e629813-80b8-4d0d-bea9-701ec1275564"
+    },
+    {
+      "id": "1983cacd-6d0d-4b2d-a638-f751a2dd0bb1",
+      "child": "2a9097f9-ccdd-4e7a-8af9-3cba3ebdfc1e",
+      "parent": "90e76edb-7f4d-4479-af04-7ece6d573549"
+    },
+    {
+      "id": "40208f75-3f20-48be-a8ab-e2ff695b65f1",
+      "child": "0d7ec3ab-f6c6-4e9e-a6b3-566398ed1cee",
+      "parent": "90e76edb-7f4d-4479-af04-7ece6d573549"
+    }
+  ]
+}

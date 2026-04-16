@@ -1,0 +1,190 @@
+{
+  "model_id": "ea__QqL5gMw2EeyLxpMTtzcwUw",
+  "classes": [
+    {
+      "id": "_Vqes0K5kEDq6ao05JltHcg",
+      "name": "Create an account"
+    },
+    {
+      "id": "_c9m8MK5kEDq6ao05JltHcg",
+      "name": "Login"
+    },
+    {
+      "id": "_mjvI8K5kEDq6ao05JltHcg",
+      "name": "Home page(dashboard,logout)"
+    },
+    {
+      "id": "_uAFlwK5kEDq6ao05JltHcg",
+      "name": "Deposit/withdraw"
+    },
+    {
+      "id": "_uXRWsK5kEDq6ao05JltHcg",
+      "name": "Balance statement"
+    },
+    {
+      "id": "_vCYJMK5kEDq6ao05JltHcg",
+      "name": "Apply for Loan/Investment"
+    },
+    {
+      "id": "_3h5TMK5kEDq6ao05JltHcg",
+      "name": "Account closure"
+    },
+    {
+      "id": "_52dW0K5kEDq6ao05JltHcg",
+      "name": "Logout"
+    },
+    {
+      "id": "_lINewK5nEDq6ao05JltHcg",
+      "name": "Valid user?"
+    },
+    {
+      "id": "_FuemUK5oEDq6ao05JltHcg",
+      "name": "Wrong credentials"
+    },
+    {
+      "id": "_jsuiwK5oEDq6ao05JltHcg",
+      "name": "Enter the amount to deposit/withdraw"
+    },
+    {
+      "id": "_q9OU4K5oEDq6ao05JltHcg",
+      "name": "Authenticate"
+    },
+    {
+      "id": "_6V2EsK5oEDq6ao05JltHcg",
+      "name": "Select plan for Loan/Investment"
+    },
+    {
+      "id": "_CThF4K5pEDq6ao05JltHcg",
+      "name": "Authneticate"
+    },
+    {
+      "id": "_dvy00K5pEDq6ao05JltHcg",
+      "name": "Authenticate"
+    },
+    {
+      "id": "_uBzqwK5pEDq6ao05JltHcg",
+      "name": "Back to the home page"
+    },
+    {
+      "id": "_9L8SoK5pEDq6ao05JltHcg",
+      "name": "Closed successfully"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_Gdg98K5lEDq6ao05JltHcg",
+      "name": "Association",
+      "source": "_Vqes0K5kEDq6ao05JltHcg",
+      "target": "_c9m8MK5kEDq6ao05JltHcg"
+    },
+    {
+      "id": "_JR5KEK5lEDq6ao05JltHcg",
+      "name": "Association",
+      "source": "_mjvI8K5kEDq6ao05JltHcg",
+      "target": "_uAFlwK5kEDq6ao05JltHcg"
+    },
+    {
+      "id": "_KKKO0K5lEDq6ao05JltHcg",
+      "name": "Association",
+      "source": "_mjvI8K5kEDq6ao05JltHcg",
+      "target": "_uXRWsK5kEDq6ao05JltHcg"
+    },
+    {
+      "id": "_LhTA4K5lEDq6ao05JltHcg",
+      "name": "Association",
+      "source": "_mjvI8K5kEDq6ao05JltHcg",
+      "target": "_vCYJMK5kEDq6ao05JltHcg"
+    },
+    {
+      "id": "_Mvkx4K5lEDq6ao05JltHcg",
+      "name": "Association",
+      "source": "_mjvI8K5kEDq6ao05JltHcg",
+      "target": "_3h5TMK5kEDq6ao05JltHcg"
+    },
+    {
+      "id": "_w1aFsK5nEDq6ao05JltHcg",
+      "name": "Association",
+      "source": "_lINewK5nEDq6ao05JltHcg",
+      "target": "_mjvI8K5kEDq6ao05JltHcg"
+    },
+    {
+      "id": "_VZtwIK5oEDq6ao05JltHcg",
+      "name": "Association",
+      "source": "_lINewK5nEDq6ao05JltHcg",
+      "target": "_FuemUK5oEDq6ao05JltHcg"
+    },
+    {
+      "id": "_WZ5awK5oEDq6ao05JltHcg",
+      "name": "Association",
+      "source": "_FuemUK5oEDq6ao05JltHcg",
+      "target": "_c9m8MK5kEDq6ao05JltHcg"
+    },
+    {
+      "id": "_b6OPwK5oEDq6ao05JltHcg",
+      "name": "Association",
+      "source": "_c9m8MK5kEDq6ao05JltHcg",
+      "target": "_lINewK5nEDq6ao05JltHcg"
+    },
+    {
+      "id": "_nmMHoK5oEDq6ao05JltHcg",
+      "name": "Association",
+      "source": "_uAFlwK5kEDq6ao05JltHcg",
+      "target": "_jsuiwK5oEDq6ao05JltHcg"
+    },
+    {
+      "id": "_v8KUEK5oEDq6ao05JltHcg",
+      "name": "Association",
+      "source": "_jsuiwK5oEDq6ao05JltHcg",
+      "target": "_q9OU4K5oEDq6ao05JltHcg"
+    },
+    {
+      "id": "_9nGaEK5oEDq6ao05JltHcg",
+      "name": "Association",
+      "source": "_vCYJMK5kEDq6ao05JltHcg",
+      "target": "_6V2EsK5oEDq6ao05JltHcg"
+    },
+    {
+      "id": "_E5CWoK5pEDq6ao05JltHcg",
+      "name": "Association",
+      "source": "_uXRWsK5kEDq6ao05JltHcg",
+      "target": "_CThF4K5pEDq6ao05JltHcg"
+    },
+    {
+      "id": "_gS2AYK5pEDq6ao05JltHcg",
+      "name": "Association",
+      "source": "_3h5TMK5kEDq6ao05JltHcg",
+      "target": "_dvy00K5pEDq6ao05JltHcg"
+    },
+    {
+      "id": "_338CYK5pEDq6ao05JltHcg",
+      "name": "Association",
+      "source": "_q9OU4K5oEDq6ao05JltHcg",
+      "target": "_uBzqwK5pEDq6ao05JltHcg"
+    },
+    {
+      "id": "_5MNGoK5pEDq6ao05JltHcg",
+      "name": "Association",
+      "source": "_CThF4K5pEDq6ao05JltHcg",
+      "target": "_uBzqwK5pEDq6ao05JltHcg"
+    },
+    {
+      "id": "_8ULkMK5pEDq6ao05JltHcg",
+      "name": "Association",
+      "source": "_6V2EsK5oEDq6ao05JltHcg",
+      "target": "_uBzqwK5pEDq6ao05JltHcg"
+    },
+    {
+      "id": "_AxljoK5qEDq6ao05JltHcg",
+      "name": "Association",
+      "source": "_dvy00K5pEDq6ao05JltHcg",
+      "target": "_9L8SoK5pEDq6ao05JltHcg"
+    },
+    {
+      "id": "_CT8HMK5qEDq6ao05JltHcg",
+      "name": "Association",
+      "source": "_uBzqwK5pEDq6ao05JltHcg",
+      "target": "_52dW0K5kEDq6ao05JltHcg"
+    }
+  ],
+  "generalizations": []
+}

@@ -1,0 +1,160 @@
+{
+  "model_id": "ea_7abb42b7",
+  "classes": [
+    {
+      "id": "f9ba95bc",
+      "name": "Aten\u00e7\u00e3o \u00e0 sa\u00fade"
+    },
+    {
+      "id": "b7cefc03",
+      "name": "Atender paciente"
+    },
+    {
+      "id": "eba4a5b7",
+      "name": "Consultar informa\u00e7\u00e3o do paciente"
+    },
+    {
+      "id": "5337c92b",
+      "name": "Registrar informa\u00e7\u00e3o do paciente"
+    },
+    {
+      "id": "7d742c04",
+      "name": "Sistema de Informa\u00e7\u00e3o em Sa\u00fade (SIS)"
+    },
+    {
+      "id": "555548ee",
+      "name": "SGBD   HealthDB"
+    },
+    {
+      "id": "a9a6dbbd-aa4d-4c8f-a36e-badba7ccbb26",
+      "name": "Dom\u00ednio"
+    },
+    {
+      "id": "5a0e489e-76de-49f0-871d-70f126eda930",
+      "name": "Interface gr\u00e1fica"
+    },
+    {
+      "id": "f1933a2e-7488-4601-9d91-94a515c736d7",
+      "name": "Acesso \u00e0 Informa\u00e7\u00e3o em Sa\u00fade"
+    },
+    {
+      "id": "e97c9843",
+      "name": "Reduzir esfor\u00e7o de produ\u00e7\u00e3o de SIS interoper\u00e1vel"
+    },
+    {
+      "id": "29e3398e",
+      "name": "Programa HealthDB (P&D)"
+    },
+    {
+      "id": "fec394d2-e96b-4703-a9c0-e6702692cd23",
+      "name": "Produto HealthDB"
+    },
+    {
+      "id": "61a0e48c-4b05-446d-8a28-1dffa856bea9",
+      "name": "Software HealthDB"
+    },
+    {
+      "id": "117d71a8-4896-43e9-8ffc-795e55f37ed9",
+      "name": "Documenta\u00e7\u00e3o, instalador e outros."
+    }
+  ],
+  "associations": [
+    {
+      "id": "18157099",
+      "name": "Realization",
+      "source": "b7cefc03",
+      "target": "f9ba95bc"
+    },
+    {
+      "id": "4535d9a4",
+      "name": "Serving",
+      "source": "eba4a5b7",
+      "target": "b7cefc03"
+    },
+    {
+      "id": "1fcbd0a8",
+      "name": "Serving",
+      "source": "5337c92b",
+      "target": "b7cefc03"
+    },
+    {
+      "id": "bd35940a",
+      "name": "Realization",
+      "source": "7d742c04",
+      "target": "eba4a5b7"
+    },
+    {
+      "id": "f9f1937b",
+      "name": "Realization",
+      "source": "7d742c04",
+      "target": "5337c92b"
+    },
+    {
+      "id": "125310e0",
+      "name": "Realization",
+      "source": "555548ee",
+      "target": "e97c9843"
+    },
+    {
+      "id": "575eb1b9",
+      "name": "Serving",
+      "source": "555548ee",
+      "target": "7d742c04"
+    },
+    {
+      "id": "c6cbc32a-34c0-4c06-9f99-b3bcbb1a24d8",
+      "name": "Serving",
+      "source": "555548ee",
+      "target": "a9a6dbbd-aa4d-4c8f-a36e-badba7ccbb26"
+    },
+    {
+      "id": "48582bb5-a97c-4964-b7a9-34f9f87dda3e",
+      "name": "Serving",
+      "source": "a9a6dbbd-aa4d-4c8f-a36e-badba7ccbb26",
+      "target": "5a0e489e-76de-49f0-871d-70f126eda930"
+    },
+    {
+      "id": "43b2ec11-6ac5-4c77-9f96-d37c5d222ad0",
+      "name": "Association",
+      "source": "7d742c04",
+      "target": "f1933a2e-7488-4601-9d91-94a515c736d7"
+    },
+    {
+      "id": "00d6a7f0-45a3-4b78-98f3-85172af58fb5",
+      "name": "Flow",
+      "source": "7d742c04",
+      "target": "f1933a2e-7488-4601-9d91-94a515c736d7"
+    },
+    {
+      "id": "55652c7d-ce0f-4b88-acae-f1030b88a513",
+      "name": "Flow",
+      "source": "f1933a2e-7488-4601-9d91-94a515c736d7",
+      "target": "7d742c04"
+    },
+    {
+      "id": "6601636a-8b95-4e82-943e-99b7f1755c19",
+      "name": "Realization",
+      "source": "fec394d2-e96b-4703-a9c0-e6702692cd23",
+      "target": "555548ee"
+    },
+    {
+      "id": "04b513ac-ca54-4836-be9f-9825f839e8af",
+      "name": "Composition",
+      "source": "fec394d2-e96b-4703-a9c0-e6702692cd23",
+      "target": "61a0e48c-4b05-446d-8a28-1dffa856bea9"
+    },
+    {
+      "id": "cae31563-05cb-4c26-8c39-1d91008a1ec1",
+      "name": "Composition",
+      "source": "fec394d2-e96b-4703-a9c0-e6702692cd23",
+      "target": "117d71a8-4896-43e9-8ffc-795e55f37ed9"
+    },
+    {
+      "id": "72dbf578-e560-4a3a-a53e-8571caebacb2",
+      "name": "Realization",
+      "source": "29e3398e",
+      "target": "fec394d2-e96b-4703-a9c0-e6702692cd23"
+    }
+  ],
+  "generalizations": []
+}

@@ -1,0 +1,274 @@
+{
+  "model_id": "ea__XEJVoG5GEeyzq6ra3GZCdA",
+  "classes": [
+    {
+      "id": "_XEMZMG5GEeyzq6ra3GZCdA",
+      "name": "Customer interaction"
+    },
+    {
+      "id": "_XEMZMm5GEeyzq6ra3GZCdA",
+      "name": "Web plataform"
+    },
+    {
+      "id": "_XEMZNG5GEeyzq6ra3GZCdA",
+      "name": "User Mobile"
+    },
+    {
+      "id": "_XEMZNm5GEeyzq6ra3GZCdA",
+      "name": "Presentaci\u00f3n PaaS"
+    },
+    {
+      "id": "_XEMZOG5GEeyzq6ra3GZCdA",
+      "name": "Mobile UI - (JS, Kotlin, Swift )"
+    },
+    {
+      "id": "_XEMZOm5GEeyzq6ra3GZCdA",
+      "name": "Web UI - (JS, HTML, CSS)"
+    },
+    {
+      "id": "_XEMZPG5GEeyzq6ra3GZCdA",
+      "name": "Aplicaci\u00f3n PaaS"
+    },
+    {
+      "id": "_XEMZPm5GEeyzq6ra3GZCdA",
+      "name": "Atuhentication (Basic Auth)"
+    },
+    {
+      "id": "_XEMZQG5GEeyzq6ra3GZCdA",
+      "name": "Data Information (JSON, XMLl)"
+    },
+    {
+      "id": "_XEMZQm5GEeyzq6ra3GZCdA",
+      "name": "Acceso PaaS"
+    },
+    {
+      "id": "_XEMZRG5GEeyzq6ra3GZCdA",
+      "name": "Access PaaS"
+    },
+    {
+      "id": "_XEMZRm5GEeyzq6ra3GZCdA",
+      "name": "Red"
+    },
+    {
+      "id": "_XEMZSG5GEeyzq6ra3GZCdA",
+      "name": "Virtual Network"
+    },
+    {
+      "id": "_XEMZSm5GEeyzq6ra3GZCdA",
+      "name": "Load Balanced"
+    },
+    {
+      "id": "_XEMZTG5GEeyzq6ra3GZCdA",
+      "name": "Load Balanced"
+    },
+    {
+      "id": "_XEMZTm5GEeyzq6ra3GZCdA",
+      "name": "Load Balanced"
+    },
+    {
+      "id": "_XEMZWm5GEeyzq6ra3GZCdA",
+      "name": "App DataLake - Servers"
+    },
+    {
+      "id": "_XEMZXG5GEeyzq6ra3GZCdA",
+      "name": "Payment"
+    },
+    {
+      "id": "_XEMZXm5GEeyzq6ra3GZCdA",
+      "name": "Pagos - Server 1"
+    },
+    {
+      "id": "_XEMZYG5GEeyzq6ra3GZCdA",
+      "name": "Pagos - Server 2"
+    },
+    {
+      "id": "_XEMZYm5GEeyzq6ra3GZCdA",
+      "name": "Control - Server 2"
+    },
+    {
+      "id": "_XEMZZm5GEeyzq6ra3GZCdA",
+      "name": "Pagos - Server 3"
+    },
+    {
+      "id": "_XEMZaG5GEeyzq6ra3GZCdA",
+      "name": "Control of financial products"
+    },
+    {
+      "id": "_XEMZam5GEeyzq6ra3GZCdA",
+      "name": "Control - Server 1"
+    },
+    {
+      "id": "_XEMZbm5GEeyzq6ra3GZCdA",
+      "name": "Benefits"
+    },
+    {
+      "id": "_XEMZcG5GEeyzq6ra3GZCdA",
+      "name": "Benefits - Server 1"
+    },
+    {
+      "id": "_XEMZcm5GEeyzq6ra3GZCdA",
+      "name": "Benefits - Server 2"
+    },
+    {
+      "id": "_XEMZdG5GEeyzq6ra3GZCdA",
+      "name": "Storage"
+    },
+    {
+      "id": "_XEMZdm5GEeyzq6ra3GZCdA",
+      "name": "ERP- Oracle RAC"
+    },
+    {
+      "id": "_XEMZeG5GEeyzq6ra3GZCdA",
+      "name": "CRM - Oracle RAC"
+    },
+    {
+      "id": "_XEMZem5GEeyzq6ra3GZCdA",
+      "name": "Cartera - Oracle RAC"
+    },
+    {
+      "id": "_XEMZfG5GEeyzq6ra3GZCdA",
+      "name": "Cloud Storage from Providers"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_XEMZUG5GEeyzq6ra3GZCdA",
+      "name": "Association",
+      "source": "_XEMZSm5GEeyzq6ra3GZCdA",
+      "target": "_XEMZXm5GEeyzq6ra3GZCdA"
+    },
+    {
+      "id": "_XEMZUm5GEeyzq6ra3GZCdA",
+      "name": "Association",
+      "source": "_XEMZSm5GEeyzq6ra3GZCdA",
+      "target": "_XEMZYG5GEeyzq6ra3GZCdA"
+    },
+    {
+      "id": "_XEMZVG5GEeyzq6ra3GZCdA",
+      "name": "Association",
+      "source": "_XEMZSm5GEeyzq6ra3GZCdA",
+      "target": "_XEMZZm5GEeyzq6ra3GZCdA"
+    },
+    {
+      "id": "_XEMZVm5GEeyzq6ra3GZCdA",
+      "name": "Association",
+      "source": "_XEMZTm5GEeyzq6ra3GZCdA",
+      "target": "_XEMZcG5GEeyzq6ra3GZCdA"
+    },
+    {
+      "id": "_XEMZWG5GEeyzq6ra3GZCdA",
+      "name": "Association",
+      "source": "_XEMZTm5GEeyzq6ra3GZCdA",
+      "target": "_XEMZcm5GEeyzq6ra3GZCdA"
+    },
+    {
+      "id": "_XEMZZG5GEeyzq6ra3GZCdA",
+      "name": "Association",
+      "source": "_XEMZYm5GEeyzq6ra3GZCdA",
+      "target": "_XEMZTG5GEeyzq6ra3GZCdA"
+    },
+    {
+      "id": "_XEMZbG5GEeyzq6ra3GZCdA",
+      "name": "Association",
+      "source": "_XEMZam5GEeyzq6ra3GZCdA",
+      "target": "_XEMZTG5GEeyzq6ra3GZCdA"
+    },
+    {
+      "id": "_XEMZfm5GEeyzq6ra3GZCdA",
+      "name": "Serving",
+      "source": "_XEMZeG5GEeyzq6ra3GZCdA",
+      "target": "_XEMZXG5GEeyzq6ra3GZCdA"
+    },
+    {
+      "id": "_XEMZgG5GEeyzq6ra3GZCdA",
+      "name": "Serving",
+      "source": "_XEMZem5GEeyzq6ra3GZCdA",
+      "target": "_XEMZXG5GEeyzq6ra3GZCdA"
+    },
+    {
+      "id": "_XEMZgm5GEeyzq6ra3GZCdA",
+      "name": "Serving",
+      "source": "_XEMZeG5GEeyzq6ra3GZCdA",
+      "target": "_XEMZaG5GEeyzq6ra3GZCdA"
+    },
+    {
+      "id": "_XEMZhG5GEeyzq6ra3GZCdA",
+      "name": "Serving",
+      "source": "_XEMZdm5GEeyzq6ra3GZCdA",
+      "target": "_XEMZaG5GEeyzq6ra3GZCdA"
+    },
+    {
+      "id": "_XEMZhm5GEeyzq6ra3GZCdA",
+      "name": "Serving",
+      "source": "_XEMZdm5GEeyzq6ra3GZCdA",
+      "target": "_XEMZbm5GEeyzq6ra3GZCdA"
+    },
+    {
+      "id": "_XEMZiG5GEeyzq6ra3GZCdA",
+      "name": "Serving",
+      "source": "_XEMZfG5GEeyzq6ra3GZCdA",
+      "target": "_XEMZbm5GEeyzq6ra3GZCdA"
+    },
+    {
+      "id": "_XEMZim5GEeyzq6ra3GZCdA",
+      "name": "Association",
+      "source": "_XEMZNG5GEeyzq6ra3GZCdA",
+      "target": "_XEMZOG5GEeyzq6ra3GZCdA"
+    },
+    {
+      "id": "_XEMZjG5GEeyzq6ra3GZCdA",
+      "name": "Association",
+      "source": "_XEMZMm5GEeyzq6ra3GZCdA",
+      "target": "_XEMZOm5GEeyzq6ra3GZCdA"
+    },
+    {
+      "id": "_XEMZjm5GEeyzq6ra3GZCdA",
+      "name": "Association",
+      "source": "_XEMZOG5GEeyzq6ra3GZCdA",
+      "target": "_XEMZPm5GEeyzq6ra3GZCdA"
+    },
+    {
+      "id": "_XEMZkG5GEeyzq6ra3GZCdA",
+      "name": "Association",
+      "source": "_XEMZOm5GEeyzq6ra3GZCdA",
+      "target": "_XEMZPm5GEeyzq6ra3GZCdA"
+    },
+    {
+      "id": "_XEMZkm5GEeyzq6ra3GZCdA",
+      "name": "Association",
+      "source": "_XEMZPm5GEeyzq6ra3GZCdA",
+      "target": "_XEMZQG5GEeyzq6ra3GZCdA"
+    },
+    {
+      "id": "_XEMZlG5GEeyzq6ra3GZCdA",
+      "name": "Access",
+      "source": "_XEMZRG5GEeyzq6ra3GZCdA",
+      "target": "_XEMZQG5GEeyzq6ra3GZCdA"
+    },
+    {
+      "id": "_XEMZlm5GEeyzq6ra3GZCdA",
+      "name": "Association",
+      "source": "_XEMZRG5GEeyzq6ra3GZCdA",
+      "target": "_XEMZSG5GEeyzq6ra3GZCdA"
+    },
+    {
+      "id": "_XEMZmG5GEeyzq6ra3GZCdA",
+      "name": "Association",
+      "source": "_XEMZSG5GEeyzq6ra3GZCdA",
+      "target": "_XEMZTG5GEeyzq6ra3GZCdA"
+    },
+    {
+      "id": "_XEMZmm5GEeyzq6ra3GZCdA",
+      "name": "Association",
+      "source": "_XEMZSG5GEeyzq6ra3GZCdA",
+      "target": "_XEMZSm5GEeyzq6ra3GZCdA"
+    },
+    {
+      "id": "_XEMZnG5GEeyzq6ra3GZCdA",
+      "name": "Association",
+      "source": "_XEMZSG5GEeyzq6ra3GZCdA",
+      "target": "_XEMZTm5GEeyzq6ra3GZCdA"
+    }
+  ],
+  "generalizations": []
+}

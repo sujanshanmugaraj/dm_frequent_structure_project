@@ -1,0 +1,196 @@
+{
+  "model_id": "ea__AZb0kKziEe2vW5IAILnJcQ",
+  "classes": [
+    {
+      "id": "_aT4bsI8SEDuemesZNDqwog",
+      "name": "Comprador"
+    },
+    {
+      "id": "_bflZ0I8SEDuemesZNDqwog",
+      "name": "S1-Abastecimiento productos"
+    },
+    {
+      "id": "_gcTygI8SEDuemesZNDqwog",
+      "name": "Proveedor"
+    },
+    {
+      "id": "_hhX9II8SEDuemesZNDqwog",
+      "name": "Empleado"
+    },
+    {
+      "id": "_x9ntII8SEDuemesZNDqwog",
+      "name": "S2-Obtener productos mediante      las tiendas f\u00edsicas "
+    },
+    {
+      "id": "_08R2oI8SEDuemesZNDqwog",
+      "name": "S3-Atenci\u00f3n al cliente durante la selecci\u00f3n de productos"
+    },
+    {
+      "id": "_giTa4I8UEDuemesZNDqwog",
+      "name": "Creador"
+    },
+    {
+      "id": "_ib2WcI8UEDuemesZNDqwog",
+      "name": "Backer"
+    },
+    {
+      "id": "_uJaJwI8UEDuemesZNDqwog",
+      "name": "Subir proyecto"
+    },
+    {
+      "id": "_vXftgI8UEDuemesZNDqwog",
+      "name": "Apoyar proyecto"
+    },
+    {
+      "id": "_WuilUI8VEDuemesZNDqwog",
+      "name": "Plataforma"
+    },
+    {
+      "id": "_co1ZgI8VEDuemesZNDqwog",
+      "name": "Bien F\u00edsico o Digital"
+    },
+    {
+      "id": "_xJcW0I8VEDuemesZNDqwog",
+      "name": "Productos f\u00edsicos de terceros"
+    },
+    {
+      "id": "_KfRWoI8WEDuemesZNDqwog",
+      "name": "Servicio: Atenci\u00f3n al cliente "
+    }
+  ],
+  "associations": [
+    {
+      "id": "_AT-HoI8TEDuemesZNDqwog",
+      "name": "Assignment",
+      "source": "_hhX9II8SEDuemesZNDqwog",
+      "target": "_08R2oI8SEDuemesZNDqwog"
+    },
+    {
+      "id": "_BQyVMI8TEDuemesZNDqwog",
+      "name": "Triggering",
+      "source": "_hhX9II8SEDuemesZNDqwog",
+      "target": "_08R2oI8SEDuemesZNDqwog"
+    },
+    {
+      "id": "_DhyHcI8TEDuemesZNDqwog",
+      "name": "Assignment",
+      "source": "_hhX9II8SEDuemesZNDqwog",
+      "target": "_08R2oI8SEDuemesZNDqwog"
+    },
+    {
+      "id": "_epR5MI8TEDuemesZNDqwog",
+      "name": "Association",
+      "source": "_aT4bsI8SEDuemesZNDqwog",
+      "target": "_x9ntII8SEDuemesZNDqwog"
+    },
+    {
+      "id": "_fdngMI8TEDuemesZNDqwog",
+      "name": "Serving",
+      "source": "_aT4bsI8SEDuemesZNDqwog",
+      "target": "_x9ntII8SEDuemesZNDqwog"
+    },
+    {
+      "id": "_gXtw8I8TEDuemesZNDqwog",
+      "name": "Flow",
+      "source": "_aT4bsI8SEDuemesZNDqwog",
+      "target": "_x9ntII8SEDuemesZNDqwog"
+    },
+    {
+      "id": "_hEA2QI8TEDuemesZNDqwog",
+      "name": "Assignment",
+      "source": "_aT4bsI8SEDuemesZNDqwog",
+      "target": "_x9ntII8SEDuemesZNDqwog"
+    },
+    {
+      "id": "_kUwOQI8TEDuemesZNDqwog",
+      "name": "Realization",
+      "source": "_aT4bsI8SEDuemesZNDqwog",
+      "target": "_x9ntII8SEDuemesZNDqwog"
+    },
+    {
+      "id": "_llmyII8TEDuemesZNDqwog",
+      "name": "Realization",
+      "source": "_aT4bsI8SEDuemesZNDqwog",
+      "target": "_x9ntII8SEDuemesZNDqwog"
+    },
+    {
+      "id": "_mU3r4I8TEDuemesZNDqwog",
+      "name": "Triggering",
+      "source": "_aT4bsI8SEDuemesZNDqwog",
+      "target": "_x9ntII8SEDuemesZNDqwog"
+    },
+    {
+      "id": "_nVKEMI8TEDuemesZNDqwog",
+      "name": "Assignment",
+      "source": "_aT4bsI8SEDuemesZNDqwog",
+      "target": "_x9ntII8SEDuemesZNDqwog"
+    },
+    {
+      "id": "_qc208I8TEDuemesZNDqwog",
+      "name": "Assignment",
+      "source": "_gcTygI8SEDuemesZNDqwog",
+      "target": "_bflZ0I8SEDuemesZNDqwog"
+    },
+    {
+      "id": "_wuYA4I8UEDuemesZNDqwog",
+      "name": "Association",
+      "source": "_giTa4I8UEDuemesZNDqwog",
+      "target": "_uJaJwI8UEDuemesZNDqwog"
+    },
+    {
+      "id": "_8p8bAI8UEDuemesZNDqwog",
+      "name": "Assignment",
+      "source": "_giTa4I8UEDuemesZNDqwog",
+      "target": "_uJaJwI8UEDuemesZNDqwog"
+    },
+    {
+      "id": "_9LdMoI8UEDuemesZNDqwog",
+      "name": "Assignment",
+      "source": "_ib2WcI8UEDuemesZNDqwog",
+      "target": "_vXftgI8UEDuemesZNDqwog"
+    },
+    {
+      "id": "_cDi7II8VEDuemesZNDqwog",
+      "name": "Access",
+      "source": "_uJaJwI8UEDuemesZNDqwog",
+      "target": "_WuilUI8VEDuemesZNDqwog"
+    },
+    {
+      "id": "_hc6zkI8VEDuemesZNDqwog",
+      "name": "Association",
+      "source": "_vXftgI8UEDuemesZNDqwog",
+      "target": "_co1ZgI8VEDuemesZNDqwog"
+    },
+    {
+      "id": "_jV9Y0I8VEDuemesZNDqwog",
+      "name": "Association",
+      "source": "_vXftgI8UEDuemesZNDqwog",
+      "target": "_co1ZgI8VEDuemesZNDqwog"
+    },
+    {
+      "id": "_0NAOcI8VEDuemesZNDqwog",
+      "name": "Association",
+      "source": "_bflZ0I8SEDuemesZNDqwog",
+      "target": "_xJcW0I8VEDuemesZNDqwog"
+    },
+    {
+      "id": "_1keXsI8VEDuemesZNDqwog",
+      "name": "Association",
+      "source": "_x9ntII8SEDuemesZNDqwog",
+      "target": "_xJcW0I8VEDuemesZNDqwog"
+    },
+    {
+      "id": "_MAlYYI8WEDuemesZNDqwog",
+      "name": "Association",
+      "source": "_08R2oI8SEDuemesZNDqwog",
+      "target": "_KfRWoI8WEDuemesZNDqwog"
+    },
+    {
+      "id": "_Oh9wAI8WEDuemesZNDqwog",
+      "name": "Association",
+      "source": "_uJaJwI8UEDuemesZNDqwog",
+      "target": "_WuilUI8VEDuemesZNDqwog"
+    }
+  ],
+  "generalizations": []
+}

@@ -1,0 +1,154 @@
+{
+  "model_id": "ea__ELXbYDy6Eeyo8oS76GR6Gg",
+  "classes": [
+    {
+      "id": "_c2TNUB7oEDqwIfxY5erVwQ",
+      "name": "Modelo de cumplimiento"
+    },
+    {
+      "id": "_jHNKsB7oEDqwIfxY5erVwQ",
+      "name": "Estrategia tecnol\u00f3gica"
+    },
+    {
+      "id": "_kYfzcB7oEDqwIfxY5erVwQ",
+      "name": "Endomarketing"
+    },
+    {
+      "id": "_n-r3AB7oEDqwIfxY5erVwQ",
+      "name": "Manufactura"
+    },
+    {
+      "id": "_pokl8B7oEDqwIfxY5erVwQ",
+      "name": "Adquisici\u00f3n"
+    },
+    {
+      "id": "_4SjxUB7sEDqwIfxY5erVwQ",
+      "name": "Costo, calidad y criterios de cronograma para la selecci\u00f3n de proveedoresControl de calidad y pruebas de pureza e identidad.Pesaje y estadificaci\u00f3n de materias primas en planta"
+    },
+    {
+      "id": "_IizssB7tEDqwIfxY5erVwQ",
+      "name": "Producci\u00f3n"
+    },
+    {
+      "id": "_JqhtQB7uEDqwIfxY5erVwQ",
+      "name": "Tipos de plantas manufactureras:"
+    },
+    {
+      "id": "_NHj00B7uEDqwIfxY5erVwQ",
+      "name": "Lote/producci\u00f3n continua"
+    },
+    {
+      "id": "_TymJcB7uEDqwIfxY5erVwQ",
+      "name": "I & DDe ingrediente farmac\u00e9utico activo (API)Formulaci\u00f3nContrato"
+    },
+    {
+      "id": "_bRHJcB7uEDqwIfxY5erVwQ",
+      "name": "Distribuci\u00f3n"
+    },
+    {
+      "id": "_gLG-QB7uEDqwIfxY5erVwQ",
+      "name": "Almacenaje"
+    },
+    {
+      "id": "_hz9LYB7uEDqwIfxY5erVwQ",
+      "name": "Transportaci\u00f3n"
+    },
+    {
+      "id": "_tBdloB7uEDqwIfxY5erVwQ",
+      "name": "Productos por insourcing o outsourcing a los distribuidores primarios"
+    },
+    {
+      "id": "_uiiW0B7uEDqwIfxY5erVwQ",
+      "name": "Gesti\u00f3n de almac\u00e9n para cumplir:"
+    },
+    {
+      "id": "_8TlE0B7uEDqwIfxY5erVwQ",
+      "name": "CalidadProtecci\u00f3nSeguridadTrazabilidad"
+    },
+    {
+      "id": "_F-Bw4B7vEDqwIfxY5erVwQ",
+      "name": "De los distribuidores primarios a los distribuidores secundarios o almacenes."
+    },
+    {
+      "id": "_UPtGwB7vEDqwIfxY5erVwQ",
+      "name": "Log\u00edstica en la cadena de suministros"
+    },
+    {
+      "id": "_fLp28B7vEDqwIfxY5erVwQ",
+      "name": "Protecci\u00f3nSeguridadEficiencia"
+    }
+  ],
+  "associations": [],
+  "generalizations": [
+    {
+      "id": "_0IAZQB7oEDqwIfxY5erVwQ",
+      "child": "_n-r3AB7oEDqwIfxY5erVwQ",
+      "parent": "_pokl8B7oEDqwIfxY5erVwQ"
+    },
+    {
+      "id": "_D_UTYB7tEDqwIfxY5erVwQ",
+      "child": "_pokl8B7oEDqwIfxY5erVwQ",
+      "parent": "_4SjxUB7sEDqwIfxY5erVwQ"
+    },
+    {
+      "id": "_CzAb0B7uEDqwIfxY5erVwQ",
+      "child": "_n-r3AB7oEDqwIfxY5erVwQ",
+      "parent": "_IizssB7tEDqwIfxY5erVwQ"
+    },
+    {
+      "id": "_POHRoB7uEDqwIfxY5erVwQ",
+      "child": "_IizssB7tEDqwIfxY5erVwQ",
+      "parent": "_JqhtQB7uEDqwIfxY5erVwQ"
+    },
+    {
+      "id": "_Pu64oB7uEDqwIfxY5erVwQ",
+      "child": "_IizssB7tEDqwIfxY5erVwQ",
+      "parent": "_NHj00B7uEDqwIfxY5erVwQ"
+    },
+    {
+      "id": "_WoUZYB7uEDqwIfxY5erVwQ",
+      "child": "_JqhtQB7uEDqwIfxY5erVwQ",
+      "parent": "_TymJcB7uEDqwIfxY5erVwQ"
+    },
+    {
+      "id": "_qGLgQB7uEDqwIfxY5erVwQ",
+      "child": "_bRHJcB7uEDqwIfxY5erVwQ",
+      "parent": "_gLG-QB7uEDqwIfxY5erVwQ"
+    },
+    {
+      "id": "_qm5AoB7uEDqwIfxY5erVwQ",
+      "child": "_bRHJcB7uEDqwIfxY5erVwQ",
+      "parent": "_hz9LYB7uEDqwIfxY5erVwQ"
+    },
+    {
+      "id": "_z6zcAB7uEDqwIfxY5erVwQ",
+      "child": "_gLG-QB7uEDqwIfxY5erVwQ",
+      "parent": "_uiiW0B7uEDqwIfxY5erVwQ"
+    },
+    {
+      "id": "_0Uw0IB7uEDqwIfxY5erVwQ",
+      "child": "_gLG-QB7uEDqwIfxY5erVwQ",
+      "parent": "_tBdloB7uEDqwIfxY5erVwQ"
+    },
+    {
+      "id": "_90tgYB7uEDqwIfxY5erVwQ",
+      "child": "_uiiW0B7uEDqwIfxY5erVwQ",
+      "parent": "_8TlE0B7uEDqwIfxY5erVwQ"
+    },
+    {
+      "id": "_KJazQB7vEDqwIfxY5erVwQ",
+      "child": "_hz9LYB7uEDqwIfxY5erVwQ",
+      "parent": "_F-Bw4B7vEDqwIfxY5erVwQ"
+    },
+    {
+      "id": "_W7Yp4B7vEDqwIfxY5erVwQ",
+      "child": "_hz9LYB7uEDqwIfxY5erVwQ",
+      "parent": "_UPtGwB7vEDqwIfxY5erVwQ"
+    },
+    {
+      "id": "_gyTEoB7vEDqwIfxY5erVwQ",
+      "child": "_UPtGwB7vEDqwIfxY5erVwQ",
+      "parent": "_fLp28B7vEDqwIfxY5erVwQ"
+    }
+  ]
+}

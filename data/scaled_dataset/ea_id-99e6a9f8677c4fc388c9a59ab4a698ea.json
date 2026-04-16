@@ -1,0 +1,633 @@
+{
+  "model_id": "ea_id-99e6a9f8677c4fc388c9a59ab4a698ea",
+  "classes": [
+    {
+      "id": "id-65871c8993594934b09a819fbd0edb40",
+      "name": "Due\u00f1o-Propietario"
+    },
+    {
+      "id": "id-988aadc0befa4bdf97145b3d61398708",
+      "name": "Empleado"
+    },
+    {
+      "id": "id-a6f501d9947c45b09dcf3e8e91f7d372",
+      "name": "Tendero"
+    },
+    {
+      "id": "id-896098f3ccea4871ad3693cbf9b86fe6",
+      "name": "Despacho de mercanc\u00eda"
+    },
+    {
+      "id": "id-2bd9715254614c639e60b31a0a2df8de",
+      "name": "Business Interface"
+    },
+    {
+      "id": "id-b4cfbed9ce03413e832e9bfeec40d03b",
+      "name": "Domiciliario"
+    },
+    {
+      "id": "id-c9bc59b959304843b60d9e6e16732640",
+      "name": "solicitar pedido"
+    },
+    {
+      "id": "id-5e94dbb1f3b74ae791e83334bf564c85",
+      "name": "Despacho de Pedidos"
+    },
+    {
+      "id": "id-27f9bbc96d924cccb3cffa89fb98fd62",
+      "name": "Entrega de Pedido"
+    },
+    {
+      "id": "id-e67434582ab543fbab38192959ce839b",
+      "name": "Pagos"
+    },
+    {
+      "id": "id-224f3864fd0d4984b2c23777a7fb5b0c",
+      "name": "GEsti\u00f3n Clientes"
+    },
+    {
+      "id": "id-6c2de632495045d6ac83864e9f3d10a1",
+      "name": "Gesti\u00f3n de Pedidos"
+    },
+    {
+      "id": "id-efea5a6861b94be48491d15950703fd8",
+      "name": "Recepci\u00f3n Pedido"
+    },
+    {
+      "id": "id-60d0f42a2d624c94841c4aa79365d6fb",
+      "name": "Preparaci\u00f3n Pedido"
+    },
+    {
+      "id": "id-30dd3971551c4e6e9ab998a8310aaaf7",
+      "name": "Despacho del Pedido"
+    },
+    {
+      "id": "id-efd9c7b3a84a49b484e9e129bb52f7d6",
+      "name": "Venta Productos"
+    },
+    {
+      "id": "id-812977c5a045459689667f954c6abbff",
+      "name": "Business Role"
+    },
+    {
+      "id": "id-c21a4fa75f5942f5a68319c696e03dff",
+      "name": "Vender Productos"
+    },
+    {
+      "id": "id-6ff0c86d3d7f41f59778284b589e476b",
+      "name": "Recepci\u00f3n de Pedido"
+    },
+    {
+      "id": "id-ec54ad3242864fb2a317bba056938eb9",
+      "name": "Entregar venta"
+    },
+    {
+      "id": "id-ac616738d8834256951c98281565962f",
+      "name": "Venta de Productos"
+    },
+    {
+      "id": "id-f5f7d750ec9341ed9813e1f9a20cdb87",
+      "name": "Business Service"
+    },
+    {
+      "id": "id-b0b8d423e8cc4e2da98e82f7a1ff9b35",
+      "name": "Pedidos en Linea"
+    },
+    {
+      "id": "id-f05e6246372d4225b432e7b0e66a79ff",
+      "name": "Acceso al Sistema"
+    },
+    {
+      "id": "id-b9efa331812345a38b1ecefcf1b5d3c2",
+      "name": "Registro de pedidos"
+    },
+    {
+      "id": "id-52aa3b608da44546977c5883ddadccd6",
+      "name": "Pedidos"
+    },
+    {
+      "id": "id-986d73cce6eb42b8b742d382c05e3507",
+      "name": "Application Interface"
+    },
+    {
+      "id": "id-4067b554c609490f871b0117d6358615",
+      "name": "GUI Tienda"
+    },
+    {
+      "id": "id-350fe1bfe8c74c4288da2581d7690391",
+      "name": "Control de Acceso"
+    },
+    {
+      "id": "id-dacbd221d62a400c9d3367ac9c56ab17",
+      "name": "Gestor de Env\u00edos"
+    },
+    {
+      "id": "id-599808db85a341758c50a167b7172def",
+      "name": "Gestor de Pedidos"
+    },
+    {
+      "id": "id-ba02af2d48b3400280d774dd59d7992b",
+      "name": "Gestor de Usuarios"
+    },
+    {
+      "id": "id-54c1085efd444ce9a27c34f30986a064",
+      "name": "Gestor de Inventarios"
+    },
+    {
+      "id": "id-9078c5729e80439ea0465b4445781882",
+      "name": "Control de Acceso"
+    },
+    {
+      "id": "id-d8ecc5e9e1c845a395cff46192730f80",
+      "name": "Consultar estado del Pedido"
+    },
+    {
+      "id": "id-24857c8e30e042febe9bccd81252df83",
+      "name": "Historial Pedidos"
+    },
+    {
+      "id": "id-b11699e0a2ba46a1952f43a0db7bb084",
+      "name": "Realizar PEdido"
+    },
+    {
+      "id": "id-46eff281e1414a0b806e624016312a2f",
+      "name": "Actualizacion de Inventario"
+    },
+    {
+      "id": "id-75d6dd2996364935bb3ec51332b6987a",
+      "name": "Venta"
+    },
+    {
+      "id": "id-13fd6a6ef9d34b9b8aa86e49e273ffad",
+      "name": "Administraci\u00f3n"
+    },
+    {
+      "id": "id-fee6d85d6e274905803c3206cbffde72",
+      "name": "Actualizaci\u00f3n"
+    },
+    {
+      "id": "id-c8dba9bbb45142e29710d8964aebfcc7",
+      "name": "env\u00edos"
+    },
+    {
+      "id": "id-5a9b927798874151a72f26d505e160dc",
+      "name": "Gestionar estado de Pedidos"
+    },
+    {
+      "id": "id-6dc4c09d78a44041888e975646494ae7",
+      "name": "Gestionar Pedido"
+    },
+    {
+      "id": "id-86e89c971568437eb18525ff8fce0e7a",
+      "name": "Confianza en la entrega de productos"
+    },
+    {
+      "id": "id-ec2e60c6ba9749d9b50ddeff37003253",
+      "name": "Registro de Pedidos"
+    },
+    {
+      "id": "id-60a561c9728045f09355b423f69e557d",
+      "name": "Location"
+    },
+    {
+      "id": "id-aea9b1b7bb82441d8cc6556c2b835297",
+      "name": "Venta de Pedidos"
+    },
+    {
+      "id": "id-5e11cfeb61a64cf687da96878912ad24",
+      "name": "Front Office"
+    },
+    {
+      "id": "id-feeb2336a3114f8b908e79076577c90c",
+      "name": "Back Office"
+    }
+  ],
+  "associations": [
+    {
+      "id": "id-cfdf0cefd959432280071ee9f3c5a98e",
+      "name": "Association",
+      "source": "id-65871c8993594934b09a819fbd0edb40",
+      "target": "id-a6f501d9947c45b09dcf3e8e91f7d372"
+    },
+    {
+      "id": "id-acc10d16fd3f46caaa30af9263aacfde",
+      "name": "Association",
+      "source": "id-988aadc0befa4bdf97145b3d61398708",
+      "target": "id-a6f501d9947c45b09dcf3e8e91f7d372"
+    },
+    {
+      "id": "id-4620a1b92c4b4cd99c0cfbd14a7e1043",
+      "name": "Association",
+      "source": "id-a6f501d9947c45b09dcf3e8e91f7d372",
+      "target": "id-2bd9715254614c639e60b31a0a2df8de"
+    },
+    {
+      "id": "id-ae82d7c19f854b6591f9a0d85bf8c3db",
+      "name": "Aggregation",
+      "source": "id-896098f3ccea4871ad3693cbf9b86fe6",
+      "target": "id-a6f501d9947c45b09dcf3e8e91f7d372"
+    },
+    {
+      "id": "id-bd460d8a6a77485686b134a5d875c11f",
+      "name": "Aggregation",
+      "source": "id-896098f3ccea4871ad3693cbf9b86fe6",
+      "target": "id-b4cfbed9ce03413e832e9bfeec40d03b"
+    },
+    {
+      "id": "id-9803fa88800643aaa2071ba533655b11",
+      "name": "Association",
+      "source": "id-988aadc0befa4bdf97145b3d61398708",
+      "target": "id-b4cfbed9ce03413e832e9bfeec40d03b"
+    },
+    {
+      "id": "id-909bc7bd95974876bf7e13b081fff4a2",
+      "name": "Association",
+      "source": "id-65871c8993594934b09a819fbd0edb40",
+      "target": "id-b4cfbed9ce03413e832e9bfeec40d03b"
+    },
+    {
+      "id": "id-c747b40686164a3c8007ccb99dff45a9",
+      "name": "Composition",
+      "source": "id-60a561c9728045f09355b423f69e557d",
+      "target": "id-c9bc59b959304843b60d9e6e16732640"
+    },
+    {
+      "id": "id-52985b5a87a64488a9da66eeda726435",
+      "name": "Composition",
+      "source": "id-60a561c9728045f09355b423f69e557d",
+      "target": "id-65871c8993594934b09a819fbd0edb40"
+    },
+    {
+      "id": "id-426393e6fadf416389987377348565d4",
+      "name": "Association",
+      "source": "id-2bd9715254614c639e60b31a0a2df8de",
+      "target": "id-c9bc59b959304843b60d9e6e16732640"
+    },
+    {
+      "id": "id-d977ae4c550a491fab364684b7c67845",
+      "name": "Composition",
+      "source": "id-60a561c9728045f09355b423f69e557d",
+      "target": "id-b9efa331812345a38b1ecefcf1b5d3c2"
+    },
+    {
+      "id": "id-dba5e5c184464e8ab1b0f1714e275959",
+      "name": "Composition",
+      "source": "id-60a561c9728045f09355b423f69e557d",
+      "target": "id-52aa3b608da44546977c5883ddadccd6"
+    },
+    {
+      "id": "id-4d842861684641669095a96d441ef946",
+      "name": "Composition",
+      "source": "id-52aa3b608da44546977c5883ddadccd6",
+      "target": "id-b9efa331812345a38b1ecefcf1b5d3c2"
+    },
+    {
+      "id": "id-4d34013e30fc4f31b0d05dcfbf80526c",
+      "name": "Association",
+      "source": "id-52aa3b608da44546977c5883ddadccd6",
+      "target": "id-c9bc59b959304843b60d9e6e16732640"
+    },
+    {
+      "id": "id-d5ae69f974694672b3d0e8b02f301d38",
+      "name": "Triggering",
+      "source": "id-27f9bbc96d924cccb3cffa89fb98fd62",
+      "target": "id-5e94dbb1f3b74ae791e83334bf564c85"
+    },
+    {
+      "id": "id-5eac24b8a2d34d239b03c8b1ce4e6e12",
+      "name": "Association",
+      "source": "id-27f9bbc96d924cccb3cffa89fb98fd62",
+      "target": "id-b4cfbed9ce03413e832e9bfeec40d03b"
+    },
+    {
+      "id": "id-ea843608f4ad4ae797889ae32b64179b",
+      "name": "Association",
+      "source": "id-a6f501d9947c45b09dcf3e8e91f7d372",
+      "target": "id-27f9bbc96d924cccb3cffa89fb98fd62"
+    },
+    {
+      "id": "id-86b6d4316ba34a34a5cbbcc56771b493",
+      "name": "Association",
+      "source": "id-a6f501d9947c45b09dcf3e8e91f7d372",
+      "target": "id-6c2de632495045d6ac83864e9f3d10a1"
+    },
+    {
+      "id": "id-5de89d3d9b04454492d4d80e7ba81014",
+      "name": "Association",
+      "source": "id-a6f501d9947c45b09dcf3e8e91f7d372",
+      "target": "id-224f3864fd0d4984b2c23777a7fb5b0c"
+    },
+    {
+      "id": "id-2853035abd434fc99b3408be29bb89cb",
+      "name": "Association",
+      "source": "id-a6f501d9947c45b09dcf3e8e91f7d372",
+      "target": "id-e67434582ab543fbab38192959ce839b"
+    },
+    {
+      "id": "id-9e1231aad3d345cb855b624d9f0952d5",
+      "name": "Association",
+      "source": "id-5e94dbb1f3b74ae791e83334bf564c85",
+      "target": "id-a6f501d9947c45b09dcf3e8e91f7d372"
+    },
+    {
+      "id": "id-69489d0e9194409dbb946c1c85150a50",
+      "name": "Triggering",
+      "source": "id-efea5a6861b94be48491d15950703fd8",
+      "target": "id-60d0f42a2d624c94841c4aa79365d6fb"
+    },
+    {
+      "id": "id-557b941a9b8949cab5560207a96526c2",
+      "name": "Triggering",
+      "source": "id-60d0f42a2d624c94841c4aa79365d6fb",
+      "target": "id-30dd3971551c4e6e9ab998a8310aaaf7"
+    },
+    {
+      "id": "id-2cd8a3f085b042c9b163b3bea3809fc6",
+      "name": "Triggering",
+      "source": "id-6ff0c86d3d7f41f59778284b589e476b",
+      "target": "id-efd9c7b3a84a49b484e9e129bb52f7d6"
+    },
+    {
+      "id": "id-a32610a621794500a21529706d111d5a",
+      "name": "Triggering",
+      "source": "id-efd9c7b3a84a49b484e9e129bb52f7d6",
+      "target": "id-ec54ad3242864fb2a317bba056938eb9"
+    },
+    {
+      "id": "id-aa51601f806c4b28bbd691d9e908df30",
+      "name": "Realization",
+      "source": "id-efd9c7b3a84a49b484e9e129bb52f7d6",
+      "target": "id-c21a4fa75f5942f5a68319c696e03dff"
+    },
+    {
+      "id": "id-af1b3791f1ca4a07aff03c757f3d2d7e",
+      "name": "Composition",
+      "source": "id-efd9c7b3a84a49b484e9e129bb52f7d6",
+      "target": "id-30dd3971551c4e6e9ab998a8310aaaf7"
+    },
+    {
+      "id": "id-138864e52680402bb94e1ce655ac5ab4",
+      "name": "Composition",
+      "source": "id-efd9c7b3a84a49b484e9e129bb52f7d6",
+      "target": "id-60d0f42a2d624c94841c4aa79365d6fb"
+    },
+    {
+      "id": "id-f68ebc5a5f2845a8869d1464aa79a38f",
+      "name": "Composition",
+      "source": "id-efd9c7b3a84a49b484e9e129bb52f7d6",
+      "target": "id-efea5a6861b94be48491d15950703fd8"
+    },
+    {
+      "id": "id-50acd33d4fa54bb48366be8ba6b357bd",
+      "name": "Association",
+      "source": "id-a6f501d9947c45b09dcf3e8e91f7d372",
+      "target": "id-30dd3971551c4e6e9ab998a8310aaaf7"
+    },
+    {
+      "id": "id-d7b2f934cf7b4f3eaf06e05b19e0e0de",
+      "name": "Aggregation",
+      "source": "id-b0b8d423e8cc4e2da98e82f7a1ff9b35",
+      "target": "id-c21a4fa75f5942f5a68319c696e03dff"
+    },
+    {
+      "id": "id-3d22225f59fa4ff9bee88b843989dbd3",
+      "name": "Association",
+      "source": "id-b4cfbed9ce03413e832e9bfeec40d03b",
+      "target": "id-e67434582ab543fbab38192959ce839b"
+    },
+    {
+      "id": "id-fb1b48956a95447d8fc0e3089c427c43",
+      "name": "Association",
+      "source": "id-86e89c971568437eb18525ff8fce0e7a",
+      "target": "id-b0b8d423e8cc4e2da98e82f7a1ff9b35"
+    },
+    {
+      "id": "id-ac76aae5bf844a46b670290821dc1e1c",
+      "name": "Association",
+      "source": "id-b0b8d423e8cc4e2da98e82f7a1ff9b35",
+      "target": "id-ec2e60c6ba9749d9b50ddeff37003253"
+    },
+    {
+      "id": "id-1ad8447ddcdd4f1bab0d86ddcd553361",
+      "name": "Aggregation",
+      "source": "id-b0b8d423e8cc4e2da98e82f7a1ff9b35",
+      "target": "id-f05e6246372d4225b432e7b0e66a79ff"
+    },
+    {
+      "id": "id-69fc01ea49b94f02beb696a28a1f9f3c",
+      "name": "Association",
+      "source": "id-350fe1bfe8c74c4288da2581d7690391",
+      "target": "id-9078c5729e80439ea0465b4445781882"
+    },
+    {
+      "id": "id-6a135adbe26748dfb33b34a1a0354899",
+      "name": "Association",
+      "source": "id-599808db85a341758c50a167b7172def",
+      "target": "id-d8ecc5e9e1c845a395cff46192730f80"
+    },
+    {
+      "id": "id-67b73e66864b41d39ef6a8f64192be62",
+      "name": "Association",
+      "source": "id-599808db85a341758c50a167b7172def",
+      "target": "id-24857c8e30e042febe9bccd81252df83"
+    },
+    {
+      "id": "id-6689458029854ed69e8aa23489cbe13d",
+      "name": "Association",
+      "source": "id-54c1085efd444ce9a27c34f30986a064",
+      "target": "id-24857c8e30e042febe9bccd81252df83"
+    },
+    {
+      "id": "id-7c7d463524e34c0e9414b899d9240273",
+      "name": "Association",
+      "source": "id-24857c8e30e042febe9bccd81252df83",
+      "target": "id-ba02af2d48b3400280d774dd59d7992b"
+    },
+    {
+      "id": "id-29868e937ab84f6c80cd18ee8f39c4b5",
+      "name": "Association",
+      "source": "id-b11699e0a2ba46a1952f43a0db7bb084",
+      "target": "id-599808db85a341758c50a167b7172def"
+    },
+    {
+      "id": "id-b1a8ba50795541e9a40852fe30919e37",
+      "name": "Association",
+      "source": "id-46eff281e1414a0b806e624016312a2f",
+      "target": "id-54c1085efd444ce9a27c34f30986a064"
+    },
+    {
+      "id": "id-a837a61dbbaa4649a123cb5c13ed20f7",
+      "name": "Association",
+      "source": "id-599808db85a341758c50a167b7172def",
+      "target": "id-46eff281e1414a0b806e624016312a2f"
+    },
+    {
+      "id": "id-6afbcbf6807946d1a0402fdfbfc7ba1e",
+      "name": "Association",
+      "source": "id-d8ecc5e9e1c845a395cff46192730f80",
+      "target": "id-dacbd221d62a400c9d3367ac9c56ab17"
+    },
+    {
+      "id": "id-d75e654a4a4b4361af23acb1e836d339",
+      "name": "Realization",
+      "source": "id-4067b554c609490f871b0117d6358615",
+      "target": "id-350fe1bfe8c74c4288da2581d7690391"
+    },
+    {
+      "id": "id-6c59d7e8714e4d14ba1a6fd66493949b",
+      "name": "Realization",
+      "source": "id-350fe1bfe8c74c4288da2581d7690391",
+      "target": "id-4067b554c609490f871b0117d6358615"
+    },
+    {
+      "id": "id-2b569aef50c542cb9a2ca9c02cc5b063",
+      "name": "Serving",
+      "source": "id-599808db85a341758c50a167b7172def",
+      "target": "id-350fe1bfe8c74c4288da2581d7690391"
+    },
+    {
+      "id": "id-9000e43b535d4660bbe1861a0e92ee1d",
+      "name": "Realization",
+      "source": "id-dacbd221d62a400c9d3367ac9c56ab17",
+      "target": "id-350fe1bfe8c74c4288da2581d7690391"
+    },
+    {
+      "id": "id-65e3bcfe54284144bbb148952c5e3af7",
+      "name": "Serving",
+      "source": "id-dacbd221d62a400c9d3367ac9c56ab17",
+      "target": "id-350fe1bfe8c74c4288da2581d7690391"
+    },
+    {
+      "id": "id-92fe12781b594b2e8fa776dbdc05575a",
+      "name": "Composition",
+      "source": "id-5e11cfeb61a64cf687da96878912ad24",
+      "target": "id-4067b554c609490f871b0117d6358615"
+    },
+    {
+      "id": "id-dc8148fa44044a9e81057b46c46b273f",
+      "name": "Composition",
+      "source": "id-feeb2336a3114f8b908e79076577c90c",
+      "target": "id-dacbd221d62a400c9d3367ac9c56ab17"
+    },
+    {
+      "id": "id-95ae46943908428c91a96fabf82d3d34",
+      "name": "Composition",
+      "source": "id-feeb2336a3114f8b908e79076577c90c",
+      "target": "id-54c1085efd444ce9a27c34f30986a064"
+    },
+    {
+      "id": "id-d9408f01e6b84d929f7f30e2c3271105",
+      "name": "Composition",
+      "source": "id-feeb2336a3114f8b908e79076577c90c",
+      "target": "id-599808db85a341758c50a167b7172def"
+    },
+    {
+      "id": "id-975a2a7310454bd0aebec6fde5c8a855",
+      "name": "Composition",
+      "source": "id-feeb2336a3114f8b908e79076577c90c",
+      "target": "id-ba02af2d48b3400280d774dd59d7992b"
+    },
+    {
+      "id": "id-b284c7fd2c7d41868b172b64b3ef1e12",
+      "name": "Composition",
+      "source": "id-feeb2336a3114f8b908e79076577c90c",
+      "target": "id-52aa3b608da44546977c5883ddadccd6"
+    },
+    {
+      "id": "id-0edf51bfbafa4b44b6f2025bb06747a8",
+      "name": "Composition",
+      "source": "id-feeb2336a3114f8b908e79076577c90c",
+      "target": "id-350fe1bfe8c74c4288da2581d7690391"
+    },
+    {
+      "id": "id-fcc2b2ce6286472889bc041bb4b9bb43",
+      "name": "Association",
+      "source": "id-13fd6a6ef9d34b9b8aa86e49e273ffad",
+      "target": "id-ba02af2d48b3400280d774dd59d7992b"
+    },
+    {
+      "id": "id-2829d5bb030b410caaa1020ddd218fc7",
+      "name": "Association",
+      "source": "id-13fd6a6ef9d34b9b8aa86e49e273ffad",
+      "target": "id-4067b554c609490f871b0117d6358615"
+    },
+    {
+      "id": "id-ece6c70f609840b2a2d731abd19a5705",
+      "name": "Association",
+      "source": "id-4067b554c609490f871b0117d6358615",
+      "target": "id-75d6dd2996364935bb3ec51332b6987a"
+    },
+    {
+      "id": "id-1cf434cd17cd412db915ca4482978a04",
+      "name": "Association",
+      "source": "id-75d6dd2996364935bb3ec51332b6987a",
+      "target": "id-599808db85a341758c50a167b7172def"
+    },
+    {
+      "id": "id-64cb24884e844d46a9490605cb2ccd20",
+      "name": "Association",
+      "source": "id-4067b554c609490f871b0117d6358615",
+      "target": "id-fee6d85d6e274905803c3206cbffde72"
+    },
+    {
+      "id": "id-09a8d4cf87e646e6b76e4722a9b36dcc",
+      "name": "Association",
+      "source": "id-fee6d85d6e274905803c3206cbffde72",
+      "target": "id-54c1085efd444ce9a27c34f30986a064"
+    },
+    {
+      "id": "id-7ce32118727f4db782472c4d82edae5d",
+      "name": "Association",
+      "source": "id-dacbd221d62a400c9d3367ac9c56ab17",
+      "target": "id-c8dba9bbb45142e29710d8964aebfcc7"
+    },
+    {
+      "id": "id-6f12a191dab34188b1be99ca88cc29b5",
+      "name": "Association",
+      "source": "id-4067b554c609490f871b0117d6358615",
+      "target": "id-c8dba9bbb45142e29710d8964aebfcc7"
+    },
+    {
+      "id": "id-c717c2c2819e43ba9fbd2b955ced1297",
+      "name": "Association",
+      "source": "id-b4cfbed9ce03413e832e9bfeec40d03b",
+      "target": "id-efd9c7b3a84a49b484e9e129bb52f7d6"
+    },
+    {
+      "id": "id-d3739414ea1548ad82f2993676a56729",
+      "name": "Realization",
+      "source": "id-599808db85a341758c50a167b7172def",
+      "target": "id-6dc4c09d78a44041888e975646494ae7"
+    },
+    {
+      "id": "id-fa1d6cf755b54c009f6fd9b4750ea9ca",
+      "name": "Realization",
+      "source": "id-dacbd221d62a400c9d3367ac9c56ab17",
+      "target": "id-5a9b927798874151a72f26d505e160dc"
+    },
+    {
+      "id": "id-9120286b2e064cb6a3660fc95147475d",
+      "name": "Association",
+      "source": "id-6dc4c09d78a44041888e975646494ae7",
+      "target": "id-efd9c7b3a84a49b484e9e129bb52f7d6"
+    },
+    {
+      "id": "id-f0ff0f52ee9f4ae9b301e69ee7e67f40",
+      "name": "Association",
+      "source": "id-5a9b927798874151a72f26d505e160dc",
+      "target": "id-30dd3971551c4e6e9ab998a8310aaaf7"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "id-cfe3c129015f4ee19bdc2485e4c2bd71",
+      "child": "id-5e11cfeb61a64cf687da96878912ad24",
+      "parent": "id-feeb2336a3114f8b908e79076577c90c"
+    },
+    {
+      "id": "id-eb2b1d3bef78480c95a2758ae7d6d3da",
+      "child": "id-feeb2336a3114f8b908e79076577c90c",
+      "parent": "id-5e11cfeb61a64cf687da96878912ad24"
+    }
+  ]
+}

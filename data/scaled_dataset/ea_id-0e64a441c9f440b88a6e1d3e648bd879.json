@@ -1,0 +1,1859 @@
+{
+  "model_id": "ea_id-0e64a441c9f440b88a6e1d3e648bd879",
+  "classes": [
+    {
+      "id": "AccomodativeObject",
+      "name": "VerblijfsObject"
+    },
+    {
+      "id": "MunicipalityArea",
+      "name": "GemeenteGebied"
+    },
+    {
+      "id": "NursingHomeOrganization",
+      "name": "VerpleeghuisOrganisatie"
+    },
+    {
+      "id": "Organization",
+      "name": "Organisatie"
+    },
+    {
+      "id": "HuisNummerToevoeging",
+      "name": "Huisnummertoevoeging"
+    },
+    {
+      "id": "Locatie",
+      "name": "Locatie"
+    },
+    {
+      "id": "Vestigingsnummer",
+      "name": "Vestigingsnummer"
+    },
+    {
+      "id": "Postcode",
+      "name": "Postcode"
+    },
+    {
+      "id": "OrganisatorischeEenheid",
+      "name": "Organisatorische eenheid"
+    },
+    {
+      "id": "HuisLetter",
+      "name": "Huisletter"
+    },
+    {
+      "id": "HealthcareOffice",
+      "name": "Zorgkantoor"
+    },
+    {
+      "id": "KvkNummer",
+      "name": "KVK-nummer"
+    },
+    {
+      "id": "NummerAanduiding",
+      "name": "Nummeraanduiding"
+    },
+    {
+      "id": "Woonplaats",
+      "name": "Woonplaats"
+    },
+    {
+      "id": "ZorgkantoorRegio",
+      "name": "Zorgkantoor regio"
+    },
+    {
+      "id": "Adres",
+      "name": "Adres"
+    },
+    {
+      "id": "Vestiging",
+      "name": "Vestiging"
+    },
+    {
+      "id": "Business",
+      "name": "Bedrijf"
+    },
+    {
+      "id": "HuisNummer",
+      "name": "Huisnummer"
+    },
+    {
+      "id": "InhuurOvereenkomst",
+      "name": "Inhuurovereenkomst"
+    },
+    {
+      "id": "PersoneelInLoondienst",
+      "name": "Personeel in loondienst"
+    },
+    {
+      "id": "Description",
+      "name": "Descriptie"
+    },
+    {
+      "id": "ODBKwalificatieWaarde",
+      "name": "ODB Kwalificatiewaarde"
+    },
+    {
+      "id": "ArbeidsOvereenkomst",
+      "name": "Arbeidsovereenkomst"
+    },
+    {
+      "id": "ContractOmvangWaarde",
+      "name": "Contractomvangwaarde"
+    },
+    {
+      "id": "ZiektePeriode",
+      "name": "Ziekteperiode"
+    },
+    {
+      "id": "GewerkteTijd",
+      "name": "Gewerkte tijd"
+    },
+    {
+      "id": "StageOvereenkomst",
+      "name": "Stage-overeenkomst"
+    },
+    {
+      "id": "OproepcontractMetVoorovereenkomst",
+      "name": "Oproepcontract met voorovereenkomst"
+    },
+    {
+      "id": "MinMaxContract",
+      "name": "Min-maxcontract"
+    },
+    {
+      "id": "OproepOvereenkomst",
+      "name": "Oproepovereenkomst"
+    },
+    {
+      "id": "VerzuimPeriode",
+      "name": "Verzuimperiode"
+    },
+    {
+      "id": "ZorgverlenerFunctie",
+      "name": "Zorgverlener (functie)"
+    },
+    {
+      "id": "ArbeidsOvereenkomstBBL",
+      "name": "Arbeidsovereenkomst beroeps begeleidende leerweg"
+    },
+    {
+      "id": "NLQFKwalificatieWaarde",
+      "name": "NLQF kwalificatiewaarde"
+    },
+    {
+      "id": "Quality",
+      "name": "Quality EigenschapOfKenmerk"
+    },
+    {
+      "id": "VrijwilligersOvereenkomst",
+      "name": "Vrijwilligersovereenkomst"
+    },
+    {
+      "id": "PersoneelNietInLoondienst",
+      "name": "Personeel niet in loondienst"
+    },
+    {
+      "id": "OccupationalPositionRole",
+      "name": "FunctieInOrganisatieRol"
+    },
+    {
+      "id": "ArbeidsTherapiePeriode",
+      "name": "Arbeidstherapie periode"
+    },
+    {
+      "id": "WerkOvereenkomst",
+      "name": "Werkovereenkomst"
+    },
+    {
+      "id": "AOPercentage",
+      "name": "Arbeidsongeschiktheidspercentage"
+    },
+    {
+      "id": "OCWKwalificatieWaarde",
+      "name": "OCW Kwalificatiewaarde"
+    },
+    {
+      "id": "UnitOfWorkload",
+      "name": "UitvoeringVanArbeidTijdseenheid"
+    },
+    {
+      "id": "UitzendOvereenkomst",
+      "name": "Uitzendovereenkomst"
+    },
+    {
+      "id": "ZwangerschapsVerlof",
+      "name": "Zwangerschapsverlof"
+    },
+    {
+      "id": "QualityValue",
+      "name": "Waarde"
+    },
+    {
+      "id": "ArbeidsOvereenkomstBepaaldeTijd",
+      "name": "Arbeidsovereenkomst bepaalde tijd"
+    },
+    {
+      "id": "GewerktePeriode",
+      "name": "Gewerkte periode"
+    },
+    {
+      "id": "Agreement",
+      "name": "Overeenkomst"
+    },
+    {
+      "id": "PayrollOvereenkomst",
+      "name": "Payrollovereenkomst"
+    },
+    {
+      "id": "ArbeidsOngeschiktheid",
+      "name": "Arbeidsongeschiktheid"
+    },
+    {
+      "id": "EducationalLevelValue",
+      "name": "OpleidingsniveauWaarde"
+    },
+    {
+      "id": "QualificationLevelQuality",
+      "name": "KwalificatieniveauEigenschap"
+    },
+    {
+      "id": "ContractOmvang",
+      "name": "Contractomvang"
+    },
+    {
+      "id": "Zorgdossier",
+      "name": "Zorgdossier"
+    },
+    {
+      "id": "ParttimeFactor",
+      "name": "Parttime factor"
+    },
+    {
+      "id": "EQFKwalificatieWaarde",
+      "name": "EQF Kwalificatiewaarde"
+    },
+    {
+      "id": "ArbeidsOvereenkomstOnbepaaldeTijd",
+      "name": "Arbeidsovereenkomst onbepaalde tijd"
+    },
+    {
+      "id": "FteEenheid",
+      "name": "FTE eenheid"
+    },
+    {
+      "id": "Personeel",
+      "name": "Personeel"
+    },
+    {
+      "id": "NulUrenContract",
+      "name": "Nulurencontract"
+    },
+    {
+      "id": "Medicatiefout",
+      "name": "Medicatiefout"
+    },
+    {
+      "id": "MechanischeInterventie",
+      "name": "Mechanische interventie"
+    },
+    {
+      "id": "BehandelingRondLevenseinde",
+      "name": "Behandeling rond levenseinde"
+    },
+    {
+      "id": "EenOpEenInterventie",
+      "name": "E\u00e9n-op-\u00e9\u00e9n toezicht"
+    },
+    {
+      "id": "FarmacologischeInterventie",
+      "name": "Farmacologische interventie"
+    },
+    {
+      "id": "DecubitusWond",
+      "name": "Decubituswond"
+    },
+    {
+      "id": "AfspraakLevenseinde",
+      "name": "Beleidsafspraak levenseinde"
+    },
+    {
+      "id": "CasuistiekBesprekingDecubitus",
+      "name": "Casu\u00efstiekbespreking decubitus"
+    },
+    {
+      "id": "ZorgOvereenkomstOnderwerp",
+      "name": "Onderwerp zorgovereenkomst"
+    },
+    {
+      "id": "WmoIndicatie",
+      "name": "Wmo-indicatie"
+    },
+    {
+      "id": "COD163",
+      "name": "ZZP codelijst (COD163)"
+    },
+    {
+      "id": "DecubitusCategorieWaarde",
+      "name": "Decubituscategorie"
+    },
+    {
+      "id": "ElektronischeInterventie",
+      "name": "Elektronische interventie"
+    },
+    {
+      "id": "LangdurigeZorgSector",
+      "name": "Langdurige zorg sector"
+    },
+    {
+      "id": "Client",
+      "name": "Client"
+    },
+    {
+      "id": "PsychologischeMaatregel",
+      "name": "Psychologische maatregel"
+    },
+    {
+      "id": "AfspraakVoedselvoorkeuren",
+      "name": "Afspraak voedselvoorkeuren"
+    },
+    {
+      "id": "AfspraakContinentie",
+      "name": "Afspraak continentie"
+    },
+    {
+      "id": "FysiekeInterventie",
+      "name": "Fysieke interventie"
+    },
+    {
+      "id": "NursingProcess",
+      "name": "Verpleegproces"
+    },
+    {
+      "id": "BesprekingMedicatiefouten",
+      "name": "Bespreking medicatiefouten"
+    },
+    {
+      "id": "MeldingIncidentClient",
+      "name": "MIC melding"
+    },
+    {
+      "id": "ZvwIndicatie",
+      "name": "Zvw-indicatie"
+    },
+    {
+      "id": "AfzonderingsInterventie",
+      "name": "In een ruimte afzondern"
+    },
+    {
+      "id": "VoedselVoorkeuren",
+      "name": "Voedselvoorkeuren"
+    },
+    {
+      "id": "FreedomRestrictionEvent",
+      "name": "Vrijheidsbeperkende interventie"
+    },
+    {
+      "id": "ZorgProfiel",
+      "name": "Zorgprofiel"
+    },
+    {
+      "id": "BeleidsAfspraak",
+      "name": "Beleidsafspraak"
+    },
+    {
+      "id": "ZzpIdentifier",
+      "name": "Zorgzwaartepakket identifier"
+    },
+    {
+      "id": "Grondslag",
+      "name": "Grondslag"
+    },
+    {
+      "id": "IndicatieBesluit",
+      "name": "Indicatiebesluit"
+    },
+    {
+      "id": "MeldingMedicatieFout",
+      "name": "Melding medicatiefout"
+    },
+    {
+      "id": "MedicatieReview",
+      "name": "Medicatiereview"
+    },
+    {
+      "id": "ZorgRondomToiletgang",
+      "name": "Zorg rondom toiletgang"
+    },
+    {
+      "id": "WlzIndicatie",
+      "name": "Wlz-indicatie"
+    },
+    {
+      "id": "Caregiver",
+      "name": "Zorgverlener"
+    },
+    {
+      "id": "ViolentInteraction",
+      "name": "GeweldadigeInteractie"
+    },
+    {
+      "id": "Document",
+      "name": "FysiekDocument"
+    },
+    {
+      "id": "DietFoodArtifact",
+      "name": "DieetVoedingsArtefact"
+    },
+    {
+      "id": "Wound",
+      "name": "Wond"
+    },
+    {
+      "id": "LegalGuardian",
+      "name": "Bewindvoerder"
+    },
+    {
+      "id": "ProcessualRole",
+      "name": "ParticipatieInProcesRol"
+    },
+    {
+      "id": "PhysicalEndurant",
+      "name": "ConcreteEndurant"
+    },
+    {
+      "id": "CivilStatusValue",
+      "name": "BurgerlijkeStaatWaarde"
+    },
+    {
+      "id": "GeographicValue",
+      "name": "GeografischePlaatsWaarde"
+    },
+    {
+      "id": "SafetyBelt",
+      "name": "Veiligheidsgordel"
+    },
+    {
+      "id": "Geriatrician",
+      "name": "Geriater"
+    },
+    {
+      "id": "ContentDevelopment",
+      "name": "ContentOntwikkelingsGebeurtenis"
+    },
+    {
+      "id": "CorpuscularObject",
+      "name": "CorpusculairObject"
+    },
+    {
+      "id": "SubjectiveValue",
+      "name": "SubjectieveWaarde"
+    },
+    {
+      "id": "MaleSex",
+      "name": "MannelijkGeslacht"
+    },
+    {
+      "id": "Relative",
+      "name": "VerwanteOfFamilielid"
+    },
+    {
+      "id": "Employer",
+      "name": "Werkgever"
+    },
+    {
+      "id": "UnitOfMass",
+      "name": "GewichtsEenheid"
+    },
+    {
+      "id": "TransportationDevice",
+      "name": "Transportmiddel"
+    },
+    {
+      "id": "NursingHomeCareService",
+      "name": "VerpleeghuisZorg"
+    },
+    {
+      "id": "Method",
+      "name": "Methode"
+    },
+    {
+      "id": "LocalizableArea",
+      "name": "LokaliseerbaarGebied"
+    },
+    {
+      "id": "Virus",
+      "name": "Virus"
+    },
+    {
+      "id": "EducationalLevelQuality",
+      "name": "OpleidingsNiveauEigenschap"
+    },
+    {
+      "id": "PostcodeArea",
+      "name": "PostcodeGebied"
+    },
+    {
+      "id": "Employee",
+      "name": "Werknemer"
+    },
+    {
+      "id": "DecreasingEvent",
+      "name": "AfnameGebeurtenis"
+    },
+    {
+      "id": "Participant",
+      "name": "Participant"
+    },
+    {
+      "id": "UnitOfDuration",
+      "name": "TijdsduurEenheid"
+    },
+    {
+      "id": "InsurancePolicy",
+      "name": "Verzekeringspolis"
+    },
+    {
+      "id": "Nutrient",
+      "name": "Voedingsstof"
+    },
+    {
+      "id": "SpatialQuality",
+      "name": "RuimtelijkeEigenschap"
+    },
+    {
+      "id": "SocialRole",
+      "name": "SocialeRol"
+    },
+    {
+      "id": "AssistWithDailyLivingActivity",
+      "name": "AssitentieBijADLProces"
+    },
+    {
+      "id": "ChildOfParent",
+      "name": "KindVanEenOuder"
+    },
+    {
+      "id": "Building",
+      "name": "Gebouw"
+    },
+    {
+      "id": "InternalPhysicalValue",
+      "name": "InterneFysiekeWaarde"
+    },
+    {
+      "id": "PhysicalRestraintDevice",
+      "name": "MobiliteitsBeperkendMiddel"
+    },
+    {
+      "id": "HumanAnatomicalEntity",
+      "name": "MenselijkeAnatomischeEntiteit"
+    },
+    {
+      "id": "BiologicalValue",
+      "name": "OrganismeEigenschapsWaarde"
+    },
+    {
+      "id": "CognitiveProcess",
+      "name": "CognitiefProces"
+    },
+    {
+      "id": "ServiceProcess",
+      "name": "ServiceOfDienstProces"
+    },
+    {
+      "id": "ThemeCaseRole",
+      "name": "ThemaCaseRole"
+    },
+    {
+      "id": "AnnualReport",
+      "name": "Bestuursrapport"
+    },
+    {
+      "id": "IntentionalProcess",
+      "name": "IntentioneelProces"
+    },
+    {
+      "id": "Psychiatrist",
+      "name": "Psychiater"
+    },
+    {
+      "id": "CodeList",
+      "name": "CodeLijst"
+    },
+    {
+      "id": "FinancialInformationObject",
+      "name": "FinancialInformationObject"
+    },
+    {
+      "id": "LandArea",
+      "name": "LandAreaal"
+    },
+    {
+      "id": "MeasuringEvent",
+      "name": "MeetGebeurtenis"
+    },
+    {
+      "id": "QuantitativeMeasurementValue",
+      "name": "KwantificeerbareMeetwaarde"
+    },
+    {
+      "id": "ProvinceArea",
+      "name": "ProvincieGebied"
+    },
+    {
+      "id": "Substance",
+      "name": "Substantie"
+    },
+    {
+      "id": "BRPCivilStatusValue",
+      "name": "BRPBurgerlijkeStaatWaarde"
+    },
+    {
+      "id": "ServiceOrganization",
+      "name": "PubiekeDienstOrganisatie"
+    },
+    {
+      "id": "VirtualArea",
+      "name": "VirtueelAreaal"
+    },
+    {
+      "id": "MunicipalityGovernment",
+      "name": "Gemeentebestuur"
+    },
+    {
+      "id": "Translocation",
+      "name": "Translocatie"
+    },
+    {
+      "id": "AgentCaseRole",
+      "name": "AgensCaseRole"
+    },
+    {
+      "id": "AdministrativeRegion",
+      "name": "AdministratiefGebied"
+    },
+    {
+      "id": "DocumentOfMedicalReferral",
+      "name": "Verwijsbrief"
+    },
+    {
+      "id": "GeographicArea",
+      "name": "GeografischGebied"
+    },
+    {
+      "id": "FreedomRestrictionRole",
+      "name": "VrijheidBeperkendeRolOfFunctie"
+    },
+    {
+      "id": "HealthcareProxy",
+      "name": "MedischeVolmacht"
+    },
+    {
+      "id": "FoodRole",
+      "name": "VoedselRol"
+    },
+    {
+      "id": "UnitOfLength",
+      "name": "LengteEenheid"
+    },
+    {
+      "id": "PhysicalValue",
+      "name": "ConcreteWaarde"
+    },
+    {
+      "id": "GovernmentOrganization",
+      "name": "BestuurlijkeOverheidsOrganisatie"
+    },
+    {
+      "id": "VirtualPlaceInformationObject",
+      "name": "VirtuelePlaatsIdentifer"
+    },
+    {
+      "id": "SymptomRole",
+      "name": "Symptoom"
+    },
+    {
+      "id": "EmploymentAgency",
+      "name": "Uitzendbureau"
+    },
+    {
+      "id": "TemporalInstantValue",
+      "name": "TijdspuntWaarde"
+    },
+    {
+      "id": "OrganicObject",
+      "name": "OrganischObject"
+    },
+    {
+      "id": "Nurse",
+      "name": "Verpleegkundige"
+    },
+    {
+      "id": "PhysiologicProcess",
+      "name": "FysiologischProces"
+    },
+    {
+      "id": "RelationalRole",
+      "name": "RelationeleRol"
+    },
+    {
+      "id": "InsuranceCompany",
+      "name": "Verzekeringsmaatschappij"
+    },
+    {
+      "id": "NursingAssitant",
+      "name": "Verzorgende"
+    },
+    {
+      "id": "DeviceSystem",
+      "name": "TechnischSysteem"
+    },
+    {
+      "id": "DamagingEvent",
+      "name": "BeschadigingsGebeurtenis"
+    },
+    {
+      "id": "InjuringEvent",
+      "name": "VerwondingsGebeurtenis"
+    },
+    {
+      "id": "Giving",
+      "name": "GeefGebeurtenis"
+    },
+    {
+      "id": "FinancialReport",
+      "name": "Jaarrekening"
+    },
+    {
+      "id": "NonPhysicalEndurant",
+      "name": "NietFysiekeEndurant"
+    },
+    {
+      "id": "Perdurant",
+      "name": "Perdurant Perdurant"
+    },
+    {
+      "id": "AnatomicalEntity",
+      "name": "AnatomischeEntiteit"
+    },
+    {
+      "id": "FinancialValueQuality",
+      "name": "FinancieleWaardeEigenschap"
+    },
+    {
+      "id": "TherapeuticSubstance",
+      "name": "TherapeutischeSubstantie"
+    },
+    {
+      "id": "Manager",
+      "name": "Manager"
+    },
+    {
+      "id": "BiologicalProcess",
+      "name": "BiologischProces"
+    },
+    {
+      "id": "IntervalValue",
+      "name": "IntervalWaarde"
+    },
+    {
+      "id": "ActivitiesOfDailyLivingCapability",
+      "name": "VermogenTotUitvoerenVanZelfzorg"
+    },
+    {
+      "id": "ProfessionalQualificationQuality",
+      "name": "FunctieniveauEigenschap"
+    },
+    {
+      "id": "LengthValue",
+      "name": "LengteWaarde"
+    },
+    {
+      "id": "NurseApprentice",
+      "name": "LeerlingVerpleegkundige"
+    },
+    {
+      "id": "PhysicalQuality",
+      "name": "ConcreteEigenschap"
+    },
+    {
+      "id": "ProperPeriod",
+      "name": "Periode"
+    },
+    {
+      "id": "Procedure",
+      "name": "ProcedureDescriptie"
+    },
+    {
+      "id": "ValidityQuality",
+      "name": "GeldigheidsEigenschap"
+    },
+    {
+      "id": "LandTransitArea",
+      "name": "LandTransitAreaal"
+    },
+    {
+      "id": "Organism",
+      "name": "Organisme"
+    },
+    {
+      "id": "BiologicallyActiveSubstance",
+      "name": "BiologischActieveSubstantie"
+    },
+    {
+      "id": "TemporaryWorker",
+      "name": "Uitzendkracht"
+    },
+    {
+      "id": "Dead",
+      "name": "DoodEigenschap"
+    },
+    {
+      "id": "DiseaseOrSyndrome",
+      "name": "ZiekteOfSyndroom"
+    },
+    {
+      "id": "PreventiveRole",
+      "name": "PreventieRol"
+    },
+    {
+      "id": "UnitOfMeasure",
+      "name": "Meeteenheid"
+    },
+    {
+      "id": "AbstractParticular",
+      "name": "AbstractParticular AbstracteEntiteit"
+    },
+    {
+      "id": "Particular",
+      "name": "Particular"
+    },
+    {
+      "id": "QuantityChangeEvent",
+      "name": "VeranderingInHoeveelheidGebeurtenis"
+    },
+    {
+      "id": "GeographicQuality",
+      "name": "GeografischeEigenschap"
+    },
+    {
+      "id": "Role",
+      "name": "Rol"
+    },
+    {
+      "id": "Area",
+      "name": "GebiedOfOppervlak"
+    },
+    {
+      "id": "CapacityValue",
+      "name": "CapaciteitsWaarde"
+    },
+    {
+      "id": "Freelancer",
+      "name": "Freelancer"
+    },
+    {
+      "id": "Spouse",
+      "name": "EchtgenootOfEchtgenote"
+    },
+    {
+      "id": "TemporalValue",
+      "name": "DuurEnTijdsWaarde"
+    },
+    {
+      "id": "PathologicProcess",
+      "name": "PathologischProces"
+    },
+    {
+      "id": "PharmaceuticalArtifact",
+      "name": "FarmaceutischArtefact"
+    },
+    {
+      "id": "PoisonRole",
+      "name": "GifRol"
+    },
+    {
+      "id": "VisualContentBearingObject",
+      "name": "Examples are: photos, CT-scans, radiographs, X-ray scans, etc. VisueleInformatieDragendObject"
+    },
+    {
+      "id": "GeopoliticalArea",
+      "name": "GeoPolitiekGebied"
+    },
+    {
+      "id": "IncreasingEvent",
+      "name": "ToenameGebeurtenis"
+    },
+    {
+      "id": "Lesion",
+      "name": "Laesie"
+    },
+    {
+      "id": "WheelchairTable",
+      "name": "Rolstoeltafelblad"
+    },
+    {
+      "id": "CreationOfArtifact",
+      "name": "ArtefactCreatieGebeurtenis"
+    },
+    {
+      "id": "Certificate",
+      "name": "FysiekCertificaat"
+    },
+    {
+      "id": "CognitiveAgent",
+      "name": "CognitieveAgens"
+    },
+    {
+      "id": "ResidentialCareHome",
+      "name": "VerzorgingshuisOrganisatie"
+    },
+    {
+      "id": "MassQuality",
+      "name": "MassaOfGewichtEigenschap"
+    },
+    {
+      "id": "MeasuringDevice",
+      "name": "Meetinstrument"
+    },
+    {
+      "id": "OrganizationName",
+      "name": "OrganisatieNaam"
+    },
+    {
+      "id": "MedicalDoctor",
+      "name": "Arts"
+    },
+    {
+      "id": "RelationalQuality",
+      "name": "RelationeleEigenschap"
+    },
+    {
+      "id": "HearingInstrumentSpecialist",
+      "name": "Audicien"
+    },
+    {
+      "id": "Parent",
+      "name": "OuderVanEenKind"
+    },
+    {
+      "id": "Dentist",
+      "name": "Tandarts"
+    },
+    {
+      "id": "Vitamin",
+      "name": "Vitamine"
+    },
+    {
+      "id": "GroupOfHumans",
+      "name": "GroepMensen"
+    },
+    {
+      "id": "DiameterQuality",
+      "name": "DiameterEigenschap"
+    },
+    {
+      "id": "CardinalOrganPart",
+      "name": "ElementairOrgaanDeel"
+    },
+    {
+      "id": "Situation",
+      "name": "Situatie"
+    },
+    {
+      "id": "DepthQuality",
+      "name": "DiepteEigenschap"
+    },
+    {
+      "id": "InternalQuality",
+      "name": "InterneEigenschap"
+    },
+    {
+      "id": "PatientInCare",
+      "name": "Cli\u00ebnt"
+    },
+    {
+      "id": "BedRail",
+      "name": "Bedhek"
+    },
+    {
+      "id": "CareOrganization",
+      "name": "ZorgOrganisatie"
+    },
+    {
+      "id": "Plant",
+      "name": "Plant"
+    },
+    {
+      "id": "HealthcareInsurancePolicy",
+      "name": "Zorgverzekeringspolis"
+    },
+    {
+      "id": "BodyMotionCapability",
+      "name": "BeweeglijkheidVanLichaamEigenschap"
+    },
+    {
+      "id": "EmployeeIdentifier",
+      "name": "WerknemerIdentifier"
+    },
+    {
+      "id": "Room",
+      "name": "KamerOfRuimte"
+    },
+    {
+      "id": "Age",
+      "name": "Leeftijd"
+    },
+    {
+      "id": "CalamityEvent",
+      "name": "CalamiteitGebeurtenis"
+    },
+    {
+      "id": "Intersexual",
+      "name": "IntersexGeslacht"
+    },
+    {
+      "id": "MercantileOrganization",
+      "name": "HandelsOnderneming"
+    },
+    {
+      "id": "PersonName",
+      "name": "PersoonsNaam"
+    },
+    {
+      "id": "VariableCollection",
+      "name": "VariabeleGroepOfCollectie"
+    },
+    {
+      "id": "Report",
+      "name": "Rapport"
+    },
+    {
+      "id": "CapacityQuality",
+      "name": "Capaciteit"
+    },
+    {
+      "id": "VolumeValue",
+      "name": "FysiekeInhoudswaarde"
+    },
+    {
+      "id": "FinancialDocument",
+      "name": "FysiekFinancieelDocument"
+    },
+    {
+      "id": "PositionalQuality",
+      "name": "RelatievePositieEigenschap"
+    },
+    {
+      "id": "CollaborationProcess",
+      "name": "SamenwerkProces"
+    },
+    {
+      "id": "PlaceDescriptionInformationObject",
+      "name": "PlaatsOfLocatieIdentifier"
+    },
+    {
+      "id": "ProfessionalQualificationValue",
+      "name": "FunctieniveauWaarde Editorial: Instances of ProfessionalQualificationValue express some value that is assigned to symbolize the responsibilities and complexity of some professional position, function or role of some Human."
+    },
+    {
+      "id": "FinancialAdministrativeObject",
+      "name": "FinancialAdministrativeObject"
+    },
+    {
+      "id": "Hospice",
+      "name": "Hospice"
+    },
+    {
+      "id": "CaseRole",
+      "name": "CaseRol"
+    },
+    {
+      "id": "AbnormalOrganicMorphologyQuality",
+      "name": "AbnormaleMorfologischeEigenschap"
+    },
+    {
+      "id": "FinancialTransaction",
+      "name": "FinancieleTransactieGebeurtenis"
+    },
+    {
+      "id": "PublicArea",
+      "name": "OpenbaarGebied"
+    },
+    {
+      "id": "IntentionalEvent",
+      "name": "IntentioneleGebeurtenis"
+    },
+    {
+      "id": "OnCallWorker",
+      "name": "Oproepkracht"
+    },
+    {
+      "id": "OccupationalRole",
+      "name": "BeroepsOfAmbachtRol"
+    },
+    {
+      "id": "ProfessionalLegalGuardian",
+      "name": "ProfessioneelBewindvoerder"
+    },
+    {
+      "id": "Roadway",
+      "name": "WegOfStraat"
+    },
+    {
+      "id": "Account",
+      "name": "Account"
+    },
+    {
+      "id": "BirthCare",
+      "name": "Geboortezorg"
+    },
+    {
+      "id": "TrunkRestraint",
+      "name": "Bratexband"
+    },
+    {
+      "id": "Address",
+      "name": "Adres"
+    },
+    {
+      "id": "PatientCaseRole",
+      "name": "PatiensCaseRole"
+    },
+    {
+      "id": "VoluntaryCaregiver",
+      "name": "Mantelzorger VoluntaryCaregiver"
+    },
+    {
+      "id": "MedicalRatingQuality",
+      "name": "MedischeScoreOfWaarderingsEigenschap"
+    },
+    {
+      "id": "QualificationLevelValue",
+      "name": "KwalificatieniveauWaarde"
+    },
+    {
+      "id": "ContactPerson",
+      "name": "Contactpersoon"
+    },
+    {
+      "id": "OrganSystem",
+      "name": "OrgaanSysteem"
+    },
+    {
+      "id": "Trainee",
+      "name": "Trainee"
+    },
+    {
+      "id": "CollectiveLabourAgreement",
+      "name": "CollectieveArbeidsovereenkomst"
+    },
+    {
+      "id": "BodyPositionValue",
+      "name": "LichaamsPositieWaarde"
+    },
+    {
+      "id": "Human",
+      "name": "Mens"
+    },
+    {
+      "id": "ProfessionalQualificationClassificationSystem",
+      "name": "BeroepEnFunctieClassificatiesysteem"
+    },
+    {
+      "id": "Agent",
+      "name": "Agens"
+    },
+    {
+      "id": "ErroneousTherapeuticIntervention",
+      "name": "MedischeFout"
+    },
+    {
+      "id": "SocialInformationObject",
+      "name": "MaatschappelijkInformatieObject"
+    },
+    {
+      "id": "BodySubstance",
+      "name": "LichaamsSubstantie"
+    },
+    {
+      "id": "SecondmentWorker",
+      "name": "Gedetacheerde"
+    },
+    {
+      "id": "Dietician",
+      "name": "Voedingsdeskundige Dietist"
+    },
+    {
+      "id": "Neighbour",
+      "name": "BuurmanOfBuurvrouw"
+    },
+    {
+      "id": "Animal",
+      "name": "Dier"
+    },
+    {
+      "id": "FinancialAccount",
+      "name": "FinancieelAccount"
+    },
+    {
+      "id": "DepthValue",
+      "name": "DiepteWaarde"
+    },
+    {
+      "id": "RehabilitationCentre",
+      "name": "RevalidatieCentrum"
+    },
+    {
+      "id": "CoDeterminationOrganization",
+      "name": "MedezeggenschapsOrganisatie"
+    },
+    {
+      "id": "WorkPeriod",
+      "name": "WerkPeriode"
+    },
+    {
+      "id": "Country",
+      "name": "Land"
+    },
+    {
+      "id": "LabouringProcess",
+      "name": "WerkProces"
+    },
+    {
+      "id": "AssistingProcess",
+      "name": "AssisteerProces"
+    },
+    {
+      "id": "Technique",
+      "name": "TechniekDescriptie"
+    },
+    {
+      "id": "Contract",
+      "name": "FysiekContract"
+    },
+    {
+      "id": "RecipientCaseRole",
+      "name": "OntvangerCaseRole"
+    },
+    {
+      "id": "UnitOfVolume",
+      "name": "FysiekeInhoudsEenheid"
+    },
+    {
+      "id": "MedicalInformationObject",
+      "name": "MedischeGegevens"
+    },
+    {
+      "id": "Meeting",
+      "name": "Bijeenkomst"
+    },
+    {
+      "id": "GenderIdentityValue",
+      "name": "GenderIdentiteitsWaarde"
+    },
+    {
+      "id": "LengthQuality",
+      "name": "LengteEigenschap"
+    },
+    {
+      "id": "MedicalPrescription",
+      "name": "DoktersRecept"
+    },
+    {
+      "id": "UnitOfCurrency",
+      "name": "ValutaTypeEenheid"
+    },
+    {
+      "id": "InstrumentCaseRole",
+      "name": "InstrumentCaseRole"
+    },
+    {
+      "id": "Bacterium",
+      "name": "Bacterie"
+    },
+    {
+      "id": "BodyPositionQuality",
+      "name": "LichaamsPositie"
+    },
+    {
+      "id": "Friend",
+      "name": "VriendOfVriendin"
+    },
+    {
+      "id": "Optician",
+      "name": "Opticien"
+    },
+    {
+      "id": "SizeValue",
+      "name": "MaatWaarde"
+    },
+    {
+      "id": "BiologicalQuality",
+      "name": "OrganischeEigenschap"
+    },
+    {
+      "id": "PressureUlcer",
+      "name": "Decubituswond"
+    },
+    {
+      "id": "Worker",
+      "name": "Werker"
+    },
+    {
+      "id": "ChangeOfPossession",
+      "name": "VeranderingVanEigendomOfBezitGebeurtenis"
+    },
+    {
+      "id": "FinancialBill",
+      "name": "Factuur"
+    },
+    {
+      "id": "SizeQuality",
+      "name": "MaatEigenschap"
+    },
+    {
+      "id": "Partner",
+      "name": "Partner"
+    },
+    {
+      "id": "HomeCareOrganization",
+      "name": "ThuiszorgOrganisatie"
+    },
+    {
+      "id": "CureAndCareService",
+      "name": "Zorgdiensten"
+    },
+    {
+      "id": "FemaleSex",
+      "name": "VrouwelijkGeslacht"
+    },
+    {
+      "id": "LongTermCareService",
+      "name": "LangdurigeZorg"
+    },
+    {
+      "id": "Guideline",
+      "name": "Richtlijn"
+    },
+    {
+      "id": "AdvanceHealthcareDirective",
+      "name": "Wilsverklaring"
+    },
+    {
+      "id": "BodyMotionValue",
+      "name": "MobiliteitEnBewegingsWaarde"
+    },
+    {
+      "id": "DestructionEvent",
+      "name": "DestructieGebeurtenis"
+    },
+    {
+      "id": "FinancialEntity",
+      "name": "FinancialEntity"
+    },
+    {
+      "id": "Alive",
+      "name": "LevendEigenschap"
+    },
+    {
+      "id": "Plan",
+      "name": "Plan"
+    },
+    {
+      "id": "Artifact",
+      "name": "Artefact"
+    },
+    {
+      "id": "Nationality",
+      "name": "Nationaliteit"
+    },
+    {
+      "id": "SocialInteractionEvent",
+      "name": "MenselijkeInteractieGebeurtenis"
+    },
+    {
+      "id": "VillageOrCity",
+      "name": "DorpOfStad"
+    },
+    {
+      "id": "AbstractQuality",
+      "name": "AbstracteEigenschap"
+    },
+    {
+      "id": "AuditReport",
+      "name": "Auditrapport"
+    },
+    {
+      "id": "BiologicalSex",
+      "name": "Geslacht"
+    },
+    {
+      "id": "AnimalAnatomicalEntity",
+      "name": "DierAnatomischeEntiteit"
+    },
+    {
+      "id": "EducationPlan",
+      "name": "OpleidingsPlan"
+    },
+    {
+      "id": "StativePerdurant",
+      "name": "StatischePerdurant"
+    },
+    {
+      "id": "Pharmacist",
+      "name": "Apotheker"
+    },
+    {
+      "id": "AbstractRole",
+      "name": "AbstracteRol"
+    },
+    {
+      "id": "PathologicAnatomicalEntity",
+      "name": "PathologischeAnatomischeEntiteit"
+    },
+    {
+      "id": "CardinalBodyPart",
+      "name": "ElementairLichaamsdeel"
+    },
+    {
+      "id": "IncidentEvent",
+      "name": "IncidentGebeurtenis"
+    },
+    {
+      "id": "Organ",
+      "name": "Orgaan"
+    },
+    {
+      "id": "VolumeQuality",
+      "name": "VolumeEigenschap"
+    },
+    {
+      "id": "HealthcareInsuranceCompany",
+      "name": "ZorgverzekeringsMaatschappij"
+    },
+    {
+      "id": "ExpenseAccount",
+      "name": "DeclaratieDocument"
+    },
+    {
+      "id": "Law",
+      "name": "Wet"
+    },
+    {
+      "id": "ValidityValue",
+      "name": "GeldigheidsWaarde"
+    },
+    {
+      "id": "UnitOfTemperature",
+      "name": "TemperatuurEenheid"
+    },
+    {
+      "id": "PlantAnatomicalEntity",
+      "name": "PlantAnatomischeEntiteit"
+    },
+    {
+      "id": "TemporalQuality",
+      "name": "TemporeleEigenschap"
+    },
+    {
+      "id": "ChemicalSubstance",
+      "name": "ChemischeSubstantie"
+    },
+    {
+      "id": "DentalHygienist",
+      "name": "Mondhygienist"
+    },
+    {
+      "id": "ProtectingProcess",
+      "name": "BeschermProces"
+    },
+    {
+      "id": "BiomedicalDevice",
+      "name": "BiomedischHulpmiddelOfApparaat"
+    },
+    {
+      "id": "PeriodOfAbsenceFromWork",
+      "name": "PeriodeVanAfwezigheidVanWerk"
+    },
+    {
+      "id": "PositionalValue",
+      "name": "RelatievePlaatsWaarde"
+    },
+    {
+      "id": "RelationalPhysicalValue",
+      "name": "RelationeleFysiekeWaarde"
+    },
+    {
+      "id": "QuantativeMeasurementQuality",
+      "name": "KwantitatiefMeetbareEigenschap"
+    },
+    {
+      "id": "Mammal",
+      "name": "Zoogdier"
+    },
+    {
+      "id": "SocialInteractionProcess",
+      "name": "MenselijkInteractieProces"
+    },
+    {
+      "id": "CivilStatus",
+      "name": "BurgerlijkeStaat"
+    },
+    {
+      "id": "Fungus",
+      "name": "Schimmel"
+    },
+    {
+      "id": "AssistentNurseApprentice",
+      "name": "BBLVerzorgendeIGniveau 3"
+    },
+    {
+      "id": "NuclearFamily",
+      "name": "Gezin"
+    },
+    {
+      "id": "NonCompositeUnitOfMeasure",
+      "name": "NietSamengesteldeMeeteenheid"
+    },
+    {
+      "id": "Hospital",
+      "name": "ZiekenhuisOrganisatie"
+    },
+    {
+      "id": "Cell",
+      "name": "Lichaamscel"
+    },
+    {
+      "id": "PortionOfBodyTissue",
+      "name": "HoeveelheidLichaamsweefsel"
+    },
+    {
+      "id": "FormalIdentifier",
+      "name": "FormeleIdentifier"
+    },
+    {
+      "id": "AssessingEvent",
+      "name": "MeetOfBepaalGebeurtenis"
+    },
+    {
+      "id": "Receipt",
+      "name": "Bon"
+    },
+    {
+      "id": "SpatialValue",
+      "name": "PlaatsEnRuimteWaarde"
+    },
+    {
+      "id": "StationaryArtifact",
+      "name": "OnverplaatsbaarArtefact"
+    },
+    {
+      "id": "Device",
+      "name": "FysiekHulpmiddel"
+    },
+    {
+      "id": "Endurant",
+      "name": "Endurant Endurant"
+    },
+    {
+      "id": "CommunicatingProcess",
+      "name": "CommunicatieProces"
+    },
+    {
+      "id": "EventivePerdurant",
+      "name": "EventievePerdurant"
+    },
+    {
+      "id": "GenderIdentity",
+      "name": "GenderIdentiteit"
+    },
+    {
+      "id": "PreparedFoodArtifact",
+      "name": "BewerktVoedingsArtefact"
+    },
+    {
+      "id": "AnatomicalCluster",
+      "name": "AnatomischCluster"
+    },
+    {
+      "id": "Protein",
+      "name": "Eiwit"
+    },
+    {
+      "id": "Apprentice",
+      "name": "LeerlingWerknemer"
+    },
+    {
+      "id": "LocalizablePlaceInformationObject",
+      "name": "LocaliseerbaarGebiedsIdentifier"
+    },
+    {
+      "id": "EngineeringComponent",
+      "name": "EngineeringComponent"
+    },
+    {
+      "id": "LimbAndTorsoRestraint",
+      "name": "ZweedseBand"
+    },
+    {
+      "id": "ActivitiesOfDailyLifeValue",
+      "name": "ADLWaarde"
+    },
+    {
+      "id": "AbstractValue",
+      "name": "AbstracteWaarde"
+    },
+    {
+      "id": "HealthcareProfessionRole",
+      "name": "Zorgprofessional"
+    },
+    {
+      "id": "Collection",
+      "name": "GroepOfCollectie"
+    },
+    {
+      "id": "FinancialValue",
+      "name": "FinancieleWaarde"
+    },
+    {
+      "id": "TemperatureQuality",
+      "name": "TemperatuurEigenschap"
+    },
+    {
+      "id": "PhysicalObject",
+      "name": "ConcreetObject"
+    },
+    {
+      "id": "CompositeUnitOfMeasure",
+      "name": "SamengesteldeMeeteenheid"
+    },
+    {
+      "id": "HealthcareLaw",
+      "name": "GezondheidszorgWet"
+    },
+    {
+      "id": "PsychologicalQuality",
+      "name": "PsychologischeOfCognitieveEigenschap"
+    },
+    {
+      "id": "SpatioTemporalParticular",
+      "name": "TijdEnPlaatsGebondenEntiteit SpatioTemporalParticular"
+    },
+    {
+      "id": "AgeValue",
+      "name": "LeeftijdsWaarde"
+    },
+    {
+      "id": "AnimacyQuality",
+      "name": "LevendOfDoodEigenschap"
+    },
+    {
+      "id": "NameIdentifier",
+      "name": "NaamIdentifier"
+    },
+    {
+      "id": "Volunteer",
+      "name": "Vrijwilliger"
+    },
+    {
+      "id": "FixedCollection",
+      "name": "VasteGroepOfCollectie"
+    },
+    {
+      "id": "MassValue",
+      "name": "GewichtsOfMassaWaarde"
+    },
+    {
+      "id": "PersonalEducationPlan",
+      "name": "PersoonlijkOpleidingsplan"
+    },
+    {
+      "id": "NormativeQuality",
+      "name": "NormatieveWaardeEigenschap"
+    },
+    {
+      "id": "Sibling",
+      "name": "BroerOfZus"
+    },
+    {
+      "id": "InformationObject",
+      "name": "AbstractInformatieObject"
+    },
+    {
+      "id": "NursingHelper",
+      "name": "Helpende"
+    },
+    {
+      "id": "FamilyGroup",
+      "name": "FamilieGroep"
+    },
+    {
+      "id": "EducationClassificationSystem",
+      "name": "OpleidingsClassificatieSysteem"
+    },
+    {
+      "id": "OrganizationalChangeEvent",
+      "name": "VeranderingInOrganisatieGebeurtenis"
+    },
+    {
+      "id": "Physiotherapist",
+      "name": "Fysiotherapeut"
+    },
+    {
+      "id": "NationalityValue",
+      "name": "NationaliteitsWaarde"
+    },
+    {
+      "id": "AuditEvent",
+      "name": "AuditGebeurtenis"
+    },
+    {
+      "id": "Carbohydrate",
+      "name": "Koolhydraat"
+    },
+    {
+      "id": "InvestigationEvent",
+      "name": "OnderzoekGebeurtenis"
+    },
+    {
+      "id": "TemperatureValue",
+      "name": "TemperatuurWaarde"
+    },
+    {
+      "id": "DiagnosisInvestigativeEvent",
+      "name": "DiagnostiseerGebeurtenis"
+    },
+    {
+      "id": "ClassificationSystem",
+      "name": "ClassificatieSysteem"
+    },
+    {
+      "id": "InternalChange",
+      "name": "InterneVerandering"
+    },
+    {
+      "id": "Intern",
+      "name": "Stagiair"
+    },
+    {
+      "id": "GeneralPhysician",
+      "name": "Huisarts"
+    },
+    {
+      "id": "Getting",
+      "name": "KrijgGebeurtenis"
+    },
+    {
+      "id": "DependentStationaryArtifact",
+      "name": "OnzelfstandigVertrekOfRuimte"
+    },
+    {
+      "id": "MedicalRatingValue",
+      "name": "MedischeBeoordelingsWaarde"
+    },
+    {
+      "id": "VoluntaryEuthanasiaAgreement",
+      "name": "Euthanasieverklaring"
+    },
+    {
+      "id": "Toxin",
+      "name": "Toxine"
+    },
+    {
+      "id": "WaitingList",
+      "name": "WachtLijst"
+    },
+    {
+      "id": "Diploma",
+      "name": "Diploma"
+    },
+    {
+      "id": "IdentifierInformationObject",
+      "name": "IdentifierInformationObject"
+    },
+    {
+      "id": "DisabilityAssistiveDevice",
+      "name": "ConcreetHulpmiddelBijFysiekeBeperking"
+    },
+    {
+      "id": "NormativeValue",
+      "name": "NormatieveWaarde"
+    },
+    {
+      "id": "MedicalClassificationSystem",
+      "name": "MedischClassificatieSysteem"
+    },
+    {
+      "id": "TherapeuticIntervention",
+      "name": "TherapeutischeInterventie"
+    },
+    {
+      "id": "ContentBearingObject",
+      "name": "InformatieDragendArtefact"
+    },
+    {
+      "id": "FinancieringsstroomWlz",
+      "name": "FinancieringsstroomWlz"
+    },
+    {
+      "id": "FinancieringsstroomWmo",
+      "name": "FinancieringsstroomWmo"
+    },
+    {
+      "id": "Grootboekrekeningschema",
+      "name": "Grootboekrekeningschema"
+    },
+    {
+      "id": "FinancieringsstroomZvw",
+      "name": "FinancieringsstroomZvw"
+    },
+    {
+      "id": "Grootboekrekening",
+      "name": "Grootboekrekening"
+    },
+    {
+      "id": "Grootboekrubriek",
+      "name": "Grootboekrubriek"
+    },
+    {
+      "id": "FinancieringsstroomZorg",
+      "name": "FinancieringsstroomZorg"
+    },
+    {
+      "id": "Kostendragernummer",
+      "name": "Kostendragernummer"
+    },
+    {
+      "id": "Grootboek",
+      "name": "Grootboek"
+    },
+    {
+      "id": "Grootboekpost",
+      "name": "Grootboekpost"
+    },
+    {
+      "id": "Kostenplaatsnummer",
+      "name": "Kostenplaatsnummer"
+    },
+    {
+      "id": "List",
+      "name": "List"
+    },
+    {
+      "id": "Grootboekrekeningnummer",
+      "name": "Grootboekrekeningnummer"
+    },
+    {
+      "id": "Kostendrager",
+      "name": "Kostendrager"
+    },
+    {
+      "id": "Kostenplaats",
+      "name": "Kostenplaats"
+    }
+  ],
+  "associations": [],
+  "generalizations": []
+}

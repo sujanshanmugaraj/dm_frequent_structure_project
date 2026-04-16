@@ -1,0 +1,259 @@
+{
+  "model_id": "onto_srro-ontology",
+  "classes": [
+    {
+      "id": "27.ngH6AUAgIKgW8",
+      "name": "Unnamed"
+    },
+    {
+      "id": "t1BngH6AUAgIKgXH",
+      "name": "Unnamed"
+    },
+    {
+      "id": "KnZngH6AUAgIKgXU",
+      "name": "Unnamed"
+    },
+    {
+      "id": "nuFngH6AUAgIKgXf",
+      "name": "Unnamed"
+    },
+    {
+      "id": "jl1ngH6AUAgIKgXq",
+      "name": "Unnamed"
+    },
+    {
+      "id": "gKtngH6AUAgIKgX1",
+      "name": "Unnamed"
+    },
+    {
+      "id": "yrdngH6AUAgIKgYA",
+      "name": "Unnamed"
+    },
+    {
+      "id": "8ym3gH6AUAgIKgez",
+      "name": "Unnamed"
+    },
+    {
+      "id": "f8u3gH6AUAgIKge.",
+      "name": "Unnamed"
+    },
+    {
+      "id": "Ume3gH6AUAgIKgfJ",
+      "name": "Unnamed"
+    },
+    {
+      "id": "H2zPgH6AUAgIKghz",
+      "name": "Unnamed"
+    },
+    {
+      "id": "wb3PgH6AUAgIKgij",
+      "name": "Unnamed"
+    },
+    {
+      "id": "BRfPgH6AUAgIKgi0",
+      "name": "Unnamed"
+    },
+    {
+      "id": "HB_PgH6AUAgIKgi_",
+      "name": "Unnamed"
+    },
+    {
+      "id": "I6CfgH6AUAgIKgnA",
+      "name": "Unnamed"
+    },
+    {
+      "id": "N_ifgH6AUAgIKgnL",
+      "name": "Unnamed"
+    },
+    {
+      "id": "T_SfgH6AUAgIKgnW",
+      "name": "Unnamed"
+    },
+    {
+      "id": "3zafgH6AUAgIKgn2",
+      "name": "Unnamed"
+    },
+    {
+      "id": "OGmfgH6AUAgIKgoD",
+      "name": "Unnamed"
+    },
+    {
+      "id": "SF2fgH6AUAgIKgoO",
+      "name": "Unnamed"
+    }
+  ],
+  "associations": [
+    {
+      "id": "ZHAXgH6AUAgIKgbT",
+      "name": "producedIn",
+      "source": "27.ngH6AUAgIKgW8",
+      "target": "t1BngH6AUAgIKgXH"
+    },
+    {
+      "id": "6ZZXgH6AUAgIKgcR",
+      "name": "usedIn",
+      "source": "nuFngH6AUAgIKgXf",
+      "target": "jl1ngH6AUAgIKgXq"
+    },
+    {
+      "id": "7gFXgH6AUAgIKgcb",
+      "name": "alocatedFor",
+      "source": "jl1ngH6AUAgIKgXq",
+      "target": "gKtngH6AUAgIKgX1"
+    },
+    {
+      "id": "FCE3gH6AUAgIKgdN",
+      "name": "dependsOn",
+      "source": "yrdngH6AUAgIKgYA",
+      "target": "yrdngH6AUAgIKgYA"
+    },
+    {
+      "id": "HDc3gH6AUAgIKgd3",
+      "name": "conflictsWith",
+      "source": "yrdngH6AUAgIKgYA",
+      "target": "yrdngH6AUAgIKgYA"
+    },
+    {
+      "id": "yXFPgH6AUAgIKgg9",
+      "name": "fulfills",
+      "source": "jl1ngH6AUAgIKgXq",
+      "target": "yrdngH6AUAgIKgYA"
+    },
+    {
+      "id": "oMqvgH6AUAgIKgk3",
+      "name": null,
+      "source": "HB_PgH6AUAgIKgi_",
+      "target": "H2zPgH6AUAgIKghz"
+    },
+    {
+      "id": "Em9vgH6AUAgIKgli",
+      "name": null,
+      "source": "BRfPgH6AUAgIKgi0",
+      "target": "jl1ngH6AUAgIKgXq"
+    },
+    {
+      "id": "lpNfgH6AUAgIKgpd",
+      "name": null,
+      "source": "OGmfgH6AUAgIKgoD",
+      "target": "I6CfgH6AUAgIKgnA"
+    },
+    {
+      "id": "iQtfgH6AUAgIKgpn",
+      "name": null,
+      "source": "I6CfgH6AUAgIKgnA",
+      "target": "SF2fgH6AUAgIKgoO"
+    },
+    {
+      "id": "MChAQH6AUAgIKgrd",
+      "name": null,
+      "source": "jl1ngH6AUAgIKgXq",
+      "target": "I6CfgH6AUAgIKgnA"
+    },
+    {
+      "id": "_ZRAQH6AUAgIKgrn",
+      "name": null,
+      "source": "jl1ngH6AUAgIKgXq",
+      "target": "N_ifgH6AUAgIKgnL"
+    },
+    {
+      "id": "5axAQH6AUAgIKgrx",
+      "name": null,
+      "source": "jl1ngH6AUAgIKgXq",
+      "target": "T_SfgH6AUAgIKgnW"
+    },
+    {
+      "id": "w1JAQH6AUAgIKgr7",
+      "name": "regarding",
+      "source": "N_ifgH6AUAgIKgnL",
+      "target": "T_SfgH6AUAgIKgnW"
+    },
+    {
+      "id": "pQCgQH6AUAgIKguu",
+      "name": null,
+      "source": "wb3PgH6AUAgIKgij",
+      "target": "yrdngH6AUAgIKgYA"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "fvrngH6AUAgIKgaM",
+      "parent": "t1BngH6AUAgIKgXH",
+      "child": "KnZngH6AUAgIKgXU"
+    },
+    {
+      "id": "wWbngH6AUAgIKgaW",
+      "parent": "t1BngH6AUAgIKgXH",
+      "child": "nuFngH6AUAgIKgXf"
+    },
+    {
+      "id": "BrbngH6AUAgIKgag",
+      "parent": "t1BngH6AUAgIKgXH",
+      "child": "jl1ngH6AUAgIKgXq"
+    },
+    {
+      "id": "1K7ngH6AUAgIKgaq",
+      "parent": "t1BngH6AUAgIKgXH",
+      "child": "gKtngH6AUAgIKgX1"
+    },
+    {
+      "id": "nwHngH6AUAgIKga0",
+      "parent": "t1BngH6AUAgIKgXH",
+      "child": "yrdngH6AUAgIKgYA"
+    },
+    {
+      "id": "6nl3gH6AUAgIKgfs",
+      "parent": "yrdngH6AUAgIKgYA",
+      "child": "8ym3gH6AUAgIKgez"
+    },
+    {
+      "id": "yKV3gH6AUAgIKgf2",
+      "parent": "yrdngH6AUAgIKgYA",
+      "child": "f8u3gH6AUAgIKge."
+    },
+    {
+      "id": "_9V3gH6AUAgIKggA",
+      "parent": "yrdngH6AUAgIKgYA",
+      "child": "Ume3gH6AUAgIKgfJ"
+    },
+    {
+      "id": "FPLPgH6AUAgIKgiE",
+      "parent": "nuFngH6AUAgIKgXf",
+      "child": "H2zPgH6AUAgIKghz"
+    },
+    {
+      "id": "h60vgH6AUAgIKgkM",
+      "parent": "KnZngH6AUAgIKgXU",
+      "child": "wb3PgH6AUAgIKgij"
+    },
+    {
+      "id": "cQMvgH6AUAgIKgkV",
+      "parent": "KnZngH6AUAgIKgXU",
+      "child": "BRfPgH6AUAgIKgi0"
+    },
+    {
+      "id": "c.MvgH6AUAgIKgkf",
+      "parent": "KnZngH6AUAgIKgXU",
+      "child": "HB_PgH6AUAgIKgi_"
+    },
+    {
+      "id": "5G.fgH6AUAgIKgok",
+      "parent": "3zafgH6AUAgIKgn2",
+      "child": "OGmfgH6AUAgIKgoD"
+    },
+    {
+      "id": "I9.fgH6AUAgIKgou",
+      "parent": "3zafgH6AUAgIKgn2",
+      "child": "SF2fgH6AUAgIKgoO"
+    },
+    {
+      "id": "KAr_gH6AUAgIKgq6",
+      "parent": "I6CfgH6AUAgIKgnA",
+      "child": "N_ifgH6AUAgIKgnL"
+    },
+    {
+      "id": "Zqr_gH6AUAgIKgrE",
+      "parent": "I6CfgH6AUAgIKgnA",
+      "child": "T_SfgH6AUAgIKgnW"
+    }
+  ]
+}

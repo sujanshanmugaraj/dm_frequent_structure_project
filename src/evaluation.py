@@ -19,22 +19,27 @@ class Evaluator:
         self,
         input_file: str,
         output_dir: str,
-        support_values: List[int]
+        support_values: List[int],
+        force_remine: bool = False
     ) -> List[Dict[str, Any]]:
         results = []
 
         for support in support_values:
-            print(f"\nRunning evaluation for min_support = {support}")
-
             output_file = os.path.join(output_dir, f"gspan_patterns_support_{support}.txt")
 
-            runner = GSpanRunner(min_support=support)
-            run_info = runner.run_gspan(
-                input_file=input_file,
-                output_file=output_file,
-                min_num_vertices=2,
-                verbose=False
-            )
+            # Use cached file if it exists and force_remine is False
+            if os.path.exists(output_file) and not force_remine:
+                print(f"\n[Cache] Support={support}: reusing {output_file}")
+                run_info = {"runtime_seconds": 0.0}
+            else:
+                print(f"\nRunning evaluation for min_support = {support}")
+                runner = GSpanRunner(min_support=support)
+                run_info = runner.run_gspan(
+                    input_file=input_file,
+                    output_file=output_file,
+                    min_num_vertices=2,
+                    verbose=False
+                )
 
             patterns = self.parser.parse_patterns(output_file)
             ranked_patterns = self.parser.rank_patterns(patterns)

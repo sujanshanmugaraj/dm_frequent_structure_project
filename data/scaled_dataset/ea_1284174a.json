@@ -1,0 +1,420 @@
+{
+  "model_id": "ea_1284174a",
+  "classes": [
+    {
+      "id": "d28ad12d",
+      "name": "user"
+    },
+    {
+      "id": "3f369c39",
+      "name": "user "
+    },
+    {
+      "id": "f4ba3365",
+      "name": "system 1"
+    },
+    {
+      "id": "4dc1171a",
+      "name": "system 2"
+    },
+    {
+      "id": "feb23efe",
+      "name": "system 1 "
+    },
+    {
+      "id": "a8c3f906",
+      "name": "system 2 "
+    },
+    {
+      "id": "267db0b4",
+      "name": "Interface"
+    },
+    {
+      "id": "a03cd844",
+      "name": "Interface "
+    },
+    {
+      "id": "2718b58f",
+      "name": "Interface "
+    },
+    {
+      "id": "96284c72",
+      "name": "Interface "
+    },
+    {
+      "id": "e7aea970",
+      "name": "Interface  "
+    },
+    {
+      "id": "0b61d68c",
+      "name": "database"
+    },
+    {
+      "id": "6a0cce40",
+      "name": "database "
+    },
+    {
+      "id": "6861ab69",
+      "name": "application service "
+    },
+    {
+      "id": "15296e85",
+      "name": "domain model"
+    },
+    {
+      "id": "27cdd9bc",
+      "name": "application service "
+    },
+    {
+      "id": "ca921aac",
+      "name": "output adapter "
+    },
+    {
+      "id": "70ae674b",
+      "name": "application service "
+    },
+    {
+      "id": "131d46d2",
+      "name": "input adapter"
+    },
+    {
+      "id": "5bc1aebd",
+      "name": "application service"
+    },
+    {
+      "id": "dee3b146",
+      "name": "input adapter "
+    },
+    {
+      "id": "906e1365",
+      "name": "output adapter"
+    },
+    {
+      "id": "796bea66",
+      "name": "application service  "
+    },
+    {
+      "id": "3bd509df",
+      "name": "domain model "
+    },
+    {
+      "id": "ebc7e90b",
+      "name": "application service  "
+    },
+    {
+      "id": "a876f8f3",
+      "name": "output adapter  "
+    },
+    {
+      "id": "ee5b7e67",
+      "name": "application service  "
+    },
+    {
+      "id": "50ff08cd",
+      "name": "input adapter "
+    },
+    {
+      "id": "275e5e84",
+      "name": "application service "
+    },
+    {
+      "id": "3dbbf43e",
+      "name": "input adapter  "
+    },
+    {
+      "id": "3b535dc6",
+      "name": "output adapter "
+    }
+  ],
+  "associations": [
+    {
+      "id": "dd68e55f",
+      "name": "Association",
+      "source": "15296e85",
+      "target": "6861ab69"
+    },
+    {
+      "id": "179c1790",
+      "name": "Association",
+      "source": "15296e85",
+      "target": "27cdd9bc"
+    },
+    {
+      "id": "557f29d3",
+      "name": "Association",
+      "source": "d28ad12d",
+      "target": "131d46d2"
+    },
+    {
+      "id": "b6d19fa9",
+      "name": "Association",
+      "source": "5bc1aebd",
+      "target": "15296e85"
+    },
+    {
+      "id": "dd35519b",
+      "name": "Association",
+      "source": "906e1365",
+      "target": "0b61d68c"
+    },
+    {
+      "id": "7b2d2652",
+      "name": "Association",
+      "source": "15296e85",
+      "target": "70ae674b"
+    },
+    {
+      "id": "d7d04387",
+      "name": "Association",
+      "source": "70ae674b",
+      "target": "dee3b146"
+    },
+    {
+      "id": "cca5b19c",
+      "name": "Association",
+      "source": "6861ab69",
+      "target": "906e1365"
+    },
+    {
+      "id": "8b24b733",
+      "name": "Association",
+      "source": "27cdd9bc",
+      "target": "ca921aac"
+    },
+    {
+      "id": "a788ca99",
+      "name": "Association",
+      "source": "131d46d2",
+      "target": "5bc1aebd"
+    },
+    {
+      "id": "6c545d32",
+      "name": "Flow",
+      "source": "131d46d2",
+      "target": "5bc1aebd"
+    },
+    {
+      "id": "6708559d",
+      "name": "Flow",
+      "source": "d28ad12d",
+      "target": "131d46d2"
+    },
+    {
+      "id": "01cd30a7",
+      "name": "Flow",
+      "source": "dee3b146",
+      "target": "70ae674b"
+    },
+    {
+      "id": "393a3475",
+      "name": "Flow",
+      "source": "27cdd9bc",
+      "target": "ca921aac"
+    },
+    {
+      "id": "2388f03e",
+      "name": "Flow",
+      "source": "6861ab69",
+      "target": "906e1365"
+    },
+    {
+      "id": "ed5404b4",
+      "name": "Flow",
+      "source": "906e1365",
+      "target": "0b61d68c"
+    },
+    {
+      "id": "eb2e264e",
+      "name": "Flow",
+      "source": "4dc1171a",
+      "target": "dee3b146"
+    },
+    {
+      "id": "19fff7ea",
+      "name": "Flow",
+      "source": "ca921aac",
+      "target": "f4ba3365"
+    },
+    {
+      "id": "e37f1ad6",
+      "name": "Association",
+      "source": "3bd509df",
+      "target": "796bea66"
+    },
+    {
+      "id": "1b04c065",
+      "name": "Flow",
+      "source": "ebc7e90b",
+      "target": "a876f8f3"
+    },
+    {
+      "id": "bcd78d4c",
+      "name": "Association",
+      "source": "275e5e84",
+      "target": "3bd509df"
+    },
+    {
+      "id": "52fe9481",
+      "name": "Association",
+      "source": "3bd509df",
+      "target": "ee5b7e67"
+    },
+    {
+      "id": "c039a1b7",
+      "name": "Flow",
+      "source": "3dbbf43e",
+      "target": "ee5b7e67"
+    },
+    {
+      "id": "1c35ab11",
+      "name": "Flow",
+      "source": "796bea66",
+      "target": "3b535dc6"
+    },
+    {
+      "id": "2ee6997e",
+      "name": "Flow",
+      "source": "3f369c39",
+      "target": "50ff08cd"
+    },
+    {
+      "id": "1093357e",
+      "name": "Flow",
+      "source": "a8c3f906",
+      "target": "3dbbf43e"
+    },
+    {
+      "id": "6a0c0e1c",
+      "name": "Flow",
+      "source": "50ff08cd",
+      "target": "275e5e84"
+    },
+    {
+      "id": "17b1109d",
+      "name": "Association",
+      "source": "3bd509df",
+      "target": "ebc7e90b"
+    },
+    {
+      "id": "2f3d25fa",
+      "name": "Flow",
+      "source": "a876f8f3",
+      "target": "feb23efe"
+    },
+    {
+      "id": "d5271ce3",
+      "name": "Flow",
+      "source": "3b535dc6",
+      "target": "6a0cce40"
+    },
+    {
+      "id": "dc17812e",
+      "name": "Flow",
+      "source": "feb23efe",
+      "target": "a876f8f3"
+    },
+    {
+      "id": "ab0cd6dd",
+      "name": "Flow",
+      "source": "a876f8f3",
+      "target": "ebc7e90b"
+    },
+    {
+      "id": "a96e8542",
+      "name": "Flow",
+      "source": "6a0cce40",
+      "target": "3b535dc6"
+    },
+    {
+      "id": "1e0dacc3",
+      "name": "Flow",
+      "source": "3b535dc6",
+      "target": "796bea66"
+    },
+    {
+      "id": "0450c75a",
+      "name": "Realization",
+      "source": "3b535dc6",
+      "target": "267db0b4"
+    },
+    {
+      "id": "45795757",
+      "name": "Association",
+      "source": "796bea66",
+      "target": "267db0b4"
+    },
+    {
+      "id": "2da38c55",
+      "name": "Association",
+      "source": "dee3b146",
+      "target": "4dc1171a"
+    },
+    {
+      "id": "9ee173de",
+      "name": "Association",
+      "source": "ca921aac",
+      "target": "f4ba3365"
+    },
+    {
+      "id": "f5c37dd2",
+      "name": "Association",
+      "source": "3f369c39",
+      "target": "50ff08cd"
+    },
+    {
+      "id": "146a3c69",
+      "name": "Association",
+      "source": "3dbbf43e",
+      "target": "a8c3f906"
+    },
+    {
+      "id": "cced81eb",
+      "name": "Association",
+      "source": "3b535dc6",
+      "target": "6a0cce40"
+    },
+    {
+      "id": "6efd8571",
+      "name": "Association",
+      "source": "a876f8f3",
+      "target": "feb23efe"
+    },
+    {
+      "id": "4131c4a4",
+      "name": "Association",
+      "source": "275e5e84",
+      "target": "a03cd844"
+    },
+    {
+      "id": "c26f592c",
+      "name": "Realization",
+      "source": "50ff08cd",
+      "target": "a03cd844"
+    },
+    {
+      "id": "ec4f2b2a",
+      "name": "Association",
+      "source": "ee5b7e67",
+      "target": "2718b58f"
+    },
+    {
+      "id": "abdca007",
+      "name": "Association",
+      "source": "ebc7e90b",
+      "target": "e7aea970"
+    },
+    {
+      "id": "720f632d",
+      "name": "Realization",
+      "source": "3dbbf43e",
+      "target": "2718b58f"
+    },
+    {
+      "id": "6c372344",
+      "name": "Realization",
+      "source": "a876f8f3",
+      "target": "e7aea970"
+    }
+  ],
+  "generalizations": []
+}

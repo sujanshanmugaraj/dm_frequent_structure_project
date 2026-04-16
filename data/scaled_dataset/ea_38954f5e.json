@@ -1,0 +1,122 @@
+{
+  "model_id": "ea_38954f5e",
+  "classes": [
+    {
+      "id": "698c3ef6",
+      "name": "REST API"
+    },
+    {
+      "id": "98234733",
+      "name": "WEB UI"
+    },
+    {
+      "id": "47c37c90",
+      "name": "Web Application Service"
+    },
+    {
+      "id": "4f08ed47",
+      "name": "REST Application Service"
+    },
+    {
+      "id": "8e96233e",
+      "name": "Web Application"
+    },
+    {
+      "id": "b156d7ce",
+      "name": "Add Point of Interest"
+    },
+    {
+      "id": "a11da3fe",
+      "name": "Get Point of Interest"
+    },
+    {
+      "id": "7e1733b1",
+      "name": "Get Scored Houses"
+    },
+    {
+      "id": "5bae31db",
+      "name": "Delete Poitn of Interest"
+    },
+    {
+      "id": "701160ff",
+      "name": "REST Application"
+    },
+    {
+      "id": "250aa21f",
+      "name": "Add Trip"
+    },
+    {
+      "id": "02705100",
+      "name": "REST Functions"
+    }
+  ],
+  "associations": [
+    {
+      "id": "a1729736",
+      "name": "Assignment",
+      "source": "698c3ef6",
+      "target": "4f08ed47"
+    },
+    {
+      "id": "c17f6660",
+      "name": "Assignment",
+      "source": "98234733",
+      "target": "47c37c90"
+    },
+    {
+      "id": "53721f7f",
+      "name": "Realization",
+      "source": "701160ff",
+      "target": "4f08ed47"
+    },
+    {
+      "id": "c3396fdb",
+      "name": "Realization",
+      "source": "8e96233e",
+      "target": "47c37c90"
+    },
+    {
+      "id": "a2cbd8bd",
+      "name": "Serving",
+      "source": "698c3ef6",
+      "target": "8e96233e"
+    },
+    {
+      "id": "cfc9c8ab",
+      "name": "Composition",
+      "source": "02705100",
+      "target": "7e1733b1"
+    },
+    {
+      "id": "2cb5da17",
+      "name": "Composition",
+      "source": "02705100",
+      "target": "250aa21f"
+    },
+    {
+      "id": "a07d2f1f",
+      "name": "Composition",
+      "source": "02705100",
+      "target": "b156d7ce"
+    },
+    {
+      "id": "604c9653",
+      "name": "Composition",
+      "source": "02705100",
+      "target": "a11da3fe"
+    },
+    {
+      "id": "a4c37a21",
+      "name": "Composition",
+      "source": "02705100",
+      "target": "5bae31db"
+    },
+    {
+      "id": "b5380992",
+      "name": "Realization",
+      "source": "4f08ed47",
+      "target": "02705100"
+    }
+  ],
+  "generalizations": []
+}

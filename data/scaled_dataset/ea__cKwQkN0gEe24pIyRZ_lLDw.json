@@ -1,0 +1,246 @@
+{
+  "model_id": "ea__cKwQkN0gEe24pIyRZ_lLDw",
+  "classes": [
+    {
+      "id": "_cKyGMt0gEe24pIyRZ_lLDw",
+      "name": "COBOT not integrated"
+    },
+    {
+      "id": "_cKyGNN0gEe24pIyRZ_lLDw",
+      "name": "AGV not integrated"
+    },
+    {
+      "id": "_cKyGNt0gEe24pIyRZ_lLDw",
+      "name": "Reduce downtime"
+    },
+    {
+      "id": "_cKyGON0gEe24pIyRZ_lLDw",
+      "name": "Work Units not fully integrated"
+    },
+    {
+      "id": "_cKyGOt0gEe24pIyRZ_lLDw",
+      "name": "Junction"
+    },
+    {
+      "id": "_cKyGPN0gEe24pIyRZ_lLDw",
+      "name": "High Lead Time"
+    },
+    {
+      "id": "_cKyGPt0gEe24pIyRZ_lLDw",
+      "name": "Increase Efficiency"
+    },
+    {
+      "id": "_cKyGQN0gEe24pIyRZ_lLDw",
+      "name": "Incomplete Data Acquisition"
+    },
+    {
+      "id": "_cKyGQt0gEe24pIyRZ_lLDw",
+      "name": "Quality Control"
+    },
+    {
+      "id": "_cKyGRN0gEe24pIyRZ_lLDw",
+      "name": "Course of Action 1"
+    },
+    {
+      "id": "_cKyGRt0gEe24pIyRZ_lLDw",
+      "name": "Course of Action 2"
+    },
+    {
+      "id": "_cKyGUN0gEe24pIyRZ_lLDw",
+      "name": "Increase the Quality Ratio by 10% in Q3 2023"
+    },
+    {
+      "id": "_cKyGWN0gEe24pIyRZ_lLDw",
+      "name": "Increase the Throughput Rate by 15% in Q3 2023"
+    },
+    {
+      "id": "_cKyGWt0gEe24pIyRZ_lLDw",
+      "name": "Automated Transport"
+    },
+    {
+      "id": "_cKyGXN0gEe24pIyRZ_lLDw",
+      "name": "Value"
+    },
+    {
+      "id": "_RHC_UL9PEDueNai8XUJXaA",
+      "name": "AR Glasses"
+    },
+    {
+      "id": "_RoNysL9PEDueNai8XUJXaA",
+      "name": "Cobot"
+    },
+    {
+      "id": "_RqQaEL9PEDueNai8XUJXaA",
+      "name": "Manual workstation"
+    },
+    {
+      "id": "_RsFmEL9PEDueNai8XUJXaA",
+      "name": "AR Glasses"
+    },
+    {
+      "id": "_dlzwoL9QEDueNai8XUJXaA",
+      "name": "AGV"
+    },
+    {
+      "id": "_vVJ1UL9SEDueNai8XUJXaA",
+      "name": "AR Glasses"
+    },
+    {
+      "id": "_yg700L9SEDueNai8XUJXaA",
+      "name": "Quality inspector"
+    },
+    {
+      "id": "_0VC2wL9SEDueNai8XUJXaA",
+      "name": "Workstation"
+    },
+    {
+      "id": "__Q3rIL9SEDueNai8XUJXaA",
+      "name": "Quality Management System"
+    },
+    {
+      "id": "_fYHUYL9TEDueNai8XUJXaA",
+      "name": "Cobot"
+    },
+    {
+      "id": "_fYHUYr9TEDueNai8XUJXaA",
+      "name": "AGV"
+    },
+    {
+      "id": "_l6ZVoL9TEDueNai8XUJXaA",
+      "name": "Cobot"
+    },
+    {
+      "id": "_gXd7wL9XEDueNai8XUJXaA",
+      "name": "Device Communication"
+    },
+    {
+      "id": "_VT_nsMFOEDuQAqk4aJ9PBg",
+      "name": "AGV"
+    },
+    {
+      "id": "_iW9CsMGFEDu5R4SVqrnNdw",
+      "name": "Increase the Quality Ratio by 10% in Q3 2023"
+    },
+    {
+      "id": "_iW9pwcGFEDu5R4SVqrnNdw",
+      "name": "Increase Throughput Rate by 15% in Q3 2023"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_cKyGXt0gEe24pIyRZ_lLDw",
+      "name": "Aggregation",
+      "source": "_cKyGON0gEe24pIyRZ_lLDw",
+      "target": "_cKyGMt0gEe24pIyRZ_lLDw"
+    },
+    {
+      "id": "_cKyGYN0gEe24pIyRZ_lLDw",
+      "name": "Aggregation",
+      "source": "_cKyGON0gEe24pIyRZ_lLDw",
+      "target": "_cKyGNN0gEe24pIyRZ_lLDw"
+    },
+    {
+      "id": "_cKyGcN0gEe24pIyRZ_lLDw",
+      "name": "Realization",
+      "source": "_cKyGRN0gEe24pIyRZ_lLDw",
+      "target": "_cKyGUN0gEe24pIyRZ_lLDw"
+    },
+    {
+      "id": "_cKyGdN0gEe24pIyRZ_lLDw",
+      "name": "Realization",
+      "source": "_cKyGRt0gEe24pIyRZ_lLDw",
+      "target": "_cKyGWN0gEe24pIyRZ_lLDw"
+    },
+    {
+      "id": "_cKyGdt0gEe24pIyRZ_lLDw",
+      "name": "Realization",
+      "source": "_cKyGQt0gEe24pIyRZ_lLDw",
+      "target": "_cKyGRN0gEe24pIyRZ_lLDw"
+    },
+    {
+      "id": "_cKyGeN0gEe24pIyRZ_lLDw",
+      "name": "Realization",
+      "source": "_cKyGWt0gEe24pIyRZ_lLDw",
+      "target": "_cKyGRt0gEe24pIyRZ_lLDw"
+    },
+    {
+      "id": "_3s_C8L9SEDueNai8XUJXaA",
+      "name": "Realization",
+      "source": "_vVJ1UL9SEDueNai8XUJXaA",
+      "target": "_RsFmEL9PEDueNai8XUJXaA"
+    },
+    {
+      "id": "_4xFkQL9SEDueNai8XUJXaA",
+      "name": "Realization",
+      "source": "_0VC2wL9SEDueNai8XUJXaA",
+      "target": "_RsFmEL9PEDueNai8XUJXaA"
+    },
+    {
+      "id": "_5QhSQL9SEDueNai8XUJXaA",
+      "name": "Realization",
+      "source": "_yg700L9SEDueNai8XUJXaA",
+      "target": "_RsFmEL9PEDueNai8XUJXaA"
+    },
+    {
+      "id": "_DJ-DoL9TEDueNai8XUJXaA",
+      "name": "Realization",
+      "source": "__Q3rIL9SEDueNai8XUJXaA",
+      "target": "_RsFmEL9PEDueNai8XUJXaA"
+    },
+    {
+      "id": "_Z_KSsL9TEDueNai8XUJXaA",
+      "name": "Assignment",
+      "source": "_RsFmEL9PEDueNai8XUJXaA",
+      "target": "_cKyGQt0gEe24pIyRZ_lLDw"
+    },
+    {
+      "id": "_qcSMcL9TEDueNai8XUJXaA",
+      "name": "Assignment",
+      "source": "_l6ZVoL9TEDueNai8XUJXaA",
+      "target": "_cKyGWt0gEe24pIyRZ_lLDw"
+    },
+    {
+      "id": "_upZtIL9TEDueNai8XUJXaA",
+      "name": "Realization",
+      "source": "_fYHUYL9TEDueNai8XUJXaA",
+      "target": "_l6ZVoL9TEDueNai8XUJXaA"
+    },
+    {
+      "id": "_vB7h4L9TEDueNai8XUJXaA",
+      "name": "Realization",
+      "source": "_fYHUYr9TEDueNai8XUJXaA",
+      "target": "_l6ZVoL9TEDueNai8XUJXaA"
+    },
+    {
+      "id": "_hjC-EL9XEDueNai8XUJXaA",
+      "name": "Realization",
+      "source": "_gXd7wL9XEDueNai8XUJXaA",
+      "target": "_l6ZVoL9TEDueNai8XUJXaA"
+    },
+    {
+      "id": "_Znw4gMDWEDuVwfc8TjKiig",
+      "name": "Realization",
+      "source": "_fYHUYr9TEDueNai8XUJXaA",
+      "target": "_l6ZVoL9TEDueNai8XUJXaA"
+    },
+    {
+      "id": "_ad_nYMFOEDuQAqk4aJ9PBg",
+      "name": "Assignment",
+      "source": "_VT_nsMFOEDuQAqk4aJ9PBg",
+      "target": "_cKyGWt0gEe24pIyRZ_lLDw"
+    },
+    {
+      "id": "_lsyWEMGFEDu5R4SVqrnNdw",
+      "name": "Realization",
+      "source": "_cKyGRt0gEe24pIyRZ_lLDw",
+      "target": "_iW9pwcGFEDu5R4SVqrnNdw"
+    },
+    {
+      "id": "_mXqfEMGFEDu5R4SVqrnNdw",
+      "name": "Realization",
+      "source": "_cKyGRN0gEe24pIyRZ_lLDw",
+      "target": "_iW9CsMGFEDu5R4SVqrnNdw"
+    }
+  ],
+  "generalizations": []
+}

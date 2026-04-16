@@ -1,0 +1,208 @@
+{
+  "model_id": "ea_id-43ca479363a342738a4a13979d380b09",
+  "classes": [
+    {
+      "id": "id-ec7ef05368cb4930b54a6028758b84a0",
+      "name": "Customer data management application"
+    },
+    {
+      "id": "id-0f2d8320f5ba43489962cde56850e42a",
+      "name": "Invoicing application"
+    },
+    {
+      "id": "id-6f63fc1c48ba4eeea2ea6e1db4c7cee3",
+      "name": "Financial application"
+    },
+    {
+      "id": "id-7da2bf479e124c469cdf3d73821500ef",
+      "name": "Shipping application"
+    },
+    {
+      "id": "id-c610d0b8abad431b976a093e97c89395",
+      "name": "Order management application"
+    },
+    {
+      "id": "id-787a2c75ea7648f4aa00e5bc66b5c535",
+      "name": "Distributors management"
+    },
+    {
+      "id": "id-3ec806788e5649a186959df36fe06359",
+      "name": "Shipping application"
+    },
+    {
+      "id": "id-7689eb78f67346459f6996d9cd45ca5c",
+      "name": "Invoicing (Distributors)"
+    },
+    {
+      "id": "id-cb25109e5567430c96fbf72200d123f9",
+      "name": "DC order management"
+    },
+    {
+      "id": "id-62aef31fa4434248a79273c95c03bc09",
+      "name": "ERP"
+    },
+    {
+      "id": "id-78daf06ec20c481f8c98256501634291",
+      "name": "Materials management"
+    },
+    {
+      "id": "id-a4d8603506c24a7494723ec012afe944",
+      "name": "Production planning"
+    },
+    {
+      "id": "id-8d2ccbc559954af89ff0950ea749e2cd",
+      "name": "Inventory"
+    },
+    {
+      "id": "id-43a2d0cb62ab4177806bc465d69063c8",
+      "name": "Financial"
+    },
+    {
+      "id": "id-d2d086c01d0d46d8a8e42e54b9890395",
+      "name": "Production scheduliing"
+    },
+    {
+      "id": "id-a8bc65fe45854fc598e7a1a8cf971430",
+      "name": "Financial application HQ"
+    },
+    {
+      "id": "id-2d975aa8bd99410da199e38f077dc7ff",
+      "name": "EAI bus"
+    }
+  ],
+  "associations": [
+    {
+      "id": "id-e80854540fd645d4bf2742104b338dea",
+      "name": "Flow",
+      "source": "id-2d975aa8bd99410da199e38f077dc7ff",
+      "target": "id-3ec806788e5649a186959df36fe06359"
+    },
+    {
+      "id": "id-7adb7e02bf3547068893e0eef6459944",
+      "name": "Flow",
+      "source": "id-7689eb78f67346459f6996d9cd45ca5c",
+      "target": "id-2d975aa8bd99410da199e38f077dc7ff"
+    },
+    {
+      "id": "id-89877138232f4148a4f6f50e8c0c12ac",
+      "name": "Flow",
+      "source": "id-3ec806788e5649a186959df36fe06359",
+      "target": "id-2d975aa8bd99410da199e38f077dc7ff"
+    },
+    {
+      "id": "id-40ed7f4ce6544c428c3023b8a7afc15f",
+      "name": "Flow",
+      "source": "id-2d975aa8bd99410da199e38f077dc7ff",
+      "target": "id-ec7ef05368cb4930b54a6028758b84a0"
+    },
+    {
+      "id": "id-b589a15269c142129e80ee8ac70cb4db",
+      "name": "Flow",
+      "source": "id-2d975aa8bd99410da199e38f077dc7ff",
+      "target": "id-a8bc65fe45854fc598e7a1a8cf971430"
+    },
+    {
+      "id": "id-5e69db2ab44546ee927c02505432a401",
+      "name": "Flow",
+      "source": "id-2d975aa8bd99410da199e38f077dc7ff",
+      "target": "id-0f2d8320f5ba43489962cde56850e42a"
+    },
+    {
+      "id": "id-fede00d43b3b486da3fd3a1cbfb8c96c",
+      "name": "Flow",
+      "source": "id-ec7ef05368cb4930b54a6028758b84a0",
+      "target": "id-2d975aa8bd99410da199e38f077dc7ff"
+    },
+    {
+      "id": "id-61ecea9e45014eb68aa4f93cf0957470",
+      "name": "Flow",
+      "source": "id-d2d086c01d0d46d8a8e42e54b9890395",
+      "target": "id-62aef31fa4434248a79273c95c03bc09"
+    },
+    {
+      "id": "id-4e9ff07dcac24bbdbf13687127ff2e7e",
+      "name": "Flow",
+      "source": "id-2d975aa8bd99410da199e38f077dc7ff",
+      "target": "id-62aef31fa4434248a79273c95c03bc09"
+    },
+    {
+      "id": "id-58409da8031f4586a97ebadfe8239f8c",
+      "name": "Flow",
+      "source": "id-787a2c75ea7648f4aa00e5bc66b5c535",
+      "target": "id-2d975aa8bd99410da199e38f077dc7ff"
+    },
+    {
+      "id": "id-05c54d60c641415da201ba90f5086e01",
+      "name": "Flow",
+      "source": "id-6f63fc1c48ba4eeea2ea6e1db4c7cee3",
+      "target": "id-2d975aa8bd99410da199e38f077dc7ff"
+    },
+    {
+      "id": "id-76fc72e897424a1a9065f02553d62f69",
+      "name": "Flow",
+      "source": "id-a8bc65fe45854fc598e7a1a8cf971430",
+      "target": "id-2d975aa8bd99410da199e38f077dc7ff"
+    },
+    {
+      "id": "id-7c92ccb1a0fc4491bb97aab760a1341d",
+      "name": "Flow",
+      "source": "id-2d975aa8bd99410da199e38f077dc7ff",
+      "target": "id-c610d0b8abad431b976a093e97c89395"
+    },
+    {
+      "id": "id-87283456292d4525927d13c8355e5d39",
+      "name": "Flow",
+      "source": "id-2d975aa8bd99410da199e38f077dc7ff",
+      "target": "id-7689eb78f67346459f6996d9cd45ca5c"
+    },
+    {
+      "id": "id-06695fca9b4b43e998c8a9d2f489d7bb",
+      "name": "Flow",
+      "source": "id-62aef31fa4434248a79273c95c03bc09",
+      "target": "id-2d975aa8bd99410da199e38f077dc7ff"
+    },
+    {
+      "id": "id-83cb688684234e24b1c7debdbbbb89db",
+      "name": "Flow",
+      "source": "id-cb25109e5567430c96fbf72200d123f9",
+      "target": "id-2d975aa8bd99410da199e38f077dc7ff"
+    },
+    {
+      "id": "id-d254625d85cd497a9fc591ed1667b13f",
+      "name": "Flow",
+      "source": "id-2d975aa8bd99410da199e38f077dc7ff",
+      "target": "id-6f63fc1c48ba4eeea2ea6e1db4c7cee3"
+    },
+    {
+      "id": "id-e4f2d0074f3844139fc833d11ea0390f",
+      "name": "Flow",
+      "source": "id-2d975aa8bd99410da199e38f077dc7ff",
+      "target": "id-787a2c75ea7648f4aa00e5bc66b5c535"
+    },
+    {
+      "id": "id-d1370f7955de44f995f3f61113d3b8d0",
+      "name": "Flow",
+      "source": "id-62aef31fa4434248a79273c95c03bc09",
+      "target": "id-d2d086c01d0d46d8a8e42e54b9890395"
+    },
+    {
+      "id": "id-90e88052c9944e0abe0b5e9ca2576cd4",
+      "name": "Flow",
+      "source": "id-c610d0b8abad431b976a093e97c89395",
+      "target": "id-2d975aa8bd99410da199e38f077dc7ff"
+    },
+    {
+      "id": "id-92b84099078445349b863b83dbb1d66c",
+      "name": "Flow",
+      "source": "id-0f2d8320f5ba43489962cde56850e42a",
+      "target": "id-2d975aa8bd99410da199e38f077dc7ff"
+    },
+    {
+      "id": "id-904f892b8ea34ae8a717aa086b6f62ef",
+      "name": "Flow",
+      "source": "id-2d975aa8bd99410da199e38f077dc7ff",
+      "target": "id-cb25109e5567430c96fbf72200d123f9"
+    }
+  ],
+  "generalizations": []
+}

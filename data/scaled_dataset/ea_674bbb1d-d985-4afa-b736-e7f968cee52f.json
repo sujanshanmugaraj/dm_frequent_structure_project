@@ -1,0 +1,334 @@
+{
+  "model_id": "ea_674bbb1d-d985-4afa-b736-e7f968cee52f",
+  "classes": [
+    {
+      "id": "a33b6b50-2b86-4050-b560-2bf0cd80065a",
+      "name": "\u00abValueObject\u00bb Oracle Database"
+    },
+    {
+      "id": "ab7c4fe6-8ee0-46b2-aebf-893b55ea1e1b",
+      "name": "Tuning database"
+    },
+    {
+      "id": "13084132-4dae-4fbe-ae9b-102cd2fc835b",
+      "name": "On-site controle"
+    },
+    {
+      "id": "2520ec65-273a-40b8-92ef-989f2aac4ad0",
+      "name": "Rapportage bevindingen"
+    },
+    {
+      "id": "745a492e-3ccd-4b3f-b5cb-41ad608cff81",
+      "name": "          \u00abValueSubject\u00bb      MICT department"
+    },
+    {
+      "id": "9a8d3a0c-3622-4965-b40e-4078d1d93582",
+      "name": "\u00abValuation\u00bb Database"
+    },
+    {
+      "id": "43cdf3be-6a26-4a8e-9334-a60ba9eb1adb",
+      "name": "        \u00abExp.Value\u00bb        Good"
+    },
+    {
+      "id": "0f66584b-1af7-45ff-8f7a-42f8a2237388",
+      "name": "\u00abValuation\u00bb Guarding database"
+    },
+    {
+      "id": "5ba3405c-47a0-46e2-ac7a-218700ed70af",
+      "name": "\u00abObjectValue\u00bb Good"
+    },
+    {
+      "id": "a037721b-c89f-4c22-b7f3-fa362926a8be",
+      "name": "       \u00abValueAssessor\u00bb    MICT department"
+    },
+    {
+      "id": "027d60b8-9330-439d-97a9-e3e0cfc3a8bd",
+      "name": "\u00abExp.Value\u00bb Advies onvoldoende"
+    },
+    {
+      "id": "38531bf8-abd3-4828-b39e-c6bc9af71d8e",
+      "name": "\u00abValuation\u00bb Advice about database"
+    },
+    {
+      "id": "9adae8d6-ba3b-4e3a-b202-aa3068bee1cb",
+      "name": "     \u00abExp.Value\u00bb     Insufficient"
+    },
+    {
+      "id": "770d3b1a-3079-4722-9cdb-5f2d6aa4b578",
+      "name": "\u00abValueExperience\u00bb Monitoring & control"
+    },
+    {
+      "id": "c89b47a8-a43e-4da4-af67-4516796c5aff",
+      "name": "\u00abValueExperience\u00bb Managing database"
+    },
+    {
+      "id": "582d5147-03b9-4555-8399-73639aea644b",
+      "name": "\u00abValueExperience\u00bb Security Management"
+    },
+    {
+      "id": "88b12563-34f3-4e03-b637-791cbf601129",
+      "name": "\u00abValueExperience\u00bb On-site Monitoring"
+    },
+    {
+      "id": "4ffb244c-bd1f-4cbd-a5e1-37a4cdc6deb4",
+      "name": "\u00abValueExperience\u00bb Remote Monitoring"
+    },
+    {
+      "id": "69cf80d5-ce05-4502-9e3e-6123d2b55704",
+      "name": "\u00abValueExperience\u00bb Software Management"
+    },
+    {
+      "id": "c8fd106f-af2c-47b0-99bb-ddbbdf19d2f5",
+      "name": "\u00abValueExperience\u00bb Contract & Service Level Management"
+    }
+  ],
+  "associations": [
+    {
+      "id": "87db5bf1-e167-43c8-bb5b-95d7c0aab941",
+      "name": "Triggering",
+      "source": "ab7c4fe6-8ee0-46b2-aebf-893b55ea1e1b",
+      "target": "2520ec65-273a-40b8-92ef-989f2aac4ad0"
+    },
+    {
+      "id": "a99b5e11-4347-4d0c-aa52-b32df8a4304a",
+      "name": "Composition",
+      "source": "770d3b1a-3079-4722-9cdb-5f2d6aa4b578",
+      "target": "ab7c4fe6-8ee0-46b2-aebf-893b55ea1e1b"
+    },
+    {
+      "id": "b6cd32bf-23ae-4513-8048-0747bac06ac8",
+      "name": "Triggering",
+      "source": "13084132-4dae-4fbe-ae9b-102cd2fc835b",
+      "target": "ab7c4fe6-8ee0-46b2-aebf-893b55ea1e1b"
+    },
+    {
+      "id": "9dd132a9-410d-4cc4-bdc3-69d04cbc3533",
+      "name": "Composition",
+      "source": "770d3b1a-3079-4722-9cdb-5f2d6aa4b578",
+      "target": "2520ec65-273a-40b8-92ef-989f2aac4ad0"
+    },
+    {
+      "id": "02d54910-1d3a-4b92-b0ba-c89462c02650",
+      "name": "Composition",
+      "source": "770d3b1a-3079-4722-9cdb-5f2d6aa4b578",
+      "target": "13084132-4dae-4fbe-ae9b-102cd2fc835b"
+    },
+    {
+      "id": "3025410a-9246-497b-9a9b-19fd62d38700",
+      "name": "Association",
+      "source": "770d3b1a-3079-4722-9cdb-5f2d6aa4b578",
+      "target": "a33b6b50-2b86-4050-b560-2bf0cd80065a"
+    },
+    {
+      "id": "2aba1c94-067d-4c33-bdd0-1836f2036b9d",
+      "name": "Association",
+      "source": "a33b6b50-2b86-4050-b560-2bf0cd80065a",
+      "target": "c89b47a8-a43e-4da4-af67-4516796c5aff"
+    },
+    {
+      "id": "7c6c9029-8a1d-4af9-aa8c-e1b6ad13c8cb",
+      "name": "Association",
+      "source": "a33b6b50-2b86-4050-b560-2bf0cd80065a",
+      "target": "582d5147-03b9-4555-8399-73639aea644b"
+    },
+    {
+      "id": "5d4ef3f3-c75e-4cd6-8258-e2e4d74ccc3b",
+      "name": "Association",
+      "source": "a33b6b50-2b86-4050-b560-2bf0cd80065a",
+      "target": "88b12563-34f3-4e03-b637-791cbf601129"
+    },
+    {
+      "id": "907a46e5-14f5-42aa-b1b5-aed0c5c7f759",
+      "name": "Association",
+      "source": "a33b6b50-2b86-4050-b560-2bf0cd80065a",
+      "target": "4ffb244c-bd1f-4cbd-a5e1-37a4cdc6deb4"
+    },
+    {
+      "id": "d35c5f80-95d7-4c25-a28c-543ea1a969f4",
+      "name": "Association",
+      "source": "a33b6b50-2b86-4050-b560-2bf0cd80065a",
+      "target": "69cf80d5-ce05-4502-9e3e-6123d2b55704"
+    },
+    {
+      "id": "0533d37a-b3e4-48d4-b1d4-ea991357e0a9",
+      "name": "Association",
+      "source": "745a492e-3ccd-4b3f-b5cb-41ad608cff81",
+      "target": "c89b47a8-a43e-4da4-af67-4516796c5aff"
+    },
+    {
+      "id": "43b7b9f5-f5d5-4a53-971d-a5c66c6a01c2",
+      "name": "Association",
+      "source": "582d5147-03b9-4555-8399-73639aea644b",
+      "target": "745a492e-3ccd-4b3f-b5cb-41ad608cff81"
+    },
+    {
+      "id": "6d85d99a-53c9-4866-ab08-2d82d7e15413",
+      "name": "Association",
+      "source": "88b12563-34f3-4e03-b637-791cbf601129",
+      "target": "745a492e-3ccd-4b3f-b5cb-41ad608cff81"
+    },
+    {
+      "id": "37625849-8433-49e2-8fe4-57efa6aca82e",
+      "name": "Association",
+      "source": "4ffb244c-bd1f-4cbd-a5e1-37a4cdc6deb4",
+      "target": "745a492e-3ccd-4b3f-b5cb-41ad608cff81"
+    },
+    {
+      "id": "1a236842-86c9-4974-8c99-bd24cf8e7c2b",
+      "name": "Association",
+      "source": "69cf80d5-ce05-4502-9e3e-6123d2b55704",
+      "target": "745a492e-3ccd-4b3f-b5cb-41ad608cff81"
+    },
+    {
+      "id": "e3bacd00-ebdc-4f59-a275-d4bcc89069a7",
+      "name": "Composition",
+      "source": "9a8d3a0c-3622-4965-b40e-4078d1d93582",
+      "target": "c8fd106f-af2c-47b0-99bb-ddbbdf19d2f5"
+    },
+    {
+      "id": "d612fe2b-99cc-40a2-988f-426c26d1ae7d",
+      "name": "Composition",
+      "source": "c89b47a8-a43e-4da4-af67-4516796c5aff",
+      "target": "582d5147-03b9-4555-8399-73639aea644b"
+    },
+    {
+      "id": "6bf63659-0323-486a-8e17-7950ded08e05",
+      "name": "Composition",
+      "source": "c89b47a8-a43e-4da4-af67-4516796c5aff",
+      "target": "69cf80d5-ce05-4502-9e3e-6123d2b55704"
+    },
+    {
+      "id": "38810613-ccc2-4cab-b00f-551d0ffb6083",
+      "name": "Composition",
+      "source": "c89b47a8-a43e-4da4-af67-4516796c5aff",
+      "target": "88b12563-34f3-4e03-b637-791cbf601129"
+    },
+    {
+      "id": "400bfbb5-a452-42c2-ae62-f75f3786cdf8",
+      "name": "Composition",
+      "source": "c89b47a8-a43e-4da4-af67-4516796c5aff",
+      "target": "4ffb244c-bd1f-4cbd-a5e1-37a4cdc6deb4"
+    },
+    {
+      "id": "551551d9-5622-484e-802f-1f48c6c73b7a",
+      "name": "Association",
+      "source": "c89b47a8-a43e-4da4-af67-4516796c5aff",
+      "target": "a33b6b50-2b86-4050-b560-2bf0cd80065a"
+    },
+    {
+      "id": "63a244b1-e875-4e5f-a378-d1c8ebfc3ce0",
+      "name": "Association",
+      "source": "c89b47a8-a43e-4da4-af67-4516796c5aff",
+      "target": "745a492e-3ccd-4b3f-b5cb-41ad608cff81"
+    },
+    {
+      "id": "c6778113-9585-4829-996e-7f62c39244b8",
+      "name": "Association",
+      "source": "745a492e-3ccd-4b3f-b5cb-41ad608cff81",
+      "target": "9a8d3a0c-3622-4965-b40e-4078d1d93582"
+    },
+    {
+      "id": "f27f70d7-6dc5-405e-a3d3-f691c7155944",
+      "name": "Association",
+      "source": "a33b6b50-2b86-4050-b560-2bf0cd80065a",
+      "target": "9a8d3a0c-3622-4965-b40e-4078d1d93582"
+    },
+    {
+      "id": "6e697265-46ec-4178-9fe7-2c0a960f21d5",
+      "name": "Association",
+      "source": "c89b47a8-a43e-4da4-af67-4516796c5aff",
+      "target": "0f66584b-1af7-45ff-8f7a-42f8a2237388"
+    },
+    {
+      "id": "23c0422e-ebad-4592-8249-4ed745a717bf",
+      "name": "Composition",
+      "source": "9a8d3a0c-3622-4965-b40e-4078d1d93582",
+      "target": "0f66584b-1af7-45ff-8f7a-42f8a2237388"
+    },
+    {
+      "id": "6df8abf7-fbe6-42b2-ac83-34f86d21b1ce",
+      "name": "Association",
+      "source": "0f66584b-1af7-45ff-8f7a-42f8a2237388",
+      "target": "43cdf3be-6a26-4a8e-9334-a60ba9eb1adb"
+    },
+    {
+      "id": "86628bd8-6f9b-4e37-bb6e-a52b892a1dbf",
+      "name": "Influence",
+      "source": "43cdf3be-6a26-4a8e-9334-a60ba9eb1adb",
+      "target": "5ba3405c-47a0-46e2-ac7a-218700ed70af"
+    },
+    {
+      "id": "adca9894-3e30-475d-bfff-8eac4b4adffc",
+      "name": "Association",
+      "source": "9a8d3a0c-3622-4965-b40e-4078d1d93582",
+      "target": "5ba3405c-47a0-46e2-ac7a-218700ed70af"
+    },
+    {
+      "id": "f9a0b2da-34e0-4b2c-af74-6db3a2a7ba22",
+      "name": "Association",
+      "source": "5ba3405c-47a0-46e2-ac7a-218700ed70af",
+      "target": "a037721b-c89f-4c22-b7f3-fa362926a8be"
+    },
+    {
+      "id": "8d4ed8d6-5e12-4dd0-a0b1-f6cbf5cd9d03",
+      "name": "Association",
+      "source": "9a8d3a0c-3622-4965-b40e-4078d1d93582",
+      "target": "a037721b-c89f-4c22-b7f3-fa362926a8be"
+    },
+    {
+      "id": "0f42dec1-d306-467b-8766-94144c51041e",
+      "name": "Association",
+      "source": "c8fd106f-af2c-47b0-99bb-ddbbdf19d2f5",
+      "target": "a33b6b50-2b86-4050-b560-2bf0cd80065a"
+    },
+    {
+      "id": "aef5263e-5de3-45cf-b8e4-8bd7d4320e1f",
+      "name": "Association",
+      "source": "c8fd106f-af2c-47b0-99bb-ddbbdf19d2f5",
+      "target": "38531bf8-abd3-4828-b39e-c6bc9af71d8e"
+    },
+    {
+      "id": "684db491-3cda-4c47-81cb-d5a722f46207",
+      "name": "Association",
+      "source": "38531bf8-abd3-4828-b39e-c6bc9af71d8e",
+      "target": "027d60b8-9330-439d-97a9-e3e0cfc3a8bd"
+    },
+    {
+      "id": "affe68e4-55a2-4642-9f5b-9222090010b3",
+      "name": "Composition",
+      "source": "38531bf8-abd3-4828-b39e-c6bc9af71d8e",
+      "target": "9a8d3a0c-3622-4965-b40e-4078d1d93582"
+    },
+    {
+      "id": "d0dfa51b-4c52-4f55-b7eb-af217b1d460f",
+      "name": "Composition",
+      "source": "9a8d3a0c-3622-4965-b40e-4078d1d93582",
+      "target": "38531bf8-abd3-4828-b39e-c6bc9af71d8e"
+    },
+    {
+      "id": "faf115bb-b7f2-44a8-b013-6a0b69f79caf",
+      "name": "Influence",
+      "source": "027d60b8-9330-439d-97a9-e3e0cfc3a8bd",
+      "target": "5ba3405c-47a0-46e2-ac7a-218700ed70af"
+    },
+    {
+      "id": "d235c591-7052-4b67-879e-1e088a86d064",
+      "name": "Association",
+      "source": "c8fd106f-af2c-47b0-99bb-ddbbdf19d2f5",
+      "target": "745a492e-3ccd-4b3f-b5cb-41ad608cff81"
+    },
+    {
+      "id": "ee85505e-a6a6-43a7-925a-ca6c76d67661",
+      "name": "Association",
+      "source": "38531bf8-abd3-4828-b39e-c6bc9af71d8e",
+      "target": "9adae8d6-ba3b-4e3a-b202-aa3068bee1cb"
+    },
+    {
+      "id": "ed3827d0-57b2-4eb6-b27e-41ebf14a57b9",
+      "name": "Influence",
+      "source": "9adae8d6-ba3b-4e3a-b202-aa3068bee1cb",
+      "target": "5ba3405c-47a0-46e2-ac7a-218700ed70af"
+    }
+  ],
+  "generalizations": []
+}

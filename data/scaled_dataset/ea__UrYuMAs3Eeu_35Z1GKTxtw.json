@@ -1,0 +1,200 @@
+{
+  "model_id": "ea__UrYuMAs3Eeu_35Z1GKTxtw",
+  "classes": [
+    {
+      "id": "_UrZVjQs3Eeu_35Z1GKTxtw",
+      "name": "WebForm Custom"
+    },
+    {
+      "id": "_UrZVjws3Eeu_35Z1GKTxtw",
+      "name": "WebHook Public Node"
+    },
+    {
+      "id": "_UrZVkQs3Eeu_35Z1GKTxtw",
+      "name": "CloudPayments"
+    },
+    {
+      "id": "_UrZVkws3Eeu_35Z1GKTxtw",
+      "name": "others"
+    },
+    {
+      "id": "_UrZVlQs3Eeu_35Z1GKTxtw",
+      "name": "Software"
+    },
+    {
+      "id": "_UrZVlws3Eeu_35Z1GKTxtw",
+      "name": "Collaboration"
+    },
+    {
+      "id": "_UrZVmQs3Eeu_35Z1GKTxtw",
+      "name": "Event Pub\\Sub Bus"
+    },
+    {
+      "id": "_UrZVmws3Eeu_35Z1GKTxtw",
+      "name": "App"
+    },
+    {
+      "id": "_UrZVnQs3Eeu_35Z1GKTxtw",
+      "name": "General Store"
+    },
+    {
+      "id": "_UrZVnws3Eeu_35Z1GKTxtw",
+      "name": "Internal Store"
+    },
+    {
+      "id": "_UrZVoQs3Eeu_35Z1GKTxtw",
+      "name": "Collaboration"
+    },
+    {
+      "id": "_UrZVows3Eeu_35Z1GKTxtw",
+      "name": "Core Service"
+    },
+    {
+      "id": "_UrZVpQs3Eeu_35Z1GKTxtw",
+      "name": "Internal store"
+    },
+    {
+      "id": "_UrZVpws3Eeu_35Z1GKTxtw",
+      "name": "Http Adapter service"
+    },
+    {
+      "id": "_UrZVqQs3Eeu_35Z1GKTxtw",
+      "name": "Api Adapter service"
+    },
+    {
+      "id": "_UrZVqws3Eeu_35Z1GKTxtw",
+      "name": "Event Bus Adapter"
+    },
+    {
+      "id": "_UrZVrQs3Eeu_35Z1GKTxtw",
+      "name": "Service"
+    },
+    {
+      "id": "_UrZVrws3Eeu_35Z1GKTxtw",
+      "name": "Http Form Service"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_UrZVsQs3Eeu_35Z1GKTxtw",
+      "name": "Serving",
+      "source": "_UrZVkQs3Eeu_35Z1GKTxtw",
+      "target": "_UrZVjws3Eeu_35Z1GKTxtw"
+    },
+    {
+      "id": "_UrZVsws3Eeu_35Z1GKTxtw",
+      "name": "Serving",
+      "source": "_UrZVjws3Eeu_35Z1GKTxtw",
+      "target": "_UrZVpws3Eeu_35Z1GKTxtw"
+    },
+    {
+      "id": "_UrZVtQs3Eeu_35Z1GKTxtw",
+      "name": "Serving",
+      "source": "_UrZVjQs3Eeu_35Z1GKTxtw",
+      "target": "_UrZVpws3Eeu_35Z1GKTxtw"
+    },
+    {
+      "id": "_UrZVtws3Eeu_35Z1GKTxtw",
+      "name": "Serving",
+      "source": "_UrZVpws3Eeu_35Z1GKTxtw",
+      "target": "_UrZVows3Eeu_35Z1GKTxtw"
+    },
+    {
+      "id": "_UrZVuQs3Eeu_35Z1GKTxtw",
+      "name": "Serving",
+      "source": "_UrZVows3Eeu_35Z1GKTxtw",
+      "target": "_UrZVpws3Eeu_35Z1GKTxtw"
+    },
+    {
+      "id": "_UrZ8UAs3Eeu_35Z1GKTxtw",
+      "name": "Serving",
+      "source": "_UrZVpws3Eeu_35Z1GKTxtw",
+      "target": "_UrZVjQs3Eeu_35Z1GKTxtw"
+    },
+    {
+      "id": "_UrZ8Ugs3Eeu_35Z1GKTxtw",
+      "name": "Serving",
+      "source": "_UrZVows3Eeu_35Z1GKTxtw",
+      "target": "_UrZVpQs3Eeu_35Z1GKTxtw"
+    },
+    {
+      "id": "_UrZ8VAs3Eeu_35Z1GKTxtw",
+      "name": "Serving",
+      "source": "_UrZVpQs3Eeu_35Z1GKTxtw",
+      "target": "_UrZVows3Eeu_35Z1GKTxtw"
+    },
+    {
+      "id": "_UrZ8Vgs3Eeu_35Z1GKTxtw",
+      "name": "Serving",
+      "source": "_UrZVows3Eeu_35Z1GKTxtw",
+      "target": "_UrZVnQs3Eeu_35Z1GKTxtw"
+    },
+    {
+      "id": "_UrZ8WAs3Eeu_35Z1GKTxtw",
+      "name": "Serving",
+      "source": "_UrZVnQs3Eeu_35Z1GKTxtw",
+      "target": "_UrZVows3Eeu_35Z1GKTxtw"
+    },
+    {
+      "id": "_UrZ8Wgs3Eeu_35Z1GKTxtw",
+      "name": "Serving",
+      "source": "_UrZVmws3Eeu_35Z1GKTxtw",
+      "target": "_UrZVqQs3Eeu_35Z1GKTxtw"
+    },
+    {
+      "id": "_UrZ8XAs3Eeu_35Z1GKTxtw",
+      "name": "Serving",
+      "source": "_UrZVqQs3Eeu_35Z1GKTxtw",
+      "target": "_UrZVmws3Eeu_35Z1GKTxtw"
+    },
+    {
+      "id": "_UrZ8Xgs3Eeu_35Z1GKTxtw",
+      "name": "Serving",
+      "source": "_UrZVqQs3Eeu_35Z1GKTxtw",
+      "target": "_UrZVows3Eeu_35Z1GKTxtw"
+    },
+    {
+      "id": "_UrZ8YAs3Eeu_35Z1GKTxtw",
+      "name": "Serving",
+      "source": "_UrZVows3Eeu_35Z1GKTxtw",
+      "target": "_UrZVqQs3Eeu_35Z1GKTxtw"
+    },
+    {
+      "id": "_UrZ8Ygs3Eeu_35Z1GKTxtw",
+      "name": "Serving",
+      "source": "_UrZVows3Eeu_35Z1GKTxtw",
+      "target": "_UrZVqws3Eeu_35Z1GKTxtw"
+    },
+    {
+      "id": "_UrZ8ZAs3Eeu_35Z1GKTxtw",
+      "name": "Serving",
+      "source": "_UrZVqws3Eeu_35Z1GKTxtw",
+      "target": "_UrZVmQs3Eeu_35Z1GKTxtw"
+    },
+    {
+      "id": "_UrZ8Zgs3Eeu_35Z1GKTxtw",
+      "name": "Serving",
+      "source": "_UrZVmQs3Eeu_35Z1GKTxtw",
+      "target": "_UrZVmws3Eeu_35Z1GKTxtw"
+    },
+    {
+      "id": "_UrZ8aAs3Eeu_35Z1GKTxtw",
+      "name": "Serving",
+      "source": "_UrZVows3Eeu_35Z1GKTxtw",
+      "target": "_UrZVkQs3Eeu_35Z1GKTxtw"
+    },
+    {
+      "id": "_UrZ8ags3Eeu_35Z1GKTxtw",
+      "name": "Serving",
+      "source": "_UrZVjQs3Eeu_35Z1GKTxtw",
+      "target": "_UrZVrws3Eeu_35Z1GKTxtw"
+    },
+    {
+      "id": "_UrZ8bAs3Eeu_35Z1GKTxtw",
+      "name": "Serving",
+      "source": "_UrZVrws3Eeu_35Z1GKTxtw",
+      "target": "_UrZVows3Eeu_35Z1GKTxtw"
+    }
+  ],
+  "generalizations": []
+}

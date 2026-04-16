@@ -1,0 +1,1354 @@
+{
+  "model_id": "ea_id-97ef82576b87499e88a3d368d4573d4b",
+  "classes": [
+    {
+      "id": "id-94a2ad950b3c422197da0ac63f64c6d1",
+      "name": "Registrar chamado"
+    },
+    {
+      "id": "id-9d23b5417c1446efb9e78b367a59f859",
+      "name": ""
+    },
+    {
+      "id": "id-8312f8659ee54aefaa17199e7c9db29a",
+      "name": "Cliente entra em contato pedindo suporte"
+    },
+    {
+      "id": "id-48cce882a9804529844358e092f455e3",
+      "name": "Confirmar contrato de suporte com o cliente"
+    },
+    {
+      "id": "id-c1c1ff519bd545518f27133c9ae6b837",
+      "name": "Encerrar atendimento por falta de contrato "
+    },
+    {
+      "id": "id-c8436d5514f44b1893f7411eb2bd4166",
+      "name": "Registrar dados do contatante ( Nome, E-mail..)"
+    },
+    {
+      "id": "id-b4251f1fd3a045c6ba5fd6ac028f087b",
+      "name": "Atendimento cancelado"
+    },
+    {
+      "id": "id-b9787181c44d46bc9c580e7b1c1755ed",
+      "name": "Documentar descri\u00e7\u00e3o do sintoma do problema "
+    },
+    {
+      "id": "id-1d33365795df4a1bbfbfb384c3009b3c",
+      "name": "Pesquisar base de solu\u00e7\u00f5es conhecidas com base na descri\u00e7\u00e3o do sintoma"
+    },
+    {
+      "id": "id-fc949fe24da744c6952d561bffb2318e",
+      "name": "Aplicar solu\u00e7\u00e3o encontrada"
+    },
+    {
+      "id": "id-901c02bcfdb44c23bf0863fb96408773",
+      "name": "Encerrar atendimento com sucesso"
+    },
+    {
+      "id": "id-c5f7ba26cc7f4fb7b40a50bd6d232912",
+      "name": "Classificar a especialidade necessaria para resolver o chamado "
+    },
+    {
+      "id": "id-1682288ee8f24545baee638cbbb9bb03",
+      "name": "Colocar chamada na fila de atendimento por especialidade"
+    },
+    {
+      "id": "id-70dae95b79534bd9b6cfa21f324782f2",
+      "name": "Chamado solucionado"
+    },
+    {
+      "id": "id-4f5427045e0b4067bc7a3549c5d6920a",
+      "name": "Chamado em fila de atendimento"
+    },
+    {
+      "id": "id-88eda6f2094f40b8b5c03c8a020ad5f7",
+      "name": "Pesquisar satisfa\u00e7\u00e3o do cliente"
+    },
+    {
+      "id": "id-91d39bce21ec44f788d963de7e969026",
+      "name": "Enviar e-mail de pesquisa para o endere\u00e7o do cliente com as op\u00e7\u00f5es de notas"
+    },
+    {
+      "id": "id-6cf2702aa4764f5fbaef8a26cd30a2e2",
+      "name": "Recolher a devolutiva do cliente"
+    },
+    {
+      "id": "id-8351dbf0dea94da7a12d7d030386e061",
+      "name": "Pesquisa avaliada"
+    },
+    {
+      "id": "id-1e7fa182248042ec8b7d2fa1ecece2fe",
+      "name": "Pesquisa disparada"
+    },
+    {
+      "id": "id-522340a8abae46dfbc263044c9451494",
+      "name": "Solu\u00e7\u00e3o da fila de chamada"
+    },
+    {
+      "id": "id-78e87a4922604689a558a465596ad814",
+      "name": "Filtrar chamados por uma especialidade informada, sequenciados por data e prioridade"
+    },
+    {
+      "id": "id-83aa14b4947f47349d439ee7dbaad6a7",
+      "name": "Pegar o primeiro chamado da fila para resolver "
+    },
+    {
+      "id": "id-40819ddd16774648a5f90ada09550239",
+      "name": "Registrar a a\u00e7\u00e3o corretiva que foi tentada"
+    },
+    {
+      "id": "id-ed9a0ea9d1f049708f343a31122282b6",
+      "name": "Aplicar solu\u00e7\u00e3o encontrada (copy)"
+    },
+    {
+      "id": "id-84706a60c4934d1dbce752322608b908",
+      "name": "Encerrar atendimento com sucesso"
+    },
+    {
+      "id": "id-9d214c0ef7994ccfb252dd0277de7e49",
+      "name": "Avaliar necessidade de mudan\u00e7a de especialista"
+    },
+    {
+      "id": "id-b1ab91b496c44c7dab3c941ed78873d8",
+      "name": "Transferir chamado para outro especialista"
+    },
+    {
+      "id": "id-c01adba7eedf4da5af4cf56104be334d",
+      "name": "Chamado em fila de atendimento (copy)"
+    },
+    {
+      "id": "id-ccf308b104ba43f7a1e2d16d542f8e66",
+      "name": "Ponto \u00fanico de contato do cliente"
+    },
+    {
+      "id": "id-ffface30f31f438aab06cdc8bbe3c388",
+      "name": "Analista de help desk"
+    },
+    {
+      "id": "id-fae6f5f6fbde4b269eef4648c613d745",
+      "name": "Solucionador no 1o contato"
+    },
+    {
+      "id": "id-5068f0fc199549e9a419734b2f100282",
+      "name": "Cliente"
+    },
+    {
+      "id": "id-aa2938fb302949cfbe3dcfa53f4610de",
+      "name": "Avaliador"
+    },
+    {
+      "id": "id-b484dae79ba54eea9a2e023ba51bbc2a",
+      "name": "Solucionador "
+    },
+    {
+      "id": "id-8a5104f36fa341ca89319d5b6fe6036d",
+      "name": "Solucionador de fila de chamados"
+    },
+    {
+      "id": "id-a48c2d6c427849ca84f14be33ba7500f",
+      "name": "DBA"
+    },
+    {
+      "id": "id-ffa295b0d9cc4102b9fd94ff5a13a15c",
+      "name": "Analista de seguran\u00e7a"
+    },
+    {
+      "id": "id-2fd1bc5d7c3141a3a65603d52ea02bfb",
+      "name": "Analista de rede"
+    },
+    {
+      "id": "id-00bfa864edbd4c66a35526b8302a7f1f",
+      "name": "Desenvolvedor de app"
+    },
+    {
+      "id": "id-4c57abb5deba47b5b4cc1df8e10881fc",
+      "name": "Gerar protocolo de atendimento"
+    },
+    {
+      "id": "id-bb93baefa2984ed1a1579b6f06f6171e",
+      "name": "Complementar base de solu\u00e7\u00f5es conhecidas"
+    },
+    {
+      "id": "id-aeb399326c584dde967a5e21ded72806",
+      "name": "Tela de consulta de contratos (legado)"
+    },
+    {
+      "id": "id-f80c0f7c0a3342598f3041f8ca33ecdd",
+      "name": "Interface WEB"
+    },
+    {
+      "id": "id-7a956d8246cc42198cc8b6134e07481c",
+      "name": "Frontend de consulta de contratos"
+    },
+    {
+      "id": "id-0d20ec1560fa42ff8dd898afcdf0552f",
+      "name": "Backend de consulta de contrato"
+    },
+    {
+      "id": "id-0d740ec58b3c4760befb42298b03638f",
+      "name": "Contrato de suporte"
+    },
+    {
+      "id": "id-1d91b5edf3924d1a84da10240257ce69",
+      "name": "JSON no transporte de dados"
+    },
+    {
+      "id": "id-952c0a0939ec4eeb87a202af285ddec2",
+      "name": "Tela de registro de chamado"
+    },
+    {
+      "id": "id-07f0cb3ae80e46d19fbf137edb1b2df1",
+      "name": "Backend gera\u00e7\u00e3o de protocolo"
+    },
+    {
+      "id": "id-3bc57c77964148af993234fe5fe98a3a",
+      "name": "Backend de grava\u00e7\u00e3o de novo chamado"
+    },
+    {
+      "id": "id-02910d33ce6f4277bb569296e7a51fb5",
+      "name": "JSON no transporte de dados"
+    },
+    {
+      "id": "id-828dab313b24450e8b7d3347981dad0b",
+      "name": "JSON no transporte de dados"
+    },
+    {
+      "id": "id-4dcaf7d473aa4e0ca0a9213238b15627",
+      "name": "Controle de numeracao de chamado"
+    },
+    {
+      "id": "id-d7e247efde6d4aaa965459122e6724bf",
+      "name": "Registro de chamado de suporte"
+    },
+    {
+      "id": "id-144f0cd48119494285d0565c7435db52",
+      "name": "Janela de consulta de solu\u00e7\u00f5es conhecidas"
+    },
+    {
+      "id": "id-15566945e3314d8d924d6cd38ada1ce8",
+      "name": "Popup para pesquisar solu\u00e7\u00f5es com base no sintoma informado"
+    },
+    {
+      "id": "id-90418ed4182d41eaa90ca0ac20287744",
+      "name": "Chamada com par\u00e2metros"
+    },
+    {
+      "id": "id-6dfb1b7a748141c49f1ad935f9ad2c8c",
+      "name": "Buscar \u00faltimo nro usado e criar novo protocolo somando 1, atualizando o BD ao final"
+    },
+    {
+      "id": "id-cba34d89bcf44fedb909fc1d4139a240",
+      "name": "Camada de interface com usu\u00e1rio"
+    },
+    {
+      "id": "id-a37508dec51649c48c33f85da533a89d",
+      "name": "Camada de regras de neg\u00f3cio e acesso dados"
+    },
+    {
+      "id": "id-a1b0b7d0d5cc4da4812b1e29bedcb560",
+      "name": "Facility"
+    },
+    {
+      "id": "id-715b0eb3d1d8496984950ea86924d94b",
+      "name": "Desktop/Notebook remoto (configura\u00e7\u00e3o por conta do propriet\u00e1rio)"
+    },
+    {
+      "id": "id-4a3495ebf60c45f2a9962a67a29e1be7",
+      "name": "Desktop/notebook local (Processador Intel Core I5, 8 Gb RAM, 1 Tb HD, Interface de rede ethernet 10/100mbps"
+    },
+    {
+      "id": "id-1648b4df9cde4eafba503742e201a4e0",
+      "name": "Windows11, Chrome"
+    },
+    {
+      "id": "id-a4fec43fed1e4d53b2117cc9062769aa",
+      "name": "Internet"
+    },
+    {
+      "id": "id-24db5ad24f1c43e79494a5d62dde3aa8",
+      "name": "WiFi"
+    },
+    {
+      "id": "id-ad8481b4f868402a9891b10807d92822",
+      "name": "Firewall (PIX CISCO) com 1 porta interface fibra (FCAL) e 2 portas ethernet 10/100/1000mbps em load balance"
+    },
+    {
+      "id": "id-4ef5fc0d39054405bde8502873fb409e",
+      "name": "Cabo fibra \u00f3tica"
+    },
+    {
+      "id": "id-431b34abf824453ebda433e2f09b7eb6",
+      "name": "Ethernet LAN"
+    },
+    {
+      "id": "id-b1c90af03cc848c0b7402bf551b85ca5",
+      "name": "Cabo met\u00e1lico par tran\u00e7ado Cat5e"
+    },
+    {
+      "id": "id-47d17ad24da846fc87af662dcd8cca42",
+      "name": "Router Cisco Catalyst 6500"
+    },
+    {
+      "id": "id-e4256faefed34f96a71a46879ba4a5b2",
+      "name": "Servidor de aplica\u00e7\u00e3o (20Gbd RAM, 1Tb HD interno, Discos em array com RAID 1, Discos hot swap, Dual Core I7, Dual port ethernet 10/100/100mbps, fontes de energia duais redundantes)"
+    },
+    {
+      "id": "id-77ff7bf02403448188d87f750ea928b6",
+      "name": "Console de gerenciamento"
+    },
+    {
+      "id": "id-0629f4be50a2451e9362467acd679c78",
+      "name": "Cabo met\u00e1lico par tran\u00e7ado Cat5e "
+    },
+    {
+      "id": "id-632bc662b809413584e78a211e0b0f6b",
+      "name": "Linux Redhat, Appache"
+    },
+    {
+      "id": "id-0fc720791d6f44f89be9bb5dbde6d33c",
+      "name": "Storage EMC2 (14Tb HD em array com Raid5,duas fontes de energia redundantes, 24 porta FCAL conex\u00e3o de servidores)"
+    },
+    {
+      "id": "id-4a9a4ecab2e748938d371e6a6afc8fa0",
+      "name": "Dono da softwarehouse"
+    },
+    {
+      "id": "id-8c3462cd9be54ffd84b42ceba8ff54e2",
+      "name": "Garantir a satisfa\u00e7\u00e3o do cliente"
+    },
+    {
+      "id": "id-04736be842c941a2916b5e5219df8667",
+      "name": "Formalizar e controlar o atendimento"
+    },
+    {
+      "id": "id-d75e725620ce48379ac00123a3e16a20",
+      "name": "Registro de atendimentos em sistema de informa\u00e7\u00e3o"
+    },
+    {
+      "id": "id-f5eac3eb0c504fe9bd8537eac612708b",
+      "name": "Controlar o tempo de ciclo do  chamado at\u00e9 a cnclus\u00e3o do atendimento"
+    },
+    {
+      "id": "id-09eed347c1b24e488b4a753067f2ece9",
+      "name": "Registrar os atendimentos de forma digital"
+    },
+    {
+      "id": "id-a48e169367d6467f88a52ce353d46b7f",
+      "name": "calcular o tempo decorrido entre o registro da demanda e a solu\u00e7\u00e3o via software"
+    },
+    {
+      "id": "id-974a4ddb3f3a4d8d81c5a6128bc4d819",
+      "name": "Premitir a avalia\u00e7\u00e3o pelo cliente do atendimento recebido com registro em software"
+    },
+    {
+      "id": "id-37093090bd3549ca90604298b9cfc2ba",
+      "name": "Contruir base de solu\u00e7oes conhecidas para problemas, de forma a agilizar o atendimento"
+    },
+    {
+      "id": "id-1845bb6f25704f7a8a238e8d17e38f28",
+      "name": "100% dos chamados precisam disparar uma pesquisa de satisfa\u00e7\u00e3o"
+    },
+    {
+      "id": "id-e6637f6ccd3842fb96a365ce1ca179e5",
+      "name": "A avalia\u00e7\u00e3o pelo cliente \u00e9 opcional"
+    },
+    {
+      "id": "id-34f82879b9f644e18d54409a15bdca58",
+      "name": "Quando encontrada uma solu\u00e7\u00e3o para um problema novo, adicionar na base"
+    },
+    {
+      "id": "id-1723bcc6bbeb4a72b6d661750fe1397d",
+      "name": "Consultars empre a base de solu\u00e7\u00f5es no momento do registro de um, novo chamdo"
+    },
+    {
+      "id": "id-ddb02cacd5b2469280497c36613c0655",
+      "name": "100% dos atendimentos precisam de registro no sistema"
+    },
+    {
+      "id": "id-56a1ce0432f44451828bb1b2d080f139",
+      "name": "Cadastrar novo chamado"
+    },
+    {
+      "id": "id-cb83e888e3bb4f24929eda0cc8272c05",
+      "name": "Registrar encerramento de atendimento com a solu\u00e7\u00e3o"
+    },
+    {
+      "id": "id-8958835305344ab7a7e5150567939a1c",
+      "name": "Registrar tratamento feito por especialista no atendimento do chamado"
+    },
+    {
+      "id": "id-3c9d17ac59d94e86a52c694a0aba2baa",
+      "name": "Transferir chamado para outro especialista"
+    },
+    {
+      "id": "id-2e82e81ee64046c4a914e7139c196fdd",
+      "name": "Consultar base de solu\u00e7\u00f5es conhecidas"
+    },
+    {
+      "id": "id-259dc4efb97947339ec3e49985fcc7b9",
+      "name": "Defini\u00e7\u00e3o das especialidades da equipe de suporte"
+    },
+    {
+      "id": "id-fdbddd5ba1fd4add8050ba598f2c7bf7",
+      "name": "Requirement"
+    },
+    {
+      "id": "id-f0cded1e568149b9981c55fb8afe9ca5",
+      "name": "Gerenciar fila de chamados pendentes de solu\u00e7\u00e3o por especialidade"
+    },
+    {
+      "id": "id-b6a07645da6f42148e0015732a995be1",
+      "name": "Disparar a pesquisa de satisfa\u00e7\u00e3o"
+    },
+    {
+      "id": "id-3fe662e6d0494778bb8665defd7a59a8",
+      "name": "Coletar retorno de pesquisa"
+    },
+    {
+      "id": "id-79f219da7e8b469ba352ed5caecb1023",
+      "name": "Alimentar base de solu\u00e7\u00e3o"
+    },
+    {
+      "id": "id-3b42bd8a4cc0462594adb656ccdcb094",
+      "name": "eMail para o cliente com op\u00e7\u00f5es de notas de avalia\u00e7\u00e3o para ele escolher e responder no pr\u00f3prio eMail"
+    },
+    {
+      "id": "id-3d8088e57bba408d9d386b8f5b92f390",
+      "name": "Coletar notas dos emails respondidos pelos clientes, totalizamdo por nota"
+    },
+    {
+      "id": "id-64557cf68c83413b83fc45fa4abc5ff2",
+      "name": "Ocorre sempre que um chamado \u00e9 encerrado com uma solu\u00e7\u00e3o nova para um problema e deve conter: descri\u00e7\u00e3o do sintoma e da solu\u00e7\u00e3o desenvolvida"
+    },
+    {
+      "id": "id-6e22291a179d4440ab6b6d70deb251cc",
+      "name": "Pesquisa com base nas palavras que constam na descri\u00e7\u00e3o do sintoma do problema documentada no chamado em aberto"
+    },
+    {
+      "id": "id-158ff6a598da4a5698517eba2e96d34b",
+      "name": "Vincular membros da equipe de TI com especialidade de trabalho: informar IdFuncional, IdEspecialidade, criando grupos"
+    },
+    {
+      "id": "id-cface0ef7079446fb6a5d73611b69347",
+      "name": "Listar  chamdo por ordem de data, e dentro da data, por prioridade- baixa, m\u00e9dia e alta"
+    },
+    {
+      "id": "id-2dbb77fb00da4550a783219cf621ce80",
+      "name": "Guardar: Protocolo (IdChamada), data da abertura, prioridade, descri\u00e7\u00e3o do sintoma, IdCliente, telefone de contato, eMail, IdAtendente"
+    },
+    {
+      "id": "id-14db5320aa104242a307dbad6de3bf0f",
+      "name": "Log com: IdRespons\u00e1vel, Data, Descri\u00e7\u00e3o da a\u00e7\u00e3o realizada"
+    },
+    {
+      "id": "id-9678237e82a3433f878190dd5646c71e",
+      "name": "Identificar a especialidade para qual o chamado ir\u00e1"
+    },
+    {
+      "id": "id-26d9b3531bc14515bfe9f1fea17aa129",
+      "name": "Informar: descri\u00e7\u00e3o da solu\u00e7\u00e3o para guardar no chamado e na base de solu\u00e7\u00f5es, data e hora do encerramento e calcular o tempo total do atendimento do chamado"
+    },
+    {
+      "id": "id-70852a1335bd4c668fabb919af83d29c",
+      "name": "Controlar cliente com direito ao suporte"
+    },
+    {
+      "id": "id-15ad1dc09c7146f7ba5c8506edd93d35",
+      "name": "Deve possuir um NroContrato vigente"
+    },
+    {
+      "id": "id-b9dd70b3ee43442d8774a8315f73d1f8",
+      "name": "Meaning"
+    },
+    {
+      "id": "id-e543c0df1a04489384d3a634365402c0",
+      "name": "Na casa do cliente"
+    },
+    {
+      "id": "id-83584d33a9414204ae58ad647d7f9070",
+      "name": "Sede da empresa"
+    },
+    {
+      "id": "id-907aa180313840cc9f1fa91a314bbb5b",
+      "name": "Home office"
+    },
+    {
+      "id": "id-73b4f435d0a0421eb965a0808c6e5cb7",
+      "name": "Escritorios operacionais onde existe equipe de TI da empresa"
+    }
+  ],
+  "associations": [
+    {
+      "id": "id-1ef1cd8af9d54524a369e85174a18c4e",
+      "name": "Influence",
+      "source": "id-4a9a4ecab2e748938d371e6a6afc8fa0",
+      "target": "id-8c3462cd9be54ffd84b42ceba8ff54e2"
+    },
+    {
+      "id": "id-00640dd5fb5143c39c099e505597974c",
+      "name": "Influence",
+      "source": "id-4a9a4ecab2e748938d371e6a6afc8fa0",
+      "target": "id-04736be842c941a2916b5e5219df8667"
+    },
+    {
+      "id": "id-4f8fd314562b4f7c8f670385692cff4e",
+      "name": "Association",
+      "source": "id-8c3462cd9be54ffd84b42ceba8ff54e2",
+      "target": "id-f5eac3eb0c504fe9bd8537eac612708b"
+    },
+    {
+      "id": "id-5e58a81435234e4ca81229284a0e7865",
+      "name": "Association",
+      "source": "id-04736be842c941a2916b5e5219df8667",
+      "target": "id-d75e725620ce48379ac00123a3e16a20"
+    },
+    {
+      "id": "id-5a8514b60a124cc08837bcc0aa915965",
+      "name": "Association",
+      "source": "id-d75e725620ce48379ac00123a3e16a20",
+      "target": "id-09eed347c1b24e488b4a753067f2ece9"
+    },
+    {
+      "id": "id-6df764a152a14ba7a0bf7d8c8520cfa3",
+      "name": "Association",
+      "source": "id-f5eac3eb0c504fe9bd8537eac612708b",
+      "target": "id-a48e169367d6467f88a52ce353d46b7f"
+    },
+    {
+      "id": "id-4d80cb968b924cc5b748287165a40c03",
+      "name": "Association",
+      "source": "id-f5eac3eb0c504fe9bd8537eac612708b",
+      "target": "id-974a4ddb3f3a4d8d81c5a6128bc4d819"
+    },
+    {
+      "id": "id-7cd8af4d4f68488284a8ab4f6357f014",
+      "name": "Association",
+      "source": "id-f5eac3eb0c504fe9bd8537eac612708b",
+      "target": "id-37093090bd3549ca90604298b9cfc2ba"
+    },
+    {
+      "id": "id-a7ecd21558ef4fdca1f5bb2c4b5040d4",
+      "name": "Association",
+      "source": "id-d75e725620ce48379ac00123a3e16a20",
+      "target": "id-37093090bd3549ca90604298b9cfc2ba"
+    },
+    {
+      "id": "id-edf870b78507421c8b4c4ff6edb4a1c9",
+      "name": "Association",
+      "source": "id-974a4ddb3f3a4d8d81c5a6128bc4d819",
+      "target": "id-1845bb6f25704f7a8a238e8d17e38f28"
+    },
+    {
+      "id": "id-0dcb1715e424430d961a24b89958a678",
+      "name": "Association",
+      "source": "id-974a4ddb3f3a4d8d81c5a6128bc4d819",
+      "target": "id-e6637f6ccd3842fb96a365ce1ca179e5"
+    },
+    {
+      "id": "id-e6cb8d770ba74f1099c533ae398a1a37",
+      "name": "Association",
+      "source": "id-37093090bd3549ca90604298b9cfc2ba",
+      "target": "id-34f82879b9f644e18d54409a15bdca58"
+    },
+    {
+      "id": "id-4633b6f146fd4266a7a8c6cbd63bfa3d",
+      "name": "Association",
+      "source": "id-37093090bd3549ca90604298b9cfc2ba",
+      "target": "id-1723bcc6bbeb4a72b6d661750fe1397d"
+    },
+    {
+      "id": "id-4049a8be1d9e413d807bb6955af857a3",
+      "name": "Association",
+      "source": "id-09eed347c1b24e488b4a753067f2ece9",
+      "target": "id-ddb02cacd5b2469280497c36613c0655"
+    },
+    {
+      "id": "id-fa0b549a5c3f400487c2bf0274280b0b",
+      "name": "Association",
+      "source": "id-09eed347c1b24e488b4a753067f2ece9",
+      "target": "id-56a1ce0432f44451828bb1b2d080f139"
+    },
+    {
+      "id": "id-87812a9ad4234e298e9fdaa0c7245e2d",
+      "name": "Association",
+      "source": "id-09eed347c1b24e488b4a753067f2ece9",
+      "target": "id-8958835305344ab7a7e5150567939a1c"
+    },
+    {
+      "id": "id-8640b9ec20234207b39cc24442ab925f",
+      "name": "Association",
+      "source": "id-09eed347c1b24e488b4a753067f2ece9",
+      "target": "id-3c9d17ac59d94e86a52c694a0aba2baa"
+    },
+    {
+      "id": "id-12c547b9767740d4b2b4d70d5dae0e87",
+      "name": "Association",
+      "source": "id-09eed347c1b24e488b4a753067f2ece9",
+      "target": "id-cb83e888e3bb4f24929eda0cc8272c05"
+    },
+    {
+      "id": "id-8c714505bb714842b71751459711a766",
+      "name": "Association",
+      "source": "id-37093090bd3549ca90604298b9cfc2ba",
+      "target": "id-2e82e81ee64046c4a914e7139c196fdd"
+    },
+    {
+      "id": "id-148ad723cf3e4d82842af1089500703d",
+      "name": "Association",
+      "source": "id-a48e169367d6467f88a52ce353d46b7f",
+      "target": "id-8958835305344ab7a7e5150567939a1c"
+    },
+    {
+      "id": "id-02fd9c17ad8d4376beeaa79fc4ad574c",
+      "name": "Association",
+      "source": "id-a48e169367d6467f88a52ce353d46b7f",
+      "target": "id-cb83e888e3bb4f24929eda0cc8272c05"
+    },
+    {
+      "id": "id-98006b6b2131467c880a7c1764373e80",
+      "name": "Association",
+      "source": "id-09eed347c1b24e488b4a753067f2ece9",
+      "target": "id-2e82e81ee64046c4a914e7139c196fdd"
+    },
+    {
+      "id": "id-4f8078a48f6147eb87b6431a6b3cc5be",
+      "name": "Association",
+      "source": "id-974a4ddb3f3a4d8d81c5a6128bc4d819",
+      "target": "id-259dc4efb97947339ec3e49985fcc7b9"
+    },
+    {
+      "id": "id-7f28683050b34785be041b477b0aa681",
+      "name": "Association",
+      "source": "id-974a4ddb3f3a4d8d81c5a6128bc4d819",
+      "target": "id-b6a07645da6f42148e0015732a995be1"
+    },
+    {
+      "id": "id-a02dc69a566b44c38d485c8a05b08a28",
+      "name": "Association",
+      "source": "id-974a4ddb3f3a4d8d81c5a6128bc4d819",
+      "target": "id-3fe662e6d0494778bb8665defd7a59a8"
+    },
+    {
+      "id": "id-8f901fd115a043b781f32a007a4e218f",
+      "name": "Association",
+      "source": "id-09eed347c1b24e488b4a753067f2ece9",
+      "target": "id-f0cded1e568149b9981c55fb8afe9ca5"
+    },
+    {
+      "id": "id-b4c3635500494af5b4b5c75bdcecd04a",
+      "name": "Association",
+      "source": "id-09eed347c1b24e488b4a753067f2ece9",
+      "target": "id-259dc4efb97947339ec3e49985fcc7b9"
+    },
+    {
+      "id": "id-28e0b7588e754b4a957ec9dbc9a01e33",
+      "name": "Association",
+      "source": "id-37093090bd3549ca90604298b9cfc2ba",
+      "target": "id-79f219da7e8b469ba352ed5caecb1023"
+    },
+    {
+      "id": "id-b652b2cb071544f79ad91d1089118dc1",
+      "name": "Association",
+      "source": "id-b6a07645da6f42148e0015732a995be1",
+      "target": "id-3b42bd8a4cc0462594adb656ccdcb094"
+    },
+    {
+      "id": "id-20b29b5ab4af431a8ff7e7bae8bbcd17",
+      "name": "Association",
+      "source": "id-3fe662e6d0494778bb8665defd7a59a8",
+      "target": "id-3d8088e57bba408d9d386b8f5b92f390"
+    },
+    {
+      "id": "id-c236ddd585444ab48236302415df8bb1",
+      "name": "Association",
+      "source": "id-79f219da7e8b469ba352ed5caecb1023",
+      "target": "id-64557cf68c83413b83fc45fa4abc5ff2"
+    },
+    {
+      "id": "id-2a08caec63fc4c3f88df7c476d63be1f",
+      "name": "Association",
+      "source": "id-2e82e81ee64046c4a914e7139c196fdd",
+      "target": "id-6e22291a179d4440ab6b6d70deb251cc"
+    },
+    {
+      "id": "id-9b164a20c7f74867bd1cd441570d165e",
+      "name": "Association",
+      "source": "id-8958835305344ab7a7e5150567939a1c",
+      "target": "id-14db5320aa104242a307dbad6de3bf0f"
+    },
+    {
+      "id": "id-89b554b7ae1d4f08ae02146bada3a885",
+      "name": "Association",
+      "source": "id-56a1ce0432f44451828bb1b2d080f139",
+      "target": "id-2dbb77fb00da4550a783219cf621ce80"
+    },
+    {
+      "id": "id-b16774210fd14a52b1a48cc0f551d552",
+      "name": "Association",
+      "source": "id-259dc4efb97947339ec3e49985fcc7b9",
+      "target": "id-158ff6a598da4a5698517eba2e96d34b"
+    },
+    {
+      "id": "id-a2cf6008772d4c3dad646b489813ea1d",
+      "name": "Association",
+      "source": "id-f0cded1e568149b9981c55fb8afe9ca5",
+      "target": "id-cface0ef7079446fb6a5d73611b69347"
+    },
+    {
+      "id": "id-72604bd7d202489eb20dd6512548de1c",
+      "name": "Association",
+      "source": "id-3c9d17ac59d94e86a52c694a0aba2baa",
+      "target": "id-9678237e82a3433f878190dd5646c71e"
+    },
+    {
+      "id": "id-b9e222f1e9c246be89bb92856c386cf9",
+      "name": "Association",
+      "source": "id-cb83e888e3bb4f24929eda0cc8272c05",
+      "target": "id-26d9b3531bc14515bfe9f1fea17aa129"
+    },
+    {
+      "id": "id-232b17cb71934db7826ff2a826895b25",
+      "name": "Association",
+      "source": "id-70852a1335bd4c668fabb919af83d29c",
+      "target": "id-09eed347c1b24e488b4a753067f2ece9"
+    },
+    {
+      "id": "id-a44de58e325d405ab124a9145c9fa0c6",
+      "name": "Association",
+      "source": "id-15ad1dc09c7146f7ba5c8506edd93d35",
+      "target": "id-70852a1335bd4c668fabb919af83d29c"
+    },
+    {
+      "id": "id-fd7ba467bee14cf98917addc817097a7",
+      "name": "Composition",
+      "source": "id-94a2ad950b3c422197da0ac63f64c6d1",
+      "target": "id-48cce882a9804529844358e092f455e3"
+    },
+    {
+      "id": "id-70df0e9882584a09af133b44f32a535d",
+      "name": "Triggering",
+      "source": "id-8312f8659ee54aefaa17199e7c9db29a",
+      "target": "id-48cce882a9804529844358e092f455e3"
+    },
+    {
+      "id": "id-69b3bd697c994320967d6dc057931286",
+      "name": "Composition",
+      "source": "id-94a2ad950b3c422197da0ac63f64c6d1",
+      "target": "id-c1c1ff519bd545518f27133c9ae6b837"
+    },
+    {
+      "id": "id-47c17de8e4c54a1a834dee8cb16f3a86",
+      "name": "Flow",
+      "source": "id-48cce882a9804529844358e092f455e3",
+      "target": "id-c1c1ff519bd545518f27133c9ae6b837"
+    },
+    {
+      "id": "id-f63a96b73e0a41e095e7c3415b1e80ef",
+      "name": "Flow",
+      "source": "id-48cce882a9804529844358e092f455e3",
+      "target": "id-c8436d5514f44b1893f7411eb2bd4166"
+    },
+    {
+      "id": "id-d74155049da74757926928c6d44aec51",
+      "name": "Triggering",
+      "source": "id-c1c1ff519bd545518f27133c9ae6b837",
+      "target": "id-b4251f1fd3a045c6ba5fd6ac028f087b"
+    },
+    {
+      "id": "id-5b190a525c8c46e28f5e555d9e40330a",
+      "name": "Composition",
+      "source": "id-94a2ad950b3c422197da0ac63f64c6d1",
+      "target": "id-b9787181c44d46bc9c580e7b1c1755ed"
+    },
+    {
+      "id": "id-59cad77419d3459e94847fe9f94957a2",
+      "name": "Flow",
+      "source": "id-c8436d5514f44b1893f7411eb2bd4166",
+      "target": "id-b9787181c44d46bc9c580e7b1c1755ed"
+    },
+    {
+      "id": "id-9b5007005be441f5a008d5659696db81",
+      "name": "Composition",
+      "source": "id-94a2ad950b3c422197da0ac63f64c6d1",
+      "target": "id-1d33365795df4a1bbfbfb384c3009b3c"
+    },
+    {
+      "id": "id-c56e1f8011f64085bc4ac7457ee576fc",
+      "name": "Flow",
+      "source": "id-b9787181c44d46bc9c580e7b1c1755ed",
+      "target": "id-1d33365795df4a1bbfbfb384c3009b3c"
+    },
+    {
+      "id": "id-61ac77781e8445e799a54add84582eb0",
+      "name": "Flow",
+      "source": "id-1d33365795df4a1bbfbfb384c3009b3c",
+      "target": "id-fc949fe24da744c6952d561bffb2318e"
+    },
+    {
+      "id": "id-fe251a67f88e43ba906e0dbf7aa8c5da",
+      "name": "Flow",
+      "source": "id-fc949fe24da744c6952d561bffb2318e",
+      "target": "id-1d33365795df4a1bbfbfb384c3009b3c"
+    },
+    {
+      "id": "id-96e28a45e5624ed391d9b56c0b40f986",
+      "name": "Flow",
+      "source": "id-fc949fe24da744c6952d561bffb2318e",
+      "target": "id-901c02bcfdb44c23bf0863fb96408773"
+    },
+    {
+      "id": "id-ac8b205245a24a61aeb413e29d33dfc6",
+      "name": "Flow",
+      "source": "id-1d33365795df4a1bbfbfb384c3009b3c",
+      "target": "id-c5f7ba26cc7f4fb7b40a50bd6d232912"
+    },
+    {
+      "id": "id-211578c7f2ef45f084e88a5e3e13c5dc",
+      "name": "Flow",
+      "source": "id-c5f7ba26cc7f4fb7b40a50bd6d232912",
+      "target": "id-1682288ee8f24545baee638cbbb9bb03"
+    },
+    {
+      "id": "id-bc15dd3eb51143c4ab6253cc02efec41",
+      "name": "Triggering",
+      "source": "id-901c02bcfdb44c23bf0863fb96408773",
+      "target": "id-70dae95b79534bd9b6cfa21f324782f2"
+    },
+    {
+      "id": "id-61788b46d7b54e668aca5621f6402a48",
+      "name": "Triggering",
+      "source": "id-1682288ee8f24545baee638cbbb9bb03",
+      "target": "id-4f5427045e0b4067bc7a3549c5d6920a"
+    },
+    {
+      "id": "id-e96f705d4be84933bc7f9a61b7c5e10d",
+      "name": "Aggregation",
+      "source": "id-88eda6f2094f40b8b5c03c8a020ad5f7",
+      "target": "id-6cf2702aa4764f5fbaef8a26cd30a2e2"
+    },
+    {
+      "id": "id-1433faa4e65046bf96c412b4fe57c8a3",
+      "name": "Flow",
+      "source": "id-91d39bce21ec44f788d963de7e969026",
+      "target": "id-6cf2702aa4764f5fbaef8a26cd30a2e2"
+    },
+    {
+      "id": "id-3e97554b607742bab76bf0adc24b61ef",
+      "name": "Triggering",
+      "source": "id-70dae95b79534bd9b6cfa21f324782f2",
+      "target": "id-91d39bce21ec44f788d963de7e969026"
+    },
+    {
+      "id": "id-b9cc0631e9144be3b9237fa03aeda205",
+      "name": "Triggering",
+      "source": "id-6cf2702aa4764f5fbaef8a26cd30a2e2",
+      "target": "id-8351dbf0dea94da7a12d7d030386e061"
+    },
+    {
+      "id": "id-4aadb123bf7643b28dcb488455eed5dc",
+      "name": "Triggering",
+      "source": "id-91d39bce21ec44f788d963de7e969026",
+      "target": "id-1e7fa182248042ec8b7d2fa1ecece2fe"
+    },
+    {
+      "id": "id-4e64d2b66b8f4f8b9bac02a3842e2b10",
+      "name": "Composition",
+      "source": "id-522340a8abae46dfbc263044c9451494",
+      "target": "id-78e87a4922604689a558a465596ad814"
+    },
+    {
+      "id": "id-c0619bbb2467465581fff6df541963ca",
+      "name": "Triggering",
+      "source": "id-4f5427045e0b4067bc7a3549c5d6920a",
+      "target": "id-78e87a4922604689a558a465596ad814"
+    },
+    {
+      "id": "id-7fc0e02bf9e04ceab276957f31e69d65",
+      "name": "Flow",
+      "source": "id-78e87a4922604689a558a465596ad814",
+      "target": "id-83aa14b4947f47349d439ee7dbaad6a7"
+    },
+    {
+      "id": "id-6a261d12d6684fb9bb85c3698bcdb982",
+      "name": "Flow",
+      "source": "id-83aa14b4947f47349d439ee7dbaad6a7",
+      "target": "id-40819ddd16774648a5f90ada09550239"
+    },
+    {
+      "id": "id-3c9191aabbaa47f78df0f5e6dc38f00d",
+      "name": "Flow",
+      "source": "id-40819ddd16774648a5f90ada09550239",
+      "target": "id-ed9a0ea9d1f049708f343a31122282b6"
+    },
+    {
+      "id": "id-0a7d4e6c36f84138bf2eb87f1c4d8ea7",
+      "name": "Triggering",
+      "source": "id-84706a60c4934d1dbce752322608b908",
+      "target": "id-70dae95b79534bd9b6cfa21f324782f2"
+    },
+    {
+      "id": "id-d918113bae9745a28ebc78c0f2ccef73",
+      "name": "Flow",
+      "source": "id-40819ddd16774648a5f90ada09550239",
+      "target": "id-9d214c0ef7994ccfb252dd0277de7e49"
+    },
+    {
+      "id": "id-3a1496d3694c4fcd8f9456da287094ce",
+      "name": "Flow",
+      "source": "id-9d214c0ef7994ccfb252dd0277de7e49",
+      "target": "id-40819ddd16774648a5f90ada09550239"
+    },
+    {
+      "id": "id-a3e66804115f4febbc502ced8fe13435",
+      "name": "Flow",
+      "source": "id-9d214c0ef7994ccfb252dd0277de7e49",
+      "target": "id-b1ab91b496c44c7dab3c941ed78873d8"
+    },
+    {
+      "id": "id-9fde180e74434a75b0a142f7aa6baf9a",
+      "name": "Triggering",
+      "source": "id-b1ab91b496c44c7dab3c941ed78873d8",
+      "target": "id-c01adba7eedf4da5af4cf56104be334d"
+    },
+    {
+      "id": "id-d167ec1e3ac243d4a136f4c089285eec",
+      "name": "Association",
+      "source": "id-ccf308b104ba43f7a1e2d16d542f8e66",
+      "target": "id-ffface30f31f438aab06cdc8bbe3c388"
+    },
+    {
+      "id": "id-5c2f6f3ad75a49ac946b3df503567748",
+      "name": "Assignment",
+      "source": "id-ffface30f31f438aab06cdc8bbe3c388",
+      "target": "id-ccf308b104ba43f7a1e2d16d542f8e66"
+    },
+    {
+      "id": "id-0d53fb03b920498595331481db716c6d",
+      "name": "Association",
+      "source": "id-ccf308b104ba43f7a1e2d16d542f8e66",
+      "target": "id-1d33365795df4a1bbfbfb384c3009b3c"
+    },
+    {
+      "id": "id-71455e3dac4d4608bc30e1c9bb131e38",
+      "name": "Association",
+      "source": "id-ccf308b104ba43f7a1e2d16d542f8e66",
+      "target": "id-c5f7ba26cc7f4fb7b40a50bd6d232912"
+    },
+    {
+      "id": "id-aea7dd5d0c3a4718832ecaaaed46f203",
+      "name": "Association",
+      "source": "id-ccf308b104ba43f7a1e2d16d542f8e66",
+      "target": "id-fc949fe24da744c6952d561bffb2318e"
+    },
+    {
+      "id": "id-ed1ead883bd84f649f29d00c617185bf",
+      "name": "Assignment",
+      "source": "id-ffface30f31f438aab06cdc8bbe3c388",
+      "target": "id-fae6f5f6fbde4b269eef4648c613d745"
+    },
+    {
+      "id": "id-6f885da9ba5e429e9f365e1645095a09",
+      "name": "Assignment",
+      "source": "id-5068f0fc199549e9a419734b2f100282",
+      "target": "id-aa2938fb302949cfbe3dcfa53f4610de"
+    },
+    {
+      "id": "id-c84d6f601918443fa5d1d05fd36b729a",
+      "name": "Assignment",
+      "source": "id-00bfa864edbd4c66a35526b8302a7f1f",
+      "target": "id-8a5104f36fa341ca89319d5b6fe6036d"
+    },
+    {
+      "id": "id-a0cbb3a9e40845c28af9a35ceff664e0",
+      "name": "Assignment",
+      "source": "id-2fd1bc5d7c3141a3a65603d52ea02bfb",
+      "target": "id-8a5104f36fa341ca89319d5b6fe6036d"
+    },
+    {
+      "id": "id-3bb778bc8a8447b0a35abb19aa6fb520",
+      "name": "Assignment",
+      "source": "id-a48c2d6c427849ca84f14be33ba7500f",
+      "target": "id-8a5104f36fa341ca89319d5b6fe6036d"
+    },
+    {
+      "id": "id-f0c66dc837324d3b95882e7eaf42eeb6",
+      "name": "Assignment",
+      "source": "id-ffa295b0d9cc4102b9fd94ff5a13a15c",
+      "target": "id-8a5104f36fa341ca89319d5b6fe6036d"
+    },
+    {
+      "id": "id-b87f41896713436c83156c28cd1849a1",
+      "name": "Serving",
+      "source": "id-8a5104f36fa341ca89319d5b6fe6036d",
+      "target": "id-522340a8abae46dfbc263044c9451494"
+    },
+    {
+      "id": "id-efba03b995464df1887820b2a36576e9",
+      "name": "Association",
+      "source": "id-e543c0df1a04489384d3a634365402c0",
+      "target": "id-88eda6f2094f40b8b5c03c8a020ad5f7"
+    },
+    {
+      "id": "id-9814edc929fc4c30a225b8aa06b2c972",
+      "name": "Association",
+      "source": "id-83584d33a9414204ae58ad647d7f9070",
+      "target": "id-94a2ad950b3c422197da0ac63f64c6d1"
+    },
+    {
+      "id": "id-9e08a359f0ae4b9ca75282c5fc38ab28",
+      "name": "Association",
+      "source": "id-907aa180313840cc9f1fa91a314bbb5b",
+      "target": "id-522340a8abae46dfbc263044c9451494"
+    },
+    {
+      "id": "id-65c494fac1dd47069161e1477144486e",
+      "name": "Association",
+      "source": "id-73b4f435d0a0421eb965a0808c6e5cb7",
+      "target": "id-522340a8abae46dfbc263044c9451494"
+    },
+    {
+      "id": "id-1eec8dfba16d41bdba70d9e349a65a88",
+      "name": "Serving",
+      "source": "id-ccf308b104ba43f7a1e2d16d542f8e66",
+      "target": "id-48cce882a9804529844358e092f455e3"
+    },
+    {
+      "id": "id-73f80fcb122045f69c07c169f2245ce0",
+      "name": "Composition",
+      "source": "id-94a2ad950b3c422197da0ac63f64c6d1",
+      "target": "id-4c57abb5deba47b5b4cc1df8e10881fc"
+    },
+    {
+      "id": "id-0338fd2f958d4d318c406ed262ef22a2",
+      "name": "Triggering",
+      "source": "id-48cce882a9804529844358e092f455e3",
+      "target": "id-4c57abb5deba47b5b4cc1df8e10881fc"
+    },
+    {
+      "id": "id-dd5e120fc33a4f98aa925144f4cbebdb",
+      "name": "Flow",
+      "source": "id-4c57abb5deba47b5b4cc1df8e10881fc",
+      "target": "id-c8436d5514f44b1893f7411eb2bd4166"
+    },
+    {
+      "id": "id-6526734784fc41b4a82b2dc295f3993f",
+      "name": "Serving",
+      "source": "id-ccf308b104ba43f7a1e2d16d542f8e66",
+      "target": "id-4c57abb5deba47b5b4cc1df8e10881fc"
+    },
+    {
+      "id": "id-97e7293ec0874255bd3fb235ca2f257f",
+      "name": "Serving",
+      "source": "id-ccf308b104ba43f7a1e2d16d542f8e66",
+      "target": "id-c8436d5514f44b1893f7411eb2bd4166"
+    },
+    {
+      "id": "id-8e328d6fc2a1484c80076ac971b96fb4",
+      "name": "Serving",
+      "source": "id-ccf308b104ba43f7a1e2d16d542f8e66",
+      "target": "id-c1c1ff519bd545518f27133c9ae6b837"
+    },
+    {
+      "id": "id-dfb11f64628843059687ad1f8fe30fe5",
+      "name": "Serving",
+      "source": "id-ccf308b104ba43f7a1e2d16d542f8e66",
+      "target": "id-b9787181c44d46bc9c580e7b1c1755ed"
+    },
+    {
+      "id": "id-3f1b7564f3a746e2ab7b4e1b4b79c1a7",
+      "name": "Serving",
+      "source": "id-fae6f5f6fbde4b269eef4648c613d745",
+      "target": "id-1d33365795df4a1bbfbfb384c3009b3c"
+    },
+    {
+      "id": "id-a26a1b773f0545858ee3ffc75bf74460",
+      "name": "Serving",
+      "source": "id-fae6f5f6fbde4b269eef4648c613d745",
+      "target": "id-fc949fe24da744c6952d561bffb2318e"
+    },
+    {
+      "id": "id-172dda25a1894790a84d175a5483e2cc",
+      "name": "Serving",
+      "source": "id-fae6f5f6fbde4b269eef4648c613d745",
+      "target": "id-c5f7ba26cc7f4fb7b40a50bd6d232912"
+    },
+    {
+      "id": "id-f2805685aca543b39f49e559e7b6ca8c",
+      "name": "Serving",
+      "source": "id-fae6f5f6fbde4b269eef4648c613d745",
+      "target": "id-901c02bcfdb44c23bf0863fb96408773"
+    },
+    {
+      "id": "id-40188e133b08425f89c125a1a8262493",
+      "name": "Serving",
+      "source": "id-fae6f5f6fbde4b269eef4648c613d745",
+      "target": "id-1682288ee8f24545baee638cbbb9bb03"
+    },
+    {
+      "id": "id-c103e48b7e8b4c7e9f2d2c807beadc59",
+      "name": "Serving",
+      "source": "id-aa2938fb302949cfbe3dcfa53f4610de",
+      "target": "id-88eda6f2094f40b8b5c03c8a020ad5f7"
+    },
+    {
+      "id": "id-fce94f20429b449cb52d7c9f30f1dd0b",
+      "name": "Aggregation",
+      "source": "id-522340a8abae46dfbc263044c9451494",
+      "target": "id-bb93baefa2984ed1a1579b6f06f6171e"
+    },
+    {
+      "id": "id-9b8ed8750fbb467f9e5ca31bc03def4d",
+      "name": "Flow",
+      "source": "id-ed9a0ea9d1f049708f343a31122282b6",
+      "target": "id-bb93baefa2984ed1a1579b6f06f6171e"
+    },
+    {
+      "id": "id-17feea9ab388494fa4fdf46612ca38c9",
+      "name": "Flow",
+      "source": "id-bb93baefa2984ed1a1579b6f06f6171e",
+      "target": "id-84706a60c4934d1dbce752322608b908"
+    },
+    {
+      "id": "id-024c6e05d9114e82a4130ddf80fec2bf",
+      "name": "Realization",
+      "source": "id-aeb399326c584dde967a5e21ded72806",
+      "target": "id-48cce882a9804529844358e092f455e3"
+    },
+    {
+      "id": "id-9089ebed433c4e999163a438ac8d8ecc",
+      "name": "Access",
+      "source": "id-0d20ec1560fa42ff8dd898afcdf0552f",
+      "target": "id-0d740ec58b3c4760befb42298b03638f"
+    },
+    {
+      "id": "id-87fb5d3e6a4f43bb84f22499715ca5cb",
+      "name": "Association",
+      "source": "id-7a956d8246cc42198cc8b6134e07481c",
+      "target": "id-1d91b5edf3924d1a84da10240257ce69"
+    },
+    {
+      "id": "id-f4a31e39d36f45899f2394b1d15640f9",
+      "name": "Association",
+      "source": "id-1d91b5edf3924d1a84da10240257ce69",
+      "target": "id-0d20ec1560fa42ff8dd898afcdf0552f"
+    },
+    {
+      "id": "id-cd028f5987d74cb68cb70e3e7e634453",
+      "name": "Realization",
+      "source": "id-7a956d8246cc42198cc8b6134e07481c",
+      "target": "id-48cce882a9804529844358e092f455e3"
+    },
+    {
+      "id": "id-7ff3f9972f7141948f09cb81a6844282",
+      "name": "Association",
+      "source": "id-952c0a0939ec4eeb87a202af285ddec2",
+      "target": "id-02910d33ce6f4277bb569296e7a51fb5"
+    },
+    {
+      "id": "id-37b38d967d8c477896c5700a3d18b55e",
+      "name": "Association",
+      "source": "id-952c0a0939ec4eeb87a202af285ddec2",
+      "target": "id-828dab313b24450e8b7d3347981dad0b"
+    },
+    {
+      "id": "id-a63d1ff6112847ef994406678d2022fb",
+      "name": "Association",
+      "source": "id-02910d33ce6f4277bb569296e7a51fb5",
+      "target": "id-07f0cb3ae80e46d19fbf137edb1b2df1"
+    },
+    {
+      "id": "id-ba0bccc3155241aa9fdd5ea95ac79ab1",
+      "name": "Association",
+      "source": "id-828dab313b24450e8b7d3347981dad0b",
+      "target": "id-3bc57c77964148af993234fe5fe98a3a"
+    },
+    {
+      "id": "id-5e89e00b2c3b4562b9e3541a76b0d6c9",
+      "name": "Access",
+      "source": "id-07f0cb3ae80e46d19fbf137edb1b2df1",
+      "target": "id-4dcaf7d473aa4e0ca0a9213238b15627"
+    },
+    {
+      "id": "id-bd246f2f64af4f61a47d52925cc3572b",
+      "name": "Access",
+      "source": "id-3bc57c77964148af993234fe5fe98a3a",
+      "target": "id-d7e247efde6d4aaa965459122e6724bf"
+    },
+    {
+      "id": "id-b2986f2cfd9d4190943fd03b80b24303",
+      "name": "Realization",
+      "source": "id-952c0a0939ec4eeb87a202af285ddec2",
+      "target": "id-4c57abb5deba47b5b4cc1df8e10881fc"
+    },
+    {
+      "id": "id-0cfc00b621794d50bd87092351c123bc",
+      "name": "Realization",
+      "source": "id-952c0a0939ec4eeb87a202af285ddec2",
+      "target": "id-c8436d5514f44b1893f7411eb2bd4166"
+    },
+    {
+      "id": "id-c04b48d0a3574cfc853e6c0997649c2a",
+      "name": "Realization",
+      "source": "id-952c0a0939ec4eeb87a202af285ddec2",
+      "target": "id-b9787181c44d46bc9c580e7b1c1755ed"
+    },
+    {
+      "id": "id-f33a7dea7eab42eba2706cd1c50b2dc4",
+      "name": "Association",
+      "source": "id-952c0a0939ec4eeb87a202af285ddec2",
+      "target": "id-15566945e3314d8d924d6cd38ada1ce8"
+    },
+    {
+      "id": "id-590a1f5434f9483bb2b93d3815a74b8f",
+      "name": "Association",
+      "source": "id-15566945e3314d8d924d6cd38ada1ce8",
+      "target": "id-144f0cd48119494285d0565c7435db52"
+    },
+    {
+      "id": "id-6b1ebafd5bc8464485467507cc7d8767",
+      "name": "Association",
+      "source": "id-3bc57c77964148af993234fe5fe98a3a",
+      "target": "id-90418ed4182d41eaa90ca0ac20287744"
+    },
+    {
+      "id": "id-f584dccb19dd4b28b8cfb2d056bc31ed",
+      "name": "Association",
+      "source": "id-90418ed4182d41eaa90ca0ac20287744",
+      "target": "id-07f0cb3ae80e46d19fbf137edb1b2df1"
+    },
+    {
+      "id": "id-4d56f988e93c446da4d4ae4732cc64ab",
+      "name": "Realization",
+      "source": "id-07f0cb3ae80e46d19fbf137edb1b2df1",
+      "target": "id-6dfb1b7a748141c49f1ad935f9ad2c8c"
+    },
+    {
+      "id": "id-10336c91baed4b5a9a868105c6f10075",
+      "name": "Access",
+      "source": "id-a37508dec51649c48c33f85da533a89d",
+      "target": "id-d7e247efde6d4aaa965459122e6724bf"
+    },
+    {
+      "id": "id-3d74eae89c624edfbb9032126ac15d8f",
+      "name": "Access",
+      "source": "id-a37508dec51649c48c33f85da533a89d",
+      "target": "id-4dcaf7d473aa4e0ca0a9213238b15627"
+    },
+    {
+      "id": "id-a98a6e4fa1244bfda8c50497de6b72ce",
+      "name": "Access",
+      "source": "id-a37508dec51649c48c33f85da533a89d",
+      "target": "id-0d740ec58b3c4760befb42298b03638f"
+    },
+    {
+      "id": "id-989d2e29df3043369270917d78e7b655",
+      "name": "Association",
+      "source": "id-f80c0f7c0a3342598f3041f8ca33ecdd",
+      "target": "id-cba34d89bcf44fedb909fc1d4139a240"
+    },
+    {
+      "id": "id-1077982a50b449fa8607e35c6e9fe1fe",
+      "name": "Serving",
+      "source": "id-715b0eb3d1d8496984950ea86924d94b",
+      "target": "id-cba34d89bcf44fedb909fc1d4139a240"
+    },
+    {
+      "id": "id-7a28b4a6039b4633b5d8d46f9a43af52",
+      "name": "Serving",
+      "source": "id-4a3495ebf60c45f2a9962a67a29e1be7",
+      "target": "id-cba34d89bcf44fedb909fc1d4139a240"
+    },
+    {
+      "id": "id-aaa4916661c24d3ca8405be77317e595",
+      "name": "Aggregation",
+      "source": "id-4a3495ebf60c45f2a9962a67a29e1be7",
+      "target": "id-1648b4df9cde4eafba503742e201a4e0"
+    },
+    {
+      "id": "id-5497c95b985141d09a2afb1f1ea05d24",
+      "name": "Association",
+      "source": "id-715b0eb3d1d8496984950ea86924d94b",
+      "target": "id-24db5ad24f1c43e79494a5d62dde3aa8"
+    },
+    {
+      "id": "id-fc1b33837c494c97a9cd316750c63747",
+      "name": "Association",
+      "source": "id-24db5ad24f1c43e79494a5d62dde3aa8",
+      "target": "id-a4fec43fed1e4d53b2117cc9062769aa"
+    },
+    {
+      "id": "id-18289036929d4e97987d7287098b9e2d",
+      "name": "Association",
+      "source": "id-4ef5fc0d39054405bde8502873fb409e",
+      "target": "id-a4fec43fed1e4d53b2117cc9062769aa"
+    },
+    {
+      "id": "id-6a8a4c68c61048ba9dbc96a037ed80da",
+      "name": "Association",
+      "source": "id-4ef5fc0d39054405bde8502873fb409e",
+      "target": "id-ad8481b4f868402a9891b10807d92822"
+    },
+    {
+      "id": "id-6b6424766b824b5e8f0e5b17be9c9bd5",
+      "name": "Association",
+      "source": "id-b1c90af03cc848c0b7402bf551b85ca5",
+      "target": "id-ad8481b4f868402a9891b10807d92822"
+    },
+    {
+      "id": "id-36899414cc3e40fca553b19bc1bb9da7",
+      "name": "Association",
+      "source": "id-431b34abf824453ebda433e2f09b7eb6",
+      "target": "id-b1c90af03cc848c0b7402bf551b85ca5"
+    },
+    {
+      "id": "id-061e30515f2f4ff9bff207321b8121a9",
+      "name": "Association",
+      "source": "id-47d17ad24da846fc87af662dcd8cca42",
+      "target": "id-431b34abf824453ebda433e2f09b7eb6"
+    },
+    {
+      "id": "id-552ab6de3e684619a24720b81f75edc3",
+      "name": "Association",
+      "source": "id-e4256faefed34f96a71a46879ba4a5b2",
+      "target": "id-77ff7bf02403448188d87f750ea928b6"
+    },
+    {
+      "id": "id-357f0215f6b84ce8906fc1a4f502f204",
+      "name": "Association",
+      "source": "id-e4256faefed34f96a71a46879ba4a5b2",
+      "target": "id-431b34abf824453ebda433e2f09b7eb6"
+    },
+    {
+      "id": "id-1ed25b6019c94f85a4a8961991b1c69c",
+      "name": "Association",
+      "source": "id-4a3495ebf60c45f2a9962a67a29e1be7",
+      "target": "id-0629f4be50a2451e9362467acd679c78"
+    },
+    {
+      "id": "id-c8b960bf88c54ead95bd9b46f88a52aa",
+      "name": "Association",
+      "source": "id-431b34abf824453ebda433e2f09b7eb6",
+      "target": "id-0629f4be50a2451e9362467acd679c78"
+    },
+    {
+      "id": "id-eb875cfd1a404464af8ddbcb08ea25a4",
+      "name": "Serving",
+      "source": "id-e4256faefed34f96a71a46879ba4a5b2",
+      "target": "id-a37508dec51649c48c33f85da533a89d"
+    },
+    {
+      "id": "id-1338c5b6c0d24d61b6ef24dcefccb078",
+      "name": "Aggregation",
+      "source": "id-e4256faefed34f96a71a46879ba4a5b2",
+      "target": "id-632bc662b809413584e78a211e0b0f6b"
+    },
+    {
+      "id": "id-b22ed256c3874bb8a9e580b9d1cf73ad",
+      "name": "Association",
+      "source": "id-0fc720791d6f44f89be9bb5dbde6d33c",
+      "target": "id-e4256faefed34f96a71a46879ba4a5b2"
+    }
+  ],
+  "generalizations": []
+}

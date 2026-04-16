@@ -1,0 +1,292 @@
+{
+  "model_id": "ea_eaedaf45-d691-4aaf-ac35-02cb77856490",
+  "classes": [
+    {
+      "id": "id-9e6d6c0d-4f52-4658-8cdc-fce8460b2583",
+      "name": "ARCARD"
+    },
+    {
+      "id": "d1abbde3-4b51-4cff-867c-29ed2dcdbf1f",
+      "name": "Buying service"
+    },
+    {
+      "id": "id-3090a0d8-b588-4501-918e-fa3f956f60d1",
+      "name": "Bank transfer order"
+    },
+    {
+      "id": "b5a53b9a-a5f7-4a83-b769-ddf55196837f",
+      "name": "Transfer process"
+    },
+    {
+      "id": "id-2251f7a0-9fe6-4b20-950b-b900c56cd85f",
+      "name": "ARCALIBRA Transfering service"
+    },
+    {
+      "id": "a9c2735d-8ad5-4b97-959b-963204798e83",
+      "name": "Purchase order"
+    },
+    {
+      "id": "id-5de79128-ccac-49e9-8d74-b29a34814bde",
+      "name": "Purchase process"
+    },
+    {
+      "id": "id-287b95c7-a165-4859-9f24-6f7b1fb9762e",
+      "name": ""
+    },
+    {
+      "id": "id-640dac86-7a58-435d-b76e-9246357a9f4e",
+      "name": "Create invoice"
+    },
+    {
+      "id": "id-0fd2eaae-3162-4aea-837e-c9046f9b98a0",
+      "name": "Invoice"
+    },
+    {
+      "id": "id-64b6cf80-aea2-4f32-a341-a2a25786a7c4",
+      "name": "Business Interaction"
+    },
+    {
+      "id": "id-85150a85-ff4d-4d22-a4e1-ca82a8178e62",
+      "name": "Client"
+    },
+    {
+      "id": "id-35801758-6d6e-4ae1-b22e-42bff4413cf3",
+      "name": "ARCAPP Partner"
+    },
+    {
+      "id": "d08d1802-e696-4159-bc63-7fb330e398eb",
+      "name": "ARCALIBRA offer"
+    },
+    {
+      "id": "id-5082bb6d-6bdf-46a0-ae56-3b755a25b529",
+      "name": "Credit"
+    },
+    {
+      "id": "id-0b480d1e-0b5e-4f9f-9a10-b7f44ff79348",
+      "name": "Debit"
+    },
+    {
+      "id": "id-1ea7f0c5-8ff6-4fba-bf80-724852d16b96",
+      "name": "ARCAPP"
+    },
+    {
+      "id": "e8559328-0f8e-408f-8ba4-c9364d5e9584",
+      "name": "POS software"
+    },
+    {
+      "id": "id-056a5078-2c91-4b3a-bc8f-c5a088916c06",
+      "name": "Process purchase order"
+    },
+    {
+      "id": "id-1fdd0428-60f7-4b4f-9b50-be6ff11a1aaf",
+      "name": "Bank servers"
+    },
+    {
+      "id": "id-89b6f2c1-7e21-4b38-b0c6-5ac7d418f1f8",
+      "name": "ARCA backend servers"
+    },
+    {
+      "id": "id-0239a9c8-2516-4155-a162-7f8d5bbe1576",
+      "name": "Client smartphone"
+    },
+    {
+      "id": "id-5ffc2911-e941-4a93-a6b7-7e22a1dbf4cb",
+      "name": "POS device"
+    },
+    {
+      "id": "f8dca3ee-ba4a-44e8-bf50-3970c8eb3103",
+      "name": "Communication Network"
+    },
+    {
+      "id": "id-3db3d1c4-0a16-4f19-b93a-971117c548a4",
+      "name": "Smartphone OS"
+    },
+    {
+      "id": "d81e0e60-07c8-4d7b-8428-879c1de2823b",
+      "name": "POS interface"
+    }
+  ],
+  "associations": [
+    {
+      "id": "id-3e79512d-512c-4a80-906a-6a621c2f76b2",
+      "name": "Serving",
+      "source": "d1abbde3-4b51-4cff-867c-29ed2dcdbf1f",
+      "target": "id-9e6d6c0d-4f52-4658-8cdc-fce8460b2583"
+    },
+    {
+      "id": "id-72ad6058-1ab2-490b-8820-1887a22c1aee",
+      "name": "Composition",
+      "source": "id-9e6d6c0d-4f52-4658-8cdc-fce8460b2583",
+      "target": "d1abbde3-4b51-4cff-867c-29ed2dcdbf1f"
+    },
+    {
+      "id": "cff5f7af-e726-4abf-af32-3e64aed80180",
+      "name": "Flow",
+      "source": "id-3090a0d8-b588-4501-918e-fa3f956f60d1",
+      "target": "b5a53b9a-a5f7-4a83-b769-ddf55196837f"
+    },
+    {
+      "id": "id-60eea648-3b82-49ea-819e-5be20cbe0a82",
+      "name": "Serving",
+      "source": "id-5082bb6d-6bdf-46a0-ae56-3b755a25b529",
+      "target": "b5a53b9a-a5f7-4a83-b769-ddf55196837f"
+    },
+    {
+      "id": "id-805ea5b6-175d-4e25-b106-f8c14f5cb7e5",
+      "name": "Serving",
+      "source": "id-0b480d1e-0b5e-4f9f-9a10-b7f44ff79348",
+      "target": "b5a53b9a-a5f7-4a83-b769-ddf55196837f"
+    },
+    {
+      "id": "c00c0cb0-0296-4724-8e3e-1f330b8c2f79",
+      "name": "Composition",
+      "source": "id-9e6d6c0d-4f52-4658-8cdc-fce8460b2583",
+      "target": "id-2251f7a0-9fe6-4b20-950b-b900c56cd85f"
+    },
+    {
+      "id": "id-8cab7a2e-63a4-4657-b275-aaf05e6a19d8",
+      "name": "Realization",
+      "source": "b5a53b9a-a5f7-4a83-b769-ddf55196837f",
+      "target": "id-2251f7a0-9fe6-4b20-950b-b900c56cd85f"
+    },
+    {
+      "id": "id-7b522e81-68e5-4d04-98a0-9088ee374d29",
+      "name": "Association",
+      "source": "id-1ea7f0c5-8ff6-4fba-bf80-724852d16b96",
+      "target": "id-0b480d1e-0b5e-4f9f-9a10-b7f44ff79348"
+    },
+    {
+      "id": "id-6de870f7-66aa-4861-a878-ccef2c5bd981",
+      "name": "Association",
+      "source": "id-1ea7f0c5-8ff6-4fba-bf80-724852d16b96",
+      "target": "id-5082bb6d-6bdf-46a0-ae56-3b755a25b529"
+    },
+    {
+      "id": "id-2c9511b7-bc04-4c97-9481-ee43b88da4ac",
+      "name": "Assignment",
+      "source": "id-1ea7f0c5-8ff6-4fba-bf80-724852d16b96",
+      "target": "id-0b480d1e-0b5e-4f9f-9a10-b7f44ff79348"
+    },
+    {
+      "id": "b5c076d8-f71d-44b7-9a48-069a6ad6ad9c",
+      "name": "Assignment",
+      "source": "id-1ea7f0c5-8ff6-4fba-bf80-724852d16b96",
+      "target": "id-5082bb6d-6bdf-46a0-ae56-3b755a25b529"
+    },
+    {
+      "id": "id-27cdcd92-55c4-44d1-8388-fb4fcfdb4624",
+      "name": "Association",
+      "source": "id-3db3d1c4-0a16-4f19-b93a-971117c548a4",
+      "target": "id-1ea7f0c5-8ff6-4fba-bf80-724852d16b96"
+    },
+    {
+      "id": "id-6d45ada8-a9e5-4e9f-a604-b75154f9f5c5",
+      "name": "Association",
+      "source": "id-0239a9c8-2516-4155-a162-7f8d5bbe1576",
+      "target": "id-3db3d1c4-0a16-4f19-b93a-971117c548a4"
+    },
+    {
+      "id": "d707d181-2b31-4ed1-bc49-9603d43f9252",
+      "name": "Association",
+      "source": "id-89b6f2c1-7e21-4b38-b0c6-5ac7d418f1f8",
+      "target": "f8dca3ee-ba4a-44e8-bf50-3970c8eb3103"
+    },
+    {
+      "id": "fd4c58b2-1ce9-4d6a-8f2a-742fea9269bb",
+      "name": "Association",
+      "source": "id-1fdd0428-60f7-4b4f-9b50-be6ff11a1aaf",
+      "target": "f8dca3ee-ba4a-44e8-bf50-3970c8eb3103"
+    },
+    {
+      "id": "id-2cdbcfdb-be39-409d-9302-eac68d9c22be",
+      "name": "Association",
+      "source": "id-0239a9c8-2516-4155-a162-7f8d5bbe1576",
+      "target": "f8dca3ee-ba4a-44e8-bf50-3970c8eb3103"
+    },
+    {
+      "id": "aa1462b9-4fb4-45e2-9818-4ca970be9ea4",
+      "name": "Association",
+      "source": "id-5ffc2911-e941-4a93-a6b7-7e22a1dbf4cb",
+      "target": "f8dca3ee-ba4a-44e8-bf50-3970c8eb3103"
+    },
+    {
+      "id": "fdd4ae6a-8101-48eb-8bd5-5cf8a6371d10",
+      "name": "Association",
+      "source": "d81e0e60-07c8-4d7b-8428-879c1de2823b",
+      "target": "id-5ffc2911-e941-4a93-a6b7-7e22a1dbf4cb"
+    },
+    {
+      "id": "c2ccfa77-202f-41a0-a9bd-a0c18a968dba",
+      "name": "Association",
+      "source": "e8559328-0f8e-408f-8ba4-c9364d5e9584",
+      "target": "d81e0e60-07c8-4d7b-8428-879c1de2823b"
+    },
+    {
+      "id": "id-30f28412-0bc4-461e-a265-4db42741579c",
+      "name": "Assignment",
+      "source": "e8559328-0f8e-408f-8ba4-c9364d5e9584",
+      "target": "id-056a5078-2c91-4b3a-bc8f-c5a088916c06"
+    },
+    {
+      "id": "id-881d12e4-9cf6-4f71-aa19-2dee9c416c89",
+      "name": "Flow",
+      "source": "a9c2735d-8ad5-4b97-959b-963204798e83",
+      "target": "id-5de79128-ccac-49e9-8d74-b29a34814bde"
+    },
+    {
+      "id": "e320d8f9-a39b-46ad-ad51-6da9d134019f",
+      "name": "Realization",
+      "source": "id-5de79128-ccac-49e9-8d74-b29a34814bde",
+      "target": "d1abbde3-4b51-4cff-867c-29ed2dcdbf1f"
+    },
+    {
+      "id": "id-71fc80a1-d25e-4bfe-a727-9c2e571ca4b6",
+      "name": "Serving",
+      "source": "id-056a5078-2c91-4b3a-bc8f-c5a088916c06",
+      "target": "id-5de79128-ccac-49e9-8d74-b29a34814bde"
+    },
+    {
+      "id": "ea48ffa7-d059-4f34-a990-cad758e92297",
+      "name": "Flow",
+      "source": "id-5de79128-ccac-49e9-8d74-b29a34814bde",
+      "target": "id-640dac86-7a58-435d-b76e-9246357a9f4e"
+    },
+    {
+      "id": "d1915c97-6d72-45fd-84ed-48055ae74391",
+      "name": "Association",
+      "source": "id-85150a85-ff4d-4d22-a4e1-ca82a8178e62",
+      "target": "id-9e6d6c0d-4f52-4658-8cdc-fce8460b2583"
+    },
+    {
+      "id": "id-6b78fc35-9448-4742-95e7-a67d9b080711",
+      "name": "Triggering",
+      "source": "id-85150a85-ff4d-4d22-a4e1-ca82a8178e62",
+      "target": "a9c2735d-8ad5-4b97-959b-963204798e83"
+    },
+    {
+      "id": "id-2568f9bb-2df2-4262-ad96-60661fc90d4c",
+      "name": "Triggering",
+      "source": "id-85150a85-ff4d-4d22-a4e1-ca82a8178e62",
+      "target": "id-3090a0d8-b588-4501-918e-fa3f956f60d1"
+    },
+    {
+      "id": "id-912b2c52-26aa-4b34-96a0-605546cd41ef",
+      "name": "Serving",
+      "source": "id-0b480d1e-0b5e-4f9f-9a10-b7f44ff79348",
+      "target": "id-5de79128-ccac-49e9-8d74-b29a34814bde"
+    },
+    {
+      "id": "id-0c7f1314-bb74-428b-895d-1078b3c3baa1",
+      "name": "Triggering",
+      "source": "id-35801758-6d6e-4ae1-b22e-42bff4413cf3",
+      "target": "d08d1802-e696-4159-bc63-7fb330e398eb"
+    },
+    {
+      "id": "id-4e0d296d-88a2-4b41-b541-be52c5afd189",
+      "name": "Flow",
+      "source": "d08d1802-e696-4159-bc63-7fb330e398eb",
+      "target": "b5a53b9a-a5f7-4a83-b769-ddf55196837f"
+    }
+  ],
+  "generalizations": []
+}

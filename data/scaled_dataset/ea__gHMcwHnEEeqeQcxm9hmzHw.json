@@ -1,0 +1,114 @@
+{
+  "model_id": "ea__gHMcwHnEEeqeQcxm9hmzHw",
+  "classes": [
+    {
+      "id": "_Ggg_AGeHEDeZW_kPwXjpbQ",
+      "name": "sign up"
+    },
+    {
+      "id": "_b0fS8GeHEDeZW_kPwXjpbQ",
+      "name": "upload video/image"
+    },
+    {
+      "id": "_e1Q8UWeHEDeZW_kPwXjpbQ",
+      "name": "response krooka"
+    },
+    {
+      "id": "_h581UWeHEDeZW_kPwXjpbQ",
+      "name": "request krooka"
+    },
+    {
+      "id": "_mp26AWeHEDeZW_kPwXjpbQ",
+      "name": "show krooka details"
+    },
+    {
+      "id": "_tBIlIWeHEDeZW_kPwXjpbQ",
+      "name": "call police man"
+    },
+    {
+      "id": "_2UqmAGeHEDeZW_kPwXjpbQ",
+      "name": "Assign krooka to send"
+    },
+    {
+      "id": "_BUBPgGeIEDeZW_kPwXjpbQ",
+      "name": "Application layer"
+    },
+    {
+      "id": "_VSmd0GeIEDeZW_kPwXjpbQ",
+      "name": "Middleware "
+    },
+    {
+      "id": "_VSnE4WeIEDeZW_kPwXjpbQ",
+      "name": "matching process data model"
+    },
+    {
+      "id": "_tlk5gGeIEDeZW_kPwXjpbQ",
+      "name": "manager ID"
+    },
+    {
+      "id": "_3XAXUWeIEDeZW_kPwXjpbQ",
+      "name": "client ID"
+    },
+    {
+      "id": "_ETrpIWeJEDeZW_kPwXjpbQ",
+      "name": "Login"
+    },
+    {
+      "id": "_dMG7QGeJEDeZW_kPwXjpbQ",
+      "name": "Firebase"
+    },
+    {
+      "id": "_dMHiUWeJEDeZW_kPwXjpbQ",
+      "name": "clients"
+    },
+    {
+      "id": "_dMHiU2eJEDeZW_kPwXjpbQ",
+      "name": "consultants"
+    },
+    {
+      "id": "_dMHiVWeJEDeZW_kPwXjpbQ",
+      "name": "managers"
+    },
+    {
+      "id": "_dMHiV2eJEDeZW_kPwXjpbQ",
+      "name": "krooka info"
+    },
+    {
+      "id": "_OU6BAWeKEDeZW_kPwXjpbQ",
+      "name": "client info"
+    },
+    {
+      "id": "_YgFbkGeKEDeZW_kPwXjpbQ",
+      "name": "Transaction Processing"
+    },
+    {
+      "id": "_nWE_cGeKEDeZW_kPwXjpbQ",
+      "name": "Device Storage"
+    },
+    {
+      "id": "_nWFmgGeKEDeZW_kPwXjpbQ",
+      "name": "Photo/Video"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_s8ZuwWeKEDeZW_kPwXjpbQ",
+      "name": "Association",
+      "source": "_h581UWeHEDeZW_kPwXjpbQ",
+      "target": "_OU6BAWeKEDeZW_kPwXjpbQ"
+    },
+    {
+      "id": "_vnv6sGeKEDeZW_kPwXjpbQ",
+      "name": "Association",
+      "source": "_VSnE4WeIEDeZW_kPwXjpbQ",
+      "target": "_nWE_cGeKEDeZW_kPwXjpbQ"
+    },
+    {
+      "id": "_yfgK8meKEDeZW_kPwXjpbQ",
+      "name": "Association",
+      "source": "_VSnE4WeIEDeZW_kPwXjpbQ",
+      "target": "_OU6BAWeKEDeZW_kPwXjpbQ"
+    }
+  ],
+  "generalizations": []
+}

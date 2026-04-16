@@ -1,0 +1,403 @@
+{
+  "model_id": "ea_5da4f0c7-67da-4085-8523-6b96dbaa9f06",
+  "classes": [
+    {
+      "id": "2d7897e2-f195-4ce0-9b6e-16455c06fceb",
+      "name": "party"
+    },
+    {
+      "id": "f4ba1c33-a56c-46c2-a9ab-269f6b436150",
+      "name": "telephone number"
+    },
+    {
+      "id": "09b82ac1-ddab-4c57-91ec-e4da4fcf3b2b",
+      "name": "address"
+    },
+    {
+      "id": "931c1775-cd9e-46ab-b82a-dcce55070e1b",
+      "name": "email"
+    },
+    {
+      "id": "74bbcf82-4c68-459a-bd5c-d4cdd1691af9",
+      "name": "person"
+    },
+    {
+      "id": "7114085a-0317-429f-9dce-73cbebb425a9",
+      "name": "organization"
+    },
+    {
+      "id": "36a2251b-4047-42d5-93ee-bec866e91c3d",
+      "name": "accountability / organization structure / relations"
+    },
+    {
+      "id": "72217933-0647-4e4b-b4ae-1460d70dd8a0",
+      "name": "accountability type / organization structure type"
+    },
+    {
+      "id": "2716338c-47cb-43b2-9ef6-8401f140789d",
+      "name": "time period"
+    },
+    {
+      "id": "815caeeb-7509-4cb5-8b82-4725f8f90140",
+      "name": "location"
+    },
+    {
+      "id": "d28f6fe5-dde0-46f6-b765-1a3e810b4047",
+      "name": "leveled accountability type"
+    },
+    {
+      "id": "8c88f87a-5435-4cbb-b9bd-5f37d60d17f0",
+      "name": "division"
+    },
+    {
+      "id": "072d7d93-6305-498a-823b-ef60bd6e2999",
+      "name": "operating unit"
+    },
+    {
+      "id": "9fa41c67-cd4a-4b15-aadc-0c0eb386fbfe",
+      "name": "region"
+    },
+    {
+      "id": "a931e78a-050b-4c1b-a5e0-3e81c51cf1be",
+      "name": "sales office"
+    },
+    {
+      "id": "3e2aee60-51b8-43d7-bae3-30cc0ff80d18",
+      "name": "paty type"
+    },
+    {
+      "id": "e7d92fb0",
+      "name": "post"
+    },
+    {
+      "id": "b9d306da",
+      "name": "operationg scope"
+    },
+    {
+      "id": "65bf6a20",
+      "name": "scope 2"
+    },
+    {
+      "id": "50e40ca7",
+      "name": "Business Object"
+    },
+    {
+      "id": "44aaecbe",
+      "name": "Business Object"
+    },
+    {
+      "id": "80be2cdc",
+      "name": "scope 1"
+    },
+    {
+      "id": "e9b6ef00",
+      "name": "parapm 1"
+    },
+    {
+      "id": "4db3ee01",
+      "name": "param 2"
+    },
+    {
+      "id": "db3c8871",
+      "name": "Business Object"
+    },
+    {
+      "id": "aa4967b3",
+      "name": "directional accountability type"
+    },
+    {
+      "id": "580d2ed4",
+      "name": "hierarchic accountability type"
+    },
+    {
+      "id": "9fbc2bb7",
+      "name": "no type"
+    },
+    {
+      "id": "d3195f30",
+      "name": "no type"
+    },
+    {
+      "id": "c96412fc-9f3f-48c0-b350-28a676345e92",
+      "name": "only one link from party -> hierarchic accountability"
+    },
+    {
+      "id": "0ea9b2a2-059d-40c8-9b8e-d3603c336348",
+      "name": "party (level) -> hierachAcc ->party (level+1)"
+    },
+    {
+      "id": "a607cc70-9b83-4968-a382-edb97b6c93be",
+      "name": "type of party must be in allowable party types"
+    },
+    {
+      "id": "c108659b",
+      "name": "Junction"
+    },
+    {
+      "id": "8362b0b4",
+      "name": "Junction"
+    }
+  ],
+  "associations": [
+    {
+      "id": "9bf0bc55",
+      "name": "Aggregation",
+      "source": "36a2251b-4047-42d5-93ee-bec866e91c3d",
+      "target": "b9d306da"
+    },
+    {
+      "id": "c256253f",
+      "name": "Aggregation",
+      "source": "815caeeb-7509-4cb5-8b82-4725f8f90140",
+      "target": "b9d306da"
+    },
+    {
+      "id": "5295db5c",
+      "name": "Association",
+      "source": "aa4967b3",
+      "target": "3e2aee60-51b8-43d7-bae3-30cc0ff80d18"
+    },
+    {
+      "id": "1a5e883f",
+      "name": "Association",
+      "source": "aa4967b3",
+      "target": "3e2aee60-51b8-43d7-bae3-30cc0ff80d18"
+    },
+    {
+      "id": "f68c162b",
+      "name": "Association",
+      "source": "36a2251b-4047-42d5-93ee-bec866e91c3d",
+      "target": "2d7897e2-f195-4ce0-9b6e-16455c06fceb"
+    },
+    {
+      "id": "f457d222",
+      "name": "Association",
+      "source": "36a2251b-4047-42d5-93ee-bec866e91c3d",
+      "target": "2d7897e2-f195-4ce0-9b6e-16455c06fceb"
+    },
+    {
+      "id": "dda21139-c7f1-4d86-82f6-bccd6172329c",
+      "name": "Association",
+      "source": "c96412fc-9f3f-48c0-b350-28a676345e92",
+      "target": "580d2ed4"
+    },
+    {
+      "id": "5571cd63-5e81-4ca4-87aa-809f604c6545",
+      "name": "Association",
+      "source": "d28f6fe5-dde0-46f6-b765-1a3e810b4047",
+      "target": "0ea9b2a2-059d-40c8-9b8e-d3603c336348"
+    },
+    {
+      "id": "2f5d58b5-cbdd-4f88-ac44-b42953b67ab9",
+      "name": "Association",
+      "source": "aa4967b3",
+      "target": "a607cc70-9b83-4968-a382-edb97b6c93be"
+    },
+    {
+      "id": "2ab62bba",
+      "name": "Association",
+      "source": "80be2cdc",
+      "target": "e9b6ef00"
+    },
+    {
+      "id": "0868ce99",
+      "name": "Association",
+      "source": "65bf6a20",
+      "target": "4db3ee01"
+    },
+    {
+      "id": "96674f8a",
+      "name": "Association",
+      "source": "b9d306da",
+      "target": "815caeeb-7509-4cb5-8b82-4725f8f90140"
+    },
+    {
+      "id": "175135e7",
+      "name": "Association",
+      "source": "36a2251b-4047-42d5-93ee-bec866e91c3d",
+      "target": "2716338c-47cb-43b2-9ef6-8401f140789d"
+    },
+    {
+      "id": "64e82e1f",
+      "name": "Association",
+      "source": "36a2251b-4047-42d5-93ee-bec866e91c3d",
+      "target": "72217933-0647-4e4b-b4ae-1460d70dd8a0"
+    },
+    {
+      "id": "67823544",
+      "name": "Association",
+      "source": "2d7897e2-f195-4ce0-9b6e-16455c06fceb",
+      "target": "f4ba1c33-a56c-46c2-a9ab-269f6b436150"
+    },
+    {
+      "id": "0ab1f91d",
+      "name": "Association",
+      "source": "2d7897e2-f195-4ce0-9b6e-16455c06fceb",
+      "target": "09b82ac1-ddab-4c57-91ec-e4da4fcf3b2b"
+    },
+    {
+      "id": "628b8494",
+      "name": "Association",
+      "source": "2d7897e2-f195-4ce0-9b6e-16455c06fceb",
+      "target": "931c1775-cd9e-46ab-b82a-dcce55070e1b"
+    },
+    {
+      "id": "bdbac07e",
+      "name": "Association",
+      "source": "3e2aee60-51b8-43d7-bae3-30cc0ff80d18",
+      "target": "3e2aee60-51b8-43d7-bae3-30cc0ff80d18"
+    },
+    {
+      "id": "a79c509b",
+      "name": "Association",
+      "source": "b9d306da",
+      "target": "36a2251b-4047-42d5-93ee-bec866e91c3d"
+    },
+    {
+      "id": "268b9706",
+      "name": "Realization",
+      "source": "72217933-0647-4e4b-b4ae-1460d70dd8a0",
+      "target": "c108659b"
+    },
+    {
+      "id": "485aec04",
+      "name": "Realization",
+      "source": "72217933-0647-4e4b-b4ae-1460d70dd8a0",
+      "target": "8362b0b4"
+    },
+    {
+      "id": "58c9ca1e",
+      "name": "Realization",
+      "source": "c108659b",
+      "target": "580d2ed4"
+    },
+    {
+      "id": "92c7c93a",
+      "name": "Realization",
+      "source": "c108659b",
+      "target": "9fbc2bb7"
+    },
+    {
+      "id": "2f1c737e",
+      "name": "Realization",
+      "source": "8362b0b4",
+      "target": "d3195f30"
+    },
+    {
+      "id": "8d7c7a21",
+      "name": "Realization",
+      "source": "8362b0b4",
+      "target": "d28f6fe5-dde0-46f6-b765-1a3e810b4047"
+    },
+    {
+      "id": "b538929d",
+      "name": "Realization",
+      "source": "8362b0b4",
+      "target": "aa4967b3"
+    },
+    {
+      "id": "0438bb9a",
+      "name": "Association",
+      "source": "3e2aee60-51b8-43d7-bae3-30cc0ff80d18",
+      "target": "d28f6fe5-dde0-46f6-b765-1a3e810b4047"
+    },
+    {
+      "id": "e33e80ea",
+      "name": "Association",
+      "source": "2d7897e2-f195-4ce0-9b6e-16455c06fceb",
+      "target": "3e2aee60-51b8-43d7-bae3-30cc0ff80d18"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "c368b70d-774b-412b-82c4-83a583c79fc1",
+      "child": "74bbcf82-4c68-459a-bd5c-d4cdd1691af9",
+      "parent": "2d7897e2-f195-4ce0-9b6e-16455c06fceb"
+    },
+    {
+      "id": "1e23b4bd-1922-4afa-8146-4dfc95f7c78e",
+      "child": "7114085a-0317-429f-9dce-73cbebb425a9",
+      "parent": "2d7897e2-f195-4ce0-9b6e-16455c06fceb"
+    },
+    {
+      "id": "4699f15d-5f22-4949-8079-67966b82a4dc",
+      "child": "a931e78a-050b-4c1b-a5e0-3e81c51cf1be",
+      "parent": "7114085a-0317-429f-9dce-73cbebb425a9"
+    },
+    {
+      "id": "44bdbe85-699b-46e4-88f5-091bf6571ea8",
+      "child": "8c88f87a-5435-4cbb-b9bd-5f37d60d17f0",
+      "parent": "7114085a-0317-429f-9dce-73cbebb425a9"
+    },
+    {
+      "id": "4f69787b-05e9-4516-ad3c-fd112f2b5ba0",
+      "child": "072d7d93-6305-498a-823b-ef60bd6e2999",
+      "parent": "7114085a-0317-429f-9dce-73cbebb425a9"
+    },
+    {
+      "id": "2166dd49-fd09-4a0d-9d6e-21ee0c43478d",
+      "child": "9fa41c67-cd4a-4b15-aadc-0c0eb386fbfe",
+      "parent": "7114085a-0317-429f-9dce-73cbebb425a9"
+    },
+    {
+      "id": "09cad464",
+      "child": "e7d92fb0",
+      "parent": "2d7897e2-f195-4ce0-9b6e-16455c06fceb"
+    },
+    {
+      "id": "7419b606",
+      "child": "80be2cdc",
+      "parent": "b9d306da"
+    },
+    {
+      "id": "d2c16748",
+      "child": "65bf6a20",
+      "parent": "b9d306da"
+    },
+    {
+      "id": "b0d30c5d",
+      "child": "2d7897e2-f195-4ce0-9b6e-16455c06fceb",
+      "parent": "74bbcf82-4c68-459a-bd5c-d4cdd1691af9"
+    },
+    {
+      "id": "9e1bf022",
+      "child": "7114085a-0317-429f-9dce-73cbebb425a9",
+      "parent": "9fa41c67-cd4a-4b15-aadc-0c0eb386fbfe"
+    },
+    {
+      "id": "4a787c4d",
+      "child": "7114085a-0317-429f-9dce-73cbebb425a9",
+      "parent": "072d7d93-6305-498a-823b-ef60bd6e2999"
+    },
+    {
+      "id": "3d61a6e4",
+      "child": "7114085a-0317-429f-9dce-73cbebb425a9",
+      "parent": "8c88f87a-5435-4cbb-b9bd-5f37d60d17f0"
+    },
+    {
+      "id": "e15b53d5",
+      "child": "7114085a-0317-429f-9dce-73cbebb425a9",
+      "parent": "a931e78a-050b-4c1b-a5e0-3e81c51cf1be"
+    },
+    {
+      "id": "7e510c78",
+      "child": "2d7897e2-f195-4ce0-9b6e-16455c06fceb",
+      "parent": "e7d92fb0"
+    },
+    {
+      "id": "5f18dcdc",
+      "child": "2d7897e2-f195-4ce0-9b6e-16455c06fceb",
+      "parent": "7114085a-0317-429f-9dce-73cbebb425a9"
+    },
+    {
+      "id": "ee8e2302",
+      "child": "b9d306da",
+      "parent": "65bf6a20"
+    },
+    {
+      "id": "5271b9c9",
+      "child": "b9d306da",
+      "parent": "80be2cdc"
+    }
+  ]
+}

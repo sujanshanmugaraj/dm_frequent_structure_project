@@ -1,0 +1,170 @@
+{
+  "model_id": "ea__HgLVkCfdEeuxZMUIY-ihGw",
+  "classes": [
+    {
+      "id": "_HgMj_SfdEeuxZMUIY-ihGw",
+      "name": "Zabbix Server"
+    },
+    {
+      "id": "_HgMkASfdEeuxZMUIY-ihGw",
+      "name": "CloudPayments"
+    },
+    {
+      "id": "_HgMkAyfdEeuxZMUIY-ihGw",
+      "name": "others"
+    },
+    {
+      "id": "_HgMkBSfdEeuxZMUIY-ihGw",
+      "name": "Software"
+    },
+    {
+      "id": "_HgMkByfdEeuxZMUIY-ihGw",
+      "name": "Collaboration"
+    },
+    {
+      "id": "_HgMkCSfdEeuxZMUIY-ihGw",
+      "name": "Event Pub\\Sub Bus"
+    },
+    {
+      "id": "_HgMkCyfdEeuxZMUIY-ihGw",
+      "name": "MISC"
+    },
+    {
+      "id": "_HgMkESfdEeuxZMUIY-ihGw",
+      "name": "Collaboration"
+    },
+    {
+      "id": "_HgMkFSfdEeuxZMUIY-ihGw",
+      "name": "History Data Storage"
+    },
+    {
+      "id": "_HgMkFyfdEeuxZMUIY-ihGw",
+      "name": "Data Agregation Service"
+    },
+    {
+      "id": "_HgMkGSfdEeuxZMUIY-ihGw",
+      "name": "WEBSOCKET"
+    },
+    {
+      "id": "_HgMkGyfdEeuxZMUIY-ihGw",
+      "name": "Zabbix Metric Adapter"
+    },
+    {
+      "id": "_HgMkHSfdEeuxZMUIY-ihGw",
+      "name": "Service"
+    },
+    {
+      "id": "_G1EaYAoNEDm1FMtlu_STlQ",
+      "name": "Internal Storage"
+    },
+    {
+      "id": "_LijyUAoPEDm1FMtlu_STlQ",
+      "name": "API"
+    },
+    {
+      "id": "_RcDVQAoPEDm1FMtlu_STlQ",
+      "name": "Http Form"
+    },
+    {
+      "id": "_stIukAoUEDm1FMtlu_STlQ",
+      "name": "Proxy Service"
+    },
+    {
+      "id": "_cex0IAoVEDm1FMtlu_STlQ",
+      "name": "New MISC Registration"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_HgMkJSfdEeuxZMUIY-ihGw",
+      "name": "Serving",
+      "source": "_HgMj_SfdEeuxZMUIY-ihGw",
+      "target": "_HgMkFyfdEeuxZMUIY-ihGw"
+    },
+    {
+      "id": "_HgMkKyfdEeuxZMUIY-ihGw",
+      "name": "Serving",
+      "source": "_HgMkFyfdEeuxZMUIY-ihGw",
+      "target": "_HgMj_SfdEeuxZMUIY-ihGw"
+    },
+    {
+      "id": "_HgMkNyfdEeuxZMUIY-ihGw",
+      "name": "Serving",
+      "source": "_HgMkGSfdEeuxZMUIY-ihGw",
+      "target": "_HgMkCyfdEeuxZMUIY-ihGw"
+    },
+    {
+      "id": "_HgMkPyfdEeuxZMUIY-ihGw",
+      "name": "Serving",
+      "source": "_HgMkGyfdEeuxZMUIY-ihGw",
+      "target": "_HgMkCSfdEeuxZMUIY-ihGw"
+    },
+    {
+      "id": "_ZN_kYAoLEDm1FMtlu_STlQ",
+      "name": "Triggering",
+      "source": "_HgMkGSfdEeuxZMUIY-ihGw",
+      "target": "_HgMkGyfdEeuxZMUIY-ihGw"
+    },
+    {
+      "id": "_dTN34AoMEDm1FMtlu_STlQ",
+      "name": "Triggering",
+      "source": "_HgMkCSfdEeuxZMUIY-ihGw",
+      "target": "_HgMj_SfdEeuxZMUIY-ihGw"
+    },
+    {
+      "id": "_bTUx0AoOEDm1FMtlu_STlQ",
+      "name": "Triggering",
+      "source": "_G1EaYAoNEDm1FMtlu_STlQ",
+      "target": "_HgMkFyfdEeuxZMUIY-ihGw"
+    },
+    {
+      "id": "_b9Ti8AoOEDm1FMtlu_STlQ",
+      "name": "Triggering",
+      "source": "_HgMkFyfdEeuxZMUIY-ihGw",
+      "target": "_HgMkFSfdEeuxZMUIY-ihGw"
+    },
+    {
+      "id": "_P7jL0AoPEDm1FMtlu_STlQ",
+      "name": "Triggering",
+      "source": "_G1EaYAoNEDm1FMtlu_STlQ",
+      "target": "_LijyUAoPEDm1FMtlu_STlQ"
+    },
+    {
+      "id": "_fQnRUAoPEDm1FMtlu_STlQ",
+      "name": "Triggering",
+      "source": "_HgMj_SfdEeuxZMUIY-ihGw",
+      "target": "_G1EaYAoNEDm1FMtlu_STlQ"
+    },
+    {
+      "id": "_ySd_YAoUEDm1FMtlu_STlQ",
+      "name": "Triggering",
+      "source": "_HgMkCyfdEeuxZMUIY-ihGw",
+      "target": "_stIukAoUEDm1FMtlu_STlQ"
+    },
+    {
+      "id": "_1Zv5YAoUEDm1FMtlu_STlQ",
+      "name": "Triggering",
+      "source": "_RcDVQAoPEDm1FMtlu_STlQ",
+      "target": "_stIukAoUEDm1FMtlu_STlQ"
+    },
+    {
+      "id": "_8P4DsAoUEDm1FMtlu_STlQ",
+      "name": "Triggering",
+      "source": "_stIukAoUEDm1FMtlu_STlQ",
+      "target": "_HgMkGSfdEeuxZMUIY-ihGw"
+    },
+    {
+      "id": "_9J4N0AoUEDm1FMtlu_STlQ",
+      "name": "Triggering",
+      "source": "_stIukAoUEDm1FMtlu_STlQ",
+      "target": "_LijyUAoPEDm1FMtlu_STlQ"
+    },
+    {
+      "id": "_gG7mkAoVEDm1FMtlu_STlQ",
+      "name": "Triggering",
+      "source": "_cex0IAoVEDm1FMtlu_STlQ",
+      "target": "_stIukAoUEDm1FMtlu_STlQ"
+    }
+  ],
+  "generalizations": []
+}

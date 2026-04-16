@@ -1,0 +1,782 @@
+{
+  "model_id": "ea_id-b4cceb89754f441b8621a5b22c62a242",
+  "classes": [
+    {
+      "id": "id-1daaf77296c240f9b26d6305fd8c5990",
+      "name": "Processo de entrega"
+    },
+    {
+      "id": "id-d8394a7fcaed467a8dc81aeebff2c51a",
+      "name": "Iniciar processo de entrega"
+    },
+    {
+      "id": "id-5bbfb15e8b8b4d7c846f6222360786e9",
+      "name": "CIA de entrega"
+    },
+    {
+      "id": "id-6a8914c934b54db5983d3be776bd5648",
+      "name": "Identifica\u00e7\u00e3o do cliente"
+    },
+    {
+      "id": "id-7a1d803adb4048d294defc7bf2e72077",
+      "name": "Fazer entrega"
+    },
+    {
+      "id": "id-1c07fa0d210a4dc5ab76dd3d7cb00733",
+      "name": "Confirmar entrega"
+    },
+    {
+      "id": "id-c77ab62de1c048938aede92d9d2fad38",
+      "name": "Solicita\u00e7\u00e3o da avalia\u00e7\u00e3o"
+    },
+    {
+      "id": "id-757044f1b10647e688a215aae30c4ed3",
+      "name": "N\u00e3o realizar a entrega"
+    },
+    {
+      "id": "id-7e63b5b8aef14170b0f08216d7bd7eb4",
+      "name": "Cliente n\u00e3o identificado"
+    },
+    {
+      "id": "id-ed61c58753c94be59afe076a7c83d3fb",
+      "name": "Business Function"
+    },
+    {
+      "id": "id-3f2fc7b9783e46c88eb648e23d1f2c30",
+      "name": "Registrar avalia\u00e7\u00e3o"
+    },
+    {
+      "id": "id-da8952461fd84c328eb6bd3498b2809f",
+      "name": "Finalizar entrega"
+    },
+    {
+      "id": "id-cadd39ce79a3450392e25bb3fdafbbb5",
+      "name": "Ponto \u00fanico de contato com o cliente"
+    },
+    {
+      "id": "id-a7082325e3d5495bbc24c20327b2df81",
+      "name": "Entregador"
+    },
+    {
+      "id": "id-e230b8499bed4a4c9e8375d546ff7b6f",
+      "name": "Interface de usu\u00e1rio"
+    },
+    {
+      "id": "id-ed6f88689ec64a51823b650cf6c62a75",
+      "name": "Frontend em react native para validar dados do cliente"
+    },
+    {
+      "id": "id-801a3d5fb10b421c9dd16ca73c729338",
+      "name": "Comunica\u00e7\u00e3o entre as aplica\u00e7\u00f5es"
+    },
+    {
+      "id": "id-128024fa29364a7f9944afc88ebb8b61",
+      "name": "JSON"
+    },
+    {
+      "id": "id-fea1cb211782426fb1c51bdd40657195",
+      "name": "Processamento de regras de negocio"
+    },
+    {
+      "id": "id-25bc658acb0f414eb8fb34cf4562adf0",
+      "name": "JSON (copy)"
+    },
+    {
+      "id": "id-300330c2706f4d2bacdc0b0cd7caff8b",
+      "name": "Backend em Java para acessar dados do cliente"
+    },
+    {
+      "id": "id-cb6a96c4559f4e0dacb6f4417f7ef989",
+      "name": "Persistencia de dados"
+    },
+    {
+      "id": "id-6ea4a48486f74b9a97ee2b072eca2d7a",
+      "name": "Backend em Java para acessar dados do cliente (copy)"
+    },
+    {
+      "id": "id-a02d390864eb404488370e2724ce05df",
+      "name": "Repositorio de dados dos cliente"
+    },
+    {
+      "id": "id-1665cf0f86914d4c9352b274e40b6ede",
+      "name": "Frontend em react native para registrar avalia\u00e7\u00e3o do cliente"
+    },
+    {
+      "id": "id-99fa3f586a7b457d93265225aec3770a",
+      "name": "JSON"
+    },
+    {
+      "id": "id-08cfe8c8043343af8465eb0201cf61a4",
+      "name": "Backend em Java para registrar uma nova avalia\u00e7\u00e3o"
+    },
+    {
+      "id": "id-8388e2254a2245a6a3485e7485e615d0",
+      "name": "Repositorios de avalia\u00e7\u00f5es"
+    },
+    {
+      "id": "id-4679f51055ee4c6a8bc6a44b4a9e7a0e",
+      "name": "Chamada com passagem de par\u00e2metros"
+    },
+    {
+      "id": "id-06c2a13242ab4e76a52afa741c3af8a1",
+      "name": "Chamada com passagem de parametros"
+    },
+    {
+      "id": "id-e9efebdf90824bbca3f4d6010418230b",
+      "name": "Janela de confirma\u00e7\u00e3o da entrega"
+    },
+    {
+      "id": "id-b7bc2ef938804a0fabb0fa9b3c4ecdd9",
+      "name": "JSON"
+    },
+    {
+      "id": "id-e41e213f677a4b1899107b0671ea893f",
+      "name": "Backend em Java para registrar uma entrega finalizada"
+    },
+    {
+      "id": "id-c62cd501b17e47408533dfedc643a54e",
+      "name": "Repositorio de entregas"
+    },
+    {
+      "id": "id-7e8d30f1cfac48a4b99f02adeb9a01a5",
+      "name": "Acesso via aplicativo"
+    },
+    {
+      "id": "id-8a211bc95a614bfdb3edc10ffe0c13c4",
+      "name": "Celular com android acima do 8 ou IOS 12. 4GB de RAM, snapdragon 652"
+    },
+    {
+      "id": "id-5d1eb028aeea4a80ba8796ea1d27a628",
+      "name": "Rede movel"
+    },
+    {
+      "id": "id-5abaebd8f9b345f38ae44e5910199184",
+      "name": "Servidor em cloud azure, Intel Xeon, 8GB de RAM, 2TB HD"
+    },
+    {
+      "id": "id-4a1f597c5f0342d299be2967250c1b53",
+      "name": "Linux CentOS, banco oracle"
+    },
+    {
+      "id": "id-bf657a3f8ae9429c9b53fd59c6230613",
+      "name": "Empresa de vendas por marketplace"
+    },
+    {
+      "id": "id-260fe87fc05746d5b319ec1f13fab7f5",
+      "name": "Garantir a satisfa\u00e7\u00e3o dos clientes nas entregas"
+    },
+    {
+      "id": "id-4690306757334beea4ede10d6c70a4ad",
+      "name": "Confirma\u00e7\u00e3o do recebecimento das entregas"
+    },
+    {
+      "id": "id-9f8ef8a9d04e4f9381efd33f4d803764",
+      "name": "Avaliar qualidade da entrega"
+    },
+    {
+      "id": "id-2e2bb8c3369b43aaaf81502d0f2c5de5",
+      "name": "Registro em software"
+    },
+    {
+      "id": "id-947f6d91e72d4993bf0728a2438ffb09",
+      "name": "Computar confirma\u00e7\u00e3o da entrega"
+    },
+    {
+      "id": "id-8197ec35e8ef476eafdb7024a67cb7b6",
+      "name": "Avalia\u00e7\u00e3o de 1 a 5 referente a qualidade de entrega, e observa\u00e7\u00e3o sobre a integridade do produto e embalagem"
+    },
+    {
+      "id": "id-5311435dab784b2f914e04fdd8ba8d5e",
+      "name": "Guardar dados do cliente"
+    },
+    {
+      "id": "id-a0efba2ff3294329816a8daa3e8a1da7",
+      "name": "Acompanhamento do processo de atendimento"
+    },
+    {
+      "id": "id-89ef4647bdb7499a81306a4998b3bb8e",
+      "name": "Observa\u00e7\u00e3o \u00e9 opcional e avalia\u00e7\u00e3o de 1 a 5 \u00e9 obrigatorio na hora da entrega"
+    },
+    {
+      "id": "id-5be8b2c8ba234efdbcda19219fbbd190",
+      "name": "A avalia\u00e7\u00e3o ser\u00e1 feita na hora da entrega com o entregador"
+    },
+    {
+      "id": "id-0ec7821be6df4753a9ad8297f0c1462f",
+      "name": "Realizar avalia\u00e7\u00e3o com o cliente"
+    },
+    {
+      "id": "id-67b352e3cf534cd8af1a60cf26289eb1",
+      "name": "Coletar respostas feitas pelo cliente"
+    },
+    {
+      "id": "id-43440106e3e34431b5ab3acb682a2eb8",
+      "name": "Coletar e/ou checar informa\u00e7\u00f5es cadastrais do cliente"
+    },
+    {
+      "id": "id-5d330fe62d504c9bb26afcb11cd5453e",
+      "name": "Confirmar entrega"
+    },
+    {
+      "id": "id-6f149dd52fb54a59883d4430f7ee22cc",
+      "name": "Alimentar base de avalia\u00e7\u00f5es"
+    },
+    {
+      "id": "id-a209862f0b79492582df0b61875d560a",
+      "name": "Solicita\u00e7\u00e3o de classifica\u00e7\u00e3o da entrega, classifica\u00e7\u00e3o de 1 a 5 da qualidade da embalagem e integridade do produto; Sendo 1 -  Muito insatisfeito, 2 - Insatisfeito, 3 - Imparcial, 4 - Satisfa\u00e7\u00e3o, 5 - Muito satisfeito."
+    },
+    {
+      "id": "id-58100fabb515402f991a11a661f2662b",
+      "name": "Respostas coletas pelo entregador na hora da entrega, seguindo os padr\u00f5es que o sistema empo\u1ebdm"
+    },
+    {
+      "id": "id-91be13b55076408f92c81972fa78cb89",
+      "name": "Inclui nota de 1 a 5 e observa\u00e7\u00e3o (descri\u00e7\u00e3o) feita pelo cliente"
+    },
+    {
+      "id": "id-1a507c5d597e43e0a39aeb94babd6104",
+      "name": "Checar se todas as informa\u00e7\u00f5es do cliente condizem com o sistema, se n\u00e3o, cadastrar essas informa\u00e7\u00f5es"
+    },
+    {
+      "id": "id-abdad002d87b4e7ab24c9d9575895930",
+      "name": "Incluir: id do entregador, id do cliente, avalia\u00e7\u00e3o do cliente, observa\u00e7\u00e3o do cliente, data e hora da entrega"
+    },
+    {
+      "id": "id-38b7972de8244aedb5c0914c8673757b",
+      "name": "Meaning"
+    },
+    {
+      "id": "id-6351140ea9d8456a9b780b576b416a13",
+      "name": "Registrar feedback dos usu\u00e1rios"
+    },
+    {
+      "id": "id-357e1b246dcf456d99fce36f5c90f5ba",
+      "name": "Gerar an\u00e1lise dos feedbacks num\u00e9rica em propor\u00e7\u00e3o de usu\u00e1rios satisfeitos e n\u00e3o satisfeitos com o produto"
+    },
+    {
+      "id": "id-c3f03389ec1249eba22539d3c3ee8c4e",
+      "name": "Pareamento do dispositivo com o sistema"
+    },
+    {
+      "id": "id-e01f9f0930cd49398b09182ed4971020",
+      "name": "Registro de cadastramento do usu\u00e1rio no sistema (copy)"
+    },
+    {
+      "id": "id-80e042cf085340a091cd81d867286846",
+      "name": "Registro de cadastramento das plantas do usu\u00e1rio no sistema (copy)"
+    },
+    {
+      "id": "id-8e3d71daba6547708be08544f37807e6",
+      "name": "Registro de cadastramento das tarefas das plantas no sistema (copy)"
+    },
+    {
+      "id": "id-42be2f54ffc447729fae81ac86a9eb7f",
+      "name": "Registro de cadastramento da rotina das plantas no sistema (copy)"
+    },
+    {
+      "id": "id-02845859f434432d90093a7f9142a83c",
+      "name": "Registro de login do usu\u00e1rio no sistema (copy)"
+    },
+    {
+      "id": "id-89daa424413d4f1e88756f5a12c8ed8b",
+      "name": "Mecanismo de Gest\u00e3o de Tarefas"
+    },
+    {
+      "id": "id-956c14f27a6d48eb8a654459d13e2c16",
+      "name": "Registrar tarefa da planta"
+    },
+    {
+      "id": "id-d143a483830148c9916c0f58eef6b56c",
+      "name": "S\u00f3 poss\u00edvel criar uma tarefa com uma a\u00e7\u00e3o registrada"
+    },
+    {
+      "id": "id-c88d07061c28472fb9877b5655bd6e66",
+      "name": "Ao registrar uma tarefa devem existir os campos: Nome da Tarefa e A\u00e7\u00e3o da Tarefa"
+    },
+    {
+      "id": "id-cbbf8c0ba9f4498482953b7308d44889",
+      "name": "Alterar/Exibir Tarefas das Plantas"
+    },
+    {
+      "id": "id-7a7e1240eb1a447eb3d3f1aa2c3b47d2",
+      "name": "O usu\u00e1rio poder\u00e1 alterar os seguintes campos: nome, descricao, a\u00e7\u00e3o da tarefa"
+    },
+    {
+      "id": "id-59a6e4d65edf48c782c038fe12f146c3",
+      "name": "Deletar uma rotina"
+    },
+    {
+      "id": "id-f4fe940c68e24d2a9f46e10c7f61445b",
+      "name": "O usu\u00e1rio dever\u00e1 clicar no bot\u00e3o de lixeira para deletar  uma tarefa logicamente"
+    },
+    {
+      "id": "id-37c9cee1261f442ab6495f0c6f1a2f8c",
+      "name": "Resid\u00eancia do cliente"
+    }
+  ],
+  "associations": [
+    {
+      "id": "id-230f87fb4c0242aaa2154decfdc67f77",
+      "name": "Association",
+      "source": "id-260fe87fc05746d5b319ec1f13fab7f5",
+      "target": "id-bf657a3f8ae9429c9b53fd59c6230613"
+    },
+    {
+      "id": "id-43c0e481035f4ea09290adab6035610a",
+      "name": "Association",
+      "source": "id-4690306757334beea4ede10d6c70a4ad",
+      "target": "id-bf657a3f8ae9429c9b53fd59c6230613"
+    },
+    {
+      "id": "id-7c86f97a132646c3a00ace4535f73cf8",
+      "name": "Association",
+      "source": "id-9f8ef8a9d04e4f9381efd33f4d803764",
+      "target": "id-260fe87fc05746d5b319ec1f13fab7f5"
+    },
+    {
+      "id": "id-ce3303e822384c648f518c6aa59e88f1",
+      "name": "Association",
+      "source": "id-2e2bb8c3369b43aaaf81502d0f2c5de5",
+      "target": "id-4690306757334beea4ede10d6c70a4ad"
+    },
+    {
+      "id": "id-6c58b50e96964335bb3c579aa7429880",
+      "name": "Association",
+      "source": "id-947f6d91e72d4993bf0728a2438ffb09",
+      "target": "id-4690306757334beea4ede10d6c70a4ad"
+    },
+    {
+      "id": "id-96e5ab39e3934f1bb259895e83cc0c33",
+      "name": "Association",
+      "source": "id-8197ec35e8ef476eafdb7024a67cb7b6",
+      "target": "id-9f8ef8a9d04e4f9381efd33f4d803764"
+    },
+    {
+      "id": "id-548a4f29f5e94076a0b4db159b119759",
+      "name": "Association",
+      "source": "id-5311435dab784b2f914e04fdd8ba8d5e",
+      "target": "id-2e2bb8c3369b43aaaf81502d0f2c5de5"
+    },
+    {
+      "id": "id-d5817a62a7154c81b211d4ed4a3427f3",
+      "name": "Association",
+      "source": "id-5311435dab784b2f914e04fdd8ba8d5e",
+      "target": "id-947f6d91e72d4993bf0728a2438ffb09"
+    },
+    {
+      "id": "id-e27c83cbd53c467d8b4d671918f54f9d",
+      "name": "Association",
+      "source": "id-a0efba2ff3294329816a8daa3e8a1da7",
+      "target": "id-947f6d91e72d4993bf0728a2438ffb09"
+    },
+    {
+      "id": "id-01a1945e84bd43488644e90756a98280",
+      "name": "Association",
+      "source": "id-89ef4647bdb7499a81306a4998b3bb8e",
+      "target": "id-8197ec35e8ef476eafdb7024a67cb7b6"
+    },
+    {
+      "id": "id-16d185bed2d04b4c96d0c790483ba802",
+      "name": "Association",
+      "source": "id-5be8b2c8ba234efdbcda19219fbbd190",
+      "target": "id-8197ec35e8ef476eafdb7024a67cb7b6"
+    },
+    {
+      "id": "id-a98608d49a494708b903a7026430b4de",
+      "name": "Association",
+      "source": "id-0ec7821be6df4753a9ad8297f0c1462f",
+      "target": "id-8197ec35e8ef476eafdb7024a67cb7b6"
+    },
+    {
+      "id": "id-4d95e1ae5edc43cca879320beb56994e",
+      "name": "Association",
+      "source": "id-67b352e3cf534cd8af1a60cf26289eb1",
+      "target": "id-8197ec35e8ef476eafdb7024a67cb7b6"
+    },
+    {
+      "id": "id-81aaac0de985435cb1a9ed15cb5dc628",
+      "name": "Association",
+      "source": "id-67b352e3cf534cd8af1a60cf26289eb1",
+      "target": "id-5311435dab784b2f914e04fdd8ba8d5e"
+    },
+    {
+      "id": "id-38e20e19cb8c4df48478019bb73facfe",
+      "name": "Association",
+      "source": "id-43440106e3e34431b5ab3acb682a2eb8",
+      "target": "id-5311435dab784b2f914e04fdd8ba8d5e"
+    },
+    {
+      "id": "id-e4bc450d4139437ba231306b9cf91b25",
+      "name": "Association",
+      "source": "id-5d330fe62d504c9bb26afcb11cd5453e",
+      "target": "id-a0efba2ff3294329816a8daa3e8a1da7"
+    },
+    {
+      "id": "id-6260fdd2738242fea1618cb2e9941a89",
+      "name": "Association",
+      "source": "id-6f149dd52fb54a59883d4430f7ee22cc",
+      "target": "id-5311435dab784b2f914e04fdd8ba8d5e"
+    },
+    {
+      "id": "id-cfc0aba606c24efe87d0d7801b4e9774",
+      "name": "Composition",
+      "source": "id-0ec7821be6df4753a9ad8297f0c1462f",
+      "target": "id-a209862f0b79492582df0b61875d560a"
+    },
+    {
+      "id": "id-24f3bdc500ff4729b317fc7a11c274db",
+      "name": "Composition",
+      "source": "id-67b352e3cf534cd8af1a60cf26289eb1",
+      "target": "id-58100fabb515402f991a11a661f2662b"
+    },
+    {
+      "id": "id-696849c8bb4d4d5fa845cab6d646f3bb",
+      "name": "Composition",
+      "source": "id-6f149dd52fb54a59883d4430f7ee22cc",
+      "target": "id-91be13b55076408f92c81972fa78cb89"
+    },
+    {
+      "id": "id-13284f6e33ef4d0c97d303a3340424ef",
+      "name": "Composition",
+      "source": "id-43440106e3e34431b5ab3acb682a2eb8",
+      "target": "id-1a507c5d597e43e0a39aeb94babd6104"
+    },
+    {
+      "id": "id-3658b6dd87c44520b8e76d1dd6a8dfe4",
+      "name": "Composition",
+      "source": "id-5d330fe62d504c9bb26afcb11cd5453e",
+      "target": "id-abdad002d87b4e7ab24c9d9575895930"
+    },
+    {
+      "id": "id-4550904a0e764dd6b888724ac021d192",
+      "name": "Composition",
+      "source": "id-1daaf77296c240f9b26d6305fd8c5990",
+      "target": "id-6a8914c934b54db5983d3be776bd5648"
+    },
+    {
+      "id": "id-a77c26e0dc304e499f88500eab7f264f",
+      "name": "Association",
+      "source": "id-6a8914c934b54db5983d3be776bd5648",
+      "target": "id-d8394a7fcaed467a8dc81aeebff2c51a"
+    },
+    {
+      "id": "id-b45fc962334643b1a39e10b5f8a1ac91",
+      "name": "Association",
+      "source": "id-7a1d803adb4048d294defc7bf2e72077",
+      "target": "id-6a8914c934b54db5983d3be776bd5648"
+    },
+    {
+      "id": "id-655782d2932140ecad78f5cc0ca007d7",
+      "name": "Composition",
+      "source": "id-1daaf77296c240f9b26d6305fd8c5990",
+      "target": "id-1c07fa0d210a4dc5ab76dd3d7cb00733"
+    },
+    {
+      "id": "id-01a00554c0184539b0464b752a19c85f",
+      "name": "Association",
+      "source": "id-1c07fa0d210a4dc5ab76dd3d7cb00733",
+      "target": "id-7a1d803adb4048d294defc7bf2e72077"
+    },
+    {
+      "id": "id-acdbc804a97c4c07b5b332ed0a6b0e88",
+      "name": "Composition",
+      "source": "id-1daaf77296c240f9b26d6305fd8c5990",
+      "target": "id-c77ab62de1c048938aede92d9d2fad38"
+    },
+    {
+      "id": "id-fd671d405be147bcba7007521a661727",
+      "name": "Association",
+      "source": "id-c77ab62de1c048938aede92d9d2fad38",
+      "target": "id-7a1d803adb4048d294defc7bf2e72077"
+    },
+    {
+      "id": "id-9175a09d875e4c86bbbaae785ede1661",
+      "name": "Composition",
+      "source": "id-1daaf77296c240f9b26d6305fd8c5990",
+      "target": "id-757044f1b10647e688a215aae30c4ed3"
+    },
+    {
+      "id": "id-8d2cdf8684284f0fa7ffbfa4660e8e4d",
+      "name": "Composition",
+      "source": "id-1daaf77296c240f9b26d6305fd8c5990",
+      "target": "id-7e63b5b8aef14170b0f08216d7bd7eb4"
+    },
+    {
+      "id": "id-f5317b8c5586428ea650bcd2c637d876",
+      "name": "Association",
+      "source": "id-7e63b5b8aef14170b0f08216d7bd7eb4",
+      "target": "id-6a8914c934b54db5983d3be776bd5648"
+    },
+    {
+      "id": "id-d9e93409ffaa41f1842408209714ff97",
+      "name": "Association",
+      "source": "id-757044f1b10647e688a215aae30c4ed3",
+      "target": "id-7e63b5b8aef14170b0f08216d7bd7eb4"
+    },
+    {
+      "id": "id-a423928ede514336834464211a01c764",
+      "name": "Composition",
+      "source": "id-1daaf77296c240f9b26d6305fd8c5990",
+      "target": "id-ed61c58753c94be59afe076a7c83d3fb"
+    },
+    {
+      "id": "id-da3e3ed40baf4c229db4f63f1167d2d8",
+      "name": "Composition",
+      "source": "id-1daaf77296c240f9b26d6305fd8c5990",
+      "target": "id-3f2fc7b9783e46c88eb648e23d1f2c30"
+    },
+    {
+      "id": "id-84b6608294694d8bbb921541902ea198",
+      "name": "Association",
+      "source": "id-c77ab62de1c048938aede92d9d2fad38",
+      "target": "id-3f2fc7b9783e46c88eb648e23d1f2c30"
+    },
+    {
+      "id": "id-fb5e7ed0d05b4bf19eef8bbf83168f1e",
+      "name": "Association",
+      "source": "id-1c07fa0d210a4dc5ab76dd3d7cb00733",
+      "target": "id-3f2fc7b9783e46c88eb648e23d1f2c30"
+    },
+    {
+      "id": "id-bdd4aa8c7e274f23b781f500e1e604ac",
+      "name": "Association",
+      "source": "id-da8952461fd84c328eb6bd3498b2809f",
+      "target": "id-1c07fa0d210a4dc5ab76dd3d7cb00733"
+    },
+    {
+      "id": "id-0fc7285890b1443dbf00bd98abba20c5",
+      "name": "Association",
+      "source": "id-1daaf77296c240f9b26d6305fd8c5990",
+      "target": "id-5bbfb15e8b8b4d7c846f6222360786e9"
+    },
+    {
+      "id": "id-096131ed06b0468ab1deb902d5b444b9",
+      "name": "Association",
+      "source": "id-37c9cee1261f442ab6495f0c6f1a2f8c",
+      "target": "id-1daaf77296c240f9b26d6305fd8c5990"
+    },
+    {
+      "id": "id-7f45fd9b87e74bf289103e140a7b33a7",
+      "name": "Association",
+      "source": "id-1daaf77296c240f9b26d6305fd8c5990",
+      "target": "id-cadd39ce79a3450392e25bb3fdafbbb5"
+    },
+    {
+      "id": "id-eebedfca514c4fd0bab0a55e3302fbc3",
+      "name": "Association",
+      "source": "id-a7082325e3d5495bbc24c20327b2df81",
+      "target": "id-cadd39ce79a3450392e25bb3fdafbbb5"
+    },
+    {
+      "id": "id-760ad3fe26704acf911eb613b7069336",
+      "name": "Influence",
+      "source": "id-6a8914c934b54db5983d3be776bd5648",
+      "target": "id-1a507c5d597e43e0a39aeb94babd6104"
+    },
+    {
+      "id": "id-b4873f62e8244feab6e3557f5151496c",
+      "name": "Influence",
+      "source": "id-c77ab62de1c048938aede92d9d2fad38",
+      "target": "id-a209862f0b79492582df0b61875d560a"
+    },
+    {
+      "id": "id-d996601e3357493c81aef2986cac1af4",
+      "name": "Realization",
+      "source": "id-3f2fc7b9783e46c88eb648e23d1f2c30",
+      "target": "id-58100fabb515402f991a11a661f2662b"
+    },
+    {
+      "id": "id-dd3ae13655594907b0e14f35ea70b8e8",
+      "name": "Realization",
+      "source": "id-3f2fc7b9783e46c88eb648e23d1f2c30",
+      "target": "id-91be13b55076408f92c81972fa78cb89"
+    },
+    {
+      "id": "id-dbfb9a30c7e24ff2a8265ee86e6b1059",
+      "name": "Realization",
+      "source": "id-1c07fa0d210a4dc5ab76dd3d7cb00733",
+      "target": "id-abdad002d87b4e7ab24c9d9575895930"
+    },
+    {
+      "id": "id-6e0ff9fc8633417bb3a7451cad27094c",
+      "name": "Association",
+      "source": "id-128024fa29364a7f9944afc88ebb8b61",
+      "target": "id-ed6f88689ec64a51823b650cf6c62a75"
+    },
+    {
+      "id": "id-8a9c4c1191864f56ad3d7e696b4bd827",
+      "name": "Association",
+      "source": "id-300330c2706f4d2bacdc0b0cd7caff8b",
+      "target": "id-128024fa29364a7f9944afc88ebb8b61"
+    },
+    {
+      "id": "id-2527f64e39174afe8537d90ecae0e073",
+      "name": "Access",
+      "source": "id-cb6a96c4559f4e0dacb6f4417f7ef989",
+      "target": "id-a02d390864eb404488370e2724ce05df"
+    },
+    {
+      "id": "id-3b9e4ad0b8d24101ba3e0924d42c370a",
+      "name": "Association",
+      "source": "id-a02d390864eb404488370e2724ce05df",
+      "target": "id-300330c2706f4d2bacdc0b0cd7caff8b"
+    },
+    {
+      "id": "id-8f3f8b6b89824655a4bf843f62efd6b7",
+      "name": "Association",
+      "source": "id-99fa3f586a7b457d93265225aec3770a",
+      "target": "id-1665cf0f86914d4c9352b274e40b6ede"
+    },
+    {
+      "id": "id-5dd1adbc4f7c4fcb9657881331e16ea1",
+      "name": "Association",
+      "source": "id-08cfe8c8043343af8465eb0201cf61a4",
+      "target": "id-99fa3f586a7b457d93265225aec3770a"
+    },
+    {
+      "id": "id-4d8702bbc4d04b45a0814b20daccb5d4",
+      "name": "Access",
+      "source": "id-cb6a96c4559f4e0dacb6f4417f7ef989",
+      "target": "id-8388e2254a2245a6a3485e7485e615d0"
+    },
+    {
+      "id": "id-cd844bd1258443f7b0b1c7a0d8a6bff5",
+      "name": "Association",
+      "source": "id-8388e2254a2245a6a3485e7485e615d0",
+      "target": "id-08cfe8c8043343af8465eb0201cf61a4"
+    },
+    {
+      "id": "id-30e4f7e0413e475ca4f7631b028c0a7c",
+      "name": "Association",
+      "source": "id-06c2a13242ab4e76a52afa741c3af8a1",
+      "target": "id-1665cf0f86914d4c9352b274e40b6ede"
+    },
+    {
+      "id": "id-c1f900c8a5e34e538b05e4a6392f65e5",
+      "name": "Association",
+      "source": "id-e9efebdf90824bbca3f4d6010418230b",
+      "target": "id-06c2a13242ab4e76a52afa741c3af8a1"
+    },
+    {
+      "id": "id-15dd69903c0f44a093ae64fd0f654dd8",
+      "name": "Association",
+      "source": "id-b7bc2ef938804a0fabb0fa9b3c4ecdd9",
+      "target": "id-e9efebdf90824bbca3f4d6010418230b"
+    },
+    {
+      "id": "id-38cd039ed6c241739cafe1ef825dcc3d",
+      "name": "Access",
+      "source": "id-cb6a96c4559f4e0dacb6f4417f7ef989",
+      "target": "id-c62cd501b17e47408533dfedc643a54e"
+    },
+    {
+      "id": "id-cba049d88698425da13ccb2bbd465b9a",
+      "name": "Association",
+      "source": "id-c62cd501b17e47408533dfedc643a54e",
+      "target": "id-e41e213f677a4b1899107b0671ea893f"
+    },
+    {
+      "id": "id-62d17512b811494c827c0e527f078096",
+      "name": "Association",
+      "source": "id-e41e213f677a4b1899107b0671ea893f",
+      "target": "id-b7bc2ef938804a0fabb0fa9b3c4ecdd9"
+    },
+    {
+      "id": "id-022a63133b5543d9ab55ecfb0f27df20",
+      "name": "Realization",
+      "source": "id-ed6f88689ec64a51823b650cf6c62a75",
+      "target": "id-6a8914c934b54db5983d3be776bd5648"
+    },
+    {
+      "id": "id-259426248fd74a94a6019423b689b5cc",
+      "name": "Realization",
+      "source": "id-1665cf0f86914d4c9352b274e40b6ede",
+      "target": "id-3f2fc7b9783e46c88eb648e23d1f2c30"
+    },
+    {
+      "id": "id-ef7db80d6547446087b700976a64656d",
+      "name": "Realization",
+      "source": "id-e9efebdf90824bbca3f4d6010418230b",
+      "target": "id-1c07fa0d210a4dc5ab76dd3d7cb00733"
+    },
+    {
+      "id": "id-0a545a993c3d492c86b3f696483eb12a",
+      "name": "Association",
+      "source": "id-e230b8499bed4a4c9e8375d546ff7b6f",
+      "target": "id-7e8d30f1cfac48a4b99f02adeb9a01a5"
+    },
+    {
+      "id": "id-291a9913952f4a699edb5ce67fcc4229",
+      "name": "Association",
+      "source": "id-8a211bc95a614bfdb3edc10ffe0c13c4",
+      "target": "id-7e8d30f1cfac48a4b99f02adeb9a01a5"
+    },
+    {
+      "id": "id-d3ed29f25fcc44ca82dec95b4a40a4b9",
+      "name": "Association",
+      "source": "id-5d1eb028aeea4a80ba8796ea1d27a628",
+      "target": "id-8a211bc95a614bfdb3edc10ffe0c13c4"
+    },
+    {
+      "id": "id-1063706fd1b9402f902cc75bafe39c87",
+      "name": "Composition",
+      "source": "id-5abaebd8f9b345f38ae44e5910199184",
+      "target": "id-4a1f597c5f0342d299be2967250c1b53"
+    },
+    {
+      "id": "id-774d5c188a8841e58005762a6b0e21aa",
+      "name": "Association",
+      "source": "id-5abaebd8f9b345f38ae44e5910199184",
+      "target": "id-5d1eb028aeea4a80ba8796ea1d27a628"
+    },
+    {
+      "id": "id-bdacdfd2e39143eaba85973595d1eb63",
+      "name": "Composition",
+      "source": "id-59a6e4d65edf48c782c038fe12f146c3",
+      "target": "id-f4fe940c68e24d2a9f46e10c7f61445b"
+    },
+    {
+      "id": "id-58cbef30a4d24625a8a3546619e35492",
+      "name": "Composition",
+      "source": "id-956c14f27a6d48eb8a654459d13e2c16",
+      "target": "id-c88d07061c28472fb9877b5655bd6e66"
+    },
+    {
+      "id": "id-b17b92045bc343b2add04d2cf2bd49e2",
+      "name": "Composition",
+      "source": "id-cbbf8c0ba9f4498482953b7308d44889",
+      "target": "id-7a7e1240eb1a447eb3d3f1aa2c3b47d2"
+    },
+    {
+      "id": "id-73f8fba335eb4eea9cca9de6b3136a6f",
+      "name": "Association",
+      "source": "id-6351140ea9d8456a9b780b576b416a13",
+      "target": "id-357e1b246dcf456d99fce36f5c90f5ba"
+    },
+    {
+      "id": "id-c64b4269c810462f95e8f16ee8089baa",
+      "name": "Association",
+      "source": "id-89daa424413d4f1e88756f5a12c8ed8b",
+      "target": "id-cbbf8c0ba9f4498482953b7308d44889"
+    },
+    {
+      "id": "id-b65b3645c46f47ebb85c594928244e6e",
+      "name": "Association",
+      "source": "id-89daa424413d4f1e88756f5a12c8ed8b",
+      "target": "id-59a6e4d65edf48c782c038fe12f146c3"
+    },
+    {
+      "id": "id-bccb0c641ea04bad96fc5ebe75f599bb",
+      "name": "Association",
+      "source": "id-89daa424413d4f1e88756f5a12c8ed8b",
+      "target": "id-956c14f27a6d48eb8a654459d13e2c16"
+    },
+    {
+      "id": "id-0a92d28de70e4ce89bd581ee1647d11b",
+      "name": "Association",
+      "source": "id-89daa424413d4f1e88756f5a12c8ed8b",
+      "target": "id-d143a483830148c9916c0f58eef6b56c"
+    }
+  ],
+  "generalizations": []
+}

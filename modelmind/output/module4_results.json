@@ -1,0 +1,1158 @@
+{
+  "sequential_patterns": [
+    {
+      "sequence": [
+        "has_inheritance",
+        "rich_associations"
+      ],
+      "support": 36,
+      "insight": "Models with 'has_inheritance' often also have 'rich_associations'"
+    },
+    {
+      "sequence": [
+        "has_inheritance",
+        "high_quality"
+      ],
+      "support": 32,
+      "insight": "Models with 'has_inheritance' often also have 'high_quality'"
+    },
+    {
+      "sequence": [
+        "rich_associations",
+        "high_quality"
+      ],
+      "support": 32,
+      "insight": "Models with 'rich_associations' often also have 'high_quality'"
+    },
+    {
+      "sequence": [
+        "has_inheritance",
+        "large_class_set"
+      ],
+      "support": 20,
+      "insight": "Models with 'has_inheritance' often also have 'large_class_set'"
+    },
+    {
+      "sequence": [
+        "rich_associations",
+        "large_class_set"
+      ],
+      "support": 20,
+      "insight": "Models with 'rich_associations' often also have 'large_class_set'"
+    },
+    {
+      "sequence": [
+        "large_class_set",
+        "high_quality"
+      ],
+      "support": 16,
+      "insight": "Models with 'large_class_set' often also have 'high_quality'"
+    },
+    {
+      "sequence": [
+        "has_inheritance",
+        "low_quality"
+      ],
+      "support": 8,
+      "insight": "Models with 'has_inheritance' often also have 'low_quality'"
+    },
+    {
+      "sequence": [
+        "rich_associations",
+        "low_quality"
+      ],
+      "support": 4,
+      "insight": "Models with 'rich_associations' often also have 'low_quality'"
+    },
+    {
+      "sequence": [
+        "large_class_set",
+        "low_quality"
+      ],
+      "support": 4,
+      "insight": "Models with 'large_class_set' often also have 'low_quality'"
+    }
+  ],
+  "recommendations": [
+    {
+      "model_id": "model_14_university",
+      "domain": "university",
+      "quality_score": 80.0,
+      "similar_models": [
+        {
+          "model_id": "model_24_university",
+          "domain": "university",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_14_university",
+          "domain": "university",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_4_university",
+          "domain": "university",
+          "quality": "good",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_1_hospital",
+      "domain": "hospital",
+      "quality_score": 80.0,
+      "similar_models": [
+        {
+          "model_id": "model_11_hospital",
+          "domain": "hospital",
+          "quality": "bad",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_31_hospital",
+          "domain": "hospital",
+          "quality": "bad",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_1_hospital",
+          "domain": "hospital",
+          "quality": "bad",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_19_crm",
+      "domain": "crm",
+      "quality_score": 74.0,
+      "similar_models": [
+        {
+          "model_id": "model_7_airline",
+          "domain": "airline",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_10_inventory",
+          "domain": "inventory",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_40_inventory",
+          "domain": "inventory",
+          "quality": "good",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_12_banking",
+      "domain": "banking",
+      "quality_score": 78.5,
+      "similar_models": [
+        {
+          "model_id": "model_2_banking",
+          "domain": "banking",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_12_banking",
+          "domain": "banking",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_22_banking",
+          "domain": "banking",
+          "quality": "good",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_23_ecommerce",
+      "domain": "ecommerce",
+      "quality_score": 80.0,
+      "similar_models": [
+        {
+          "model_id": "model_35_library",
+          "domain": "library",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_13_ecommerce",
+          "domain": "ecommerce",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_5_library",
+          "domain": "library",
+          "quality": "good",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_5_library",
+      "domain": "library",
+      "quality_score": 80.0,
+      "similar_models": [
+        {
+          "model_id": "model_35_library",
+          "domain": "library",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_13_ecommerce",
+          "domain": "ecommerce",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_5_library",
+          "domain": "library",
+          "quality": "good",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_18_insurance",
+      "domain": "insurance",
+      "quality_score": 74.0,
+      "similar_models": [
+        {
+          "model_id": "model_7_airline",
+          "domain": "airline",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_10_inventory",
+          "domain": "inventory",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_40_inventory",
+          "domain": "inventory",
+          "quality": "good",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_21_hospital",
+      "domain": "hospital",
+      "quality_score": 80.0,
+      "similar_models": [
+        {
+          "model_id": "model_11_hospital",
+          "domain": "hospital",
+          "quality": "bad",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_31_hospital",
+          "domain": "hospital",
+          "quality": "bad",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_1_hospital",
+          "domain": "hospital",
+          "quality": "bad",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_20_inventory",
+      "domain": "inventory",
+      "quality_score": 74.0,
+      "similar_models": [
+        {
+          "model_id": "model_7_airline",
+          "domain": "airline",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_10_inventory",
+          "domain": "inventory",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_40_inventory",
+          "domain": "inventory",
+          "quality": "good",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_24_university",
+      "domain": "university",
+      "quality_score": 80.0,
+      "similar_models": [
+        {
+          "model_id": "model_24_university",
+          "domain": "university",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_14_university",
+          "domain": "university",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_4_university",
+          "domain": "university",
+          "quality": "good",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_30_inventory",
+      "domain": "inventory",
+      "quality_score": 74.0,
+      "similar_models": [
+        {
+          "model_id": "model_7_airline",
+          "domain": "airline",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_10_inventory",
+          "domain": "inventory",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_40_inventory",
+          "domain": "inventory",
+          "quality": "good",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_31_hospital",
+      "domain": "hospital",
+      "quality_score": 80.0,
+      "similar_models": [
+        {
+          "model_id": "model_11_hospital",
+          "domain": "hospital",
+          "quality": "bad",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_31_hospital",
+          "domain": "hospital",
+          "quality": "bad",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_1_hospital",
+          "domain": "hospital",
+          "quality": "bad",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_2_banking",
+      "domain": "banking",
+      "quality_score": 78.5,
+      "similar_models": [
+        {
+          "model_id": "model_2_banking",
+          "domain": "banking",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_12_banking",
+          "domain": "banking",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_22_banking",
+          "domain": "banking",
+          "quality": "good",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_8_insurance",
+      "domain": "insurance",
+      "quality_score": 74.0,
+      "similar_models": [
+        {
+          "model_id": "model_7_airline",
+          "domain": "airline",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_10_inventory",
+          "domain": "inventory",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_40_inventory",
+          "domain": "inventory",
+          "quality": "good",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_28_insurance",
+      "domain": "insurance",
+      "quality_score": 74.0,
+      "similar_models": [
+        {
+          "model_id": "model_7_airline",
+          "domain": "airline",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_10_inventory",
+          "domain": "inventory",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_40_inventory",
+          "domain": "inventory",
+          "quality": "good",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_38_insurance",
+      "domain": "insurance",
+      "quality_score": 74.0,
+      "similar_models": [
+        {
+          "model_id": "model_7_airline",
+          "domain": "airline",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_10_inventory",
+          "domain": "inventory",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_40_inventory",
+          "domain": "inventory",
+          "quality": "good",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_4_university",
+      "domain": "university",
+      "quality_score": 80.0,
+      "similar_models": [
+        {
+          "model_id": "model_24_university",
+          "domain": "university",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_14_university",
+          "domain": "university",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_4_university",
+          "domain": "university",
+          "quality": "good",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_9_crm",
+      "domain": "crm",
+      "quality_score": 74.0,
+      "similar_models": [
+        {
+          "model_id": "model_7_airline",
+          "domain": "airline",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_10_inventory",
+          "domain": "inventory",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_40_inventory",
+          "domain": "inventory",
+          "quality": "good",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_16_restaurant",
+      "domain": "restaurant",
+      "quality_score": 67.5,
+      "similar_models": [
+        {
+          "model_id": "model_26_restaurant",
+          "domain": "restaurant",
+          "quality": "bad",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_16_restaurant",
+          "domain": "restaurant",
+          "quality": "bad",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_36_restaurant",
+          "domain": "restaurant",
+          "quality": "bad",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_15_library",
+      "domain": "library",
+      "quality_score": 80.0,
+      "similar_models": [
+        {
+          "model_id": "model_35_library",
+          "domain": "library",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_13_ecommerce",
+          "domain": "ecommerce",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_5_library",
+          "domain": "library",
+          "quality": "good",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_33_ecommerce",
+      "domain": "ecommerce",
+      "quality_score": 80.0,
+      "similar_models": [
+        {
+          "model_id": "model_35_library",
+          "domain": "library",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_13_ecommerce",
+          "domain": "ecommerce",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_5_library",
+          "domain": "library",
+          "quality": "good",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_37_airline",
+      "domain": "airline",
+      "quality_score": 74.0,
+      "similar_models": [
+        {
+          "model_id": "model_7_airline",
+          "domain": "airline",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_10_inventory",
+          "domain": "inventory",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_40_inventory",
+          "domain": "inventory",
+          "quality": "good",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_32_banking",
+      "domain": "banking",
+      "quality_score": 78.5,
+      "similar_models": [
+        {
+          "model_id": "model_2_banking",
+          "domain": "banking",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_12_banking",
+          "domain": "banking",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_22_banking",
+          "domain": "banking",
+          "quality": "good",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_22_banking",
+      "domain": "banking",
+      "quality_score": 78.5,
+      "similar_models": [
+        {
+          "model_id": "model_2_banking",
+          "domain": "banking",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_12_banking",
+          "domain": "banking",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_22_banking",
+          "domain": "banking",
+          "quality": "good",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_27_airline",
+      "domain": "airline",
+      "quality_score": 74.0,
+      "similar_models": [
+        {
+          "model_id": "model_7_airline",
+          "domain": "airline",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_10_inventory",
+          "domain": "inventory",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_40_inventory",
+          "domain": "inventory",
+          "quality": "good",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_29_crm",
+      "domain": "crm",
+      "quality_score": 74.0,
+      "similar_models": [
+        {
+          "model_id": "model_7_airline",
+          "domain": "airline",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_10_inventory",
+          "domain": "inventory",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_40_inventory",
+          "domain": "inventory",
+          "quality": "good",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_36_restaurant",
+      "domain": "restaurant",
+      "quality_score": 67.5,
+      "similar_models": [
+        {
+          "model_id": "model_26_restaurant",
+          "domain": "restaurant",
+          "quality": "bad",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_16_restaurant",
+          "domain": "restaurant",
+          "quality": "bad",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_36_restaurant",
+          "domain": "restaurant",
+          "quality": "bad",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_34_university",
+      "domain": "university",
+      "quality_score": 80.0,
+      "similar_models": [
+        {
+          "model_id": "model_24_university",
+          "domain": "university",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_14_university",
+          "domain": "university",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_4_university",
+          "domain": "university",
+          "quality": "good",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_25_library",
+      "domain": "library",
+      "quality_score": 80.0,
+      "similar_models": [
+        {
+          "model_id": "model_35_library",
+          "domain": "library",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_13_ecommerce",
+          "domain": "ecommerce",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_5_library",
+          "domain": "library",
+          "quality": "good",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_6_restaurant",
+      "domain": "restaurant",
+      "quality_score": 67.5,
+      "similar_models": [
+        {
+          "model_id": "model_26_restaurant",
+          "domain": "restaurant",
+          "quality": "bad",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_16_restaurant",
+          "domain": "restaurant",
+          "quality": "bad",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_36_restaurant",
+          "domain": "restaurant",
+          "quality": "bad",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_17_airline",
+      "domain": "airline",
+      "quality_score": 74.0,
+      "similar_models": [
+        {
+          "model_id": "model_7_airline",
+          "domain": "airline",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_10_inventory",
+          "domain": "inventory",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_40_inventory",
+          "domain": "inventory",
+          "quality": "good",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_3_ecommerce",
+      "domain": "ecommerce",
+      "quality_score": 80.0,
+      "similar_models": [
+        {
+          "model_id": "model_35_library",
+          "domain": "library",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_13_ecommerce",
+          "domain": "ecommerce",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_5_library",
+          "domain": "library",
+          "quality": "good",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_13_ecommerce",
+      "domain": "ecommerce",
+      "quality_score": 80.0,
+      "similar_models": [
+        {
+          "model_id": "model_35_library",
+          "domain": "library",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_13_ecommerce",
+          "domain": "ecommerce",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_5_library",
+          "domain": "library",
+          "quality": "good",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_40_inventory",
+      "domain": "inventory",
+      "quality_score": 74.0,
+      "similar_models": [
+        {
+          "model_id": "model_7_airline",
+          "domain": "airline",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_10_inventory",
+          "domain": "inventory",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_40_inventory",
+          "domain": "inventory",
+          "quality": "good",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_39_crm",
+      "domain": "crm",
+      "quality_score": 74.0,
+      "similar_models": [
+        {
+          "model_id": "model_7_airline",
+          "domain": "airline",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_10_inventory",
+          "domain": "inventory",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_40_inventory",
+          "domain": "inventory",
+          "quality": "good",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_11_hospital",
+      "domain": "hospital",
+      "quality_score": 80.0,
+      "similar_models": [
+        {
+          "model_id": "model_11_hospital",
+          "domain": "hospital",
+          "quality": "bad",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_31_hospital",
+          "domain": "hospital",
+          "quality": "bad",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_1_hospital",
+          "domain": "hospital",
+          "quality": "bad",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_10_inventory",
+      "domain": "inventory",
+      "quality_score": 74.0,
+      "similar_models": [
+        {
+          "model_id": "model_7_airline",
+          "domain": "airline",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_10_inventory",
+          "domain": "inventory",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_40_inventory",
+          "domain": "inventory",
+          "quality": "good",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_35_library",
+      "domain": "library",
+      "quality_score": 80.0,
+      "similar_models": [
+        {
+          "model_id": "model_35_library",
+          "domain": "library",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_13_ecommerce",
+          "domain": "ecommerce",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_5_library",
+          "domain": "library",
+          "quality": "good",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_26_restaurant",
+      "domain": "restaurant",
+      "quality_score": 67.5,
+      "similar_models": [
+        {
+          "model_id": "model_26_restaurant",
+          "domain": "restaurant",
+          "quality": "bad",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_16_restaurant",
+          "domain": "restaurant",
+          "quality": "bad",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_36_restaurant",
+          "domain": "restaurant",
+          "quality": "bad",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    },
+    {
+      "model_id": "model_7_airline",
+      "domain": "airline",
+      "quality_score": 74.0,
+      "similar_models": [
+        {
+          "model_id": "model_7_airline",
+          "domain": "airline",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_10_inventory",
+          "domain": "inventory",
+          "quality": "good",
+          "similarity": 1.0
+        },
+        {
+          "model_id": "model_40_inventory",
+          "domain": "inventory",
+          "quality": "good",
+          "similarity": 1.0
+        }
+      ],
+      "recommendations": [],
+      "priority_action": "Model looks good!"
+    }
+  ]
+}

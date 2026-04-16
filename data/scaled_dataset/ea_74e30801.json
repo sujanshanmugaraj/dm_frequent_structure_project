@@ -1,0 +1,198 @@
+{
+  "model_id": "ea_74e30801",
+  "classes": [
+    {
+      "id": "d881849b",
+      "name": "entity 1"
+    },
+    {
+      "id": "20409df4",
+      "name": "entity 1"
+    },
+    {
+      "id": "8d9bbaca",
+      "name": "class 1"
+    },
+    {
+      "id": "bac230a8",
+      "name": "some rule"
+    },
+    {
+      "id": "0f89bc46",
+      "name": "class 1"
+    },
+    {
+      "id": "5812a8e9",
+      "name": "id"
+    },
+    {
+      "id": "a1218ba9",
+      "name": "Identify the identity with (object)"
+    },
+    {
+      "id": "004a90d8",
+      "name": "value type 1"
+    },
+    {
+      "id": "3dea59ff",
+      "name": "test (object of class 1)"
+    },
+    {
+      "id": "33fe7f23",
+      "name": "return bool"
+    },
+    {
+      "id": "2823d98b",
+      "name": "specification"
+    },
+    {
+      "id": "92547df5",
+      "name": "test (any object)"
+    },
+    {
+      "id": "a36f1e07",
+      "name": "return bool"
+    },
+    {
+      "id": "9e98c348",
+      "name": "and (specification)"
+    },
+    {
+      "id": "c2eed3bc",
+      "name": "or (specification)"
+    },
+    {
+      "id": "8cdcc1b4",
+      "name": "return new specification"
+    },
+    {
+      "id": "92225d5c",
+      "name": "return new specification"
+    },
+    {
+      "id": "560e33c6",
+      "name": "not ()"
+    },
+    {
+      "id": "81d157cb",
+      "name": "return new specification"
+    },
+    {
+      "id": "ebafa7b7",
+      "name": "Constraint 1"
+    },
+    {
+      "id": "91aa2bab",
+      "name": "Identifier unchanged for the object"
+    },
+    {
+      "id": "220dec2b",
+      "name": "unique value within the system"
+    }
+  ],
+  "associations": [
+    {
+      "id": "26d4c73a",
+      "name": "Association",
+      "source": "d881849b",
+      "target": "ebafa7b7"
+    },
+    {
+      "id": "29f59532",
+      "name": "Association",
+      "source": "220dec2b",
+      "target": "5812a8e9"
+    },
+    {
+      "id": "fe5ef6d3",
+      "name": "Access",
+      "source": "0f89bc46",
+      "target": "5812a8e9"
+    },
+    {
+      "id": "29cd4ce9",
+      "name": "Access",
+      "source": "a1218ba9",
+      "target": "5812a8e9"
+    },
+    {
+      "id": "f8869861",
+      "name": "Association",
+      "source": "5812a8e9",
+      "target": "91aa2bab"
+    },
+    {
+      "id": "e8b84b4d",
+      "name": "Association",
+      "source": "0f89bc46",
+      "target": "20409df4"
+    },
+    {
+      "id": "61f21284",
+      "name": "Assignment",
+      "source": "0f89bc46",
+      "target": "a1218ba9"
+    },
+    {
+      "id": "82c53462",
+      "name": "Composition",
+      "source": "3dea59ff",
+      "target": "33fe7f23"
+    },
+    {
+      "id": "906f984f",
+      "name": "Assignment",
+      "source": "004a90d8",
+      "target": "3dea59ff"
+    },
+    {
+      "id": "57e50452",
+      "name": "Flow",
+      "source": "3dea59ff",
+      "target": "8d9bbaca"
+    },
+    {
+      "id": "bf382ca7",
+      "name": "Association",
+      "source": "8d9bbaca",
+      "target": "d881849b"
+    },
+    {
+      "id": "dfc29844",
+      "name": "Association",
+      "source": "ebafa7b7",
+      "target": "004a90d8"
+    },
+    {
+      "id": "39181947",
+      "name": "Realization",
+      "source": "004a90d8",
+      "target": "2823d98b"
+    },
+    {
+      "id": "18cfe0fe",
+      "name": "Composition",
+      "source": "92547df5",
+      "target": "a36f1e07"
+    },
+    {
+      "id": "789caea8",
+      "name": "Composition",
+      "source": "9e98c348",
+      "target": "8cdcc1b4"
+    },
+    {
+      "id": "b997055d",
+      "name": "Composition",
+      "source": "c2eed3bc",
+      "target": "92225d5c"
+    },
+    {
+      "id": "831c1af1",
+      "name": "Composition",
+      "source": "560e33c6",
+      "target": "81d157cb"
+    }
+  ],
+  "generalizations": []
+}

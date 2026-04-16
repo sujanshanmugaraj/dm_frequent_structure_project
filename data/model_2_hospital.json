@@ -1,25 +1,36 @@
 {
-  "model_id": "complex_healthcare",
+  "model_id": "complex_hospital_management",
   "classes": [
     {"id": "C1", "name": "Person"},
     {"id": "C2", "name": "Patient"},
     {"id": "C3", "name": "Doctor"},
-    {"id": "C4", "name": "Appointment"},
-    {"id": "C5", "name": "Prescription"},
-    {"id": "C6", "name": "Medicine"},
-    {"id": "C7", "name": "Hospital"},
-    {"id": "C8", "name": "Bill"}
+    {"id": "C4", "name": "Nurse"},
+    {"id": "C5", "name": "Appointment"},
+    {"id": "C6", "name": "Prescription"},
+    {"id": "C7", "name": "Medicine"},
+    {"id": "C8", "name": "Hospital"},
+    {"id": "C9", "name": "Bill"},
+    {"id": "C10", "name": "Ward"},
+    {"id": "C11", "name": "LabTest"},
+    {"id": "C12", "name": "Insurance"}
   ],
   "associations": [
     {"id": "A1", "name": "consults", "source": "C2", "target": "C3"},
-    {"id": "A2", "name": "books", "source": "C2", "target": "C4"},
-    {"id": "A3", "name": "prescribes", "source": "C3", "target": "C5"},
-    {"id": "A4", "name": "contains", "source": "C5", "target": "C6"},
-    {"id": "A5", "name": "admitted_to", "source": "C2", "target": "C7"},
-    {"id": "A6", "name": "generates", "source": "C7", "target": "C8"}
+    {"id": "A2", "name": "books", "source": "C2", "target": "C5"},
+    {"id": "A3", "name": "prescribes", "source": "C3", "target": "C6"},
+    {"id": "A4", "name": "contains", "source": "C6", "target": "C7"},
+    {"id": "A5", "name": "admitted_to", "source": "C2", "target": "C8"},
+    {"id": "A6", "name": "generates", "source": "C8", "target": "C9"},
+    {"id": "A7", "name": "assigned_to", "source": "C4", "target": "C10"},
+    {"id": "A8", "name": "monitors", "source": "C4", "target": "C2"},
+    {"id": "A9", "name": "orders", "source": "C3", "target": "C11"},
+    {"id": "A10", "name": "covered_by", "source": "C2", "target": "C12"},
+    {"id": "A11", "name": "works_in", "source": "C3", "target": "C8"},
+    {"id": "A12", "name": "works_in", "source": "C4", "target": "C8"}
   ],
   "generalizations": [
     {"id": "G1", "parent": "C1", "child": "C2"},
-    {"id": "G2", "parent": "C1", "child": "C3"}
+    {"id": "G2", "parent": "C1", "child": "C3"},
+    {"id": "G3", "parent": "C1", "child": "C4"}
   ]
 }

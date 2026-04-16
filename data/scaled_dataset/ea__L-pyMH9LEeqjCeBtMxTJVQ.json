@@ -1,0 +1,110 @@
+{
+  "model_id": "ea__L-pyMH9LEeqjCeBtMxTJVQ",
+  "classes": [
+    {
+      "id": "_VgZAwGETEDiA0pH_q2s6Kg",
+      "name": "Driver"
+    },
+    {
+      "id": "_W0lMgGETEDiA0pH_q2s6Kg",
+      "name": "Outcome"
+    },
+    {
+      "id": "_Yni-8WETEDiA0pH_q2s6Kg",
+      "name": "Meaning"
+    },
+    {
+      "id": "_RAqQoGEUEDiJEaWoc7K3-g",
+      "name": "Actor"
+    },
+    {
+      "id": "_Sgz0wGEUEDiJEaWoc7K3-g",
+      "name": "Stakeholder"
+    },
+    {
+      "id": "_UJQZQGEUEDiJEaWoc7K3-g",
+      "name": "Meaning"
+    },
+    {
+      "id": "_VTcUcWEUEDiJEaWoc7K3-g",
+      "name": "Resource"
+    },
+    {
+      "id": "_s6K4sGEVEDi517eDQF6mwA",
+      "name": "Assessment"
+    },
+    {
+      "id": "_xEzGEWEVEDi517eDQF6mwA",
+      "name": "Device"
+    },
+    {
+      "id": "_CGRWgGF4EDirnO9vY830Ng",
+      "name": "Resource"
+    },
+    {
+      "id": "_UNx5AWF5EDi0rMmkw2SVnQ",
+      "name": "Ich bin Toll"
+    },
+    {
+      "id": "_VoSIIWF5EDi0rMmkw2SVnQ",
+      "name": "Toll"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_Xvhx0GETEDiA0pH_q2s6Kg",
+      "name": "Influence",
+      "source": "_VgZAwGETEDiA0pH_q2s6Kg",
+      "target": "_W0lMgGETEDiA0pH_q2s6Kg"
+    },
+    {
+      "id": "_aseEEGETEDiA0pH_q2s6Kg",
+      "name": "Influence",
+      "source": "_W0lMgGETEDiA0pH_q2s6Kg",
+      "target": "_Yni-8WETEDiA0pH_q2s6Kg"
+    },
+    {
+      "id": "_YAkCAWEUEDiJEaWoc7K3-g",
+      "name": "Influence",
+      "source": "_RAqQoGEUEDiJEaWoc7K3-g",
+      "target": "_Sgz0wGEUEDiJEaWoc7K3-g"
+    },
+    {
+      "id": "_ZAcxsWEUEDiJEaWoc7K3-g",
+      "name": "Association",
+      "source": "_Sgz0wGEUEDiJEaWoc7K3-g",
+      "target": "_VgZAwGETEDiA0pH_q2s6Kg"
+    },
+    {
+      "id": "_aOYkc2EUEDiJEaWoc7K3-g",
+      "name": "Association",
+      "source": "_UJQZQGEUEDiJEaWoc7K3-g",
+      "target": "_W0lMgGETEDiA0pH_q2s6Kg"
+    },
+    {
+      "id": "_tuIFMWEVEDi517eDQF6mwA",
+      "name": "Association",
+      "source": "_Sgz0wGEUEDiJEaWoc7K3-g",
+      "target": "_s6K4sGEVEDi517eDQF6mwA"
+    },
+    {
+      "id": "_xsPgkWEVEDi517eDQF6mwA",
+      "name": "Association",
+      "source": "_s6K4sGEVEDi517eDQF6mwA",
+      "target": "_xEzGEWEVEDi517eDQF6mwA"
+    },
+    {
+      "id": "_zClocWEVEDi517eDQF6mwA",
+      "name": "Association",
+      "source": "_VgZAwGETEDiA0pH_q2s6Kg",
+      "target": "_xEzGEWEVEDi517eDQF6mwA"
+    },
+    {
+      "id": "_WaqnUmF5EDi0rMmkw2SVnQ",
+      "name": "Influence",
+      "source": "_UNx5AWF5EDi0rMmkw2SVnQ",
+      "target": "_VoSIIWF5EDi0rMmkw2SVnQ"
+    }
+  ],
+  "generalizations": []
+}

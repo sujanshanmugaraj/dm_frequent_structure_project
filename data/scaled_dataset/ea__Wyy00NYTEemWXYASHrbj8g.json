@@ -1,0 +1,134 @@
+{
+  "model_id": "ea__Wyy00NYTEemWXYASHrbj8g",
+  "classes": [
+    {
+      "id": "_4DddMDsHEDaQfcpB0MHjlw",
+      "name": "Employment Contract"
+    },
+    {
+      "id": "_95I3ITsHEDaQfcpB0MHjlw",
+      "name": "Letter of Intent (LOI)"
+    },
+    {
+      "id": "_-TBWwTsHEDaQfcpB0MHjlw",
+      "name": "Non-disclosure Agreement (NDA)"
+    },
+    {
+      "id": "_-nntwTsHEDaQfcpB0MHjlw",
+      "name": "Project Contract"
+    },
+    {
+      "id": "_g1FcoTsIEDaQfcpB0MHjlw",
+      "name": "Memorandum of Understanding (MoU)"
+    },
+    {
+      "id": "_lkubkDsIEDaQfcpB0MHjlw",
+      "name": "Spare Parts Contract"
+    },
+    {
+      "id": "_2TlDQG8OEDeAXN35aHrQDw",
+      "name": "Employment Contract"
+    },
+    {
+      "id": "_FcoGAG8PEDeAXN35aHrQDw",
+      "name": "PET"
+    },
+    {
+      "id": "_GSbFkW8PEDeAXN35aHrQDw",
+      "name": "WIN"
+    },
+    {
+      "id": "_j4OFwG8PEDeAXN35aHrQDw",
+      "name": "LabOps PTT"
+    },
+    {
+      "id": "_4LiN8W8PEDeAXN35aHrQDw",
+      "name": "Client"
+    },
+    {
+      "id": "_O1igsW8QEDeAXN35aHrQDw",
+      "name": "TESP"
+    },
+    {
+      "id": "_oKYCAW8QEDeAXN35aHrQDw",
+      "name": "TESP PowerBI"
+    },
+    {
+      "id": "_-5NxcG8QEDeAXN35aHrQDw",
+      "name": "POE"
+    },
+    {
+      "id": "_fjzbgG8VEDeAXN35aHrQDw",
+      "name": "Out of Scope: Financial Planning Tool "
+    }
+  ],
+  "associations": [
+    {
+      "id": "_biYcMm8PEDeAXN35aHrQDw",
+      "name": "Flow",
+      "source": "_GSbFkW8PEDeAXN35aHrQDw",
+      "target": "_FcoGAG8PEDeAXN35aHrQDw"
+    },
+    {
+      "id": "_sigVU28PEDeAXN35aHrQDw",
+      "name": "Flow",
+      "source": "_FcoGAG8PEDeAXN35aHrQDw",
+      "target": "_j4OFwG8PEDeAXN35aHrQDw"
+    },
+    {
+      "id": "_Ux3VM28QEDeAXN35aHrQDw",
+      "name": "Flow",
+      "source": "_O1igsW8QEDeAXN35aHrQDw",
+      "target": "_FcoGAG8PEDeAXN35aHrQDw"
+    },
+    {
+      "id": "_gbfqw28QEDeAXN35aHrQDw",
+      "name": "Flow",
+      "source": "_FcoGAG8PEDeAXN35aHrQDw",
+      "target": "_j4OFwG8PEDeAXN35aHrQDw"
+    },
+    {
+      "id": "_2tdQ828QEDeAXN35aHrQDw",
+      "name": "Flow",
+      "source": "_j4OFwG8PEDeAXN35aHrQDw",
+      "target": "_oKYCAW8QEDeAXN35aHrQDw"
+    },
+    {
+      "id": "_CgQwom8REDeAXN35aHrQDw",
+      "name": "Flow",
+      "source": "_FcoGAG8PEDeAXN35aHrQDw",
+      "target": "_-5NxcG8QEDeAXN35aHrQDw"
+    },
+    {
+      "id": "_bDoG0G8TEDeAXN35aHrQDw",
+      "name": "Flow",
+      "source": "_-5NxcG8QEDeAXN35aHrQDw",
+      "target": "_oKYCAW8QEDeAXN35aHrQDw"
+    },
+    {
+      "id": "_KyRGQW8VEDeAXN35aHrQDw",
+      "name": "Flow",
+      "source": "_4LiN8W8PEDeAXN35aHrQDw",
+      "target": "_GSbFkW8PEDeAXN35aHrQDw"
+    },
+    {
+      "id": "_o1vg828VEDeAXN35aHrQDw",
+      "name": "Flow",
+      "source": "_j4OFwG8PEDeAXN35aHrQDw",
+      "target": "_fjzbgG8VEDeAXN35aHrQDw"
+    },
+    {
+      "id": "_EP2ssm8WEDeAXN35aHrQDw",
+      "name": "Flow",
+      "source": "_oKYCAW8QEDeAXN35aHrQDw",
+      "target": "_FcoGAG8PEDeAXN35aHrQDw"
+    },
+    {
+      "id": "_JBtN8W8dEDensMU1bKEvqg",
+      "name": "Flow",
+      "source": "_-5NxcG8QEDeAXN35aHrQDw",
+      "target": "_FcoGAG8PEDeAXN35aHrQDw"
+    }
+  ],
+  "generalizations": []
+}

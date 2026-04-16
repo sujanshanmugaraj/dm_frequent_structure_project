@@ -1,0 +1,128 @@
+{
+  "model_id": "ea_744526c2",
+  "classes": [
+    {
+      "id": "d7b56d48",
+      "name": "entity 1"
+    },
+    {
+      "id": "db2caff5",
+      "name": "entity 2"
+    },
+    {
+      "id": "dfc6fcc3",
+      "name": "entity 3"
+    },
+    {
+      "id": "f16ba6b2",
+      "name": "class 1"
+    },
+    {
+      "id": "227556ca",
+      "name": "class 2"
+    },
+    {
+      "id": "e3541646",
+      "name": "class 3"
+    },
+    {
+      "id": "2030eaa3",
+      "name": "low coupling between classes"
+    },
+    {
+      "id": "0de401d8",
+      "name": "high cohesion inside class"
+    },
+    {
+      "id": "89c816ed",
+      "name": "high cohesion inside class "
+    },
+    {
+      "id": "1e943df6",
+      "name": "high cohesion inside class "
+    },
+    {
+      "id": "e47a3221",
+      "name": "Domain consistency"
+    },
+    {
+      "id": "bc8782fd",
+      "name": "conceptual contour 2"
+    },
+    {
+      "id": "9a762b59",
+      "name": "conceptual contour 3"
+    },
+    {
+      "id": "2f8f1a23",
+      "name": "conceptual contour 1"
+    },
+    {
+      "id": "6603606b",
+      "name": "modeling business use cases ,rather than real life."
+    }
+  ],
+  "associations": [
+    {
+      "id": "d4c3a8ee",
+      "name": "Aggregation",
+      "source": "f16ba6b2",
+      "target": "227556ca"
+    },
+    {
+      "id": "7b736aee",
+      "name": "Association",
+      "source": "d7b56d48",
+      "target": "e47a3221"
+    },
+    {
+      "id": "42815e1b",
+      "name": "Association",
+      "source": "227556ca",
+      "target": "db2caff5"
+    },
+    {
+      "id": "bb76aa9f",
+      "name": "Association",
+      "source": "f16ba6b2",
+      "target": "d7b56d48"
+    },
+    {
+      "id": "60affa0b",
+      "name": "Association",
+      "source": "db2caff5",
+      "target": "e47a3221"
+    },
+    {
+      "id": "4f24acf7",
+      "name": "Association",
+      "source": "dfc6fcc3",
+      "target": "e47a3221"
+    },
+    {
+      "id": "3225ef60",
+      "name": "Association",
+      "source": "f16ba6b2",
+      "target": "2030eaa3"
+    },
+    {
+      "id": "95e50c97",
+      "name": "Association",
+      "source": "227556ca",
+      "target": "2030eaa3"
+    },
+    {
+      "id": "d25ff83e",
+      "name": "Association",
+      "source": "e3541646",
+      "target": "2030eaa3"
+    },
+    {
+      "id": "a25571ee",
+      "name": "Association",
+      "source": "dfc6fcc3",
+      "target": "e3541646"
+    }
+  ],
+  "generalizations": []
+}

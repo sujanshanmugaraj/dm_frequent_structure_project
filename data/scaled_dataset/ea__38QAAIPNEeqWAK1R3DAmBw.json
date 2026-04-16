@@ -1,0 +1,228 @@
+{
+  "model_id": "ea__38QAAIPNEeqWAK1R3DAmBw",
+  "classes": [
+    {
+      "id": "_C3vmkF-SEDimM6SwPbr-ng",
+      "name": "IIS01 - 172.31.32.10 (RiscWeb IIS, PGT API)"
+    },
+    {
+      "id": "_tT08sF-SEDimM6SwPbr-ng",
+      "name": "SQLSRV1-AMAZON - 172.31.32.11 (SQL)"
+    },
+    {
+      "id": "_xj0VwF-TEDimM6SwPbr-ng",
+      "name": "ADFS1-AMAZON - 172.31.32.13 (Centro Analisi, Centro Stampa)"
+    },
+    {
+      "id": "_YBUWcF-UEDimM6SwPbr-ng",
+      "name": "ICA-SQLPROD - 172.31.32.44 (SQL) - CED + PGT"
+    },
+    {
+      "id": "_-5YzQF-UEDimM6SwPbr-ng",
+      "name": "IIS07 - 172.31.32.80 (RWPGT API)"
+    },
+    {
+      "id": "_WdfWwF-VEDimM6SwPbr-ng",
+      "name": "riscapi.icatributi.it"
+    },
+    {
+      "id": "_2jUqwF-VEDimM6SwPbr-ng",
+      "name": "riscext.icatributi.it"
+    },
+    {
+      "id": "_2x1n4F-VEDimM6SwPbr-ng",
+      "name": "riscweb.icatributi.it"
+    },
+    {
+      "id": "_6jTuYF-VEDimM6SwPbr-ng",
+      "name": "AWS-ICASERVER - 172.31.32.76 (RiscWeb,RiscCed,RiscExt,TS,WC)"
+    },
+    {
+      "id": "_aCstcF-WEDimM6SwPbr-ng",
+      "name": "RISCDB - 172.31.32.189 (SQL) - SERVIZI + BLINDEX + TS +WC"
+    },
+    {
+      "id": "_5gvBoF-WEDimM6SwPbr-ng",
+      "name": "ICA-CSTAMPA-01 - 172.31.32.40 (Centro Stampa Massivo Servizi+CED)"
+    },
+    {
+      "id": "_54idoF-WEDimM6SwPbr-ng",
+      "name": "ICA-CANALISI-02 - 172.31.32.43 (Centro Analisi CED, Tasks CED)"
+    },
+    {
+      "id": "_6EcLoF-WEDimM6SwPbr-ng",
+      "name": "ICA-CANALISI-01 - 172.31.32.42 (Centro Analisi Servizi, Tasks Servizi)"
+    },
+    {
+      "id": "_UzTwEF-ZEDimM6SwPbr-ng",
+      "name": "ICA-CSTAMPA-02 - 172.31.32.41 (Centro Stampa Puntuale Servizi+CED)"
+    },
+    {
+      "id": "_504lUF-ZEDimM6SwPbr-ng",
+      "name": "workcenter.icatributi.it"
+    },
+    {
+      "id": "_Kls7AGD2EDitKvvdDJzSnw",
+      "name": "ICA-REPFILES - 172.31.32.150 (File Server)"
+    },
+    {
+      "id": "_VvWC8GE4EDi1GNDnR9D2Ig",
+      "name": "pagamenti.icatributi.it"
+    },
+    {
+      "id": "_-WXSEGF-EDiNFoqPbz2HQQ",
+      "name": "Data Object"
+    },
+    {
+      "id": "__hlvEGF-EDiNFoqPbz2HQQ",
+      "name": "Component"
+    },
+    {
+      "id": "_LkvX4GF_EDiNFoqPbz2HQQ",
+      "name": "Junction"
+    },
+    {
+      "id": "_-gZywWX7EDiYl7PZo0QxAA",
+      "name": "Component"
+    },
+    {
+      "id": "__IcqMGX7EDiYl7PZo0QxAA",
+      "name": "Service"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_A_A4cV-UEDimM6SwPbr-ng",
+      "name": "Serving",
+      "source": "_tT08sF-SEDimM6SwPbr-ng",
+      "target": "_xj0VwF-TEDimM6SwPbr-ng"
+    },
+    {
+      "id": "_CSJ7U1-UEDimM6SwPbr-ng",
+      "name": "Serving",
+      "source": "_tT08sF-SEDimM6SwPbr-ng",
+      "target": "_C3vmkF-SEDimM6SwPbr-ng"
+    },
+    {
+      "id": "_auOMIV-VEDimM6SwPbr-ng",
+      "name": "Composition",
+      "source": "_-5YzQF-UEDimM6SwPbr-ng",
+      "target": "_WdfWwF-VEDimM6SwPbr-ng"
+    },
+    {
+      "id": "_r37fEl-VEDimM6SwPbr-ng",
+      "name": "Flow",
+      "source": "_WdfWwF-VEDimM6SwPbr-ng",
+      "target": "_-5YzQF-UEDimM6SwPbr-ng"
+    },
+    {
+      "id": "_8L3AkV-VEDimM6SwPbr-ng",
+      "name": "Flow",
+      "source": "_2x1n4F-VEDimM6SwPbr-ng",
+      "target": "_6jTuYF-VEDimM6SwPbr-ng"
+    },
+    {
+      "id": "_81IAAl-VEDimM6SwPbr-ng",
+      "name": "Flow",
+      "source": "_2jUqwF-VEDimM6SwPbr-ng",
+      "target": "_6jTuYF-VEDimM6SwPbr-ng"
+    },
+    {
+      "id": "_3ZyGw1-XEDimM6SwPbr-ng",
+      "name": "Serving",
+      "source": "_YBUWcF-UEDimM6SwPbr-ng",
+      "target": "_-5YzQF-UEDimM6SwPbr-ng"
+    },
+    {
+      "id": "_4zgSw1-XEDimM6SwPbr-ng",
+      "name": "Serving",
+      "source": "_YBUWcF-UEDimM6SwPbr-ng",
+      "target": "_54idoF-WEDimM6SwPbr-ng"
+    },
+    {
+      "id": "_GgPvkl-YEDimM6SwPbr-ng",
+      "name": "Serving",
+      "source": "_aCstcF-WEDimM6SwPbr-ng",
+      "target": "_6jTuYF-VEDimM6SwPbr-ng"
+    },
+    {
+      "id": "_HRrzkl-YEDimM6SwPbr-ng",
+      "name": "Serving",
+      "source": "_aCstcF-WEDimM6SwPbr-ng",
+      "target": "_6EcLoF-WEDimM6SwPbr-ng"
+    },
+    {
+      "id": "_wCbpQ1-YEDimM6SwPbr-ng",
+      "name": "Serving",
+      "source": "_YBUWcF-UEDimM6SwPbr-ng",
+      "target": "_5gvBoF-WEDimM6SwPbr-ng"
+    },
+    {
+      "id": "_w4o4g1-YEDimM6SwPbr-ng",
+      "name": "Serving",
+      "source": "_aCstcF-WEDimM6SwPbr-ng",
+      "target": "_5gvBoF-WEDimM6SwPbr-ng"
+    },
+    {
+      "id": "_Y9gfoV-ZEDimM6SwPbr-ng",
+      "name": "Serving",
+      "source": "_aCstcF-WEDimM6SwPbr-ng",
+      "target": "_UzTwEF-ZEDimM6SwPbr-ng"
+    },
+    {
+      "id": "_qVzBIV-ZEDimM6SwPbr-ng",
+      "name": "Serving",
+      "source": "_YBUWcF-UEDimM6SwPbr-ng",
+      "target": "_UzTwEF-ZEDimM6SwPbr-ng"
+    },
+    {
+      "id": "_BHxkIV-aEDimM6SwPbr-ng",
+      "name": "Flow",
+      "source": "_504lUF-ZEDimM6SwPbr-ng",
+      "target": "_6jTuYF-VEDimM6SwPbr-ng"
+    },
+    {
+      "id": "_ec_OgWD2EDitKvvdDJzSnw",
+      "name": "Association",
+      "source": "_Kls7AGD2EDitKvvdDJzSnw",
+      "target": "_5gvBoF-WEDimM6SwPbr-ng"
+    },
+    {
+      "id": "_f1vxM2D2EDitKvvdDJzSnw",
+      "name": "Association",
+      "source": "_Kls7AGD2EDitKvvdDJzSnw",
+      "target": "_UzTwEF-ZEDimM6SwPbr-ng"
+    },
+    {
+      "id": "_to4J4WD2EDitKvvdDJzSnw",
+      "name": "Association",
+      "source": "_Kls7AGD2EDitKvvdDJzSnw",
+      "target": "_54idoF-WEDimM6SwPbr-ng"
+    },
+    {
+      "id": "_vK7ygmD2EDitKvvdDJzSnw",
+      "name": "Association",
+      "source": "_Kls7AGD2EDitKvvdDJzSnw",
+      "target": "_6EcLoF-WEDimM6SwPbr-ng"
+    },
+    {
+      "id": "_M-N1E2D3EDitKvvdDJzSnw",
+      "name": "Realization",
+      "source": "_YBUWcF-UEDimM6SwPbr-ng",
+      "target": "_6jTuYF-VEDimM6SwPbr-ng"
+    },
+    {
+      "id": "_aGVRUmE4EDi1GNDnR9D2Ig",
+      "name": "Flow",
+      "source": "_VvWC8GE4EDi1GNDnR9D2Ig",
+      "target": "_6jTuYF-VEDimM6SwPbr-ng"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "__6Yn0GD1EDitKvvdDJzSnw",
+      "child": "_aCstcF-WEDimM6SwPbr-ng",
+      "parent": "_YBUWcF-UEDimM6SwPbr-ng"
+    }
+  ]
+}

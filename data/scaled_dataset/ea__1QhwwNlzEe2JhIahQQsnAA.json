@@ -1,0 +1,318 @@
+{
+  "model_id": "ea__1QhwwNlzEe2JhIahQQsnAA",
+  "classes": [
+    {
+      "id": "_q2Ui8Lu3EDuLtcKK0UgAnw",
+      "name": "Management"
+    },
+    {
+      "id": "_wI2zkLu3EDuLtcKK0UgAnw",
+      "name": "Productivity"
+    },
+    {
+      "id": "_yDzdULu3EDuLtcKK0UgAnw",
+      "name": "COBOT not integrated"
+    },
+    {
+      "id": "_ZyW2MLu4EDuLtcKK0UgAnw",
+      "name": "AGV not integrated"
+    },
+    {
+      "id": "_7EzuULu4EDuAlY0P5La28g",
+      "name": "Reduce downtime"
+    },
+    {
+      "id": "_DoVuQLu8EDuAlY0P5La28g",
+      "name": "Customer Satisfaction"
+    },
+    {
+      "id": "_NnuIgLu8EDuAlY0P5La28g",
+      "name": "Work Units not fully integrated"
+    },
+    {
+      "id": "_p9vPILv5EDuAlY0P5La28g",
+      "name": "Junction"
+    },
+    {
+      "id": "_Fim5YLv6EDuAlY0P5La28g",
+      "name": "Customer"
+    },
+    {
+      "id": "_0ZDFgLv7EDuAlY0P5La28g",
+      "name": "High Lead Time"
+    },
+    {
+      "id": "_ES4sALv8EDuAlY0P5La28g",
+      "name": "Increase Efficiency"
+    },
+    {
+      "id": "_Z4Y00Lv8EDuAlY0P5La28g",
+      "name": "Incomplete Data Acquisition"
+    },
+    {
+      "id": "_bK-eELv8EDuAlY0P5La28g",
+      "name": "High Downtime"
+    },
+    {
+      "id": "_1fBSQLv_EDuAlY0P5La28g",
+      "name": "High number of quallity claims"
+    },
+    {
+      "id": "_PY8doLwAEDuAlY0P5La28g",
+      "name": "Quality Control"
+    },
+    {
+      "id": "_ZilnILwAEDuAlY0P5La28g",
+      "name": "Non-Conformity Management Implementation"
+    },
+    {
+      "id": "_gDyN0LwBEDuAlY0P5La28g",
+      "name": "AR Glasses"
+    },
+    {
+      "id": "_h6hF8LwBEDuAlY0P5La28g",
+      "name": "Cobot"
+    },
+    {
+      "id": "_j5ukoLwBEDuAlY0P5La28g",
+      "name": "AGV"
+    },
+    {
+      "id": "_vgYesLwBEDuAlY0P5La28g",
+      "name": "Cobot & AGV Integration"
+    },
+    {
+      "id": "_7coOQLwBEDuAlY0P5La28g",
+      "name": "Reduce number of quality claims"
+    },
+    {
+      "id": "__vofELwCEDuAlY0P5La28g",
+      "name": "Increase Quality Ratio (QR)"
+    },
+    {
+      "id": "_a1i8cLwDEDuAlY0P5La28g",
+      "name": "increase Good Quantity (GQ)"
+    },
+    {
+      "id": "_e1JlkLwDEDuAlY0P5La28g",
+      "name": "Increase Produced Quantity (PQ)"
+    },
+    {
+      "id": "_yUk9QLwEEDuAlY0P5La28g",
+      "name": "Target QR Value"
+    },
+    {
+      "id": "_rXGYULwFEDuAlY0P5La28g",
+      "name": "Improve Throughput Rate (TR)"
+    },
+    {
+      "id": "_sYVL0LwFEDuAlY0P5La28g",
+      "name": "Decrease Actual Order Execution Time (AOET)"
+    },
+    {
+      "id": "_99wU8LwGEDuAlY0P5La28g",
+      "name": "Increase number of orders delivered"
+    },
+    {
+      "id": "_4IKIoLwIEDuAlY0P5La28g",
+      "name": "Target TR Value"
+    },
+    {
+      "id": "_qYVtMLwJEDuAlY0P5La28g",
+      "name": "Automated Transport"
+    },
+    {
+      "id": "_4BWgkLwJEDuAlY0P5La28g",
+      "name": "Manual Worstation"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_ZwbcMLu7EDuAlY0P5La28g",
+      "name": "Association",
+      "source": "_wI2zkLu3EDuLtcKK0UgAnw",
+      "target": "_yDzdULu3EDuLtcKK0UgAnw"
+    },
+    {
+      "id": "_5g91oLu7EDuAlY0P5La28g",
+      "name": "Association",
+      "source": "_q2Ui8Lu3EDuLtcKK0UgAnw",
+      "target": "_wI2zkLu3EDuLtcKK0UgAnw"
+    },
+    {
+      "id": "_IYcAMLu8EDuAlY0P5La28g",
+      "name": "Association",
+      "source": "_q2Ui8Lu3EDuLtcKK0UgAnw",
+      "target": "_DoVuQLu8EDuAlY0P5La28g"
+    },
+    {
+      "id": "_ToZRgLu8EDuAlY0P5La28g",
+      "name": "Aggregation",
+      "source": "_NnuIgLu8EDuAlY0P5La28g",
+      "target": "_yDzdULu3EDuLtcKK0UgAnw"
+    },
+    {
+      "id": "_UytIgLu8EDuAlY0P5La28g",
+      "name": "Aggregation",
+      "source": "_NnuIgLu8EDuAlY0P5La28g",
+      "target": "_ZyW2MLu4EDuLtcKK0UgAnw"
+    },
+    {
+      "id": "_WnYyMLu8EDuAlY0P5La28g",
+      "name": "Influence",
+      "source": "_NnuIgLu8EDuAlY0P5La28g",
+      "target": "_wI2zkLu3EDuLtcKK0UgAnw"
+    },
+    {
+      "id": "_YpfM0Lu8EDuAlY0P5La28g",
+      "name": "Association",
+      "source": "_NnuIgLu8EDuAlY0P5La28g",
+      "target": "_wI2zkLu3EDuLtcKK0UgAnw"
+    },
+    {
+      "id": "_HYYvQLv6EDuAlY0P5La28g",
+      "name": "Association",
+      "source": "_Fim5YLv6EDuAlY0P5La28g",
+      "target": "_DoVuQLu8EDuAlY0P5La28g"
+    },
+    {
+      "id": "_QryeMLwDEDuAlY0P5La28g",
+      "name": "Influence",
+      "source": "__vofELwCEDuAlY0P5La28g",
+      "target": "_7coOQLwBEDuAlY0P5La28g"
+    },
+    {
+      "id": "_nt2EkLwDEDuAlY0P5La28g",
+      "name": "Influence",
+      "source": "_e1JlkLwDEDuAlY0P5La28g",
+      "target": "__vofELwCEDuAlY0P5La28g"
+    },
+    {
+      "id": "_sd5TMLwDEDuAlY0P5La28g",
+      "name": "Influence",
+      "source": "_a1i8cLwDEDuAlY0P5La28g",
+      "target": "__vofELwCEDuAlY0P5La28g"
+    },
+    {
+      "id": "_1YyxoLwDEDuAlY0P5La28g",
+      "name": "Association",
+      "source": "_7coOQLwBEDuAlY0P5La28g",
+      "target": "_DoVuQLu8EDuAlY0P5La28g"
+    },
+    {
+      "id": "_2h2EYLwDEDuAlY0P5La28g",
+      "name": "Association",
+      "source": "_1fBSQLv_EDuAlY0P5La28g",
+      "target": "_DoVuQLu8EDuAlY0P5La28g"
+    },
+    {
+      "id": "_QNhi8LwFEDuAlY0P5La28g",
+      "name": "Association",
+      "source": "_bK-eELv8EDuAlY0P5La28g",
+      "target": "_wI2zkLu3EDuLtcKK0UgAnw"
+    },
+    {
+      "id": "_t7u4QLwFEDuAlY0P5La28g",
+      "name": "Influence",
+      "source": "_e1JlkLwDEDuAlY0P5La28g",
+      "target": "_rXGYULwFEDuAlY0P5La28g"
+    },
+    {
+      "id": "__9EWwLwFEDuAlY0P5La28g",
+      "name": "Influence",
+      "source": "_sYVL0LwFEDuAlY0P5La28g",
+      "target": "_rXGYULwFEDuAlY0P5La28g"
+    },
+    {
+      "id": "_lWS3ALwGEDuAlY0P5La28g",
+      "name": "Influence",
+      "source": "_yUk9QLwEEDuAlY0P5La28g",
+      "target": "__vofELwCEDuAlY0P5La28g"
+    },
+    {
+      "id": "_ZLlYMLwHEDuAlY0P5La28g",
+      "name": "Association",
+      "source": "_99wU8LwGEDuAlY0P5La28g",
+      "target": "_wI2zkLu3EDuLtcKK0UgAnw"
+    },
+    {
+      "id": "_fwLtoLwHEDuAlY0P5La28g",
+      "name": "Influence",
+      "source": "_rXGYULwFEDuAlY0P5La28g",
+      "target": "_99wU8LwGEDuAlY0P5La28g"
+    },
+    {
+      "id": "_sEMngLwIEDuAlY0P5La28g",
+      "name": "Realization",
+      "source": "_ZilnILwAEDuAlY0P5La28g",
+      "target": "_yUk9QLwEEDuAlY0P5La28g"
+    },
+    {
+      "id": "_xyXrQLwIEDuAlY0P5La28g",
+      "name": "Association",
+      "source": "_NnuIgLu8EDuAlY0P5La28g",
+      "target": "_wI2zkLu3EDuLtcKK0UgAnw"
+    },
+    {
+      "id": "_7buLILwIEDuAlY0P5La28g",
+      "name": "Influence",
+      "source": "_4IKIoLwIEDuAlY0P5La28g",
+      "target": "_rXGYULwFEDuAlY0P5La28g"
+    },
+    {
+      "id": "_BNxpULwJEDuAlY0P5La28g",
+      "name": "Realization",
+      "source": "_vgYesLwBEDuAlY0P5La28g",
+      "target": "_4IKIoLwIEDuAlY0P5La28g"
+    },
+    {
+      "id": "_v2btkLwJEDuAlY0P5La28g",
+      "name": "Realization",
+      "source": "_j5ukoLwBEDuAlY0P5La28g",
+      "target": "_qYVtMLwJEDuAlY0P5La28g"
+    },
+    {
+      "id": "_ygHFkLwJEDuAlY0P5La28g",
+      "name": "Realization",
+      "source": "_h6hF8LwBEDuAlY0P5La28g",
+      "target": "_qYVtMLwJEDuAlY0P5La28g"
+    },
+    {
+      "id": "_54wHELwJEDuAlY0P5La28g",
+      "name": "Realization",
+      "source": "_gDyN0LwBEDuAlY0P5La28g",
+      "target": "_PY8doLwAEDuAlY0P5La28g"
+    },
+    {
+      "id": "_6fVl8LwJEDuAlY0P5La28g",
+      "name": "Realization",
+      "source": "_4BWgkLwJEDuAlY0P5La28g",
+      "target": "_PY8doLwAEDuAlY0P5La28g"
+    },
+    {
+      "id": "_BJkCQLwKEDuAlY0P5La28g",
+      "name": "Realization",
+      "source": "_PY8doLwAEDuAlY0P5La28g",
+      "target": "_ZilnILwAEDuAlY0P5La28g"
+    },
+    {
+      "id": "_FQKrQLwKEDuAlY0P5La28g",
+      "name": "Realization",
+      "source": "_qYVtMLwJEDuAlY0P5La28g",
+      "target": "_vgYesLwBEDuAlY0P5La28g"
+    },
+    {
+      "id": "_IZelkLwKEDuAlY0P5La28g",
+      "name": "Realization",
+      "source": "_h6hF8LwBEDuAlY0P5La28g",
+      "target": "_qYVtMLwJEDuAlY0P5La28g"
+    },
+    {
+      "id": "_hL2DQLwbEDuAlY0P5La28g",
+      "name": "Influence",
+      "source": "_e1JlkLwDEDuAlY0P5La28g",
+      "target": "__vofELwCEDuAlY0P5La28g"
+    }
+  ],
+  "generalizations": []
+}

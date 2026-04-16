@@ -1,0 +1,702 @@
+{
+  "model_id": "ea__DSEjgPdjEeqygJczXaaxEQ",
+  "classes": [
+    {
+      "id": "_DSKqIvdjEeqygJczXaaxEQ",
+      "name": "Anatomy registration"
+    },
+    {
+      "id": "_DSKqJPdjEeqygJczXaaxEQ",
+      "name": "Electrode positions"
+    },
+    {
+      "id": "_DSKqJvdjEeqygJczXaaxEQ",
+      "name": "Importing and pre-processing"
+    },
+    {
+      "id": "_DSKqKPdjEeqygJczXaaxEQ",
+      "name": "Time-frequency"
+    },
+    {
+      "id": "_DSKqKvdjEeqygJczXaaxEQ",
+      "name": "Epileptogenicity maps"
+    },
+    {
+      "id": "_DSKqLPdjEeqygJczXaaxEQ",
+      "name": "Analysis in patient space"
+    },
+    {
+      "id": "_DSKqLvdjEeqygJczXaaxEQ",
+      "name": "Bad channels detection"
+    },
+    {
+      "id": "_DSKqMPdjEeqygJczXaaxEQ",
+      "name": "Pre-implentation MRI, defaced"
+    },
+    {
+      "id": "_DSKqMvdjEeqygJczXaaxEQ",
+      "name": "Post-implentation MRI, defaced"
+    },
+    {
+      "id": "_DSKqNPdjEeqygJczXaaxEQ",
+      "name": "Registered pre-implantation MRI, defaced, normalized in MNI space"
+    },
+    {
+      "id": "_DSKqNvdjEeqygJczXaaxEQ",
+      "name": "Registered post-implantation MRI, defaced, normalized in MNI space"
+    },
+    {
+      "id": "_DSKqOPdjEeqygJczXaaxEQ",
+      "name": "Deformation fields from subject space to MNI space (pre-implentation MRI)"
+    },
+    {
+      "id": "_DSKqOvdjEeqygJczXaaxEQ",
+      "name": "Deformation fields from subject space to MNI space (post-implentation MRI)"
+    },
+    {
+      "id": "_DSKqPPdjEeqygJczXaaxEQ",
+      "name": "IntrAnat"
+    },
+    {
+      "id": "_DSKqPvdjEeqygJczXaaxEQ",
+      "name": "ImaGIN 2"
+    },
+    {
+      "id": "_DSKqQPdjEeqygJczXaaxEQ",
+      "name": "Electrode positions with IntrAnat"
+    },
+    {
+      "id": "_DSKqQvdjEeqygJczXaaxEQ",
+      "name": "Description of the electrodes (3D positions)"
+    },
+    {
+      "id": "_DSKqRPdjEeqygJczXaaxEQ",
+      "name": "Brainstorm"
+    },
+    {
+      "id": "_DSKqRvdjEeqygJczXaaxEQ",
+      "name": "Electrode positions with Brainstorm"
+    },
+    {
+      "id": "_DSKqSPdjEeqygJczXaaxEQ",
+      "name": "sEEG recordings"
+    },
+    {
+      "id": "_DSKqSvdjEeqygJczXaaxEQ",
+      "name": "SPM"
+    },
+    {
+      "id": "_DSKqTPdjEeqygJczXaaxEQ",
+      "name": "MATLAB"
+    },
+    {
+      "id": "_DSKqTvdjEeqygJczXaaxEQ",
+      "name": "BrainVISA Anatomist"
+    },
+    {
+      "id": "_DSKqUPdjEeqygJczXaaxEQ",
+      "name": "FreeSurfer"
+    },
+    {
+      "id": "_DSKqUvdjEeqygJczXaaxEQ",
+      "name": "ANTs"
+    },
+    {
+      "id": "_DSKqVPdjEeqygJczXaaxEQ",
+      "name": "Anatomy registration for ImaGIN"
+    },
+    {
+      "id": "_DSKqVvdjEeqygJczXaaxEQ",
+      "name": "sEEG seizures"
+    },
+    {
+      "id": "_DSKqWPdjEeqygJczXaaxEQ",
+      "name": "Convert to SPM .mat/.dat"
+    },
+    {
+      "id": "_DSKqWvdjEeqygJczXaaxEQ",
+      "name": "Seizure recordings converted in SPM format"
+    },
+    {
+      "id": "_DSKqXPdjEeqygJczXaaxEQ",
+      "name": "Add 3D positions of electrodes"
+    },
+    {
+      "id": "_DSKqXvdjEeqygJczXaaxEQ",
+      "name": "Bipolar montage"
+    },
+    {
+      "id": "_DSKqYPdjEeqygJczXaaxEQ",
+      "name": "Review the signals"
+    },
+    {
+      "id": "_DSKqYvdjEeqygJczXaaxEQ",
+      "name": "Set bad channels"
+    },
+    {
+      "id": "_DSKqZPdjEeqygJczXaaxEQ",
+      "name": "Add seizure onset event"
+    },
+    {
+      "id": "_DSKqZvdjEeqygJczXaaxEQ",
+      "name": "Set time origin"
+    },
+    {
+      "id": "_DSKqaPdjEeqygJczXaaxEQ",
+      "name": "Import baseline"
+    },
+    {
+      "id": "_DSKqavdjEeqygJczXaaxEQ",
+      "name": "sEEG baseline"
+    },
+    {
+      "id": "_DSKqbPdjEeqygJczXaaxEQ",
+      "name": "Importing and pre-processing with ImaGIN"
+    },
+    {
+      "id": "_DSKqbvdjEeqygJczXaaxEQ",
+      "name": "FSL"
+    },
+    {
+      "id": "_DSKqcPdjEeqygJczXaaxEQ",
+      "name": "Electrode position with FSL"
+    },
+    {
+      "id": "_DSKqcvdjEeqygJczXaaxEQ",
+      "name": "Neurosurgeon"
+    },
+    {
+      "id": "_DSKqdPdjEeqygJczXaaxEQ",
+      "name": "Patient"
+    },
+    {
+      "id": "_DSKqdvdjEeqygJczXaaxEQ",
+      "name": "Researcher - EEG expert"
+    },
+    {
+      "id": "_DSKqePdjEeqygJczXaaxEQ",
+      "name": "Data collection"
+    },
+    {
+      "id": "_DSKqevdjEeqygJczXaaxEQ",
+      "name": "Data curation"
+    },
+    {
+      "id": "_DSKqfPdjEeqygJczXaaxEQ",
+      "name": "sEEG processing"
+    },
+    {
+      "id": "_DSKqfvdjEeqygJczXaaxEQ",
+      "name": "Dataset registration"
+    },
+    {
+      "id": "_DSKqgPdjEeqygJczXaaxEQ",
+      "name": "Upload dataset to HIP storage"
+    },
+    {
+      "id": "_DSKqgvdjEeqygJczXaaxEQ",
+      "name": "Share dataset in HIP"
+    },
+    {
+      "id": "_DSKqhPdjEeqygJczXaaxEQ",
+      "name": "HBP Knowledge Graph"
+    },
+    {
+      "id": "_DSKqhvdjEeqygJczXaaxEQ",
+      "name": "Publish dataset to HBP"
+    },
+    {
+      "id": "_DSKqiPdjEeqygJczXaaxEQ",
+      "name": "Analyse datasets"
+    },
+    {
+      "id": "_DSKqivdjEeqygJczXaaxEQ",
+      "name": "BIDS-sEEG format"
+    },
+    {
+      "id": "_DSKqjPdjEeqygJczXaaxEQ",
+      "name": "Private dataset"
+    },
+    {
+      "id": "_DSKqjvdjEeqygJczXaaxEQ",
+      "name": "HIP Database"
+    },
+    {
+      "id": "_DSKqkPdjEeqygJczXaaxEQ",
+      "name": "Shared dataset"
+    },
+    {
+      "id": "_DSKqkvdjEeqygJczXaaxEQ",
+      "name": "Public dataset"
+    },
+    {
+      "id": "_DSKqlPdjEeqygJczXaaxEQ",
+      "name": "Anonymisation"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_DSKqlvdjEeqygJczXaaxEQ",
+      "name": "Flow",
+      "source": "_DSKqMPdjEeqygJczXaaxEQ",
+      "target": "_DSKqIvdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKqmPdjEeqygJczXaaxEQ",
+      "name": "Flow",
+      "source": "_DSKqMvdjEeqygJczXaaxEQ",
+      "target": "_DSKqIvdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKqmvdjEeqygJczXaaxEQ",
+      "name": "Flow",
+      "source": "_DSKqIvdjEeqygJczXaaxEQ",
+      "target": "_DSKqNPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKqnPdjEeqygJczXaaxEQ",
+      "name": "Flow",
+      "source": "_DSKqIvdjEeqygJczXaaxEQ",
+      "target": "_DSKqNvdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKqnvdjEeqygJczXaaxEQ",
+      "name": "Flow",
+      "source": "_DSKqIvdjEeqygJczXaaxEQ",
+      "target": "_DSKqOPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKqoPdjEeqygJczXaaxEQ",
+      "name": "Flow",
+      "source": "_DSKqIvdjEeqygJczXaaxEQ",
+      "target": "_DSKqOvdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKqovdjEeqygJczXaaxEQ",
+      "name": "Serving",
+      "source": "_DSKqPPdjEeqygJczXaaxEQ",
+      "target": "_DSKqQPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKqpPdjEeqygJczXaaxEQ",
+      "name": "Realization",
+      "source": "_DSKqQPdjEeqygJczXaaxEQ",
+      "target": "_DSKqJPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKqpvdjEeqygJczXaaxEQ",
+      "name": "Serving",
+      "source": "_DSKqRPdjEeqygJczXaaxEQ",
+      "target": "_DSKqRvdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKqqPdjEeqygJczXaaxEQ",
+      "name": "Flow",
+      "source": "_DSKqSPdjEeqygJczXaaxEQ",
+      "target": "_DSKqJPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKqqvdjEeqygJczXaaxEQ",
+      "name": "Realization",
+      "source": "_DSKqRvdjEeqygJczXaaxEQ",
+      "target": "_DSKqJPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKqrPdjEeqygJczXaaxEQ",
+      "name": "Flow",
+      "source": "_DSKqJPdjEeqygJczXaaxEQ",
+      "target": "_DSKqQvdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKqrvdjEeqygJczXaaxEQ",
+      "name": "Flow",
+      "source": "_DSKqMvdjEeqygJczXaaxEQ",
+      "target": "_DSKqRvdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKqsPdjEeqygJczXaaxEQ",
+      "name": "Flow",
+      "source": "_DSKqMPdjEeqygJczXaaxEQ",
+      "target": "_DSKqRvdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKqsvdjEeqygJczXaaxEQ",
+      "name": "Flow",
+      "source": "_DSKqSPdjEeqygJczXaaxEQ",
+      "target": "_DSKqRvdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKqtPdjEeqygJczXaaxEQ",
+      "name": "Serving",
+      "source": "_DSKqSvdjEeqygJczXaaxEQ",
+      "target": "_DSKqPvdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKqtvdjEeqygJczXaaxEQ",
+      "name": "Serving",
+      "source": "_DSKqTPdjEeqygJczXaaxEQ",
+      "target": "_DSKqSvdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKquPdjEeqygJczXaaxEQ",
+      "name": "Serving",
+      "source": "_DSKqTPdjEeqygJczXaaxEQ",
+      "target": "_DSKqRPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKquvdjEeqygJczXaaxEQ",
+      "name": "Serving",
+      "source": "_DSKqTvdjEeqygJczXaaxEQ",
+      "target": "_DSKqPPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKqvPdjEeqygJczXaaxEQ",
+      "name": "Serving",
+      "source": "_DSKqUPdjEeqygJczXaaxEQ",
+      "target": "_DSKqPPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKqvvdjEeqygJczXaaxEQ",
+      "name": "Serving",
+      "source": "_DSKqSvdjEeqygJczXaaxEQ",
+      "target": "_DSKqPPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKqwPdjEeqygJczXaaxEQ",
+      "name": "Serving",
+      "source": "_DSKqUvdjEeqygJczXaaxEQ",
+      "target": "_DSKqPPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKqwvdjEeqygJczXaaxEQ",
+      "name": "Serving",
+      "source": "_DSKqSvdjEeqygJczXaaxEQ",
+      "target": "_DSKqVPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKqxPdjEeqygJczXaaxEQ",
+      "name": "Realization",
+      "source": "_DSKqVPdjEeqygJczXaaxEQ",
+      "target": "_DSKqIvdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKqxvdjEeqygJczXaaxEQ",
+      "name": "Flow",
+      "source": "_DSKqMPdjEeqygJczXaaxEQ",
+      "target": "_DSKqJPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKqyPdjEeqygJczXaaxEQ",
+      "name": "Flow",
+      "source": "_DSKqMvdjEeqygJczXaaxEQ",
+      "target": "_DSKqJPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKqyvdjEeqygJczXaaxEQ",
+      "name": "Triggering",
+      "source": "_DSKqIvdjEeqygJczXaaxEQ",
+      "target": "_DSKqJPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKqzPdjEeqygJczXaaxEQ",
+      "name": "Triggering",
+      "source": "_DSKqJPdjEeqygJczXaaxEQ",
+      "target": "_DSKqJvdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKqzvdjEeqygJczXaaxEQ",
+      "name": "Flow",
+      "source": "_DSKqVvdjEeqygJczXaaxEQ",
+      "target": "_DSKqJvdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKq0PdjEeqygJczXaaxEQ",
+      "name": "Flow",
+      "source": "_DSKqVvdjEeqygJczXaaxEQ",
+      "target": "_DSKqWPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKq0vdjEeqygJczXaaxEQ",
+      "name": "Association",
+      "source": "_DSKqWPdjEeqygJczXaaxEQ",
+      "target": "_DSKqWvdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKq1PdjEeqygJczXaaxEQ",
+      "name": "Triggering",
+      "source": "_DSKqWPdjEeqygJczXaaxEQ",
+      "target": "_DSKqXPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKq1vdjEeqygJczXaaxEQ",
+      "name": "Flow",
+      "source": "_DSKqQvdjEeqygJczXaaxEQ",
+      "target": "_DSKqXPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKq2PdjEeqygJczXaaxEQ",
+      "name": "Flow",
+      "source": "_DSKqNPdjEeqygJczXaaxEQ",
+      "target": "_DSKqXPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKq2vdjEeqygJczXaaxEQ",
+      "name": "Triggering",
+      "source": "_DSKqXPdjEeqygJczXaaxEQ",
+      "target": "_DSKqXvdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKq3PdjEeqygJczXaaxEQ",
+      "name": "Triggering",
+      "source": "_DSKqXvdjEeqygJczXaaxEQ",
+      "target": "_DSKqYPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKq3vdjEeqygJczXaaxEQ",
+      "name": "Serving",
+      "source": "_DSKqRPdjEeqygJczXaaxEQ",
+      "target": "_DSKqYPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKq4PdjEeqygJczXaaxEQ",
+      "name": "Serving",
+      "source": "_DSKqSvdjEeqygJczXaaxEQ",
+      "target": "_DSKqYPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKq4vdjEeqygJczXaaxEQ",
+      "name": "Triggering",
+      "source": "_DSKqYPdjEeqygJczXaaxEQ",
+      "target": "_DSKqYvdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKq5PdjEeqygJczXaaxEQ",
+      "name": "Triggering",
+      "source": "_DSKqYvdjEeqygJczXaaxEQ",
+      "target": "_DSKqZPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKq5vdjEeqygJczXaaxEQ",
+      "name": "Triggering",
+      "source": "_DSKqZPdjEeqygJczXaaxEQ",
+      "target": "_DSKqZvdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKq6PdjEeqygJczXaaxEQ",
+      "name": "Triggering",
+      "source": "_DSKqZvdjEeqygJczXaaxEQ",
+      "target": "_DSKqaPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKq6vdjEeqygJczXaaxEQ",
+      "name": "Flow",
+      "source": "_DSKqavdjEeqygJczXaaxEQ",
+      "target": "_DSKqJvdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKq7PdjEeqygJczXaaxEQ",
+      "name": "Flow",
+      "source": "_DSKqavdjEeqygJczXaaxEQ",
+      "target": "_DSKqaPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKq7vdjEeqygJczXaaxEQ",
+      "name": "Realization",
+      "source": "_DSKqbPdjEeqygJczXaaxEQ",
+      "target": "_DSKqJvdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKq8PdjEeqygJczXaaxEQ",
+      "name": "Composition",
+      "source": "_DSKqbPdjEeqygJczXaaxEQ",
+      "target": "_DSKqWPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKq8vdjEeqygJczXaaxEQ",
+      "name": "Serving",
+      "source": "_DSKqPvdjEeqygJczXaaxEQ",
+      "target": "_DSKqbPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKq9PdjEeqygJczXaaxEQ",
+      "name": "Serving",
+      "source": "_DSKqbvdjEeqygJczXaaxEQ",
+      "target": "_DSKqcPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKq-PdjEeqygJczXaaxEQ",
+      "name": "Flow",
+      "source": "_DSKqRvdjEeqygJczXaaxEQ",
+      "target": "_DSKqQvdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKq-vdjEeqygJczXaaxEQ",
+      "name": "Triggering",
+      "source": "_DSKqJvdjEeqygJczXaaxEQ",
+      "target": "_DSKqKPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKq_PdjEeqygJczXaaxEQ",
+      "name": "Triggering",
+      "source": "_DSKqKPdjEeqygJczXaaxEQ",
+      "target": "_DSKqKvdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKq_vdjEeqygJczXaaxEQ",
+      "name": "Triggering",
+      "source": "_DSKqKvdjEeqygJczXaaxEQ",
+      "target": "_DSKqLPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKrAPdjEeqygJczXaaxEQ",
+      "name": "Triggering",
+      "source": "_DSKqLPdjEeqygJczXaaxEQ",
+      "target": "_DSKqLvdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKrAvdjEeqygJczXaaxEQ",
+      "name": "Assignment",
+      "source": "_DSKqcvdjEeqygJczXaaxEQ",
+      "target": "_DSKqePdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKrBPdjEeqygJczXaaxEQ",
+      "name": "Assignment",
+      "source": "_DSKqdvdjEeqygJczXaaxEQ",
+      "target": "_DSKqePdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKrBvdjEeqygJczXaaxEQ",
+      "name": "Serving",
+      "source": "_DSKqdPdjEeqygJczXaaxEQ",
+      "target": "_DSKqePdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKrCPdjEeqygJczXaaxEQ",
+      "name": "Triggering",
+      "source": "_DSKqePdjEeqygJczXaaxEQ",
+      "target": "_DSKqevdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKrCvdjEeqygJczXaaxEQ",
+      "name": "Composition",
+      "source": "_DSKqevdjEeqygJczXaaxEQ",
+      "target": "_DSKqfPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKrDPdjEeqygJczXaaxEQ",
+      "name": "Triggering",
+      "source": "_DSKqfPdjEeqygJczXaaxEQ",
+      "target": "_DSKqIvdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKrDvdjEeqygJczXaaxEQ",
+      "name": "Assignment",
+      "source": "_DSKqcvdjEeqygJczXaaxEQ",
+      "target": "_DSKqfPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKrEPdjEeqygJczXaaxEQ",
+      "name": "Triggering",
+      "source": "_DSKqfvdjEeqygJczXaaxEQ",
+      "target": "_DSKqgPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKrEvdjEeqygJczXaaxEQ",
+      "name": "Triggering",
+      "source": "_DSKqgPdjEeqygJczXaaxEQ",
+      "target": "_DSKqgvdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKrFPdjEeqygJczXaaxEQ",
+      "name": "Triggering",
+      "source": "_DSKqgvdjEeqygJczXaaxEQ",
+      "target": "_DSKqhvdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKrFvdjEeqygJczXaaxEQ",
+      "name": "Serving",
+      "source": "_DSKqhPdjEeqygJczXaaxEQ",
+      "target": "_DSKqhvdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKrGPdjEeqygJczXaaxEQ",
+      "name": "Association",
+      "source": "_DSKqevdjEeqygJczXaaxEQ",
+      "target": "_DSKqjPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKrGvdjEeqygJczXaaxEQ",
+      "name": "Association",
+      "source": "_DSKqivdjEeqygJczXaaxEQ",
+      "target": "_DSKqjPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKrHPdjEeqygJczXaaxEQ",
+      "name": "Aggregation",
+      "source": "_DSKqjvdjEeqygJczXaaxEQ",
+      "target": "_DSKqjPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKrHvdjEeqygJczXaaxEQ",
+      "name": "Access",
+      "source": "_DSKqiPdjEeqygJczXaaxEQ",
+      "target": "_DSKqjvdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKrIPdjEeqygJczXaaxEQ",
+      "name": "Association",
+      "source": "_DSKqgvdjEeqygJczXaaxEQ",
+      "target": "_DSKqkPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKrIvdjEeqygJczXaaxEQ",
+      "name": "Composition",
+      "source": "_DSKqjvdjEeqygJczXaaxEQ",
+      "target": "_DSKqkPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKrJPdjEeqygJczXaaxEQ",
+      "name": "Association",
+      "source": "_DSKqhvdjEeqygJczXaaxEQ",
+      "target": "_DSKqkvdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKrJvdjEeqygJczXaaxEQ",
+      "name": "Composition",
+      "source": "_DSKqjvdjEeqygJczXaaxEQ",
+      "target": "_DSKqkvdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKrKPdjEeqygJczXaaxEQ",
+      "name": "Association",
+      "source": "_DSKqivdjEeqygJczXaaxEQ",
+      "target": "_DSKqkPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKrKvdjEeqygJczXaaxEQ",
+      "name": "Association",
+      "source": "_DSKqivdjEeqygJczXaaxEQ",
+      "target": "_DSKqkvdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKrLPdjEeqygJczXaaxEQ",
+      "name": "Flow",
+      "source": "_DSKqevdjEeqygJczXaaxEQ",
+      "target": "_DSKqlPdjEeqygJczXaaxEQ"
+    },
+    {
+      "id": "_DSKrLvdjEeqygJczXaaxEQ",
+      "name": "Flow",
+      "source": "_DSKqlPdjEeqygJczXaaxEQ",
+      "target": "_DSKqfvdjEeqygJczXaaxEQ"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "_DSKq9vdjEeqygJczXaaxEQ",
+      "child": "_DSKqcPdjEeqygJczXaaxEQ",
+      "parent": "_DSKqJPdjEeqygJczXaaxEQ"
+    }
+  ]
+}

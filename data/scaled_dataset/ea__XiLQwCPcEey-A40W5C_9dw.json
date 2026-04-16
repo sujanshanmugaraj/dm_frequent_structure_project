@@ -1,0 +1,146 @@
+{
+  "model_id": "ea__XiLQwCPcEey-A40W5C_9dw",
+  "classes": [
+    {
+      "id": "_eRt0IAYKEDqiH5hP6z4xCg",
+      "name": "Switches City Hall"
+    },
+    {
+      "id": "_orKUMAYKEDqiH5hP6z4xCg",
+      "name": "WorkStation Desktops"
+    },
+    {
+      "id": "_wLXWQAYKEDqiH5hP6z4xCg",
+      "name": "City Hall Dell Application Server"
+    },
+    {
+      "id": "_8xCdUAYKEDqiH5hP6z4xCg",
+      "name": "WorkStation Laptops"
+    },
+    {
+      "id": "_HRvb8AYLEDqiH5hP6z4xCg",
+      "name": "City Hall Dell Application Server"
+    },
+    {
+      "id": "_NbbhkAYMEDqiH5hP6z4xCg",
+      "name": "City Of Mequon HP Backup Server"
+    },
+    {
+      "id": "_RfInkAYMEDqiH5hP6z4xCg",
+      "name": "City of Mequon HP Backup Server"
+    },
+    {
+      "id": "_leggEAYMEDqiH5hP6z4xCg",
+      "name": "City Hall Mitel Phone System"
+    },
+    {
+      "id": "_us1Q0AYMEDqiH5hP6z4xCg",
+      "name": "City Hall Wireless Wired Routers"
+    },
+    {
+      "id": "_5eVrkAYMEDqiH5hP6z4xCg",
+      "name": "Tele-Communication Provider"
+    },
+    {
+      "id": "__pzvUAYMEDqiH5hP6z4xCg",
+      "name": "Internet Service Provider ISCorp"
+    },
+    {
+      "id": "_EKivkAYNEDqiH5hP6z4xCg",
+      "name": "City Hall Wired Routers"
+    },
+    {
+      "id": "_pYgbAAYNEDqiH5hP6z4xCg",
+      "name": "City Hall Surveillance Cameras"
+    },
+    {
+      "id": "__O9UcAYOEDqiH5hP6z4xCg",
+      "name": "City Hall IBM Database Server"
+    },
+    {
+      "id": "_XKWPMAYSEDqiH5hP6z4xCg",
+      "name": "Firewall"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_Ww0ZEAYLEDqiH5hP6z4xCg",
+      "name": "Association",
+      "source": "_orKUMAYKEDqiH5hP6z4xCg",
+      "target": "_eRt0IAYKEDqiH5hP6z4xCg"
+    },
+    {
+      "id": "_YCFzsAYLEDqiH5hP6z4xCg",
+      "name": "Association",
+      "source": "_eRt0IAYKEDqiH5hP6z4xCg",
+      "target": "_wLXWQAYKEDqiH5hP6z4xCg"
+    },
+    {
+      "id": "_YtlnwAYLEDqiH5hP6z4xCg",
+      "name": "Association",
+      "source": "_8xCdUAYKEDqiH5hP6z4xCg",
+      "target": "_eRt0IAYKEDqiH5hP6z4xCg"
+    },
+    {
+      "id": "_fCEdkAYLEDqiH5hP6z4xCg",
+      "name": "Association",
+      "source": "_eRt0IAYKEDqiH5hP6z4xCg",
+      "target": "_HRvb8AYLEDqiH5hP6z4xCg"
+    },
+    {
+      "id": "_U3-LoAYMEDqiH5hP6z4xCg",
+      "name": "Association",
+      "source": "_wLXWQAYKEDqiH5hP6z4xCg",
+      "target": "_NbbhkAYMEDqiH5hP6z4xCg"
+    },
+    {
+      "id": "_Y1KZ8AYMEDqiH5hP6z4xCg",
+      "name": "Association",
+      "source": "_HRvb8AYLEDqiH5hP6z4xCg",
+      "target": "_RfInkAYMEDqiH5hP6z4xCg"
+    },
+    {
+      "id": "_Nx4dQAYNEDqiH5hP6z4xCg",
+      "name": "Association",
+      "source": "__pzvUAYMEDqiH5hP6z4xCg",
+      "target": "_EKivkAYNEDqiH5hP6z4xCg"
+    },
+    {
+      "id": "_OetuEAYNEDqiH5hP6z4xCg",
+      "name": "Association",
+      "source": "_EKivkAYNEDqiH5hP6z4xCg",
+      "target": "_eRt0IAYKEDqiH5hP6z4xCg"
+    },
+    {
+      "id": "_PDaWkAYNEDqiH5hP6z4xCg",
+      "name": "Association",
+      "source": "_5eVrkAYMEDqiH5hP6z4xCg",
+      "target": "_EKivkAYNEDqiH5hP6z4xCg"
+    },
+    {
+      "id": "_Ps4xYAYNEDqiH5hP6z4xCg",
+      "name": "Association",
+      "source": "_leggEAYMEDqiH5hP6z4xCg",
+      "target": "_EKivkAYNEDqiH5hP6z4xCg"
+    },
+    {
+      "id": "_VeAbcAYNEDqiH5hP6z4xCg",
+      "name": "Association",
+      "source": "_us1Q0AYMEDqiH5hP6z4xCg",
+      "target": "_eRt0IAYKEDqiH5hP6z4xCg"
+    },
+    {
+      "id": "_Nu5lQAYOEDqiH5hP6z4xCg",
+      "name": "Association",
+      "source": "_pYgbAAYNEDqiH5hP6z4xCg",
+      "target": "_eRt0IAYKEDqiH5hP6z4xCg"
+    },
+    {
+      "id": "_DoSFIAYPEDqiH5hP6z4xCg",
+      "name": "Association",
+      "source": "_eRt0IAYKEDqiH5hP6z4xCg",
+      "target": "__O9UcAYOEDqiH5hP6z4xCg"
+    }
+  ],
+  "generalizations": []
+}

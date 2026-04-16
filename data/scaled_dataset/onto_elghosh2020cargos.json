@@ -1,0 +1,143 @@
+{
+  "model_id": "onto_elghosh2020cargos",
+  "classes": [
+    {
+      "id": ".5yrnb6AUB2yBw42",
+      "name": "Unnamed"
+    },
+    {
+      "id": "v2Krnb6AUB2yBw5C",
+      "name": "Unnamed"
+    },
+    {
+      "id": "VjKrnb6AUB2yBw5O",
+      "name": "Unnamed"
+    },
+    {
+      "id": "9cqrnb6AUB2yBw5a",
+      "name": "Unnamed"
+    },
+    {
+      "id": "Mpqrnb6AUB2yBw5m",
+      "name": "Unnamed"
+    },
+    {
+      "id": "GPqrnb6AUB2yBw5y",
+      "name": "Unnamed"
+    },
+    {
+      "id": "biarnb6AUB2yBw5.",
+      "name": "Unnamed"
+    },
+    {
+      "id": "nNarnb6AUB2yBw6K",
+      "name": "Unnamed"
+    },
+    {
+      "id": "Li6rnb6AUB2yBw6W",
+      "name": "Unnamed"
+    },
+    {
+      "id": "Er6rnb6AUB2yBw6i",
+      "name": "Unnamed"
+    }
+  ],
+  "associations": [
+    {
+      "id": "29Xbnb6AUB2yBw.F",
+      "name": "has a right to indemnity against",
+      "source": "9cqrnb6AUB2yBw5a",
+      "target": "VjKrnb6AUB2yBw5O"
+    },
+    {
+      "id": "uU9Hnb6AUB2yBxAV",
+      "name": "mediates",
+      "source": "Mpqrnb6AUB2yBw5m",
+      "target": "9cqrnb6AUB2yBw5a"
+    },
+    {
+      "id": "T8onnb6AUB2yBxA0",
+      "name": "inheres_in",
+      "source": "GPqrnb6AUB2yBw5y",
+      "target": "9cqrnb6AUB2yBw5a"
+    },
+    {
+      "id": "iwunnb6AUB2yBxCA",
+      "name": null,
+      "source": "Mpqrnb6AUB2yBw5m",
+      "target": "GPqrnb6AUB2yBw5y"
+    },
+    {
+      "id": "Mdhnnb6AUB2yBxCZ",
+      "name": null,
+      "source": "Mpqrnb6AUB2yBw5m",
+      "target": "biarnb6AUB2yBw5."
+    },
+    {
+      "id": "GZZnnb6AUB2yBxCy",
+      "name": "correlates",
+      "source": "GPqrnb6AUB2yBw5y",
+      "target": "biarnb6AUB2yBw5."
+    },
+    {
+      "id": "Wr0fnb6AUB2yBxDl",
+      "name": "defines",
+      "source": "Li6rnb6AUB2yBw6W",
+      "target": "Mpqrnb6AUB2yBw5m"
+    },
+    {
+      "id": "W9Kfnb6AUB2yBxEG",
+      "name": "grounds",
+      "source": "Er6rnb6AUB2yBw6i",
+      "target": "Mpqrnb6AUB2yBw5m"
+    },
+    {
+      "id": "Mu1fnb6AUB2yBxEy",
+      "name": null,
+      "source": "nNarnb6AUB2yBw6K",
+      "target": "Er6rnb6AUB2yBw6i"
+    },
+    {
+      "id": "md_fnb6AUB2yBxFf",
+      "name": "mediates",
+      "source": "Mpqrnb6AUB2yBw5m",
+      "target": "VjKrnb6AUB2yBw5O"
+    },
+    {
+      "id": "4zY_nb6AUB2yBxF5",
+      "name": "inheres_in",
+      "source": "biarnb6AUB2yBw5.",
+      "target": "VjKrnb6AUB2yBw5O"
+    },
+    {
+      "id": "bvS_nb6AUB2yBxGP",
+      "name": "has_part",
+      "source": "nNarnb6AUB2yBw6K",
+      "target": "VjKrnb6AUB2yBw5O"
+    },
+    {
+      "id": "QKR_nb6AUB2yBxGu",
+      "name": "externally_depends_on",
+      "source": "GPqrnb6AUB2yBw5y",
+      "target": "VjKrnb6AUB2yBw5O"
+    },
+    {
+      "id": "faD_nb6AUB2yBxHK",
+      "name": "externally_depends_on",
+      "source": "biarnb6AUB2yBw5.",
+      "target": "9cqrnb6AUB2yBw5a"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "pctbnb6AUB2yBw8_",
+      "parent": ".5yrnb6AUB2yBw42",
+      "child": "9cqrnb6AUB2yBw5a"
+    },
+    {
+      "id": "r2dbnb6AUB2yBw9Q",
+      "parent": "v2Krnb6AUB2yBw5C",
+      "child": "VjKrnb6AUB2yBw5O"
+    }
+  ]
+}

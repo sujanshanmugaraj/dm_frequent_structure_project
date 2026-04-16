@@ -1,0 +1,142 @@
+{
+  "model_id": "ea__X54P0Hv9Ee29ie0vpi-P5A",
+  "classes": [
+    {
+      "id": "_X55ecnv9Ee29ie0vpi-P5A",
+      "name": "Emergency Application"
+    },
+    {
+      "id": "_X55eenv9Ee29ie0vpi-P5A",
+      "name": "Mobile Application"
+    },
+    {
+      "id": "_X55efHv9Ee29ie0vpi-P5A",
+      "name": "Add"
+    },
+    {
+      "id": "_X55efnv9Ee29ie0vpi-P5A",
+      "name": "Contact"
+    },
+    {
+      "id": "_X55egHv9Ee29ie0vpi-P5A",
+      "name": "Danger"
+    },
+    {
+      "id": "_X55ehHv9Ee29ie0vpi-P5A",
+      "name": "Delete"
+    },
+    {
+      "id": "_X55ehnv9Ee29ie0vpi-P5A",
+      "name": "View"
+    },
+    {
+      "id": "_X55eiHv9Ee29ie0vpi-P5A",
+      "name": "Send message with location"
+    },
+    {
+      "id": "_X55einv9Ee29ie0vpi-P5A",
+      "name": "Call \"999\""
+    },
+    {
+      "id": "_X55ejHv9Ee29ie0vpi-P5A",
+      "name": "Accident"
+    },
+    {
+      "id": "_ZwYyQF4sEDuiGt4Qv-xW5Q",
+      "name": "Send message with location"
+    },
+    {
+      "id": "_ZwYyQl4sEDuiGt4Qv-xW5Q",
+      "name": "Call \"114\""
+    },
+    {
+      "id": "_51sh0F4sEDuiGt4Qv-xW5Q",
+      "name": "Operator"
+    },
+    {
+      "id": "__Ic04F4sEDuiGt4Qv-xW5Q",
+      "name": "Call \"150\""
+    }
+  ],
+  "associations": [
+    {
+      "id": "_X55eknv9Ee29ie0vpi-P5A",
+      "name": "Association",
+      "source": "_X55ecnv9Ee29ie0vpi-P5A",
+      "target": "_X55eenv9Ee29ie0vpi-P5A"
+    },
+    {
+      "id": "_X55emnv9Ee29ie0vpi-P5A",
+      "name": "Association",
+      "source": "_X55eenv9Ee29ie0vpi-P5A",
+      "target": "_X55egHv9Ee29ie0vpi-P5A"
+    },
+    {
+      "id": "_X55enHv9Ee29ie0vpi-P5A",
+      "name": "Association",
+      "source": "_X55efnv9Ee29ie0vpi-P5A",
+      "target": "_X55efHv9Ee29ie0vpi-P5A"
+    },
+    {
+      "id": "_X55eoHv9Ee29ie0vpi-P5A",
+      "name": "Association",
+      "source": "_X55egHv9Ee29ie0vpi-P5A",
+      "target": "_X55einv9Ee29ie0vpi-P5A"
+    },
+    {
+      "id": "__7iUIF4rEDuiGt4Qv-xW5Q",
+      "name": "Association",
+      "source": "_X55efnv9Ee29ie0vpi-P5A",
+      "target": "_X55ehHv9Ee29ie0vpi-P5A"
+    },
+    {
+      "id": "_Cpo5IF4sEDuiGt4Qv-xW5Q",
+      "name": "Association",
+      "source": "_X55ehnv9Ee29ie0vpi-P5A",
+      "target": "_X55efnv9Ee29ie0vpi-P5A"
+    },
+    {
+      "id": "_TOUMYF4sEDuiGt4Qv-xW5Q",
+      "name": "Association",
+      "source": "_X55eiHv9Ee29ie0vpi-P5A",
+      "target": "_X55egHv9Ee29ie0vpi-P5A"
+    },
+    {
+      "id": "_WRUqYF4sEDuiGt4Qv-xW5Q",
+      "name": "Association",
+      "source": "_X55efnv9Ee29ie0vpi-P5A",
+      "target": "_X55eenv9Ee29ie0vpi-P5A"
+    },
+    {
+      "id": "_XnrZUF4sEDuiGt4Qv-xW5Q",
+      "name": "Association",
+      "source": "_X55ejHv9Ee29ie0vpi-P5A",
+      "target": "_X55eenv9Ee29ie0vpi-P5A"
+    },
+    {
+      "id": "_tRyVUF4sEDuiGt4Qv-xW5Q",
+      "name": "Association",
+      "source": "_X55ejHv9Ee29ie0vpi-P5A",
+      "target": "_ZwYyQl4sEDuiGt4Qv-xW5Q"
+    },
+    {
+      "id": "_t0O7EF4sEDuiGt4Qv-xW5Q",
+      "name": "Association",
+      "source": "_X55ejHv9Ee29ie0vpi-P5A",
+      "target": "_ZwYyQF4sEDuiGt4Qv-xW5Q"
+    },
+    {
+      "id": "_BRoH4F4tEDuiGt4Qv-xW5Q",
+      "name": "Association",
+      "source": "__Ic04F4sEDuiGt4Qv-xW5Q",
+      "target": "_51sh0F4sEDuiGt4Qv-xW5Q"
+    },
+    {
+      "id": "_EasxoF4tEDuiGt4Qv-xW5Q",
+      "name": "Association",
+      "source": "_X55eenv9Ee29ie0vpi-P5A",
+      "target": "_51sh0F4sEDuiGt4Qv-xW5Q"
+    }
+  ],
+  "generalizations": []
+}

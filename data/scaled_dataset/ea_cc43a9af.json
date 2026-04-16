@@ -1,0 +1,652 @@
+{
+  "model_id": "ea_cc43a9af",
+  "classes": [
+    {
+      "id": "id-000ee142",
+      "name": "Loppuk\u00e4ytt\u00e4j\u00e4"
+    },
+    {
+      "id": "id-103419b8",
+      "name": "#3 J\u00e4rjestelm\u00e4"
+    },
+    {
+      "id": "b3e3023b",
+      "name": "K\u00e4sitemalli"
+    },
+    {
+      "id": "id-6a1f070a",
+      "name": "#3 Osapuolen j\u00e4rjestelm\u00e4"
+    },
+    {
+      "id": "id-6bdd9f75",
+      "name": "Palveluv\u00e4yl\u00e4, integraatiot"
+    },
+    {
+      "id": "id-1e1bef2f",
+      "name": "K\u00e4sitemalli"
+    },
+    {
+      "id": "id-0e407361",
+      "name": "K\u00e4ytt\u00e4tapaukset"
+    },
+    {
+      "id": "id-510a453f",
+      "name": "HTML-sivu / N\u00e4kym\u00e4 (View)"
+    },
+    {
+      "id": "id-9ea2ddc1",
+      "name": "JSON Malli (Model)"
+    },
+    {
+      "id": "id-2438a1b7",
+      "name": "K\u00e4sittelij\u00e4 (Controller)"
+    },
+    {
+      "id": "id-28414116",
+      "name": "Palvelurajapinta"
+    },
+    {
+      "id": "id-85d49263",
+      "name": "JSON Sanoma"
+    },
+    {
+      "id": "id-0a3d1bf4",
+      "name": "Palvelut"
+    },
+    {
+      "id": "id-3a050b94",
+      "name": "MVC-MALLI"
+    },
+    {
+      "id": "id-9fa7e145",
+      "name": "Tietokanta, relaatiomalli"
+    },
+    {
+      "id": "id-4bc494ff",
+      "name": "Luokkamalli"
+    },
+    {
+      "id": "id-4dd73992",
+      "name": "Tiedonhallinta"
+    },
+    {
+      "id": "id-57f4827c",
+      "name": "Esityskerros"
+    },
+    {
+      "id": "id-74f145bb",
+      "name": "Sovelluskerros"
+    },
+    {
+      "id": "f9a75ab9",
+      "name": "Liiketoimintakerros"
+    },
+    {
+      "id": "id-7c9461f1",
+      "name": "Tiedonhallintakerros"
+    },
+    {
+      "id": "b55f38be",
+      "name": "Vertikaalipalvelut , Cross-cutting, cc"
+    },
+    {
+      "id": "id-52d80bdb",
+      "name": "N\u00e4kym\u00e4, view"
+    },
+    {
+      "id": "id-54b61939",
+      "name": "Kontrolleri, control"
+    },
+    {
+      "id": "id-51e6b2c2",
+      "name": "Malli, model"
+    },
+    {
+      "id": "id-7b118367",
+      "name": "Domainmalli / JSON Schema"
+    },
+    {
+      "id": "id-324d5e24",
+      "name": "OrgFacade"
+    },
+    {
+      "id": "id-82089b81",
+      "name": "OrgUIService"
+    },
+    {
+      "id": "f59f4a36",
+      "name": "InetOrgPerson"
+    },
+    {
+      "id": "b13318ec",
+      "name": "OrgVO"
+    },
+    {
+      "id": "adb89810",
+      "name": "ServiceEvent"
+    },
+    {
+      "id": "id-4962aa9b",
+      "name": "Poikkeuksien k\u00e4sittely"
+    },
+    {
+      "id": "ade3f290",
+      "name": "Poikkeukset"
+    },
+    {
+      "id": "id-22dcd5a5",
+      "name": "S\u00e4\u00e4nn\u00f6st\u00f6n k\u00e4sittely"
+    },
+    {
+      "id": "id-4adb35f1",
+      "name": "S\u00e4\u00e4nn\u00f6t"
+    },
+    {
+      "id": "e547105e",
+      "name": "OrgService"
+    },
+    {
+      "id": "id-9932cbc3",
+      "name": "K\u00e4ytt\u00f6liittym\u00e4n k\u00e4sittelij\u00e4t"
+    },
+    {
+      "id": "f7c21ddf",
+      "name": "EventFactory"
+    },
+    {
+      "id": "id-6f0eb5ca",
+      "name": "DAO"
+    },
+    {
+      "id": "id-1008bec3",
+      "name": "DAOProxy"
+    },
+    {
+      "id": "id-87efb135",
+      "name": "DAOImpl"
+    },
+    {
+      "id": "id-86b87e81",
+      "name": "Resource"
+    },
+    {
+      "id": "id-2964b312",
+      "name": "REST"
+    },
+    {
+      "id": "id-8cd45474",
+      "name": "P\u00e4\u00e4telaite"
+    },
+    {
+      "id": "id-89660b2d",
+      "name": "Sovelluspalvelin"
+    },
+    {
+      "id": "id-35ad9597",
+      "name": "HTTP(S)"
+    },
+    {
+      "id": "id-57b9ef55",
+      "name": "Tietokantapalvelin"
+    },
+    {
+      "id": "a78aaf6c",
+      "name": "TCP/UDP"
+    },
+    {
+      "id": "id-7e61e7aa",
+      "name": "Tietokanta"
+    }
+  ],
+  "associations": [
+    {
+      "id": "id-0a0b5367",
+      "name": "Access",
+      "source": "id-510a453f",
+      "target": "id-9ea2ddc1"
+    },
+    {
+      "id": "cf1ad34d",
+      "name": "Access",
+      "source": "id-2438a1b7",
+      "target": "id-9ea2ddc1"
+    },
+    {
+      "id": "id-2d37285b",
+      "name": "Serving",
+      "source": "id-510a453f",
+      "target": "id-2438a1b7"
+    },
+    {
+      "id": "id-0fd4a4ab",
+      "name": "Association",
+      "source": "id-510a453f",
+      "target": "id-2438a1b7"
+    },
+    {
+      "id": "id-4bdc4073",
+      "name": "Access",
+      "source": "id-2438a1b7",
+      "target": "id-85d49263"
+    },
+    {
+      "id": "id-53a2bafa",
+      "name": "Access",
+      "source": "id-28414116",
+      "target": "id-85d49263"
+    },
+    {
+      "id": "id-678b5efc",
+      "name": "Association",
+      "source": "id-8cd45474",
+      "target": "id-35ad9597"
+    },
+    {
+      "id": "b049b148",
+      "name": "Association",
+      "source": "id-89660b2d",
+      "target": "id-35ad9597"
+    },
+    {
+      "id": "id-555200e5",
+      "name": "Association",
+      "source": "id-0a3d1bf4",
+      "target": "id-28414116"
+    },
+    {
+      "id": "id-0c874bb8",
+      "name": "Serving",
+      "source": "id-28414116",
+      "target": "id-0a3d1bf4"
+    },
+    {
+      "id": "e6011534",
+      "name": "Composition",
+      "source": "id-3a050b94",
+      "target": "id-2438a1b7"
+    },
+    {
+      "id": "fe42c810",
+      "name": "Composition",
+      "source": "id-3a050b94",
+      "target": "id-510a453f"
+    },
+    {
+      "id": "d3e8d27b",
+      "name": "Triggering",
+      "source": "id-000ee142",
+      "target": "id-510a453f"
+    },
+    {
+      "id": "e79786fc",
+      "name": "Association",
+      "source": "id-89660b2d",
+      "target": "a78aaf6c"
+    },
+    {
+      "id": "id-72acc38f",
+      "name": "Association",
+      "source": "a78aaf6c",
+      "target": "id-57b9ef55"
+    },
+    {
+      "id": "a5d6db5a",
+      "name": "Association",
+      "source": "id-103419b8",
+      "target": "id-35ad9597"
+    },
+    {
+      "id": "d5b271c1",
+      "name": "Serving",
+      "source": "id-0a3d1bf4",
+      "target": "id-4dd73992"
+    },
+    {
+      "id": "id-80ed2bd1",
+      "name": "Access",
+      "source": "id-4dd73992",
+      "target": "id-4bc494ff"
+    },
+    {
+      "id": "id-34bb2fdb",
+      "name": "Access",
+      "source": "id-0a3d1bf4",
+      "target": "id-4bc494ff"
+    },
+    {
+      "id": "faa81680",
+      "name": "Access",
+      "source": "id-28414116",
+      "target": "id-4bc494ff"
+    },
+    {
+      "id": "id-0fc75197",
+      "name": "Access",
+      "source": "id-4dd73992",
+      "target": "id-9fa7e145"
+    },
+    {
+      "id": "a9d2c333",
+      "name": "Realization",
+      "source": "id-4bc494ff",
+      "target": "b3e3023b"
+    },
+    {
+      "id": "id-48d23883",
+      "name": "Realization",
+      "source": "id-9fa7e145",
+      "target": "b3e3023b"
+    },
+    {
+      "id": "id-85562c19",
+      "name": "Realization",
+      "source": "id-9ea2ddc1",
+      "target": "b3e3023b"
+    },
+    {
+      "id": "id-50209883",
+      "name": "Realization",
+      "source": "id-85d49263",
+      "target": "b3e3023b"
+    },
+    {
+      "id": "id-43070d7f",
+      "name": "Association",
+      "source": "id-000ee142",
+      "target": "id-52d80bdb"
+    },
+    {
+      "id": "ebf3616a",
+      "name": "Serving",
+      "source": "id-6bdd9f75",
+      "target": "id-74f145bb"
+    },
+    {
+      "id": "id-3a19d58e",
+      "name": "Association",
+      "source": "id-6a1f070a",
+      "target": "id-6bdd9f75"
+    },
+    {
+      "id": "id-6a15c517",
+      "name": "Composition",
+      "source": "id-57f4827c",
+      "target": "id-52d80bdb"
+    },
+    {
+      "id": "id-350f67bb",
+      "name": "Composition",
+      "source": "id-57f4827c",
+      "target": "id-54b61939"
+    },
+    {
+      "id": "id-9855a5bf",
+      "name": "Access",
+      "source": "id-52d80bdb",
+      "target": "id-51e6b2c2"
+    },
+    {
+      "id": "id-49753d14",
+      "name": "Access",
+      "source": "id-54b61939",
+      "target": "id-51e6b2c2"
+    },
+    {
+      "id": "a961de2b",
+      "name": "Serving",
+      "source": "id-52d80bdb",
+      "target": "id-54b61939"
+    },
+    {
+      "id": "id-69db0b46",
+      "name": "Realization",
+      "source": "id-7b118367",
+      "target": "id-1e1bef2f"
+    },
+    {
+      "id": "id-5e4fc09b",
+      "name": "Composition",
+      "source": "id-74f145bb",
+      "target": "id-324d5e24"
+    },
+    {
+      "id": "id-3c194afc",
+      "name": "Composition",
+      "source": "id-57f4827c",
+      "target": "id-82089b81"
+    },
+    {
+      "id": "id-6b8815a1",
+      "name": "Serving",
+      "source": "id-54b61939",
+      "target": "id-82089b81"
+    },
+    {
+      "id": "id-982e5222",
+      "name": "Access",
+      "source": "id-82089b81",
+      "target": "id-51e6b2c2"
+    },
+    {
+      "id": "d74e7fb6",
+      "name": "Serving",
+      "source": "id-82089b81",
+      "target": "id-324d5e24"
+    },
+    {
+      "id": "id-74617cd2",
+      "name": "Serving",
+      "source": "id-000ee142",
+      "target": "id-0e407361"
+    },
+    {
+      "id": "id-38cea7b8",
+      "name": "Flow",
+      "source": "id-0e407361",
+      "target": "id-57f4827c"
+    },
+    {
+      "id": "id-48216a19",
+      "name": "Association",
+      "source": "id-0e407361",
+      "target": "id-74f145bb"
+    },
+    {
+      "id": "id-55322fa9",
+      "name": "Association",
+      "source": "id-0e407361",
+      "target": "id-57f4827c"
+    },
+    {
+      "id": "id-25d170e2",
+      "name": "Aggregation",
+      "source": "b13318ec",
+      "target": "f59f4a36"
+    },
+    {
+      "id": "id-6e7122fc",
+      "name": "Aggregation",
+      "source": "b13318ec",
+      "target": "adb89810"
+    },
+    {
+      "id": "id-60e59ce5",
+      "name": "Access",
+      "source": "id-57f4827c",
+      "target": "b13318ec"
+    },
+    {
+      "id": "f1a59c13",
+      "name": "Access",
+      "source": "id-54b61939",
+      "target": "b13318ec"
+    },
+    {
+      "id": "da0fda39",
+      "name": "Access",
+      "source": "id-324d5e24",
+      "target": "b13318ec"
+    },
+    {
+      "id": "e93fdb85",
+      "name": "Serving",
+      "source": "id-57f4827c",
+      "target": "b55f38be"
+    },
+    {
+      "id": "id-3ccb813b",
+      "name": "Serving",
+      "source": "id-74f145bb",
+      "target": "b55f38be"
+    },
+    {
+      "id": "cdcd7f4a",
+      "name": "Composition",
+      "source": "id-74f145bb",
+      "target": "id-4962aa9b"
+    },
+    {
+      "id": "a0785353",
+      "name": "Composition",
+      "source": "b55f38be",
+      "target": "ade3f290"
+    },
+    {
+      "id": "id-65f3c3ae",
+      "name": "Composition",
+      "source": "f9a75ab9",
+      "target": "id-22dcd5a5"
+    },
+    {
+      "id": "id-47a4a7fc",
+      "name": "Serving",
+      "source": "f9a75ab9",
+      "target": "b55f38be"
+    },
+    {
+      "id": "id-8d44e65f",
+      "name": "Serving",
+      "source": "id-324d5e24",
+      "target": "id-4962aa9b"
+    },
+    {
+      "id": "d89f0817",
+      "name": "Composition",
+      "source": "f9a75ab9",
+      "target": "e547105e"
+    },
+    {
+      "id": "c0ae3313",
+      "name": "Serving",
+      "source": "e547105e",
+      "target": "id-22dcd5a5"
+    },
+    {
+      "id": "d324f0b3",
+      "name": "Serving",
+      "source": "id-324d5e24",
+      "target": "e547105e"
+    },
+    {
+      "id": "id-321e81fc",
+      "name": "Composition",
+      "source": "id-57f4827c",
+      "target": "id-9932cbc3"
+    },
+    {
+      "id": "id-9c6f0424",
+      "name": "Serving",
+      "source": "id-54b61939",
+      "target": "id-9932cbc3"
+    },
+    {
+      "id": "f85273f8",
+      "name": "Composition",
+      "source": "b55f38be",
+      "target": "f7c21ddf"
+    },
+    {
+      "id": "id-4b41dd27",
+      "name": "Access",
+      "source": "f7c21ddf",
+      "target": "adb89810"
+    },
+    {
+      "id": "id-7171f0d0",
+      "name": "Composition",
+      "source": "id-7c9461f1",
+      "target": "id-6f0eb5ca"
+    },
+    {
+      "id": "id-250a7888",
+      "name": "Composition",
+      "source": "id-7c9461f1",
+      "target": "id-1008bec3"
+    },
+    {
+      "id": "cba4b4e7",
+      "name": "Association",
+      "source": "id-1008bec3",
+      "target": "id-6f0eb5ca"
+    },
+    {
+      "id": "id-703c1fd0",
+      "name": "Composition",
+      "source": "id-7c9461f1",
+      "target": "id-87efb135"
+    },
+    {
+      "id": "id-6633fb18",
+      "name": "Serving",
+      "source": "id-1008bec3",
+      "target": "id-87efb135"
+    },
+    {
+      "id": "id-17085b7b",
+      "name": "Association",
+      "source": "id-87efb135",
+      "target": "id-6f0eb5ca"
+    },
+    {
+      "id": "id-8487e5ac",
+      "name": "Serving",
+      "source": "e547105e",
+      "target": "id-6f0eb5ca"
+    },
+    {
+      "id": "eab0ed23",
+      "name": "Access",
+      "source": "id-87efb135",
+      "target": "id-86b87e81"
+    },
+    {
+      "id": "id-8c3af894",
+      "name": "Serving",
+      "source": "id-87efb135",
+      "target": "id-2964b312"
+    },
+    {
+      "id": "id-4c58043d",
+      "name": "Realization",
+      "source": "id-7e61e7aa",
+      "target": "id-86b87e81"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "id-92c8aacb",
+      "child": "id-9fa7e145",
+      "parent": "id-4bc494ff"
+    },
+    {
+      "id": "id-6e49463e",
+      "child": "id-51e6b2c2",
+      "parent": "id-7b118367"
+    },
+    {
+      "id": "e047401a",
+      "child": "f59f4a36",
+      "parent": "id-7b118367"
+    }
+  ]
+}

@@ -1,0 +1,950 @@
+{
+  "model_id": "ea__F-ajoLFgEeuARqq-icHx7Q",
+  "classes": [
+    {
+      "id": "_F-jHWLFgEeuARqq-icHx7Q",
+      "name": "RequestTemplates"
+    },
+    {
+      "id": "_F-jHWrFgEeuARqq-icHx7Q",
+      "name": "User interface"
+    },
+    {
+      "id": "_F-jHXLFgEeuARqq-icHx7Q",
+      "name": "Processor"
+    },
+    {
+      "id": "_F-jHXrFgEeuARqq-icHx7Q",
+      "name": "NormalAuth"
+    },
+    {
+      "id": "_F-jHYLFgEeuARqq-icHx7Q",
+      "name": "ClassicAuthMethod"
+    },
+    {
+      "id": "_F-jHYrFgEeuARqq-icHx7Q",
+      "name": "BiometricAuthMethod"
+    },
+    {
+      "id": "_F-jHZLFgEeuARqq-icHx7Q",
+      "name": "SecondFactorAuthMethod"
+    },
+    {
+      "id": "_F-jHZrFgEeuARqq-icHx7Q",
+      "name": "Registration"
+    },
+    {
+      "id": "_F-jtkLFgEeuARqq-icHx7Q",
+      "name": "CredentialsRecovery"
+    },
+    {
+      "id": "_F-jtkrFgEeuARqq-icHx7Q",
+      "name": "Authorizator"
+    },
+    {
+      "id": "_F-jtlLFgEeuARqq-icHx7Q",
+      "name": "SafeStorage"
+    },
+    {
+      "id": "_F-jtlrFgEeuARqq-icHx7Q",
+      "name": "Notifications"
+    },
+    {
+      "id": "_F-jtmLFgEeuARqq-icHx7Q",
+      "name": "UserData"
+    },
+    {
+      "id": "_F-jtmrFgEeuARqq-icHx7Q",
+      "name": "Utilities"
+    },
+    {
+      "id": "_F-jtnLFgEeuARqq-icHx7Q",
+      "name": "MainScreen"
+    },
+    {
+      "id": "_F-jtnrFgEeuARqq-icHx7Q",
+      "name": "SettingsScreen"
+    },
+    {
+      "id": "_F-jtoLFgEeuARqq-icHx7Q",
+      "name": "DocumentsScreen"
+    },
+    {
+      "id": "_F-jtorFgEeuARqq-icHx7Q",
+      "name": "HistoryScreen"
+    },
+    {
+      "id": "_F-jtpLFgEeuARqq-icHx7Q",
+      "name": "WebScreen"
+    },
+    {
+      "id": "_F-jtprFgEeuARqq-icHx7Q",
+      "name": "MapScreen"
+    },
+    {
+      "id": "_F-jtqLFgEeuARqq-icHx7Q",
+      "name": "LoginScreen"
+    },
+    {
+      "id": "_F-jtqrFgEeuARqq-icHx7Q",
+      "name": "Authentication providers"
+    },
+    {
+      "id": "_F-jtrLFgEeuARqq-icHx7Q",
+      "name": "Scenario processors"
+    },
+    {
+      "id": "_F-jtrrFgEeuARqq-icHx7Q",
+      "name": "Backend"
+    },
+    {
+      "id": "_F-jtsLFgEeuARqq-icHx7Q",
+      "name": "RequestManager"
+    },
+    {
+      "id": "_F-jtsrFgEeuARqq-icHx7Q",
+      "name": "Encoders"
+    },
+    {
+      "id": "_F-jttLFgEeuARqq-icHx7Q",
+      "name": "Decoders"
+    },
+    {
+      "id": "_F-jttrFgEeuARqq-icHx7Q",
+      "name": "Interactors"
+    },
+    {
+      "id": "_F-jtuLFgEeuARqq-icHx7Q",
+      "name": "RequestTemplate"
+    },
+    {
+      "id": "_F-jturFgEeuARqq-icHx7Q",
+      "name": "Encoder"
+    },
+    {
+      "id": "_F-jtvLFgEeuARqq-icHx7Q",
+      "name": "Decoder"
+    },
+    {
+      "id": "_F-jtvrFgEeuARqq-icHx7Q",
+      "name": "Interactor"
+    },
+    {
+      "id": "_F-jtwLFgEeuARqq-icHx7Q",
+      "name": "JSON"
+    },
+    {
+      "id": "_F-jtwrFgEeuARqq-icHx7Q",
+      "name": "HTTP"
+    },
+    {
+      "id": "_F-jtxLFgEeuARqq-icHx7Q",
+      "name": "Binary"
+    },
+    {
+      "id": "_F-jtxrFgEeuARqq-icHx7Q",
+      "name": "Text"
+    },
+    {
+      "id": "_F-jtyLFgEeuARqq-icHx7Q",
+      "name": "HTTPS"
+    },
+    {
+      "id": "_F-jtyrFgEeuARqq-icHx7Q",
+      "name": "BinaryTCP"
+    },
+    {
+      "id": "_F-jtzLFgEeuARqq-icHx7Q",
+      "name": "BinaryUDP"
+    },
+    {
+      "id": "_F-jtzrFgEeuARqq-icHx7Q",
+      "name": "HTTPClient"
+    },
+    {
+      "id": "_F-jt0LFgEeuARqq-icHx7Q",
+      "name": "Encoder"
+    },
+    {
+      "id": "_F-jt0rFgEeuARqq-icHx7Q",
+      "name": "HTTPEncoder"
+    },
+    {
+      "id": "_F-jt1LFgEeuARqq-icHx7Q",
+      "name": "BinaryEncoder"
+    },
+    {
+      "id": "_F-jt1rFgEeuARqq-icHx7Q",
+      "name": "TextEncoder"
+    },
+    {
+      "id": "_F-jt2LFgEeuARqq-icHx7Q",
+      "name": "NoneEncoder"
+    },
+    {
+      "id": "_F-jt2rFgEeuARqq-icHx7Q",
+      "name": "JSON"
+    },
+    {
+      "id": "_F-jt3LFgEeuARqq-icHx7Q",
+      "name": "HTTP"
+    },
+    {
+      "id": "_F-jt3rFgEeuARqq-icHx7Q",
+      "name": "Binary"
+    },
+    {
+      "id": "_F-jt4LFgEeuARqq-icHx7Q",
+      "name": "Text"
+    },
+    {
+      "id": "_F-jt4rFgEeuARqq-icHx7Q",
+      "name": "Bank backend"
+    },
+    {
+      "id": "_F-jt5LFgEeuARqq-icHx7Q",
+      "name": "Request"
+    },
+    {
+      "id": "_F-jt5rFgEeuARqq-icHx7Q",
+      "name": "Queue"
+    },
+    {
+      "id": "_F-jt6LFgEeuARqq-icHx7Q",
+      "name": "RequestFormer"
+    },
+    {
+      "id": "_F-jt6rFgEeuARqq-icHx7Q",
+      "name": "Objects"
+    },
+    {
+      "id": "_F-jt7LFgEeuARqq-icHx7Q",
+      "name": "Provisions"
+    },
+    {
+      "id": "_F-jt7rFgEeuARqq-icHx7Q",
+      "name": "Handlers"
+    },
+    {
+      "id": "_F-jt8LFgEeuARqq-icHx7Q",
+      "name": "SubscriptionService"
+    },
+    {
+      "id": "_F-jt8rFgEeuARqq-icHx7Q",
+      "name": "Queues"
+    },
+    {
+      "id": "_F-jt9LFgEeuARqq-icHx7Q",
+      "name": "ActionProcessors"
+    },
+    {
+      "id": "_F-jt9rFgEeuARqq-icHx7Q",
+      "name": "SubscriptionService"
+    },
+    {
+      "id": "_F-jt-LFgEeuARqq-icHx7Q",
+      "name": "ActionRouter"
+    },
+    {
+      "id": "_F-jt-rFgEeuARqq-icHx7Q",
+      "name": "Displayers"
+    },
+    {
+      "id": "_F-jt_LFgEeuARqq-icHx7Q",
+      "name": "Request"
+    },
+    {
+      "id": "_F-jt_rFgEeuARqq-icHx7Q",
+      "name": "State"
+    },
+    {
+      "id": "_F-juALFgEeuARqq-icHx7Q",
+      "name": "StateAccessor"
+    },
+    {
+      "id": "_F-juArFgEeuARqq-icHx7Q",
+      "name": "Input capabilities"
+    },
+    {
+      "id": "_F-juBLFgEeuARqq-icHx7Q",
+      "name": "Output capabilities"
+    },
+    {
+      "id": "_F-juBrFgEeuARqq-icHx7Q",
+      "name": "Action"
+    },
+    {
+      "id": "_F-juCLFgEeuARqq-icHx7Q",
+      "name": "ActionGenerator"
+    },
+    {
+      "id": "_F-juCrFgEeuARqq-icHx7Q",
+      "name": "DataSequence"
+    },
+    {
+      "id": "_F-juDLFgEeuARqq-icHx7Q",
+      "name": "DataSequence storage"
+    },
+    {
+      "id": "_F-juDrFgEeuARqq-icHx7Q",
+      "name": "ActionManager"
+    },
+    {
+      "id": "_F-juELFgEeuARqq-icHx7Q",
+      "name": "ScenarioProcessors"
+    },
+    {
+      "id": "_F-juErFgEeuARqq-icHx7Q",
+      "name": "StatisticsCollectors"
+    },
+    {
+      "id": "_F-juFLFgEeuARqq-icHx7Q",
+      "name": "ErrorProcessors"
+    },
+    {
+      "id": "_F-juFrFgEeuARqq-icHx7Q",
+      "name": "ErrorProcessorsManager"
+    },
+    {
+      "id": "_F-juGLFgEeuARqq-icHx7Q",
+      "name": "ErrorReporter"
+    },
+    {
+      "id": "_F-juGrFgEeuARqq-icHx7Q",
+      "name": "State"
+    },
+    {
+      "id": "_F-juHLFgEeuARqq-icHx7Q",
+      "name": "ScenarioManager"
+    },
+    {
+      "id": "_F-juHrFgEeuARqq-icHx7Q",
+      "name": "OSInteractors"
+    },
+    {
+      "id": "_F-juILFgEeuARqq-icHx7Q",
+      "name": "Queue"
+    },
+    {
+      "id": "_F-juIrFgEeuARqq-icHx7Q",
+      "name": "Queue"
+    },
+    {
+      "id": "_F-juJLFgEeuARqq-icHx7Q",
+      "name": "Device capabilities"
+    },
+    {
+      "id": "_F-juJrFgEeuARqq-icHx7Q",
+      "name": "Security provider"
+    },
+    {
+      "id": "_F-juKLFgEeuARqq-icHx7Q",
+      "name": "Authorizer"
+    },
+    {
+      "id": "_F-juKrFgEeuARqq-icHx7Q",
+      "name": "Authenticator"
+    },
+    {
+      "id": "_F-juLLFgEeuARqq-icHx7Q",
+      "name": "TransactionManager"
+    },
+    {
+      "id": "_F-juLrFgEeuARqq-icHx7Q",
+      "name": "Authentication providers"
+    },
+    {
+      "id": "_F-juMLFgEeuARqq-icHx7Q",
+      "name": "Biometric"
+    },
+    {
+      "id": "_F-juMrFgEeuARqq-icHx7Q",
+      "name": "Password"
+    },
+    {
+      "id": "_F-juNLFgEeuARqq-icHx7Q",
+      "name": "SecondFactor"
+    },
+    {
+      "id": "_F-juNrFgEeuARqq-icHx7Q",
+      "name": "Registration"
+    },
+    {
+      "id": "_F-juOLFgEeuARqq-icHx7Q",
+      "name": "BankAuthorized"
+    },
+    {
+      "id": "_F-juOrFgEeuARqq-icHx7Q",
+      "name": "AuthenticationProviderInterface"
+    },
+    {
+      "id": "_F-juPLFgEeuARqq-icHx7Q",
+      "name": "AuthenticationScenarios"
+    },
+    {
+      "id": "_F-juPrFgEeuARqq-icHx7Q",
+      "name": "Recovery"
+    },
+    {
+      "id": "_F-juQLFgEeuARqq-icHx7Q",
+      "name": "Usual"
+    },
+    {
+      "id": "_F-juQrFgEeuARqq-icHx7Q",
+      "name": "CryptoProvider"
+    },
+    {
+      "id": "_F-juRLFgEeuARqq-icHx7Q",
+      "name": "SecureConnectionManager"
+    },
+    {
+      "id": "_F-juRrFgEeuARqq-icHx7Q",
+      "name": "Secure storage"
+    },
+    {
+      "id": "_F-juSLFgEeuARqq-icHx7Q",
+      "name": "Device storage"
+    },
+    {
+      "id": "_F-juSrFgEeuARqq-icHx7Q",
+      "name": "Device cryptography"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_F-juTLFgEeuARqq-icHx7Q",
+      "name": "Serving",
+      "source": "_F-jtrLFgEeuARqq-icHx7Q",
+      "target": "_F-jtkrFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-juTrFgEeuARqq-icHx7Q",
+      "name": "Triggering",
+      "source": "_F-jtqLFgEeuARqq-icHx7Q",
+      "target": "_F-jtkrFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-juULFgEeuARqq-icHx7Q",
+      "name": "Flow",
+      "source": "_F-jtkrFgEeuARqq-icHx7Q",
+      "target": "_F-jtqLFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-juUrFgEeuARqq-icHx7Q",
+      "name": "Triggering",
+      "source": "_F-jtrLFgEeuARqq-icHx7Q",
+      "target": "_F-jtlLFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kUoLFgEeuARqq-icHx7Q",
+      "name": "Flow",
+      "source": "_F-jtlLFgEeuARqq-icHx7Q",
+      "target": "_F-jtrLFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kUorFgEeuARqq-icHx7Q",
+      "name": "Triggering",
+      "source": "_F-jtrLFgEeuARqq-icHx7Q",
+      "target": "_F-jtqrFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kUpLFgEeuARqq-icHx7Q",
+      "name": "Flow",
+      "source": "_F-jtqrFgEeuARqq-icHx7Q",
+      "target": "_F-jtrLFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kUprFgEeuARqq-icHx7Q",
+      "name": "Triggering",
+      "source": "_F-jtqLFgEeuARqq-icHx7Q",
+      "target": "_F-jtrLFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kUqLFgEeuARqq-icHx7Q",
+      "name": "Flow",
+      "source": "_F-jtrLFgEeuARqq-icHx7Q",
+      "target": "_F-jtqLFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kUqrFgEeuARqq-icHx7Q",
+      "name": "Triggering",
+      "source": "_F-jtkrFgEeuARqq-icHx7Q",
+      "target": "_F-jtlLFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kUrLFgEeuARqq-icHx7Q",
+      "name": "Flow",
+      "source": "_F-jtlLFgEeuARqq-icHx7Q",
+      "target": "_F-jtkrFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kUrrFgEeuARqq-icHx7Q",
+      "name": "Composition",
+      "source": "_F-jtrrFgEeuARqq-icHx7Q",
+      "target": "_F-jHWLFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kUsLFgEeuARqq-icHx7Q",
+      "name": "Composition",
+      "source": "_F-jtrrFgEeuARqq-icHx7Q",
+      "target": "_F-jtsrFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kUsrFgEeuARqq-icHx7Q",
+      "name": "Composition",
+      "source": "_F-jtrrFgEeuARqq-icHx7Q",
+      "target": "_F-jttLFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kUtLFgEeuARqq-icHx7Q",
+      "name": "Serving",
+      "source": "_F-jturFgEeuARqq-icHx7Q",
+      "target": "_F-jtsLFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kUtrFgEeuARqq-icHx7Q",
+      "name": "Serving",
+      "source": "_F-jtvrFgEeuARqq-icHx7Q",
+      "target": "_F-jtsLFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kUuLFgEeuARqq-icHx7Q",
+      "name": "Serving",
+      "source": "_F-jtvLFgEeuARqq-icHx7Q",
+      "target": "_F-jtsLFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kUurFgEeuARqq-icHx7Q",
+      "name": "Composition",
+      "source": "_F-jtrrFgEeuARqq-icHx7Q",
+      "target": "_F-jttrFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kUvLFgEeuARqq-icHx7Q",
+      "name": "Flow",
+      "source": "_F-jt4rFgEeuARqq-icHx7Q",
+      "target": "_F-jttrFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kUvrFgEeuARqq-icHx7Q",
+      "name": "Flow",
+      "source": "_F-jttrFgEeuARqq-icHx7Q",
+      "target": "_F-jt4rFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kUwLFgEeuARqq-icHx7Q",
+      "name": "Flow",
+      "source": "_F-jt5rFgEeuARqq-icHx7Q",
+      "target": "_F-jtsLFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kUwrFgEeuARqq-icHx7Q",
+      "name": "Serving",
+      "source": "_F-jtuLFgEeuARqq-icHx7Q",
+      "target": "_F-jt6LFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kUxLFgEeuARqq-icHx7Q",
+      "name": "Flow",
+      "source": "_F-jt6LFgEeuARqq-icHx7Q",
+      "target": "_F-jt5rFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kUxrFgEeuARqq-icHx7Q",
+      "name": "Composition",
+      "source": "_F-jHWrFgEeuARqq-icHx7Q",
+      "target": "_F-jt6rFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kUyLFgEeuARqq-icHx7Q",
+      "name": "Composition",
+      "source": "_F-jHWrFgEeuARqq-icHx7Q",
+      "target": "_F-jt7LFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kUyrFgEeuARqq-icHx7Q",
+      "name": "Composition",
+      "source": "_F-jHWrFgEeuARqq-icHx7Q",
+      "target": "_F-jt7rFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kUzLFgEeuARqq-icHx7Q",
+      "name": "Composition",
+      "source": "_F-jHWrFgEeuARqq-icHx7Q",
+      "target": "_F-jt9LFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kUzrFgEeuARqq-icHx7Q",
+      "name": "Composition",
+      "source": "_F-jHWrFgEeuARqq-icHx7Q",
+      "target": "_F-jt-rFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kU0LFgEeuARqq-icHx7Q",
+      "name": "Flow",
+      "source": "_F-jt-rFgEeuARqq-icHx7Q",
+      "target": "_F-juBLFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kU0rFgEeuARqq-icHx7Q",
+      "name": "Flow",
+      "source": "_F-juArFgEeuARqq-icHx7Q",
+      "target": "_F-jt7rFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kU1LFgEeuARqq-icHx7Q",
+      "name": "Flow",
+      "source": "_F-jt-LFgEeuARqq-icHx7Q",
+      "target": "_F-jt8LFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kU1rFgEeuARqq-icHx7Q",
+      "name": "Serving",
+      "source": "_F-jt9LFgEeuARqq-icHx7Q",
+      "target": "_F-jt-LFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kU2LFgEeuARqq-icHx7Q",
+      "name": "Triggering",
+      "source": "_F-jt7rFgEeuARqq-icHx7Q",
+      "target": "_F-jt-LFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kU2rFgEeuARqq-icHx7Q",
+      "name": "Triggering",
+      "source": "_F-juCLFgEeuARqq-icHx7Q",
+      "target": "_F-jt-LFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kU3LFgEeuARqq-icHx7Q",
+      "name": "Composition",
+      "source": "_F-jHXLFgEeuARqq-icHx7Q",
+      "target": "_F-juELFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kU3rFgEeuARqq-icHx7Q",
+      "name": "Composition",
+      "source": "_F-jHXLFgEeuARqq-icHx7Q",
+      "target": "_F-juErFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kU4LFgEeuARqq-icHx7Q",
+      "name": "Composition",
+      "source": "_F-jHXLFgEeuARqq-icHx7Q",
+      "target": "_F-juFLFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kU4rFgEeuARqq-icHx7Q",
+      "name": "Association",
+      "source": "_F-jt7LFgEeuARqq-icHx7Q",
+      "target": "_F-juGrFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kU5LFgEeuARqq-icHx7Q",
+      "name": "Association",
+      "source": "_F-jt6rFgEeuARqq-icHx7Q",
+      "target": "_F-juGrFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kU5rFgEeuARqq-icHx7Q",
+      "name": "Access",
+      "source": "_F-juALFgEeuARqq-icHx7Q",
+      "target": "_F-juGrFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kU6LFgEeuARqq-icHx7Q",
+      "name": "Access",
+      "source": "_F-jt-rFgEeuARqq-icHx7Q",
+      "target": "_F-juGrFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kU6rFgEeuARqq-icHx7Q",
+      "name": "Access",
+      "source": "_F-jt9LFgEeuARqq-icHx7Q",
+      "target": "_F-juGrFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kU7LFgEeuARqq-icHx7Q",
+      "name": "Composition",
+      "source": "_F-jHXLFgEeuARqq-icHx7Q",
+      "target": "_F-juHrFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kU7rFgEeuARqq-icHx7Q",
+      "name": "Serving",
+      "source": "_F-juGLFgEeuARqq-icHx7Q",
+      "target": "_F-juELFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kU8LFgEeuARqq-icHx7Q",
+      "name": "Serving",
+      "source": "_F-juGLFgEeuARqq-icHx7Q",
+      "target": "_F-juFLFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kU8rFgEeuARqq-icHx7Q",
+      "name": "Flow",
+      "source": "_F-juILFgEeuARqq-icHx7Q",
+      "target": "_F-juFrFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kU9LFgEeuARqq-icHx7Q",
+      "name": "Flow",
+      "source": "_F-juELFgEeuARqq-icHx7Q",
+      "target": "_F-juILFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kU9rFgEeuARqq-icHx7Q",
+      "name": "Triggering",
+      "source": "_F-juHLFgEeuARqq-icHx7Q",
+      "target": "_F-juELFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kU-LFgEeuARqq-icHx7Q",
+      "name": "Flow",
+      "source": "_F-juDrFgEeuARqq-icHx7Q",
+      "target": "_F-juIrFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kU-rFgEeuARqq-icHx7Q",
+      "name": "Flow",
+      "source": "_F-juIrFgEeuARqq-icHx7Q",
+      "target": "_F-juHLFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kU_LFgEeuARqq-icHx7Q",
+      "name": "Access",
+      "source": "_F-juErFgEeuARqq-icHx7Q",
+      "target": "_F-juCrFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kU_rFgEeuARqq-icHx7Q",
+      "name": "Access",
+      "source": "_F-juELFgEeuARqq-icHx7Q",
+      "target": "_F-juCrFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVALFgEeuARqq-icHx7Q",
+      "name": "Serving",
+      "source": "_F-juHrFgEeuARqq-icHx7Q",
+      "target": "_F-juELFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVArFgEeuARqq-icHx7Q",
+      "name": "Triggering",
+      "source": "_F-juELFgEeuARqq-icHx7Q",
+      "target": "_F-juDLFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVBLFgEeuARqq-icHx7Q",
+      "name": "Triggering",
+      "source": "_F-juFLFgEeuARqq-icHx7Q",
+      "target": "_F-juDLFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVBrFgEeuARqq-icHx7Q",
+      "name": "Access",
+      "source": "_F-juFLFgEeuARqq-icHx7Q",
+      "target": "_F-juCrFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVCLFgEeuARqq-icHx7Q",
+      "name": "Triggering",
+      "source": "_F-juHLFgEeuARqq-icHx7Q",
+      "target": "_F-juDLFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVCrFgEeuARqq-icHx7Q",
+      "name": "Access",
+      "source": "_F-juDrFgEeuARqq-icHx7Q",
+      "target": "_F-juCrFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVDLFgEeuARqq-icHx7Q",
+      "name": "Flow",
+      "source": "_F-jt8LFgEeuARqq-icHx7Q",
+      "target": "_F-juDrFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVDrFgEeuARqq-icHx7Q",
+      "name": "Triggering",
+      "source": "_F-juDrFgEeuARqq-icHx7Q",
+      "target": "_F-jt8LFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVELFgEeuARqq-icHx7Q",
+      "name": "Triggering",
+      "source": "_F-juELFgEeuARqq-icHx7Q",
+      "target": "_F-juCLFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVErFgEeuARqq-icHx7Q",
+      "name": "Triggering",
+      "source": "_F-juELFgEeuARqq-icHx7Q",
+      "target": "_F-jt_rFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVFLFgEeuARqq-icHx7Q",
+      "name": "Triggering",
+      "source": "_F-juFLFgEeuARqq-icHx7Q",
+      "target": "_F-jt_rFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVFrFgEeuARqq-icHx7Q",
+      "name": "Triggering",
+      "source": "_F-juFLFgEeuARqq-icHx7Q",
+      "target": "_F-juCLFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVGLFgEeuARqq-icHx7Q",
+      "name": "Flow",
+      "source": "_F-jt8LFgEeuARqq-icHx7Q",
+      "target": "_F-juFLFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVGrFgEeuARqq-icHx7Q",
+      "name": "Triggering",
+      "source": "_F-juGLFgEeuARqq-icHx7Q",
+      "target": "_F-jt6LFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVHLFgEeuARqq-icHx7Q",
+      "name": "Triggering",
+      "source": "_F-juELFgEeuARqq-icHx7Q",
+      "target": "_F-jt6LFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVHrFgEeuARqq-icHx7Q",
+      "name": "Flow",
+      "source": "_F-juJLFgEeuARqq-icHx7Q",
+      "target": "_F-juHrFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVILFgEeuARqq-icHx7Q",
+      "name": "Flow",
+      "source": "_F-juHrFgEeuARqq-icHx7Q",
+      "target": "_F-juJLFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVIrFgEeuARqq-icHx7Q",
+      "name": "Triggering",
+      "source": "_F-juFLFgEeuARqq-icHx7Q",
+      "target": "_F-jt6LFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVJLFgEeuARqq-icHx7Q",
+      "name": "Composition",
+      "source": "_F-juJrFgEeuARqq-icHx7Q",
+      "target": "_F-juLrFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVJrFgEeuARqq-icHx7Q",
+      "name": "Composition",
+      "source": "_F-juJrFgEeuARqq-icHx7Q",
+      "target": "_F-juPLFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVKLFgEeuARqq-icHx7Q",
+      "name": "Triggering",
+      "source": "_F-juELFgEeuARqq-icHx7Q",
+      "target": "_F-juKrFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVKrFgEeuARqq-icHx7Q",
+      "name": "Triggering",
+      "source": "_F-juELFgEeuARqq-icHx7Q",
+      "target": "_F-juKLFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVLLFgEeuARqq-icHx7Q",
+      "name": "Triggering",
+      "source": "_F-juELFgEeuARqq-icHx7Q",
+      "target": "_F-juLLFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVLrFgEeuARqq-icHx7Q",
+      "name": "Access",
+      "source": "_F-juPLFgEeuARqq-icHx7Q",
+      "target": "_F-juRrFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVMLFgEeuARqq-icHx7Q",
+      "name": "Access",
+      "source": "_F-juLrFgEeuARqq-icHx7Q",
+      "target": "_F-juRrFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVMrFgEeuARqq-icHx7Q",
+      "name": "Triggering",
+      "source": "_F-juKrFgEeuARqq-icHx7Q",
+      "target": "_F-juOrFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVNLFgEeuARqq-icHx7Q",
+      "name": "Triggering",
+      "source": "_F-juKLFgEeuARqq-icHx7Q",
+      "target": "_F-juOrFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVNrFgEeuARqq-icHx7Q",
+      "name": "Access",
+      "source": "_F-juKLFgEeuARqq-icHx7Q",
+      "target": "_F-juRrFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVOLFgEeuARqq-icHx7Q",
+      "name": "Association",
+      "source": "_F-juRrFgEeuARqq-icHx7Q",
+      "target": "_F-juSLFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVOrFgEeuARqq-icHx7Q",
+      "name": "Association",
+      "source": "_F-juQrFgEeuARqq-icHx7Q",
+      "target": "_F-juSrFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVPLFgEeuARqq-icHx7Q",
+      "name": "Association",
+      "source": "_F-juRrFgEeuARqq-icHx7Q",
+      "target": "_F-juQrFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVPrFgEeuARqq-icHx7Q",
+      "name": "Triggering",
+      "source": "_F-juLrFgEeuARqq-icHx7Q",
+      "target": "_F-juRLFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVQLFgEeuARqq-icHx7Q",
+      "name": "Triggering",
+      "source": "_F-juRLFgEeuARqq-icHx7Q",
+      "target": "_F-jt6LFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVQrFgEeuARqq-icHx7Q",
+      "name": "Triggering",
+      "source": "_F-juFLFgEeuARqq-icHx7Q",
+      "target": "_F-juLLFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVRLFgEeuARqq-icHx7Q",
+      "name": "Triggering",
+      "source": "_F-juLLFgEeuARqq-icHx7Q",
+      "target": "_F-juKLFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVRrFgEeuARqq-icHx7Q",
+      "name": "Triggering",
+      "source": "_F-juLLFgEeuARqq-icHx7Q",
+      "target": "_F-juRLFgEeuARqq-icHx7Q"
+    },
+    {
+      "id": "_F-kVSLFgEeuARqq-icHx7Q",
+      "name": "Composition",
+      "source": "_F-jtpLFgEeuARqq-icHx7Q",
+      "target": "_F-jtprFgEeuARqq-icHx7Q"
+    }
+  ],
+  "generalizations": []
+}

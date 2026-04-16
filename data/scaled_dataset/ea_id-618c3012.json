@@ -1,0 +1,934 @@
+{
+  "model_id": "ea_id-618c3012",
+  "classes": [
+    {
+      "id": "id-978b79dc",
+      "name": "Action Inquiry"
+    },
+    {
+      "id": "id-678a31fe",
+      "name": "Creating patches"
+    },
+    {
+      "id": "id-7b17253a",
+      "name": "Stitching the patchwork"
+    },
+    {
+      "id": "ff7e3fa5",
+      "name": "Submitting assessment"
+    },
+    {
+      "id": "id-3daa6e64",
+      "name": "Summative assessment"
+    },
+    {
+      "id": "id-004c3553",
+      "name": "Assessment & awards decisions"
+    },
+    {
+      "id": "ec9c3012",
+      "name": "Course review and improvement"
+    },
+    {
+      "id": "id-5ae3c125",
+      "name": "Formative & peer assessment"
+    },
+    {
+      "id": "id-685cf735",
+      "name": "Student learning support & facilitation"
+    },
+    {
+      "id": "id-6e931d89",
+      "name": "Student Reseachers"
+    },
+    {
+      "id": "id-4920581a",
+      "name": "Learning Facilitators and Work-Focused Learning Leads"
+    },
+    {
+      "id": "id-205a7c66",
+      "name": "Negotiating action / learning plan"
+    },
+    {
+      "id": "id-8f8b0c85",
+      "name": "Workplace Advocate"
+    },
+    {
+      "id": "bce7197d",
+      "name": "Induction to the course"
+    },
+    {
+      "id": "id-65d23fbd",
+      "name": "Recruitment"
+    },
+    {
+      "id": "abacd150",
+      "name": "Marketing"
+    },
+    {
+      "id": "id-4d69eb6d",
+      "name": "Business support"
+    },
+    {
+      "id": "a29abd2d",
+      "name": "Learning and Teaching"
+    },
+    {
+      "id": "id-57ac541e",
+      "name": "Learner support"
+    },
+    {
+      "id": "id-6d4011e2",
+      "name": "Market  analysis"
+    },
+    {
+      "id": "id-0ab3b66c",
+      "name": "Pricing"
+    },
+    {
+      "id": "id-11e75a98",
+      "name": "Costing"
+    },
+    {
+      "id": "id-8073d2ff",
+      "name": "Course publicity & info (interactive)"
+    },
+    {
+      "id": "id-72e606d8",
+      "name": "Recruitment"
+    },
+    {
+      "id": "id-767234ca",
+      "name": "Application and admissions"
+    },
+    {
+      "id": "id-2c732a95",
+      "name": "Enrolment"
+    },
+    {
+      "id": "c3dd68e0",
+      "name": "Pay fees"
+    },
+    {
+      "id": "c1259557",
+      "name": "Payments and invoicing"
+    },
+    {
+      "id": "id-921d9d5f",
+      "name": "Finance"
+    },
+    {
+      "id": "a5e1f0c0",
+      "name": "Marketing"
+    },
+    {
+      "id": "id-39e80eb6",
+      "name": "Work-Focused Learning Leads"
+    },
+    {
+      "id": "aa62101c",
+      "name": "Promotion & Administration"
+    },
+    {
+      "id": "d08d4ceb",
+      "name": "Student Record Officer"
+    },
+    {
+      "id": "b374fee8",
+      "name": "Student record keeping"
+    },
+    {
+      "id": "id-6b29bf0e",
+      "name": "Initial Inquiry: context, opportunity/problem, stakeholders, resources, etc."
+    },
+    {
+      "id": "f2e52556",
+      "name": "Plan Actions"
+    },
+    {
+      "id": "id-1077fb3c",
+      "name": "Carry out Actions"
+    },
+    {
+      "id": "id-94556757",
+      "name": "Gather info/data"
+    },
+    {
+      "id": "id-67a2763a",
+      "name": "Compare with desired result"
+    },
+    {
+      "id": "id-87a101d7",
+      "name": "Reflect / deepen understanding"
+    },
+    {
+      "id": "id-03754f1e",
+      "name": "Review context"
+    },
+    {
+      "id": "ae7a6adb",
+      "name": "Student record keeping"
+    },
+    {
+      "id": "id-477d3f45",
+      "name": "maintaining and improving"
+    },
+    {
+      "id": "id-4a491918",
+      "name": "Activity description & suppoprting content"
+    },
+    {
+      "id": "id-527ae710",
+      "name": "Online discussion"
+    },
+    {
+      "id": "id-1cd7b770",
+      "name": "Group management"
+    },
+    {
+      "id": "id-34b97c09",
+      "name": "Online community/ies of inquiry"
+    },
+    {
+      "id": "f227bc48",
+      "name": "Patchwork portfolio with commenting"
+    },
+    {
+      "id": "id-0393b7fb",
+      "name": "Student data management"
+    },
+    {
+      "id": "id-99540ff9",
+      "name": "Institutional & course info Web site  (copy)"
+    },
+    {
+      "id": "id-1d2d0ae1",
+      "name": "Finance System"
+    },
+    {
+      "id": "id-459e8edd",
+      "name": "Finance System"
+    },
+    {
+      "id": "id-3a4c8322",
+      "name": "Communication Path"
+    }
+  ],
+  "associations": [
+    {
+      "id": "e6904e9c",
+      "name": "Flow",
+      "source": "id-978b79dc",
+      "target": "id-678a31fe"
+    },
+    {
+      "id": "b6bec640",
+      "name": "Flow",
+      "source": "id-678a31fe",
+      "target": "id-7b17253a"
+    },
+    {
+      "id": "c1e740f1",
+      "name": "Flow",
+      "source": "id-7b17253a",
+      "target": "ff7e3fa5"
+    },
+    {
+      "id": "b84264fb",
+      "name": "Flow",
+      "source": "ff7e3fa5",
+      "target": "id-3daa6e64"
+    },
+    {
+      "id": "c73a521c",
+      "name": "Flow",
+      "source": "id-3daa6e64",
+      "target": "id-004c3553"
+    },
+    {
+      "id": "id-5a9a657f",
+      "name": "Flow",
+      "source": "id-004c3553",
+      "target": "ec9c3012"
+    },
+    {
+      "id": "da930c73",
+      "name": "Flow",
+      "source": "id-5ae3c125",
+      "target": "id-678a31fe"
+    },
+    {
+      "id": "id-00eecdb7",
+      "name": "Flow",
+      "source": "id-5ae3c125",
+      "target": "id-7b17253a"
+    },
+    {
+      "id": "id-529121a5",
+      "name": "Flow",
+      "source": "id-3daa6e64",
+      "target": "ec9c3012"
+    },
+    {
+      "id": "id-8ca15509",
+      "name": "Flow",
+      "source": "id-5ae3c125",
+      "target": "ec9c3012"
+    },
+    {
+      "id": "c4f0f7d4",
+      "name": "Flow",
+      "source": "id-685cf735",
+      "target": "id-978b79dc"
+    },
+    {
+      "id": "id-25da0532",
+      "name": "Flow",
+      "source": "id-685cf735",
+      "target": "id-678a31fe"
+    },
+    {
+      "id": "afdd4d5f",
+      "name": "Flow",
+      "source": "id-7b17253a",
+      "target": "id-978b79dc"
+    },
+    {
+      "id": "id-36f0a690",
+      "name": "Flow",
+      "source": "id-678a31fe",
+      "target": "id-978b79dc"
+    },
+    {
+      "id": "id-87ab79cc",
+      "name": "Flow",
+      "source": "ff7e3fa5",
+      "target": "ec9c3012"
+    },
+    {
+      "id": "c9cfe459",
+      "name": "Assignment",
+      "source": "id-6e931d89",
+      "target": "id-978b79dc"
+    },
+    {
+      "id": "id-77da655b",
+      "name": "Assignment",
+      "source": "id-6e931d89",
+      "target": "id-678a31fe"
+    },
+    {
+      "id": "f03c1249",
+      "name": "Assignment",
+      "source": "id-6e931d89",
+      "target": "id-7b17253a"
+    },
+    {
+      "id": "be7b4126",
+      "name": "Assignment",
+      "source": "id-6e931d89",
+      "target": "ff7e3fa5"
+    },
+    {
+      "id": "d2ab4923",
+      "name": "Assignment",
+      "source": "id-6e931d89",
+      "target": "ec9c3012"
+    },
+    {
+      "id": "id-279b4dec",
+      "name": "Assignment",
+      "source": "id-4920581a",
+      "target": "id-685cf735"
+    },
+    {
+      "id": "c0650ab4",
+      "name": "Assignment",
+      "source": "id-4920581a",
+      "target": "id-5ae3c125"
+    },
+    {
+      "id": "f367f5c6",
+      "name": "Assignment",
+      "source": "id-4920581a",
+      "target": "id-3daa6e64"
+    },
+    {
+      "id": "ea1ec967",
+      "name": "Assignment",
+      "source": "id-4920581a",
+      "target": "id-004c3553"
+    },
+    {
+      "id": "id-355307a0",
+      "name": "Assignment",
+      "source": "id-4920581a",
+      "target": "ec9c3012"
+    },
+    {
+      "id": "id-796120fd",
+      "name": "Flow",
+      "source": "id-205a7c66",
+      "target": "id-978b79dc"
+    },
+    {
+      "id": "id-8f9ca6f2",
+      "name": "Assignment",
+      "source": "id-6e931d89",
+      "target": "id-205a7c66"
+    },
+    {
+      "id": "id-214200fb",
+      "name": "Assignment",
+      "source": "id-4920581a",
+      "target": "id-205a7c66"
+    },
+    {
+      "id": "id-4cd98bcf",
+      "name": "Association",
+      "source": "id-8f8b0c85",
+      "target": "id-6e931d89"
+    },
+    {
+      "id": "id-53db32e0",
+      "name": "Assignment",
+      "source": "id-8f8b0c85",
+      "target": "id-205a7c66"
+    },
+    {
+      "id": "b59b86cb",
+      "name": "Flow",
+      "source": "bce7197d",
+      "target": "id-205a7c66"
+    },
+    {
+      "id": "id-62214c54",
+      "name": "Assignment",
+      "source": "id-6e931d89",
+      "target": "bce7197d"
+    },
+    {
+      "id": "id-1cd1d310",
+      "name": "Assignment",
+      "source": "id-4920581a",
+      "target": "bce7197d"
+    },
+    {
+      "id": "id-57e4e574",
+      "name": "Serving",
+      "source": "id-34b97c09",
+      "target": "id-978b79dc"
+    },
+    {
+      "id": "f66cffcc",
+      "name": "Serving",
+      "source": "id-34b97c09",
+      "target": "id-205a7c66"
+    },
+    {
+      "id": "d6aa2b60",
+      "name": "Serving",
+      "source": "id-34b97c09",
+      "target": "id-685cf735"
+    },
+    {
+      "id": "id-48b5d95e",
+      "name": "Serving",
+      "source": "id-1cd7b770",
+      "target": "id-34b97c09"
+    },
+    {
+      "id": "id-6b8cc127",
+      "name": "Serving",
+      "source": "id-1cd7b770",
+      "target": "id-527ae710"
+    },
+    {
+      "id": "fafb21e2",
+      "name": "Serving",
+      "source": "id-527ae710",
+      "target": "id-978b79dc"
+    },
+    {
+      "id": "e7a02200",
+      "name": "Serving",
+      "source": "id-527ae710",
+      "target": "id-678a31fe"
+    },
+    {
+      "id": "id-26b5fdc5",
+      "name": "Serving",
+      "source": "id-527ae710",
+      "target": "id-5ae3c125"
+    },
+    {
+      "id": "id-9411d006",
+      "name": "Serving",
+      "source": "id-527ae710",
+      "target": "id-685cf735"
+    },
+    {
+      "id": "d3f6593d",
+      "name": "Serving",
+      "source": "f227bc48",
+      "target": "id-678a31fe"
+    },
+    {
+      "id": "id-76975888",
+      "name": "Serving",
+      "source": "f227bc48",
+      "target": "id-7b17253a"
+    },
+    {
+      "id": "id-4b975df6",
+      "name": "Serving",
+      "source": "id-4a491918",
+      "target": "bce7197d"
+    },
+    {
+      "id": "id-21fde198",
+      "name": "Serving",
+      "source": "id-4a491918",
+      "target": "id-205a7c66"
+    },
+    {
+      "id": "id-45a03a51",
+      "name": "Serving",
+      "source": "id-4a491918",
+      "target": "id-978b79dc"
+    },
+    {
+      "id": "id-2d79962c",
+      "name": "Serving",
+      "source": "f227bc48",
+      "target": "id-5ae3c125"
+    },
+    {
+      "id": "id-425f0eb6",
+      "name": "Serving",
+      "source": "id-1cd7b770",
+      "target": "id-685cf735"
+    },
+    {
+      "id": "d13c9373",
+      "name": "Serving",
+      "source": "f227bc48",
+      "target": "id-3daa6e64"
+    },
+    {
+      "id": "acc07621",
+      "name": "Serving",
+      "source": "id-4a491918",
+      "target": "id-685cf735"
+    },
+    {
+      "id": "e35a5122",
+      "name": "Flow",
+      "source": "abacd150",
+      "target": "id-65d23fbd"
+    },
+    {
+      "id": "id-07913dd9",
+      "name": "Flow",
+      "source": "id-65d23fbd",
+      "target": "a29abd2d"
+    },
+    {
+      "id": "c82a939a",
+      "name": "Serving",
+      "source": "id-4d69eb6d",
+      "target": "abacd150"
+    },
+    {
+      "id": "id-02a47e53",
+      "name": "Serving",
+      "source": "id-4d69eb6d",
+      "target": "id-65d23fbd"
+    },
+    {
+      "id": "id-2da2ee66",
+      "name": "Serving",
+      "source": "id-57ac541e",
+      "target": "a29abd2d"
+    },
+    {
+      "id": "id-4f0d46f6",
+      "name": "Assignment",
+      "source": "a5e1f0c0",
+      "target": "id-6d4011e2"
+    },
+    {
+      "id": "e50c5754",
+      "name": "Assignment",
+      "source": "id-921d9d5f",
+      "target": "id-11e75a98"
+    },
+    {
+      "id": "id-0e0e9f0e",
+      "name": "Assignment",
+      "source": "id-921d9d5f",
+      "target": "id-0ab3b66c"
+    },
+    {
+      "id": "id-8abc5b9b",
+      "name": "Flow",
+      "source": "id-6d4011e2",
+      "target": "id-0ab3b66c"
+    },
+    {
+      "id": "bd1f8244",
+      "name": "Flow",
+      "source": "id-6d4011e2",
+      "target": "id-11e75a98"
+    },
+    {
+      "id": "bc1370c9",
+      "name": "Flow",
+      "source": "id-0ab3b66c",
+      "target": "id-8073d2ff"
+    },
+    {
+      "id": "id-86d2bea0",
+      "name": "Flow",
+      "source": "id-8073d2ff",
+      "target": "id-72e606d8"
+    },
+    {
+      "id": "id-9ce14c61",
+      "name": "Flow",
+      "source": "id-72e606d8",
+      "target": "id-767234ca"
+    },
+    {
+      "id": "id-5f61843a",
+      "name": "Flow",
+      "source": "id-767234ca",
+      "target": "id-2c732a95"
+    },
+    {
+      "id": "id-67a0c2c4",
+      "name": "Flow",
+      "source": "id-2c732a95",
+      "target": "c3dd68e0"
+    },
+    {
+      "id": "id-5daf9c38",
+      "name": "Flow",
+      "source": "c3dd68e0",
+      "target": "c1259557"
+    },
+    {
+      "id": "id-38347030",
+      "name": "Assignment",
+      "source": "aa62101c",
+      "target": "id-8073d2ff"
+    },
+    {
+      "id": "id-770263ba",
+      "name": "Assignment",
+      "source": "aa62101c",
+      "target": "id-72e606d8"
+    },
+    {
+      "id": "id-56ad02b4",
+      "name": "Assignment",
+      "source": "d08d4ceb",
+      "target": "id-767234ca"
+    },
+    {
+      "id": "e2d2f324",
+      "name": "Assignment",
+      "source": "d08d4ceb",
+      "target": "id-2c732a95"
+    },
+    {
+      "id": "id-7368a070",
+      "name": "Serving",
+      "source": "id-39e80eb6",
+      "target": "id-921d9d5f"
+    },
+    {
+      "id": "c879a54f",
+      "name": "Serving",
+      "source": "id-39e80eb6",
+      "target": "a5e1f0c0"
+    },
+    {
+      "id": "id-805a711c",
+      "name": "Serving",
+      "source": "id-8073d2ff",
+      "target": "id-6e931d89"
+    },
+    {
+      "id": "id-417ab201",
+      "name": "Serving",
+      "source": "id-72e606d8",
+      "target": "id-6e931d89"
+    },
+    {
+      "id": "aea687a5",
+      "name": "Serving",
+      "source": "id-767234ca",
+      "target": "id-6e931d89"
+    },
+    {
+      "id": "id-948ee733",
+      "name": "Serving",
+      "source": "id-2c732a95",
+      "target": "id-6e931d89"
+    },
+    {
+      "id": "id-5c27de12",
+      "name": "Assignment",
+      "source": "id-6e931d89",
+      "target": "c3dd68e0"
+    },
+    {
+      "id": "id-7e916926",
+      "name": "Serving",
+      "source": "id-11e75a98",
+      "target": "id-0ab3b66c"
+    },
+    {
+      "id": "id-8714a1b6",
+      "name": "Serving",
+      "source": "id-39e80eb6",
+      "target": "aa62101c"
+    },
+    {
+      "id": "id-09a39a44",
+      "name": "Serving",
+      "source": "id-0393b7fb",
+      "target": "id-8073d2ff"
+    },
+    {
+      "id": "f029f190",
+      "name": "Serving",
+      "source": "id-99540ff9",
+      "target": "id-8073d2ff"
+    },
+    {
+      "id": "id-7f176c97",
+      "name": "Serving",
+      "source": "id-0393b7fb",
+      "target": "id-767234ca"
+    },
+    {
+      "id": "id-93d1cec7",
+      "name": "Serving",
+      "source": "id-0393b7fb",
+      "target": "id-2c732a95"
+    },
+    {
+      "id": "ef848cdd",
+      "name": "Serving",
+      "source": "id-0393b7fb",
+      "target": "d08d4ceb"
+    },
+    {
+      "id": "be7dc723",
+      "name": "Serving",
+      "source": "id-1d2d0ae1",
+      "target": "c1259557"
+    },
+    {
+      "id": "id-5358999d",
+      "name": "Serving",
+      "source": "id-99540ff9",
+      "target": "aa62101c"
+    },
+    {
+      "id": "id-9205898d",
+      "name": "Serving",
+      "source": "id-0393b7fb",
+      "target": "aa62101c"
+    },
+    {
+      "id": "id-34cdf851",
+      "name": "Serving",
+      "source": "id-459e8edd",
+      "target": "id-11e75a98"
+    },
+    {
+      "id": "id-45ce3275",
+      "name": "Serving",
+      "source": "id-459e8edd",
+      "target": "id-0ab3b66c"
+    },
+    {
+      "id": "id-58c34248",
+      "name": "Association",
+      "source": "id-921d9d5f",
+      "target": "id-459e8edd"
+    },
+    {
+      "id": "f37d26d7",
+      "name": "Serving",
+      "source": "id-459e8edd",
+      "target": "id-921d9d5f"
+    },
+    {
+      "id": "c77af033",
+      "name": "Serving",
+      "source": "id-1d2d0ae1",
+      "target": "id-921d9d5f"
+    },
+    {
+      "id": "id-7abd503f",
+      "name": "Assignment",
+      "source": "id-921d9d5f",
+      "target": "c1259557"
+    },
+    {
+      "id": "id-9f74eccd",
+      "name": "Serving",
+      "source": "id-0393b7fb",
+      "target": "id-3daa6e64"
+    },
+    {
+      "id": "b6f12916",
+      "name": "Serving",
+      "source": "id-0393b7fb",
+      "target": "id-004c3553"
+    },
+    {
+      "id": "ddc00307",
+      "name": "Serving",
+      "source": "id-0393b7fb",
+      "target": "ec9c3012"
+    },
+    {
+      "id": "f7c74be8",
+      "name": "Serving",
+      "source": "f227bc48",
+      "target": "ff7e3fa5"
+    },
+    {
+      "id": "id-8de17124",
+      "name": "Assignment",
+      "source": "d08d4ceb",
+      "target": "b374fee8"
+    },
+    {
+      "id": "id-8c3727ec",
+      "name": "Serving",
+      "source": "id-0393b7fb",
+      "target": "b374fee8"
+    },
+    {
+      "id": "id-58ee49a2",
+      "name": "Flow",
+      "source": "f2e52556",
+      "target": "id-1077fb3c"
+    },
+    {
+      "id": "id-8edfa99c",
+      "name": "Flow",
+      "source": "id-1077fb3c",
+      "target": "id-94556757"
+    },
+    {
+      "id": "id-92e21390",
+      "name": "Flow",
+      "source": "id-94556757",
+      "target": "id-67a2763a"
+    },
+    {
+      "id": "f64c3cbe",
+      "name": "Flow",
+      "source": "id-67a2763a",
+      "target": "id-87a101d7"
+    },
+    {
+      "id": "id-815d88f6",
+      "name": "Flow",
+      "source": "id-87a101d7",
+      "target": "id-03754f1e"
+    },
+    {
+      "id": "id-6a70890b",
+      "name": "Triggering",
+      "source": "id-03754f1e",
+      "target": "f2e52556"
+    },
+    {
+      "id": "id-5682c4ec",
+      "name": "Flow",
+      "source": "id-205a7c66",
+      "target": "id-6b29bf0e"
+    },
+    {
+      "id": "id-66ea2fb4",
+      "name": "Flow",
+      "source": "id-6b29bf0e",
+      "target": "f2e52556"
+    },
+    {
+      "id": "id-37238d24",
+      "name": "Flow",
+      "source": "id-1077fb3c",
+      "target": "id-678a31fe"
+    },
+    {
+      "id": "id-17dc0643",
+      "name": "Flow",
+      "source": "id-94556757",
+      "target": "id-678a31fe"
+    },
+    {
+      "id": "id-53b5e103",
+      "name": "Flow",
+      "source": "id-03754f1e",
+      "target": "f2e52556"
+    },
+    {
+      "id": "cc4ce4d4",
+      "name": "Flow",
+      "source": "id-678a31fe",
+      "target": "id-978b79dc"
+    },
+    {
+      "id": "id-7a50a4de",
+      "name": "Assignment",
+      "source": "d08d4ceb",
+      "target": "ae7a6adb"
+    },
+    {
+      "id": "id-31ce51c5",
+      "name": "Serving",
+      "source": "ae7a6adb",
+      "target": "id-3daa6e64"
+    },
+    {
+      "id": "fcf38e77",
+      "name": "Serving",
+      "source": "ae7a6adb",
+      "target": "id-004c3553"
+    },
+    {
+      "id": "d3b16ce6",
+      "name": "Flow",
+      "source": "id-678a31fe",
+      "target": "id-978b79dc"
+    },
+    {
+      "id": "id-9676ac93",
+      "name": "Serving",
+      "source": "id-477d3f45",
+      "target": "id-57ac541e"
+    },
+    {
+      "id": "id-07b974ad",
+      "name": "Serving",
+      "source": "id-477d3f45",
+      "target": "id-4d69eb6d"
+    },
+    {
+      "id": "id-378c55b0",
+      "name": "Flow",
+      "source": "id-004c3553",
+      "target": "b374fee8"
+    }
+  ],
+  "generalizations": []
+}

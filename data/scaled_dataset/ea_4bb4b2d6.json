@@ -1,0 +1,765 @@
+{
+  "model_id": "ea_4bb4b2d6",
+  "classes": [
+    {
+      "id": "8a503796",
+      "name": "Budgeting"
+    },
+    {
+      "id": "075fbf35",
+      "name": "Accounting"
+    },
+    {
+      "id": "8aed9f55",
+      "name": "Charging"
+    },
+    {
+      "id": "f47e0d68",
+      "name": "IT Financial Management"
+    },
+    {
+      "id": "0a7bd17b",
+      "name": "Budget Owner"
+    },
+    {
+      "id": "0609e555",
+      "name": "Budget Admin"
+    },
+    {
+      "id": "2f46ec2b",
+      "name": "Budget Key Owner"
+    },
+    {
+      "id": "e08c04f4",
+      "name": "Budget Analyst"
+    },
+    {
+      "id": "ef73bdc7",
+      "name": "Cost Admin"
+    },
+    {
+      "id": "8dab2caa",
+      "name": "Company"
+    },
+    {
+      "id": "8e9c9750",
+      "name": "Financial Management"
+    },
+    {
+      "id": "152ed138",
+      "name": "Cost Management"
+    },
+    {
+      "id": "f4ab94d8",
+      "name": "ServiceNow"
+    },
+    {
+      "id": "2ea1db1a",
+      "name": "Financial System"
+    },
+    {
+      "id": "19ff834b",
+      "name": "General Ledger"
+    },
+    {
+      "id": "c2292107",
+      "name": "Chart of Accounts"
+    },
+    {
+      "id": "122f2140",
+      "name": "IT General Ledger"
+    },
+    {
+      "id": "0939c504",
+      "name": "Cost Model"
+    },
+    {
+      "id": "ff894a0a",
+      "name": "GL Data Import"
+    },
+    {
+      "id": "8f42a49a",
+      "name": "Allocation Engine"
+    },
+    {
+      "id": "e57b74d1",
+      "name": "Fiscal Period"
+    },
+    {
+      "id": "d9fe1e40",
+      "name": "Financial Reports and Dashboards"
+    },
+    {
+      "id": "9da59fe0",
+      "name": "Budget Model"
+    },
+    {
+      "id": "02281798",
+      "name": "Create Budget Model"
+    },
+    {
+      "id": "c3601efe",
+      "name": "Budget Key"
+    },
+    {
+      "id": "df557988",
+      "name": "Budget Plan"
+    },
+    {
+      "id": "b23efb5d",
+      "name": "Generate Budget Keys"
+    },
+    {
+      "id": "5e7f7d9f",
+      "name": "Segments"
+    },
+    {
+      "id": "7930a261",
+      "name": "Generate from model "
+    },
+    {
+      "id": "86d83799",
+      "name": "Assign "
+    },
+    {
+      "id": "84baf3d1",
+      "name": "Create Manually"
+    },
+    {
+      "id": "545b9b14",
+      "name": "Generate Actuals"
+    },
+    {
+      "id": "9fe51835",
+      "name": "Budget Actuals"
+    },
+    {
+      "id": "335241d2",
+      "name": "Budget Console"
+    },
+    {
+      "id": "32acda7d",
+      "name": "Workbench"
+    },
+    {
+      "id": "2d37fcb1",
+      "name": "Use the budget variance report"
+    },
+    {
+      "id": "cc29385a",
+      "name": "Budget Forecast"
+    },
+    {
+      "id": "7f089ff2",
+      "name": "Promote a budget plan "
+    },
+    {
+      "id": "60d0dd58",
+      "name": "Breakdowns "
+    },
+    {
+      "id": "ea54df95",
+      "name": "Override forecast "
+    },
+    {
+      "id": "50bb7671",
+      "name": "Import budget data "
+    },
+    {
+      "id": "1891a735",
+      "name": "Create Budget Plan"
+    },
+    {
+      "id": "903f187e",
+      "name": "Generate Actuals"
+    },
+    {
+      "id": "03c5d0fc",
+      "name": "Create Budget Targets "
+    },
+    {
+      "id": "08b505e8",
+      "name": "Copy a budget plan"
+    },
+    {
+      "id": "60c02ef2",
+      "name": "Budget items "
+    },
+    {
+      "id": "61db4962",
+      "name": "Asset Management"
+    },
+    {
+      "id": "bd988b18",
+      "name": "Project Management"
+    },
+    {
+      "id": "9e5881db",
+      "name": "Application Component"
+    },
+    {
+      "id": "b0f6f900",
+      "name": "Service Catalog"
+    },
+    {
+      "id": "f34c0571",
+      "name": "Add items to a budget plan "
+    },
+    {
+      "id": "edadc916",
+      "name": "GL Account"
+    },
+    {
+      "id": "a9ee62a3",
+      "name": "Create GL account"
+    },
+    {
+      "id": "076276ee",
+      "name": "Staged expenses"
+    },
+    {
+      "id": "cfd31687",
+      "name": "Cleansed expenses"
+    },
+    {
+      "id": "6a230b49",
+      "name": "Groomed expenses"
+    },
+    {
+      "id": "49695135",
+      "name": "View expenses "
+    },
+    {
+      "id": "0d1a6d64",
+      "name": "Business Unit"
+    },
+    {
+      "id": "91c9d084",
+      "name": "Create Business Units "
+    },
+    {
+      "id": "d17ef5eb",
+      "name": "Department"
+    },
+    {
+      "id": "8eb68cb9",
+      "name": "Company"
+    },
+    {
+      "id": "a970de3f",
+      "name": "Default Model"
+    },
+    {
+      "id": "b993bd55",
+      "name": "Project Financials"
+    },
+    {
+      "id": "bd7d45d8",
+      "name": "Account Code Expenses"
+    },
+    {
+      "id": "e843fa9d",
+      "name": "Budget Variance report "
+    },
+    {
+      "id": "dbd78f41",
+      "name": "Inherited budget plan values"
+    },
+    {
+      "id": "bfe922b5",
+      "name": "Overrides"
+    },
+    {
+      "id": "6e4996af",
+      "name": "Budget forecast items"
+    },
+    {
+      "id": "8f92868a",
+      "name": "Operating Target"
+    },
+    {
+      "id": "f414147f",
+      "name": "Capital Target"
+    },
+    {
+      "id": "3ad22a6e",
+      "name": "Currenc"
+    },
+    {
+      "id": "1686d65d",
+      "name": "Target Amount"
+    },
+    {
+      "id": "70ee5b05",
+      "name": "Account Number"
+    },
+    {
+      "id": "3b16c665",
+      "name": "Actual Item Cost"
+    }
+  ],
+  "associations": [
+    {
+      "id": "f056042a",
+      "name": "Composition",
+      "source": "f47e0d68",
+      "target": "8a503796"
+    },
+    {
+      "id": "f594407d",
+      "name": "Composition",
+      "source": "f47e0d68",
+      "target": "075fbf35"
+    },
+    {
+      "id": "69f830ab",
+      "name": "Composition",
+      "source": "f47e0d68",
+      "target": "8aed9f55"
+    },
+    {
+      "id": "a48fbf67",
+      "name": "Composition",
+      "source": "f4ab94d8",
+      "target": "152ed138"
+    },
+    {
+      "id": "a2988c62",
+      "name": "Composition",
+      "source": "f4ab94d8",
+      "target": "8e9c9750"
+    },
+    {
+      "id": "479c7c0f",
+      "name": "Composition",
+      "source": "2ea1db1a",
+      "target": "19ff834b"
+    },
+    {
+      "id": "da87524e",
+      "name": "Composition",
+      "source": "f4ab94d8",
+      "target": "ff894a0a"
+    },
+    {
+      "id": "5ecbfef9",
+      "name": "Composition",
+      "source": "f4ab94d8",
+      "target": "8f42a49a"
+    },
+    {
+      "id": "bca83684",
+      "name": "Assignment",
+      "source": "f4ab94d8",
+      "target": "d9fe1e40"
+    },
+    {
+      "id": "ab1619b4",
+      "name": "Composition",
+      "source": "8e9c9750",
+      "target": "ff894a0a"
+    },
+    {
+      "id": "9e9e5a3e",
+      "name": "Composition",
+      "source": "8e9c9750",
+      "target": "8f42a49a"
+    },
+    {
+      "id": "3bd2742a",
+      "name": "Assignment",
+      "source": "8e9c9750",
+      "target": "d9fe1e40"
+    },
+    {
+      "id": "11ad81b0",
+      "name": "Assignment",
+      "source": "8e9c9750",
+      "target": "02281798"
+    },
+    {
+      "id": "6f300604",
+      "name": "Assignment",
+      "source": "8e9c9750",
+      "target": "b23efb5d"
+    },
+    {
+      "id": "e849b93d",
+      "name": "Assignment",
+      "source": "8e9c9750",
+      "target": "86d83799"
+    },
+    {
+      "id": "0bdac89e",
+      "name": "Assignment",
+      "source": "8e9c9750",
+      "target": "84baf3d1"
+    },
+    {
+      "id": "36bc1a63",
+      "name": "Composition",
+      "source": "b23efb5d",
+      "target": "84baf3d1"
+    },
+    {
+      "id": "b68dc6f9",
+      "name": "Composition",
+      "source": "b23efb5d",
+      "target": "7930a261"
+    },
+    {
+      "id": "629043c3",
+      "name": "Serving",
+      "source": "84baf3d1",
+      "target": "0609e555"
+    },
+    {
+      "id": "951814f3",
+      "name": "Association",
+      "source": "c3601efe",
+      "target": "84baf3d1"
+    },
+    {
+      "id": "c8b6ec8e",
+      "name": "Access",
+      "source": "7930a261",
+      "target": "9da59fe0"
+    },
+    {
+      "id": "02bdbdb7",
+      "name": "Association",
+      "source": "7930a261",
+      "target": "c3601efe"
+    },
+    {
+      "id": "672a367e",
+      "name": "Serving",
+      "source": "7930a261",
+      "target": "0609e555"
+    },
+    {
+      "id": "c97ff7be",
+      "name": "Association",
+      "source": "02281798",
+      "target": "9da59fe0"
+    },
+    {
+      "id": "e122d8f5",
+      "name": "Association",
+      "source": "86d83799",
+      "target": "0a7bd17b"
+    },
+    {
+      "id": "1f6b079c",
+      "name": "Association",
+      "source": "86d83799",
+      "target": "c3601efe"
+    },
+    {
+      "id": "c31fa7b4",
+      "name": "Serving",
+      "source": "02281798",
+      "target": "0609e555"
+    },
+    {
+      "id": "d8201e39",
+      "name": "Access",
+      "source": "02281798",
+      "target": "5e7f7d9f"
+    },
+    {
+      "id": "cf83406a",
+      "name": "Access",
+      "source": "02281798",
+      "target": "c3601efe"
+    },
+    {
+      "id": "5e6d11d7",
+      "name": "Access",
+      "source": "a970de3f",
+      "target": "9da59fe0"
+    },
+    {
+      "id": "9aa9498f",
+      "name": "Serving",
+      "source": "7930a261",
+      "target": "02281798"
+    },
+    {
+      "id": "80019c21",
+      "name": "Composition",
+      "source": "02281798",
+      "target": "545b9b14"
+    },
+    {
+      "id": "72117be1",
+      "name": "Aggregation",
+      "source": "cc29385a",
+      "target": "60d0dd58"
+    },
+    {
+      "id": "bd454e62",
+      "name": "Composition",
+      "source": "60d0dd58",
+      "target": "df557988"
+    },
+    {
+      "id": "bec5d941",
+      "name": "Association",
+      "source": "df557988",
+      "target": "60d0dd58"
+    },
+    {
+      "id": "89c6039b",
+      "name": "Association",
+      "source": "7f089ff2",
+      "target": "df557988"
+    },
+    {
+      "id": "be37fd0f",
+      "name": "Serving",
+      "source": "7f089ff2",
+      "target": "0609e555"
+    },
+    {
+      "id": "4d837bc2",
+      "name": "Serving",
+      "source": "ea54df95",
+      "target": "0609e555"
+    },
+    {
+      "id": "8e2671bb",
+      "name": "Realization",
+      "source": "bfe922b5",
+      "target": "cc29385a"
+    },
+    {
+      "id": "fae505be",
+      "name": "Realization",
+      "source": "dbd78f41",
+      "target": "cc29385a"
+    },
+    {
+      "id": "85027f58",
+      "name": "Realization",
+      "source": "6e4996af",
+      "target": "cc29385a"
+    },
+    {
+      "id": "0169cc62",
+      "name": "Serving",
+      "source": "bfe922b5",
+      "target": "ea54df95"
+    },
+    {
+      "id": "2d80b4da",
+      "name": "Aggregation",
+      "source": "df557988",
+      "target": "60c02ef2"
+    },
+    {
+      "id": "d74c831a",
+      "name": "Association",
+      "source": "60c02ef2",
+      "target": "9e5881db"
+    },
+    {
+      "id": "dc19e767",
+      "name": "Association",
+      "source": "60c02ef2",
+      "target": "61db4962"
+    },
+    {
+      "id": "7e86d80d",
+      "name": "Association",
+      "source": "60c02ef2",
+      "target": "bd988b18"
+    },
+    {
+      "id": "2c27e47c",
+      "name": "Realization",
+      "source": "3b16c665",
+      "target": "60c02ef2"
+    },
+    {
+      "id": "57144229",
+      "name": "Association",
+      "source": "b0f6f900",
+      "target": "df557988"
+    },
+    {
+      "id": "5bfc35c6",
+      "name": "Association",
+      "source": "df557988",
+      "target": "e57b74d1"
+    },
+    {
+      "id": "b87e3f84",
+      "name": "Association",
+      "source": "df557988",
+      "target": "c3601efe"
+    },
+    {
+      "id": "cca20688",
+      "name": "Association",
+      "source": "df557988",
+      "target": "08b505e8"
+    },
+    {
+      "id": "40a6f908",
+      "name": "Flow",
+      "source": "1891a735",
+      "target": "f34c0571"
+    },
+    {
+      "id": "6ee34e6c",
+      "name": "Serving",
+      "source": "f34c0571",
+      "target": "0609e555"
+    },
+    {
+      "id": "36baa0ca",
+      "name": "Association",
+      "source": "f34c0571",
+      "target": "df557988"
+    },
+    {
+      "id": "2aa67545",
+      "name": "Aggregation",
+      "source": "122f2140",
+      "target": "edadc916"
+    },
+    {
+      "id": "3d4e6a38",
+      "name": "Association",
+      "source": "a9ee62a3",
+      "target": "edadc916"
+    },
+    {
+      "id": "c083b7ad",
+      "name": "Serving",
+      "source": "a9ee62a3",
+      "target": "ef73bdc7"
+    },
+    {
+      "id": "a662980c",
+      "name": "Association",
+      "source": "19ff834b",
+      "target": "ff894a0a"
+    },
+    {
+      "id": "bece3011",
+      "name": "Access",
+      "source": "ff894a0a",
+      "target": "076276ee"
+    },
+    {
+      "id": "ffacbf34",
+      "name": "Access",
+      "source": "ff894a0a",
+      "target": "cfd31687"
+    },
+    {
+      "id": "12b1574e",
+      "name": "Access",
+      "source": "ff894a0a",
+      "target": "6a230b49"
+    },
+    {
+      "id": "6da736c9",
+      "name": "Access",
+      "source": "49695135",
+      "target": "122f2140"
+    },
+    {
+      "id": "76a643fa",
+      "name": "Serving",
+      "source": "49695135",
+      "target": "ef73bdc7"
+    },
+    {
+      "id": "1d394f27",
+      "name": "Serving",
+      "source": "91c9d084",
+      "target": "ef73bdc7"
+    },
+    {
+      "id": "c711c9e4",
+      "name": "Association",
+      "source": "c2292107",
+      "target": "0d1a6d64"
+    },
+    {
+      "id": "303f71dd",
+      "name": "Association",
+      "source": "91c9d084",
+      "target": "0d1a6d64"
+    },
+    {
+      "id": "cf2b919b",
+      "name": "Aggregation",
+      "source": "0d1a6d64",
+      "target": "d17ef5eb"
+    },
+    {
+      "id": "a9f7d665",
+      "name": "Association",
+      "source": "03c5d0fc",
+      "target": "1686d65d"
+    },
+    {
+      "id": "8b2b3fe4",
+      "name": "Association",
+      "source": "03c5d0fc",
+      "target": "8f92868a"
+    },
+    {
+      "id": "2a0606c9",
+      "name": "Association",
+      "source": "03c5d0fc",
+      "target": "3ad22a6e"
+    },
+    {
+      "id": "322d9ed7",
+      "name": "Association",
+      "source": "03c5d0fc",
+      "target": "f414147f"
+    },
+    {
+      "id": "5cd44798",
+      "name": "Association",
+      "source": "0d1a6d64",
+      "target": "8eb68cb9"
+    },
+    {
+      "id": "ba2babba",
+      "name": "Serving",
+      "source": "1891a735",
+      "target": "e08c04f4"
+    },
+    {
+      "id": "63e98909",
+      "name": "Serving",
+      "source": "1891a735",
+      "target": "0609e555"
+    },
+    {
+      "id": "bb22cb76",
+      "name": "Serving",
+      "source": "1891a735",
+      "target": "0a7bd17b"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "78346239",
+      "child": "df557988",
+      "parent": "60d0dd58"
+    },
+    {
+      "id": "718e8e3f",
+      "child": "df557988",
+      "parent": "cc29385a"
+    }
+  ]
+}

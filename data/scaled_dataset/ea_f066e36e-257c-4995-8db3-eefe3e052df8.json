@@ -1,0 +1,196 @@
+{
+  "model_id": "ea_f066e36e-257c-4995-8db3-eefe3e052df8",
+  "classes": [
+    {
+      "id": "8fb4ca5c-14b4-47c4-93a2-db346a5547ee",
+      "name": "Skills organisatie back-office leverancier"
+    },
+    {
+      "id": "9e0fb11a-f021-4619-a6da-8b973e0b3783",
+      "name": "Interne & externe observaties"
+    },
+    {
+      "id": "1b603003-60e8-41b8-8b53-b3d8cb549d44",
+      "name": "Interne & externe observaties Afdeling MICT"
+    },
+    {
+      "id": "19a1e9b4-551e-4304-98e6-6bd95f47d78e",
+      "name": "Skills organisatie back-office Leverancier"
+    },
+    {
+      "id": "c04cde4c-a27e-43fa-93a1-491827402ac0",
+      "name": "Interne & Externe Informatie Afdeling MICT"
+    },
+    {
+      "id": "b2db60fb-ac2c-47a4-b14a-f0f9573a664d",
+      "name": "Verwerken rapportage & advies"
+    },
+    {
+      "id": "c7f3ebf4-6c65-4d4d-bd79-9c83a2b5c003",
+      "name": "Overleg voortgang dienstverlening"
+    },
+    {
+      "id": "eb4ec0a1-49b5-4fad-ae34-2c4188a8db8a",
+      "name": "Aanpassing dienstverlening"
+    },
+    {
+      "id": "df2d6267-1b8f-4691-8582-20cb1d8ed5bb",
+      "name": "Afdeling MICT"
+    },
+    {
+      "id": "e80ada30-dfa0-40fb-a4b7-18d37f9f094e",
+      "name": "\u00abFunctionalGoal\u00bb Maximaliseren volledige controle database"
+    },
+    {
+      "id": "f7cdb599-cb3c-4e0e-a316-770cbc0ef224",
+      "name": "\u00abLikelihood\u00bb 1x/ kwartaal"
+    },
+    {
+      "id": "f4eb6429-f111-43dc-b14e-9929f0ee1ae9",
+      "name": "\u00abQuality\u00bb Proactiviteit Leverancier"
+    },
+    {
+      "id": "e1188a2c-af89-4e14-873e-5adeb4a3ee12",
+      "name": "\u00abQuality Assessment\u00bb Laag"
+    },
+    {
+      "id": "c65e61a5-a967-4b99-9ccd-7fc3e79eae53",
+      "name": "\u00abValueExperience\u00bb Contract & Service Level Management"
+    }
+  ],
+  "associations": [
+    {
+      "id": "e8175860-5048-4f2c-9c8c-2b44ae2a756e",
+      "name": "Composition",
+      "source": "c65e61a5-a967-4b99-9ccd-7fc3e79eae53",
+      "target": "b2db60fb-ac2c-47a4-b14a-f0f9573a664d"
+    },
+    {
+      "id": "965a099d-f2ca-4599-aaf3-b2690ac88d38",
+      "name": "Composition",
+      "source": "c65e61a5-a967-4b99-9ccd-7fc3e79eae53",
+      "target": "c7f3ebf4-6c65-4d4d-bd79-9c83a2b5c003"
+    },
+    {
+      "id": "9da93daa-cdbd-49e5-934f-40be0aa26377",
+      "name": "Composition",
+      "source": "c65e61a5-a967-4b99-9ccd-7fc3e79eae53",
+      "target": "eb4ec0a1-49b5-4fad-ae34-2c4188a8db8a"
+    },
+    {
+      "id": "020579fa-055f-4aa7-b8d3-04351dd3170e",
+      "name": "Association",
+      "source": "df2d6267-1b8f-4691-8582-20cb1d8ed5bb",
+      "target": "c65e61a5-a967-4b99-9ccd-7fc3e79eae53"
+    },
+    {
+      "id": "e5ab2e7b-d4b7-4a40-8f70-23745bea62cb",
+      "name": "Association",
+      "source": "e80ada30-dfa0-40fb-a4b7-18d37f9f094e",
+      "target": "c65e61a5-a967-4b99-9ccd-7fc3e79eae53"
+    },
+    {
+      "id": "d4444729-e45a-4119-9003-a58b2f623887",
+      "name": "Association",
+      "source": "f7cdb599-cb3c-4e0e-a316-770cbc0ef224",
+      "target": "c65e61a5-a967-4b99-9ccd-7fc3e79eae53"
+    },
+    {
+      "id": "ed22b2a5-8d62-45e6-8dd7-71336a3bc31a",
+      "name": "Association",
+      "source": "8fb4ca5c-14b4-47c4-93a2-db346a5547ee",
+      "target": "c65e61a5-a967-4b99-9ccd-7fc3e79eae53"
+    },
+    {
+      "id": "b851c94e-cc5e-43a7-8e35-f1d2b984501b",
+      "name": "Triggering",
+      "source": "b2db60fb-ac2c-47a4-b14a-f0f9573a664d",
+      "target": "c7f3ebf4-6c65-4d4d-bd79-9c83a2b5c003"
+    },
+    {
+      "id": "ad772c4e-a2b3-4256-83bd-a57f889d8423",
+      "name": "Triggering",
+      "source": "c7f3ebf4-6c65-4d4d-bd79-9c83a2b5c003",
+      "target": "eb4ec0a1-49b5-4fad-ae34-2c4188a8db8a"
+    },
+    {
+      "id": "cb676d5d-cd7e-42ae-a119-1946f62a9a76",
+      "name": "Association",
+      "source": "f4eb6429-f111-43dc-b14e-9929f0ee1ae9",
+      "target": "e1188a2c-af89-4e14-873e-5adeb4a3ee12"
+    },
+    {
+      "id": "c14bbb01-8f4f-4d0a-9552-f09afd2274cd",
+      "name": "Association",
+      "source": "f4eb6429-f111-43dc-b14e-9929f0ee1ae9",
+      "target": "9e0fb11a-f021-4619-a6da-8b973e0b3783"
+    },
+    {
+      "id": "8b5f82db-eeab-46ee-9287-cfd81b1a7677",
+      "name": "Association",
+      "source": "9e0fb11a-f021-4619-a6da-8b973e0b3783",
+      "target": "b2db60fb-ac2c-47a4-b14a-f0f9573a664d"
+    },
+    {
+      "id": "f0d5415d-8739-40c6-a9dc-23f3d18f0ecd",
+      "name": "Association",
+      "source": "e80ada30-dfa0-40fb-a4b7-18d37f9f094e",
+      "target": "e1188a2c-af89-4e14-873e-5adeb4a3ee12"
+    },
+    {
+      "id": "f9a005e4-dfdd-4665-a5fe-d825af333a11",
+      "name": "Association",
+      "source": "f4eb6429-f111-43dc-b14e-9929f0ee1ae9",
+      "target": "8fb4ca5c-14b4-47c4-93a2-db346a5547ee"
+    },
+    {
+      "id": "af158c18-df96-4899-8793-002ff56404a4",
+      "name": "Association",
+      "source": "19a1e9b4-551e-4304-98e6-6bd95f47d78e",
+      "target": "f4eb6429-f111-43dc-b14e-9929f0ee1ae9"
+    },
+    {
+      "id": "cd988900-e1b1-46da-87ae-4f0565b8b3df",
+      "name": "Association",
+      "source": "f4eb6429-f111-43dc-b14e-9929f0ee1ae9",
+      "target": "1b603003-60e8-41b8-8b53-b3d8cb549d44"
+    },
+    {
+      "id": "15a56a05-3416-4356-bc6e-3293e3c7cec9",
+      "name": "Association",
+      "source": "1b603003-60e8-41b8-8b53-b3d8cb549d44",
+      "target": "b2db60fb-ac2c-47a4-b14a-f0f9573a664d"
+    },
+    {
+      "id": "ff85f95a-5bf7-4f88-9f52-c81d9a9cc4a6",
+      "name": "Association",
+      "source": "f4eb6429-f111-43dc-b14e-9929f0ee1ae9",
+      "target": "c04cde4c-a27e-43fa-93a1-491827402ac0"
+    },
+    {
+      "id": "cf805889-61f6-42c4-91e4-abd3706cb2f3",
+      "name": "Association",
+      "source": "c04cde4c-a27e-43fa-93a1-491827402ac0",
+      "target": "b2db60fb-ac2c-47a4-b14a-f0f9573a664d"
+    },
+    {
+      "id": "9d1d0574-d38a-4949-bd36-1878a3aceeca",
+      "name": "Influence",
+      "source": "c65e61a5-a967-4b99-9ccd-7fc3e79eae53",
+      "target": "e80ada30-dfa0-40fb-a4b7-18d37f9f094e"
+    },
+    {
+      "id": "05121793-b5fc-4d14-ae4c-6f7b92e1ef6c",
+      "name": "Influence",
+      "source": "e1188a2c-af89-4e14-873e-5adeb4a3ee12",
+      "target": "e80ada30-dfa0-40fb-a4b7-18d37f9f094e"
+    },
+    {
+      "id": "d72d8bea-700c-4f5a-a042-028f616af881",
+      "name": "Association",
+      "source": "c04cde4c-a27e-43fa-93a1-491827402ac0",
+      "target": "c65e61a5-a967-4b99-9ccd-7fc3e79eae53"
+    }
+  ],
+  "generalizations": []
+}

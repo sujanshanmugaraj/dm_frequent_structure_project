@@ -1,0 +1,1801 @@
+{
+  "model_id": "ea_i5_91116",
+  "classes": [
+    {
+      "id": "i5_83802",
+      "name": "Aktivoi palvelusetelin/ maksusitoumuksen "
+    },
+    {
+      "id": "i5_83744",
+      "name": "Arvioi tarpeen maksusitoimukselle/ palvelusetelille"
+    },
+    {
+      "id": "i5_83778",
+      "name": "Hyv\u00e4ksyy ja allekirjoittaa p\u00e4\u00e4t\u00f6ksen palvelusetelist\u00e4/ maksusitoumuksesta"
+    },
+    {
+      "id": "i5_83836",
+      "name": "Kirjaa hoito- /palvelupalautteen ja k\u00e4ynnin/palvelun tiedot"
+    },
+    {
+      "id": "i5_83880",
+      "name": "Maksaa ostopalveluista"
+    },
+    {
+      "id": "i5_83914",
+      "name": "Muodostaa palvelusetelin/ maksusitoumuksen "
+    },
+    {
+      "id": "i5_83948",
+      "name": "Saa palvelua tai apuv\u00e4lineen"
+    },
+    {
+      "id": "i5_83972",
+      "name": "Seuraa ostopalveluiden k\u00e4ytt\u00f6\u00e4"
+    },
+    {
+      "id": "i5_84016",
+      "name": "Tarjoaa palvelun tai apuv\u00e4lineen"
+    },
+    {
+      "id": "i5_84040",
+      "name": "Toimittaa lasku- ja maksatustiedot"
+    },
+    {
+      "id": "i5_84074",
+      "name": "Valitsee palveluntuottajan"
+    },
+    {
+      "id": "i5_84108",
+      "name": "Valitsee palveluntuottajan"
+    },
+    {
+      "id": "i5_84228",
+      "name": "Ammattihenkil\u00f6"
+    },
+    {
+      "id": "i5_84272",
+      "name": "Asiakas"
+    },
+    {
+      "id": "i5_84174",
+      "name": "Hyvinvointialue"
+    },
+    {
+      "id": "i5_84326",
+      "name": "Sosiaali- ja terveyspalvelujen tuottaja"
+    },
+    {
+      "id": "i5_84380",
+      "name": "Terveyden- tai sosiaalihuollon ammattihenkil\u00f6"
+    },
+    {
+      "id": "i5_85355",
+      "name": "APTJ"
+    },
+    {
+      "id": "i5_85519",
+      "name": "HR HVA"
+    },
+    {
+      "id": "i5_85261",
+      "name": "Laskujen kierr\u00e4tysj\u00e4rjestelm\u00e4"
+    },
+    {
+      "id": "i5_85187",
+      "name": "Maksatusj\u00e4rjestelm\u00e4"
+    },
+    {
+      "id": "i5_85683",
+      "name": "Ostopalveluiden ja apuv\u00e4lineiden hallinta"
+    },
+    {
+      "id": "i5_85143",
+      "name": "Palveluseteli- ja ostopalveluj\u00e4rjestelm\u00e4"
+    },
+    {
+      "id": "i5_85847",
+      "name": "Taloushallinnon j\u00e4rjestelm\u00e4"
+    },
+    {
+      "id": "i5_84489",
+      "name": "Maksusitoumus ja palvelusetelit"
+    },
+    {
+      "id": "i5_84783",
+      "name": "Laskutus"
+    },
+    {
+      "id": "i5_84467",
+      "name": "Ostopalvelut"
+    },
+    {
+      "id": "i5_84877",
+      "name": "Palkanlaskenta"
+    },
+    {
+      "id": "i5_85099",
+      "name": "Palveluista maksaminen"
+    },
+    {
+      "id": "i5_84627",
+      "name": "Sosiaalihuolto"
+    },
+    {
+      "id": "i5_84513",
+      "name": "Terveydenhuolto"
+    },
+    {
+      "id": "i5_85055",
+      "name": "Ulkoisten palveluiden mahdollistaminen"
+    },
+    {
+      "id": "i5_85045",
+      "name": "APTJ SaaS"
+    },
+    {
+      "id": "i5_85133",
+      "name": "HR ja Taloushallinto palvelut"
+    },
+    {
+      "id": "i5_84719",
+      "name": "Ostopalveluiden ja maksuinstrumenttien hallinta"
+    },
+    {
+      "id": "i5_84971",
+      "name": "Palvelusetelipalvelu"
+    },
+    {
+      "id": "i5_86552",
+      "name": "Active Directory hyvinvointialue"
+    },
+    {
+      "id": "i5_86616",
+      "name": "Laskuhotelli"
+    },
+    {
+      "id": "i5_86658",
+      "name": "Pankkien j\u00e4rjestelm\u00e4t"
+    },
+    {
+      "id": "i5_86680",
+      "name": "Posti messaging"
+    },
+    {
+      "id": "i5_86388",
+      "name": "Raportointij\u00e4rjestelm\u00e4"
+    },
+    {
+      "id": "i5_86722",
+      "name": "Suomi.fi"
+    },
+    {
+      "id": "i5_86766",
+      "name": "APTJ:st\u00e4 henkil\u00f6tietojen haku"
+    },
+    {
+      "id": "i5_86858",
+      "name": "Apuv\u00e4lineiden tili\u00f6intisanomat"
+    },
+    {
+      "id": "i5_86940",
+      "name": "Asiakas- ja potilaskirjeet ja kyselyt sek\u00e4 p\u00e4\u00e4t\u00f6ksien tiedoksiannot"
+    },
+    {
+      "id": "i5_87022",
+      "name": "eLaskut"
+    },
+    {
+      "id": "i5_87104",
+      "name": "hoitopalautteet APTJ:hin"
+    },
+    {
+      "id": "i5_87196",
+      "name": "Kertakirjautuminen"
+    },
+    {
+      "id": "i5_87278",
+      "name": "K\u00e4ytt\u00e4j\u00e4tietokysely"
+    },
+    {
+      "id": "i5_87330",
+      "name": "Laskusanomat hyv\u00e4ksynt\u00e4\u00e4n"
+    },
+    {
+      "id": "i5_87412",
+      "name": "Laskutiedot Taloushallinnosta"
+    },
+    {
+      "id": "i5_87484",
+      "name": "Lyhytaikaiset perhe- ja omaishoitajien palkkiot"
+    },
+    {
+      "id": "i5_87576",
+      "name": "Ostolaskut"
+    },
+    {
+      "id": "i5_87668",
+      "name": "Ostolaskut laskuhotellista laskujen kierr\u00e4tykseen"
+    },
+    {
+      "id": "i5_87750",
+      "name": "Ostopalveluiden laskusanomat"
+    },
+    {
+      "id": "i5_87822",
+      "name": "Ostopalvelup\u00e4\u00e4t\u00f6kset tietoineen"
+    },
+    {
+      "id": "i5_87894",
+      "name": "Potilaan tietojen p\u00e4ivityssanomat (ADT) "
+    },
+    {
+      "id": "i5_87976",
+      "name": "P\u00e4\u00e4t\u00f6sten toteumat"
+    },
+    {
+      "id": "i5_88048",
+      "name": "Tiedot raportointiin"
+    },
+    {
+      "id": "i5_88130",
+      "name": "Tiettyjen asiakkaiden hoitojaksot"
+    },
+    {
+      "id": "i5_88202",
+      "name": "Tunnistautuminen"
+    },
+    {
+      "id": "i5_88274",
+      "name": "Useita yhteyksi\u00e4"
+    },
+    {
+      "id": "i5_88306",
+      "name": "Useita yhteyksi\u00e4"
+    },
+    {
+      "id": "i5_88348",
+      "name": "Useita yhteyksi\u00e4"
+    },
+    {
+      "id": "i5_90169",
+      "name": "ADT-A28 Lis\u00e4\u00e4 henkil\u00f6n tietoja"
+    },
+    {
+      "id": "i5_90193",
+      "name": "ADT-A31 P\u00e4ivit\u00e4 henkil\u00f6n tietoja"
+    },
+    {
+      "id": "i5_90073",
+      "name": "ADT-A39 Yhdist\u00e4 henkil\u00f6 - ulkoinen tunniste"
+    },
+    {
+      "id": "i5_89439",
+      "name": "ADT-A46 Muuta ulkoinen henkil\u00f6tunniste"
+    },
+    {
+      "id": "i5_89585",
+      "name": "ADT-A47 Muuta potilastunniste"
+    },
+    {
+      "id": "i5_90215",
+      "name": "Apuv\u00e4lineiden tili\u00f6intitiedot"
+    },
+    {
+      "id": "i5_89767",
+      "name": "Asiakas/potilastieto"
+    },
+    {
+      "id": "i5_90121",
+      "name": "Henkil\u00f6tiedot-kysely QRY-A19"
+    },
+    {
+      "id": "i5_90145",
+      "name": "Henkil\u00f6tiedot-vastaus ADR-A19"
+    },
+    {
+      "id": "i5_89281",
+      "name": "Kertakirjautumistieto"
+    },
+    {
+      "id": "i5_89811",
+      "name": "Kustannustiedot"
+    },
+    {
+      "id": "i5_89511",
+      "name": "K\u00e4ytt\u00e4j\u00e4tieto"
+    },
+    {
+      "id": "i5_89713",
+      "name": "Laskusanoma pakolliset tiedot"
+    },
+    {
+      "id": "i5_89345",
+      "name": "Laskutustiedot"
+    },
+    {
+      "id": "i5_89115",
+      "name": "maksusitoumus"
+    },
+    {
+      "id": "i5_90263",
+      "name": "Ostolasku"
+    },
+    {
+      "id": "i5_90097",
+      "name": "Ostopalveluiden raportointitiedot"
+    },
+    {
+      "id": "i5_90003",
+      "name": "Ostopalvelun hoitopalaute"
+    },
+    {
+      "id": "i5_90239",
+      "name": "Ostopalvelup\u00e4\u00e4t\u00f6s"
+    },
+    {
+      "id": "i5_89939",
+      "name": "Palkkiot"
+    },
+    {
+      "id": "i5_89659",
+      "name": "Palveluseteli"
+    },
+    {
+      "id": "i5_90027",
+      "name": "Potilaskirjeet ja kyselyt"
+    },
+    {
+      "id": "i5_90051",
+      "name": "P\u00e4\u00e4t\u00f6sten toteumat"
+    },
+    {
+      "id": "i5_89875",
+      "name": "Suoritustiedot"
+    },
+    {
+      "id": "i5_89209",
+      "name": "TEAPPSXML/Finvoice"
+    },
+    {
+      "id": "i5_90495",
+      "name": "Sopimushallinta"
+    },
+    {
+      "id": "i5_91207",
+      "name": "Ammattihenkil\u00f6"
+    },
+    {
+      "id": "i5_91711",
+      "name": "Apuv\u00e4line"
+    },
+    {
+      "id": "i5_91231",
+      "name": "Asiakas"
+    },
+    {
+      "id": "i5_91255",
+      "name": "Asiakastieto"
+    },
+    {
+      "id": "i5_91279",
+      "name": "Henkil\u00f6tieto"
+    },
+    {
+      "id": "i5_91303",
+      "name": "Hyvinvointialue"
+    },
+    {
+      "id": "i5_91135",
+      "name": "Hyvinvointialuekonsernitoimijan palvelutuotanto"
+    },
+    {
+      "id": "i5_91327",
+      "name": "Hyvinvointitieto"
+    },
+    {
+      "id": "i5_91159",
+      "name": "Maksusitoumuksen asiakasmaksu"
+    },
+    {
+      "id": "i5_91687",
+      "name": "Maksusitoumus"
+    },
+    {
+      "id": "i5_91351",
+      "name": "Ostolasku"
+    },
+    {
+      "id": "i5_91375",
+      "name": "Ostopalvelu"
+    },
+    {
+      "id": "i5_91735",
+      "name": "Ostopalvelutapahtuma"
+    },
+    {
+      "id": "i5_91399",
+      "name": "Palvelu"
+    },
+    {
+      "id": "i5_91423",
+      "name": "Palvelunantaja"
+    },
+    {
+      "id": "i5_91447",
+      "name": "Palvelunj\u00e4rjest\u00e4j\u00e4"
+    },
+    {
+      "id": "i5_91471",
+      "name": "Palveluntoteuttaja"
+    },
+    {
+      "id": "i5_91495",
+      "name": "Palveluntuottaja"
+    },
+    {
+      "id": "i5_91519",
+      "name": "Palveluseteli"
+    },
+    {
+      "id": "i5_91183",
+      "name": "Palvelusetelin omavastuuosuus"
+    },
+    {
+      "id": "i5_91543",
+      "name": "Palvelutarpeen arvio"
+    },
+    {
+      "id": "i5_91567",
+      "name": "Palvelutarve"
+    },
+    {
+      "id": "i5_91591",
+      "name": "Potilastieto"
+    },
+    {
+      "id": "i5_91615",
+      "name": "Tapahtumatiedot"
+    },
+    {
+      "id": "i5_91639",
+      "name": "Terveyden- tai sosiaalihuollon ammattihenkil\u00f6"
+    },
+    {
+      "id": "i5_91663",
+      "name": "Varallisuus"
+    },
+    {
+      "id": "i5_93708",
+      "name": "APTJ SaaS"
+    },
+    {
+      "id": "i5_93698",
+      "name": "HR ja Taloushallinto palvelut"
+    },
+    {
+      "id": "i5_93812",
+      "name": "HVA DMZ"
+    },
+    {
+      "id": "i5_93638",
+      "name": "HVA MPLS-verkko"
+    },
+    {
+      "id": "i5_93822",
+      "name": "Internet"
+    },
+    {
+      "id": "i5_93738",
+      "name": "LAN"
+    },
+    {
+      "id": "i5_93758",
+      "name": "WLAN"
+    },
+    {
+      "id": "i5_93688",
+      "name": "HVA palvelimet"
+    },
+    {
+      "id": "i5_93658",
+      "name": "Hyvinvointialue"
+    },
+    {
+      "id": "i5_93790",
+      "name": "Toimipisteet"
+    },
+    {
+      "id": "i5_93832",
+      "name": "HVA ORG palomuuri"
+    },
+    {
+      "id": "i5_93728",
+      "name": "Internet palomuuri (operaattori)"
+    },
+    {
+      "id": "i5_93678",
+      "name": "Operaattorin palomuuri (palveluntarjoajat)"
+    },
+    {
+      "id": "i5_93748",
+      "name": "Palomuuri sis\u00e4verkko"
+    },
+    {
+      "id": "i5_93842",
+      "name": "Toimittaja A palomuuri"
+    },
+    {
+      "id": "i5_93852",
+      "name": "Toimittaja C palomuuri"
+    },
+    {
+      "id": "i5_93862",
+      "name": "HVA Internet-yhteys 2Gb"
+    },
+    {
+      "id": "i5_93872",
+      "name": "HVA VPN yhteyslinkki"
+    },
+    {
+      "id": "i5_93648",
+      "name": "Toimittajayhteydet/huoltoyhteydet, Ipsec/SSL VPN. LAN2LAN VPN & Client VPN"
+    },
+    {
+      "id": "i5_93668",
+      "name": "Toimittajien huoltoyhteydet SSL VPN"
+    },
+    {
+      "id": "i5_93718",
+      "name": "HVA VPN-palvelu"
+    }
+  ],
+  "associations": [
+    {
+      "id": "i5_85951",
+      "name": "Realization",
+      "source": "i5_84489",
+      "target": "i5_85055"
+    },
+    {
+      "id": "i5_85963",
+      "name": "Realization",
+      "source": "i5_84489",
+      "target": "i5_85099"
+    },
+    {
+      "id": "i5_85975",
+      "name": "Serving",
+      "source": "i5_84513",
+      "target": "i5_85355"
+    },
+    {
+      "id": "i5_85987",
+      "name": "Serving",
+      "source": "i5_84627",
+      "target": "i5_85355"
+    },
+    {
+      "id": "i5_85999",
+      "name": "Serving",
+      "source": "i5_84783",
+      "target": "i5_85261"
+    },
+    {
+      "id": "i5_86011",
+      "name": "Serving",
+      "source": "i5_84877",
+      "target": "i5_85519"
+    },
+    {
+      "id": "i5_86023",
+      "name": "Serving",
+      "source": "i5_84513",
+      "target": "i5_85683"
+    },
+    {
+      "id": "i5_86035",
+      "name": "Serving",
+      "source": "i5_84627",
+      "target": "i5_85683"
+    },
+    {
+      "id": "i5_86047",
+      "name": "Serving",
+      "source": "i5_84783",
+      "target": "i5_85847"
+    },
+    {
+      "id": "i5_86059",
+      "name": "Serving",
+      "source": "i5_84783",
+      "target": "i5_85187"
+    },
+    {
+      "id": "i5_86071",
+      "name": "Serving",
+      "source": "i5_84783",
+      "target": "i5_85683"
+    },
+    {
+      "id": "i5_86083",
+      "name": "Serving",
+      "source": "i5_84719",
+      "target": "i5_84489"
+    },
+    {
+      "id": "i5_86095",
+      "name": "Serving",
+      "source": "i5_84971",
+      "target": "i5_84489"
+    },
+    {
+      "id": "i5_86107",
+      "name": "Serving",
+      "source": "i5_85133",
+      "target": "i5_84489"
+    },
+    {
+      "id": "i5_86119",
+      "name": "Serving",
+      "source": "i5_85045",
+      "target": "i5_84489"
+    },
+    {
+      "id": "i5_86131",
+      "name": "Serving",
+      "source": "i5_85187",
+      "target": "i5_85133"
+    },
+    {
+      "id": "i5_86145",
+      "name": "Serving",
+      "source": "i5_85261",
+      "target": "i5_85133"
+    },
+    {
+      "id": "i5_86159",
+      "name": "Serving",
+      "source": "i5_84467",
+      "target": "i5_84174"
+    },
+    {
+      "id": "i5_86173",
+      "name": "Serving",
+      "source": "i5_85355",
+      "target": "i5_85045"
+    },
+    {
+      "id": "i5_86187",
+      "name": "Serving",
+      "source": "i5_84467",
+      "target": "i5_84272"
+    },
+    {
+      "id": "i5_86201",
+      "name": "Serving",
+      "source": "i5_85683",
+      "target": "i5_84719"
+    },
+    {
+      "id": "i5_86215",
+      "name": "Serving",
+      "source": "i5_85519",
+      "target": "i5_85133"
+    },
+    {
+      "id": "i5_86229",
+      "name": "Serving",
+      "source": "i5_85847",
+      "target": "i5_85133"
+    },
+    {
+      "id": "i5_86243",
+      "name": "Serving",
+      "source": "i5_84467",
+      "target": "i5_84326"
+    },
+    {
+      "id": "i5_86257",
+      "name": "Serving",
+      "source": "i5_85143",
+      "target": "i5_84971"
+    },
+    {
+      "id": "i5_88400",
+      "name": "Triggering",
+      "source": "i5_85683",
+      "target": "i5_87484"
+    },
+    {
+      "id": "i5_88412",
+      "name": "Triggering",
+      "source": "i5_87484",
+      "target": "i5_85519"
+    },
+    {
+      "id": "i5_88424",
+      "name": "Triggering",
+      "source": "i5_85683",
+      "target": "i5_87104"
+    },
+    {
+      "id": "i5_88436",
+      "name": "Triggering",
+      "source": "i5_87104",
+      "target": "i5_85355"
+    },
+    {
+      "id": "i5_88448",
+      "name": "Triggering",
+      "source": "i5_85355",
+      "target": "i5_87894"
+    },
+    {
+      "id": "i5_88460",
+      "name": "Triggering",
+      "source": "i5_87894",
+      "target": "i5_85683"
+    },
+    {
+      "id": "i5_88472",
+      "name": "Triggering",
+      "source": "i5_85683",
+      "target": "i5_86766"
+    },
+    {
+      "id": "i5_88484",
+      "name": "Triggering",
+      "source": "i5_86766",
+      "target": "i5_85355"
+    },
+    {
+      "id": "i5_88496",
+      "name": "Triggering",
+      "source": "i5_85355",
+      "target": "i5_87196"
+    },
+    {
+      "id": "i5_88508",
+      "name": "Triggering",
+      "source": "i5_87196",
+      "target": "i5_85683"
+    },
+    {
+      "id": "i5_88520",
+      "name": "Triggering",
+      "source": "i5_85355",
+      "target": "i5_88130"
+    },
+    {
+      "id": "i5_88532",
+      "name": "Triggering",
+      "source": "i5_88130",
+      "target": "i5_85683"
+    },
+    {
+      "id": "i5_88544",
+      "name": "Triggering",
+      "source": "i5_85683",
+      "target": "i5_87278"
+    },
+    {
+      "id": "i5_88556",
+      "name": "Triggering",
+      "source": "i5_87278",
+      "target": "i5_86552"
+    },
+    {
+      "id": "i5_88568",
+      "name": "Triggering",
+      "source": "i5_86388",
+      "target": "i5_88048"
+    },
+    {
+      "id": "i5_88580",
+      "name": "Triggering",
+      "source": "i5_88048",
+      "target": "i5_85683"
+    },
+    {
+      "id": "i5_88592",
+      "name": "Triggering",
+      "source": "i5_85683",
+      "target": "i5_87822"
+    },
+    {
+      "id": "i5_88604",
+      "name": "Triggering",
+      "source": "i5_87822",
+      "target": "i5_85143"
+    },
+    {
+      "id": "i5_88616",
+      "name": "Triggering",
+      "source": "i5_85143",
+      "target": "i5_87976"
+    },
+    {
+      "id": "i5_88628",
+      "name": "Triggering",
+      "source": "i5_87976",
+      "target": "i5_85683"
+    },
+    {
+      "id": "i5_88640",
+      "name": "Triggering",
+      "source": "i5_85847",
+      "target": "i5_87412"
+    },
+    {
+      "id": "i5_88652",
+      "name": "Triggering",
+      "source": "i5_87412",
+      "target": "i5_86616"
+    },
+    {
+      "id": "i5_88664",
+      "name": "Triggering",
+      "source": "i5_85261",
+      "target": "i5_87576"
+    },
+    {
+      "id": "i5_88676",
+      "name": "Triggering",
+      "source": "i5_87576",
+      "target": "i5_85847"
+    },
+    {
+      "id": "i5_88688",
+      "name": "Triggering",
+      "source": "i5_86616",
+      "target": "i5_87022"
+    },
+    {
+      "id": "i5_88700",
+      "name": "Triggering",
+      "source": "i5_87022",
+      "target": "i5_85847"
+    },
+    {
+      "id": "i5_88712",
+      "name": "Triggering",
+      "source": "i5_85187",
+      "target": "i5_88274"
+    },
+    {
+      "id": "i5_88724",
+      "name": "Triggering",
+      "source": "i5_88274",
+      "target": "i5_86658"
+    },
+    {
+      "id": "i5_88736",
+      "name": "Triggering",
+      "source": "i5_85261",
+      "target": "i5_87750"
+    },
+    {
+      "id": "i5_88748",
+      "name": "Triggering",
+      "source": "i5_87750",
+      "target": "i5_85683"
+    },
+    {
+      "id": "i5_88760",
+      "name": "Triggering",
+      "source": "i5_85683",
+      "target": "i5_87330"
+    },
+    {
+      "id": "i5_88772",
+      "name": "Triggering",
+      "source": "i5_87330",
+      "target": "i5_85261"
+    },
+    {
+      "id": "i5_88784",
+      "name": "Triggering",
+      "source": "i5_85683",
+      "target": "i5_86940"
+    },
+    {
+      "id": "i5_88796",
+      "name": "Triggering",
+      "source": "i5_86940",
+      "target": "i5_86680"
+    },
+    {
+      "id": "i5_88808",
+      "name": "Triggering",
+      "source": "i5_85683",
+      "target": "i5_86858"
+    },
+    {
+      "id": "i5_88820",
+      "name": "Triggering",
+      "source": "i5_86858",
+      "target": "i5_85261"
+    },
+    {
+      "id": "i5_88832",
+      "name": "Triggering",
+      "source": "i5_86616",
+      "target": "i5_87668"
+    },
+    {
+      "id": "i5_88844",
+      "name": "Triggering",
+      "source": "i5_87668",
+      "target": "i5_85261"
+    },
+    {
+      "id": "i5_88856",
+      "name": "Triggering",
+      "source": "i5_85519",
+      "target": "i5_88306"
+    },
+    {
+      "id": "i5_88868",
+      "name": "Triggering",
+      "source": "i5_88306",
+      "target": "i5_85187"
+    },
+    {
+      "id": "i5_88880",
+      "name": "Triggering",
+      "source": "i5_85143",
+      "target": "i5_88202"
+    },
+    {
+      "id": "i5_88892",
+      "name": "Triggering",
+      "source": "i5_88202",
+      "target": "i5_86722"
+    },
+    {
+      "id": "i5_88904",
+      "name": "Triggering",
+      "source": "i5_85847",
+      "target": "i5_88348"
+    },
+    {
+      "id": "i5_88916",
+      "name": "Triggering",
+      "source": "i5_88348",
+      "target": "i5_85187"
+    },
+    {
+      "id": "i5_90297",
+      "name": "Aggregation",
+      "source": "i5_89209",
+      "target": "i5_90215"
+    },
+    {
+      "id": "i5_90311",
+      "name": "Aggregation",
+      "source": "i5_89209",
+      "target": "i5_90263"
+    },
+    {
+      "id": "i5_90325",
+      "name": "Aggregation",
+      "source": "i5_89209",
+      "target": "i5_89345"
+    },
+    {
+      "id": "i5_90339",
+      "name": "Aggregation",
+      "source": "i5_90097",
+      "target": "i5_89875"
+    },
+    {
+      "id": "i5_90353",
+      "name": "Aggregation",
+      "source": "i5_90097",
+      "target": "i5_89767"
+    },
+    {
+      "id": "i5_90367",
+      "name": "Aggregation",
+      "source": "i5_90097",
+      "target": "i5_89811"
+    },
+    {
+      "id": "i5_90381",
+      "name": "Aggregation",
+      "source": "i5_89209",
+      "target": "i5_89713"
+    },
+    {
+      "id": "i5_90395",
+      "name": "Aggregation",
+      "source": "i5_90239",
+      "target": "i5_89115"
+    },
+    {
+      "id": "i5_90409",
+      "name": "Aggregation",
+      "source": "i5_89115",
+      "target": "i5_89659"
+    },
+    {
+      "id": "i5_90604",
+      "name": "Flow",
+      "source": "i5_83914",
+      "target": "i5_83778"
+    },
+    {
+      "id": "i5_90632",
+      "name": "Flow",
+      "source": "i5_84016",
+      "target": "i5_83948"
+    },
+    {
+      "id": "i5_90648",
+      "name": "Flow",
+      "source": "i5_84016",
+      "target": "i5_83836"
+    },
+    {
+      "id": "i5_90686",
+      "name": "Flow",
+      "source": "i5_83778",
+      "target": "i5_84074"
+    },
+    {
+      "id": "i5_90724",
+      "name": "Flow",
+      "source": "i5_84040",
+      "target": "i5_83880"
+    },
+    {
+      "id": "i5_90762",
+      "name": "Flow",
+      "source": "i5_83880",
+      "target": "i5_84040"
+    },
+    {
+      "id": "i5_90788",
+      "name": "Flow",
+      "source": "i5_83778",
+      "target": "i5_84108"
+    },
+    {
+      "id": "i5_90826",
+      "name": "Flow",
+      "source": "i5_84016",
+      "target": "i5_83948"
+    },
+    {
+      "id": "i5_90854",
+      "name": "Flow",
+      "source": "i5_83802",
+      "target": "i5_84016"
+    },
+    {
+      "id": "i5_90882",
+      "name": "Flow",
+      "source": "i5_83880",
+      "target": "i5_83972"
+    },
+    {
+      "id": "i5_90920",
+      "name": "Flow",
+      "source": "i5_83914",
+      "target": "i5_83744"
+    },
+    {
+      "id": "i5_90948",
+      "name": "Flow",
+      "source": "i5_84016",
+      "target": "i5_84040"
+    },
+    {
+      "id": "i5_90974",
+      "name": "Flow",
+      "source": "i5_83744",
+      "target": "i5_83914"
+    },
+    {
+      "id": "i5_91002",
+      "name": "Triggering",
+      "source": "i5_84074",
+      "target": "i5_83802"
+    },
+    {
+      "id": "i5_91030",
+      "name": "Triggering",
+      "source": "i5_84108",
+      "target": "i5_83802"
+    },
+    {
+      "id": "i5_91759",
+      "name": "Aggregation",
+      "source": "i5_91303",
+      "target": "i5_91639"
+    },
+    {
+      "id": "i5_91773",
+      "name": "Aggregation",
+      "source": "i5_91303",
+      "target": "i5_91207"
+    },
+    {
+      "id": "i5_91787",
+      "name": "Aggregation",
+      "source": "i5_91231",
+      "target": "i5_91519"
+    },
+    {
+      "id": "i5_91801",
+      "name": "Aggregation",
+      "source": "i5_91231",
+      "target": "i5_91279"
+    },
+    {
+      "id": "i5_91815",
+      "name": "Aggregation",
+      "source": "i5_90097",
+      "target": "i5_90003"
+    },
+    {
+      "id": "i5_91829",
+      "name": "Aggregation",
+      "source": "i5_90097",
+      "target": "i5_91351"
+    },
+    {
+      "id": "i5_91951",
+      "name": "Association",
+      "source": "i5_91471",
+      "target": "i5_91495"
+    },
+    {
+      "id": "i5_91969",
+      "name": "Association",
+      "source": "i5_91447",
+      "target": "i5_91495"
+    },
+    {
+      "id": "i5_91987",
+      "name": "Association",
+      "source": "i5_91231",
+      "target": "i5_91543"
+    },
+    {
+      "id": "i5_92005",
+      "name": "Association",
+      "source": "i5_91303",
+      "target": "i5_91135"
+    },
+    {
+      "id": "i5_92023",
+      "name": "Association",
+      "source": "i5_91399",
+      "target": "i5_91567"
+    },
+    {
+      "id": "i5_92041",
+      "name": "Association",
+      "source": "i5_91687",
+      "target": "i5_91375"
+    },
+    {
+      "id": "i5_92059",
+      "name": "Association",
+      "source": "i5_91399",
+      "target": "i5_91543"
+    },
+    {
+      "id": "i5_92077",
+      "name": "Association",
+      "source": "i5_91543",
+      "target": "i5_91567"
+    },
+    {
+      "id": "i5_92095",
+      "name": "Association",
+      "source": "i5_91231",
+      "target": "i5_91567"
+    },
+    {
+      "id": "i5_92113",
+      "name": "Association",
+      "source": "i5_91711",
+      "target": "i5_90215"
+    },
+    {
+      "id": "i5_92131",
+      "name": "Association",
+      "source": "i5_91375",
+      "target": "i5_90003"
+    },
+    {
+      "id": "i5_92149",
+      "name": "Association",
+      "source": "i5_91279",
+      "target": "i5_90003"
+    },
+    {
+      "id": "i5_92167",
+      "name": "Association",
+      "source": "i5_91519",
+      "target": "i5_91183"
+    },
+    {
+      "id": "i5_92185",
+      "name": "Association",
+      "source": "i5_91159",
+      "target": "i5_91687"
+    },
+    {
+      "id": "i5_92203",
+      "name": "Association",
+      "source": "i5_91375",
+      "target": "i5_91735"
+    },
+    {
+      "id": "i5_92221",
+      "name": "Association",
+      "source": "i5_91711",
+      "target": "i5_91375"
+    },
+    {
+      "id": "i5_92239",
+      "name": "Association",
+      "source": "i5_91279",
+      "target": "i5_91135"
+    },
+    {
+      "id": "i5_92257",
+      "name": "Association",
+      "source": "i5_91399",
+      "target": "i5_91447"
+    },
+    {
+      "id": "i5_92275",
+      "name": "Association",
+      "source": "i5_90003",
+      "target": "i5_91495"
+    },
+    {
+      "id": "i5_92293",
+      "name": "Association",
+      "source": "i5_91279",
+      "target": "i5_91471"
+    },
+    {
+      "id": "i5_92311",
+      "name": "Association",
+      "source": "i5_91351",
+      "target": "i5_91495"
+    },
+    {
+      "id": "i5_92329",
+      "name": "Association",
+      "source": "i5_91351",
+      "target": "i5_91375"
+    },
+    {
+      "id": "i5_92347",
+      "name": "Association",
+      "source": "i5_91135",
+      "target": "i5_91351"
+    },
+    {
+      "id": "i5_92365",
+      "name": "Association",
+      "source": "i5_91231",
+      "target": "i5_91663"
+    },
+    {
+      "id": "i5_92383",
+      "name": "Association",
+      "source": "i5_91303",
+      "target": "i5_91447"
+    },
+    {
+      "id": "i5_92401",
+      "name": "Association",
+      "source": "i5_91135",
+      "target": "i5_91423"
+    },
+    {
+      "id": "i5_92419",
+      "name": "Association",
+      "source": "i5_91231",
+      "target": "i5_91471"
+    },
+    {
+      "id": "i5_92437",
+      "name": "Association",
+      "source": "i5_91231",
+      "target": "i5_91399"
+    },
+    {
+      "id": "i5_92455",
+      "name": "Association",
+      "source": "i5_91399",
+      "target": "i5_91471"
+    },
+    {
+      "id": "i5_92473",
+      "name": "Association",
+      "source": "i5_91399",
+      "target": "i5_91495"
+    },
+    {
+      "id": "i5_92491",
+      "name": "Association",
+      "source": "i5_91183",
+      "target": "i5_91663"
+    },
+    {
+      "id": "i5_92509",
+      "name": "Association",
+      "source": "i5_91159",
+      "target": "i5_91663"
+    },
+    {
+      "id": "i5_92717",
+      "name": "Aggregation",
+      "source": "i5_90097",
+      "target": "i5_89875"
+    },
+    {
+      "id": "i5_92731",
+      "name": "Aggregation",
+      "source": "i5_90097",
+      "target": "i5_89767"
+    },
+    {
+      "id": "i5_92745",
+      "name": "Aggregation",
+      "source": "i5_90097",
+      "target": "i5_89811"
+    },
+    {
+      "id": "i5_92792",
+      "name": "Association",
+      "source": "i5_84272",
+      "target": "i5_84174"
+    },
+    {
+      "id": "i5_92812",
+      "name": "Association",
+      "source": "i5_84174",
+      "target": "i5_84326"
+    },
+    {
+      "id": "i5_92832",
+      "name": "Association",
+      "source": "i5_84174",
+      "target": "i5_84326"
+    },
+    {
+      "id": "i5_92850",
+      "name": "Association",
+      "source": "i5_84272",
+      "target": "i5_84326"
+    },
+    {
+      "id": "i5_92938",
+      "name": "Flow",
+      "source": "i5_84326",
+      "target": "i5_84272"
+    },
+    {
+      "id": "i5_92954",
+      "name": "Flow",
+      "source": "i5_84326",
+      "target": "i5_84174"
+    },
+    {
+      "id": "i5_92992",
+      "name": "Flow",
+      "source": "i5_84228",
+      "target": "i5_84272"
+    },
+    {
+      "id": "i5_93030",
+      "name": "Flow",
+      "source": "i5_84174",
+      "target": "i5_84326"
+    },
+    {
+      "id": "i5_93046",
+      "name": "Flow",
+      "source": "i5_84174",
+      "target": "i5_84326"
+    },
+    {
+      "id": "i5_93074",
+      "name": "Flow",
+      "source": "i5_84272",
+      "target": "i5_84380"
+    },
+    {
+      "id": "i5_93102",
+      "name": "Flow",
+      "source": "i5_84326",
+      "target": "i5_84174"
+    },
+    {
+      "id": "i5_93140",
+      "name": "Flow",
+      "source": "i5_84380",
+      "target": "i5_84228"
+    },
+    {
+      "id": "i5_93178",
+      "name": "Flow",
+      "source": "i5_84272",
+      "target": "i5_84326"
+    },
+    {
+      "id": "i5_93206",
+      "name": "Flow",
+      "source": "i5_84326",
+      "target": "i5_84272"
+    },
+    {
+      "id": "i5_93289",
+      "name": "Serving",
+      "source": "i5_84513",
+      "target": "i5_83744"
+    },
+    {
+      "id": "i5_93301",
+      "name": "Serving",
+      "source": "i5_84627",
+      "target": "i5_83744"
+    },
+    {
+      "id": "i5_93313",
+      "name": "Serving",
+      "source": "i5_90495",
+      "target": "i5_83914"
+    },
+    {
+      "id": "i5_93325",
+      "name": "Serving",
+      "source": "i5_84513",
+      "target": "i5_83914"
+    },
+    {
+      "id": "i5_93337",
+      "name": "Serving",
+      "source": "i5_84627",
+      "target": "i5_83914"
+    },
+    {
+      "id": "i5_93349",
+      "name": "Serving",
+      "source": "i5_84513",
+      "target": "i5_83778"
+    },
+    {
+      "id": "i5_93361",
+      "name": "Serving",
+      "source": "i5_84627",
+      "target": "i5_83778"
+    },
+    {
+      "id": "i5_93373",
+      "name": "Serving",
+      "source": "i5_84513",
+      "target": "i5_83836"
+    },
+    {
+      "id": "i5_93385",
+      "name": "Serving",
+      "source": "i5_84627",
+      "target": "i5_83836"
+    },
+    {
+      "id": "i5_93397",
+      "name": "Serving",
+      "source": "i5_84877",
+      "target": "i5_84040"
+    },
+    {
+      "id": "i5_93409",
+      "name": "Serving",
+      "source": "i5_84783",
+      "target": "i5_84040"
+    },
+    {
+      "id": "i5_93421",
+      "name": "Serving",
+      "source": "i5_84783",
+      "target": "i5_83880"
+    },
+    {
+      "id": "i5_93433",
+      "name": "Serving",
+      "source": "i5_84877",
+      "target": "i5_83880"
+    },
+    {
+      "id": "i5_93445",
+      "name": "Serving",
+      "source": "i5_84783",
+      "target": "i5_83972"
+    },
+    {
+      "id": "i5_93457",
+      "name": "Serving",
+      "source": "i5_84627",
+      "target": "i5_84074"
+    },
+    {
+      "id": "i5_93469",
+      "name": "Serving",
+      "source": "i5_84627",
+      "target": "i5_84108"
+    },
+    {
+      "id": "i5_93481",
+      "name": "Serving",
+      "source": "i5_84513",
+      "target": "i5_84074"
+    },
+    {
+      "id": "i5_93493",
+      "name": "Serving",
+      "source": "i5_84513",
+      "target": "i5_84108"
+    },
+    {
+      "id": "i5_93505",
+      "name": "Serving",
+      "source": "i5_84627",
+      "target": "i5_84040"
+    },
+    {
+      "id": "i5_93517",
+      "name": "Serving",
+      "source": "i5_84513",
+      "target": "i5_84040"
+    },
+    {
+      "id": "i5_93529",
+      "name": "Serving",
+      "source": "i5_90495",
+      "target": "i5_83972"
+    },
+    {
+      "id": "i5_93882",
+      "name": "Aggregation",
+      "source": "i5_93658",
+      "target": "i5_93688"
+    },
+    {
+      "id": "i5_93894",
+      "name": "Composition",
+      "source": "i5_93658",
+      "target": "i5_93790"
+    },
+    {
+      "id": "i5_93906",
+      "name": "Realization",
+      "source": "i5_93812",
+      "target": "i5_93872"
+    },
+    {
+      "id": "i5_93918",
+      "name": "Realization",
+      "source": "i5_93872",
+      "target": "i5_93718"
+    },
+    {
+      "id": "i5_93930",
+      "name": "Serving",
+      "source": "i5_93708",
+      "target": "i5_85355"
+    },
+    {
+      "id": "i5_93942",
+      "name": "Serving",
+      "source": "i5_93698",
+      "target": "i5_85519"
+    },
+    {
+      "id": "i5_93954",
+      "name": "Serving",
+      "source": "i5_93698",
+      "target": "i5_85261"
+    },
+    {
+      "id": "i5_93966",
+      "name": "Serving",
+      "source": "i5_93698",
+      "target": "i5_85187"
+    },
+    {
+      "id": "i5_93978",
+      "name": "Serving",
+      "source": "i5_93698",
+      "target": "i5_85847"
+    },
+    {
+      "id": "i5_93990",
+      "name": "Serving",
+      "source": "i5_93688",
+      "target": "i5_86552"
+    },
+    {
+      "id": "i5_94002",
+      "name": "Serving",
+      "source": "i5_93688",
+      "target": "i5_85683"
+    },
+    {
+      "id": "i5_94014",
+      "name": "Serving",
+      "source": "i5_93688",
+      "target": "i5_86388"
+    },
+    {
+      "id": "i5_94038",
+      "name": "Association",
+      "source": "i5_93638",
+      "target": "i5_93678"
+    },
+    {
+      "id": "i5_94054",
+      "name": "Association",
+      "source": "i5_93638",
+      "target": "i5_93862"
+    },
+    {
+      "id": "i5_94070",
+      "name": "Association",
+      "source": "i5_93822",
+      "target": "i5_85143"
+    },
+    {
+      "id": "i5_94086",
+      "name": "Association",
+      "source": "i5_93738",
+      "target": "i5_93688"
+    },
+    {
+      "id": "i5_94102",
+      "name": "Association",
+      "source": "i5_93832",
+      "target": "i5_93812"
+    },
+    {
+      "id": "i5_94118",
+      "name": "Association",
+      "source": "i5_93832",
+      "target": "i5_93638"
+    },
+    {
+      "id": "i5_94134",
+      "name": "Association",
+      "source": "i5_93832",
+      "target": "i5_93748"
+    },
+    {
+      "id": "i5_94150",
+      "name": "Association",
+      "source": "i5_93832",
+      "target": "i5_93668"
+    },
+    {
+      "id": "i5_94166",
+      "name": "Association",
+      "source": "i5_93728",
+      "target": "i5_93822"
+    },
+    {
+      "id": "i5_94182",
+      "name": "Association",
+      "source": "i5_93748",
+      "target": "i5_93738"
+    },
+    {
+      "id": "i5_94198",
+      "name": "Association",
+      "source": "i5_93748",
+      "target": "i5_93790"
+    },
+    {
+      "id": "i5_94214",
+      "name": "Association",
+      "source": "i5_93842",
+      "target": "i5_93708"
+    },
+    {
+      "id": "i5_94230",
+      "name": "Association",
+      "source": "i5_93842",
+      "target": "i5_93678"
+    },
+    {
+      "id": "i5_94246",
+      "name": "Association",
+      "source": "i5_93852",
+      "target": "i5_93698"
+    },
+    {
+      "id": "i5_94262",
+      "name": "Association",
+      "source": "i5_93852",
+      "target": "i5_93678"
+    },
+    {
+      "id": "i5_94278",
+      "name": "Association",
+      "source": "i5_93862",
+      "target": "i5_93728"
+    },
+    {
+      "id": "i5_94294",
+      "name": "Association",
+      "source": "i5_93648",
+      "target": "i5_93832"
+    },
+    {
+      "id": "i5_94310",
+      "name": "Association",
+      "source": "i5_93668",
+      "target": "i5_93688"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "i5_91843",
+      "child": "i5_91447",
+      "parent": "i5_91423"
+    },
+    {
+      "id": "i5_91855",
+      "child": "i5_91495",
+      "parent": "i5_91423"
+    },
+    {
+      "id": "i5_91867",
+      "child": "i5_91471",
+      "parent": "i5_91423"
+    },
+    {
+      "id": "i5_91879",
+      "child": "i5_91615",
+      "parent": "i5_91279"
+    },
+    {
+      "id": "i5_91891",
+      "child": "i5_91375",
+      "parent": "i5_91399"
+    },
+    {
+      "id": "i5_91903",
+      "child": "i5_91327",
+      "parent": "i5_91279"
+    },
+    {
+      "id": "i5_91915",
+      "child": "i5_91255",
+      "parent": "i5_91279"
+    },
+    {
+      "id": "i5_91927",
+      "child": "i5_91591",
+      "parent": "i5_91255"
+    },
+    {
+      "id": "i5_91939",
+      "child": "i5_91519",
+      "parent": "i5_91687"
+    },
+    {
+      "id": "i5_94026",
+      "child": "i5_93758",
+      "parent": "i5_93738"
+    }
+  ]
+}

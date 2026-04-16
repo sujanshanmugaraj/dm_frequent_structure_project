@@ -1,0 +1,158 @@
+{
+  "model_id": "ea__LK3IoGBEEemMYewRRb4vMg",
+  "classes": [
+    {
+      "id": "_9Bp-sEJ1EDean9wOahFvbQ",
+      "name": "Book collectors"
+    },
+    {
+      "id": "_9XOmEEJ1EDean9wOahFvbQ",
+      "name": "Book explorers"
+    },
+    {
+      "id": "_DKPGgUJ2EDean9wOahFvbQ",
+      "name": "Book expert"
+    },
+    {
+      "id": "_egY_UEJ2EDean9wOahFvbQ",
+      "name": "Walk-in book purchase"
+    },
+    {
+      "id": "_fDMKYUJ2EDean9wOahFvbQ",
+      "name": "Home delivery for regular books"
+    },
+    {
+      "id": "_fVgCYUJ2EDean9wOahFvbQ",
+      "name": "Home delivery for rare books"
+    },
+    {
+      "id": "_8cBsoUJ2EDean9wOahFvbQ",
+      "name": "Book reccommendation "
+    },
+    {
+      "id": "_ExOAgUJ4EDean9wOahFvbQ",
+      "name": "Home delivery"
+    },
+    {
+      "id": "_QCMlgEJ4EDean9wOahFvbQ",
+      "name": "Junction"
+    },
+    {
+      "id": "_bx34sEJ4EDean9wOahFvbQ",
+      "name": "Junction"
+    },
+    {
+      "id": "_b6Jq8EJ4EDean9wOahFvbQ",
+      "name": "Junction"
+    },
+    {
+      "id": "_cAN2sEJ4EDean9wOahFvbQ",
+      "name": "Junction"
+    },
+    {
+      "id": "_cD4OsEJ4EDean9wOahFvbQ",
+      "name": "Junction"
+    },
+    {
+      "id": "_d90y4EJ4EDean9wOahFvbQ",
+      "name": "Junction"
+    },
+    {
+      "id": "_Km6P8EPVEDeD4NVoh9I8HA",
+      "name": "Search for book autonomously"
+    },
+    {
+      "id": "_XZCeoEPVEDeD4NVoh9I8HA",
+      "name": "Junction"
+    },
+    {
+      "id": "_iTVpAEPVEDeD4NVoh9I8HA",
+      "name": "Book selection"
+    },
+    {
+      "id": "_powRAkPNEDeD4dVoh9I8HA",
+      "name": "Payment"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_AMWjoUJ3EDean9wOahFvbQ",
+      "name": "Realization",
+      "source": "_DKPGgUJ2EDean9wOahFvbQ",
+      "target": "_8cBsoUJ2EDean9wOahFvbQ"
+    },
+    {
+      "id": "_SHA88EJ4EDean9wOahFvbQ",
+      "name": "Flow",
+      "source": "_QCMlgEJ4EDean9wOahFvbQ",
+      "target": "_ExOAgUJ4EDean9wOahFvbQ"
+    },
+    {
+      "id": "_UQ5akUJ4EDean9wOahFvbQ",
+      "name": "Flow",
+      "source": "_QCMlgEJ4EDean9wOahFvbQ",
+      "target": "_fDMKYUJ2EDean9wOahFvbQ"
+    },
+    {
+      "id": "_VObZ0UJ4EDean9wOahFvbQ",
+      "name": "Flow",
+      "source": "_QCMlgEJ4EDean9wOahFvbQ",
+      "target": "_fVgCYUJ2EDean9wOahFvbQ"
+    },
+    {
+      "id": "_gMHPYkJ4EDean9wOahFvbQ",
+      "name": "Flow",
+      "source": "_d90y4EJ4EDean9wOahFvbQ",
+      "target": "_9Bp-sEJ1EDean9wOahFvbQ"
+    },
+    {
+      "id": "_g-wNQUJ4EDean9wOahFvbQ",
+      "name": "Flow",
+      "source": "_d90y4EJ4EDean9wOahFvbQ",
+      "target": "_9XOmEEJ1EDean9wOahFvbQ"
+    },
+    {
+      "id": "_iKY58EJ4EDean9wOahFvbQ",
+      "name": "Flow",
+      "source": "_d90y4EJ4EDean9wOahFvbQ",
+      "target": "_egY_UEJ2EDean9wOahFvbQ"
+    },
+    {
+      "id": "_is6_QUJ4EDean9wOahFvbQ",
+      "name": "Flow",
+      "source": "_d90y4EJ4EDean9wOahFvbQ",
+      "target": "_ExOAgUJ4EDean9wOahFvbQ"
+    },
+    {
+      "id": "_Yc69gEPVEDeD4NVoh9I8HA",
+      "name": "Flow",
+      "source": "_XZCeoEPVEDeD4NVoh9I8HA",
+      "target": "_egY_UEJ2EDean9wOahFvbQ"
+    },
+    {
+      "id": "_ZPXHEUPVEDeD4NVoh9I8HA",
+      "name": "Flow",
+      "source": "_XZCeoEPVEDeD4NVoh9I8HA",
+      "target": "_Km6P8EPVEDeD4NVoh9I8HA"
+    },
+    {
+      "id": "_ZrVRYkPVEDeD4NVoh9I8HA",
+      "name": "Flow",
+      "source": "_XZCeoEPVEDeD4NVoh9I8HA",
+      "target": "_8cBsoUJ2EDean9wOahFvbQ"
+    },
+    {
+      "id": "_7RoSkEPVEDeD4NVoh9I8HA",
+      "name": "Flow",
+      "source": "_XZCeoEPVEDeD4NVoh9I8HA",
+      "target": "_iTVpAEPVEDeD4NVoh9I8HA"
+    },
+    {
+      "id": "_uvbP4kPNEDeD4dVoh9I8HA",
+      "name": "Flow",
+      "source": "_iTVpAEPVEDeD4NVoh9I8HA",
+      "target": "_powRAkPNEDeD4dVoh9I8HA"
+    }
+  ],
+  "generalizations": []
+}

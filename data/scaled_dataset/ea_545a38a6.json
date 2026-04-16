@@ -1,0 +1,574 @@
+{
+  "model_id": "ea_545a38a6",
+  "classes": [
+    {
+      "id": "6eb9058b",
+      "name": "value object 1"
+    },
+    {
+      "id": "7e61a483",
+      "name": "value type 1"
+    },
+    {
+      "id": "70059bdb",
+      "name": "id"
+    },
+    {
+      "id": "e7b676d5",
+      "name": "Identify the identity with (object)"
+    },
+    {
+      "id": "aea7f763",
+      "name": "some function"
+    },
+    {
+      "id": "9acf22f5",
+      "name": "class 1"
+    },
+    {
+      "id": "c45f91a8",
+      "name": "id"
+    },
+    {
+      "id": "982e917d",
+      "name": "equals (object of class 1)"
+    },
+    {
+      "id": "d548697f",
+      "name": "Compare that identifiers are equal"
+    },
+    {
+      "id": "f3b43508",
+      "name": "equals (some object)"
+    },
+    {
+      "id": "b5d1af68",
+      "name": "check that the object of type class 1"
+    },
+    {
+      "id": "6e46a2f5",
+      "name": "attributes"
+    },
+    {
+      "id": "3861a506",
+      "name": "equals (object of value type 1) "
+    },
+    {
+      "id": "fc0680fc",
+      "name": "Compare that attributes are equal "
+    },
+    {
+      "id": "f3e80a50",
+      "name": "equals (some object) "
+    },
+    {
+      "id": "ccad49c8",
+      "name": "check that the object of type value type 1 "
+    },
+    {
+      "id": "cc78c5a5",
+      "name": "return new instance of value type 1"
+    },
+    {
+      "id": "f83fbb40",
+      "name": "value object"
+    },
+    {
+      "id": "467670ce",
+      "name": "Get Attributes To Include In Equality Check ()"
+    },
+    {
+      "id": "795f0cc1",
+      "name": "equals (object of value type 1)  "
+    },
+    {
+      "id": "10d93fd0",
+      "name": "Compare that attributes are equal  "
+    },
+    {
+      "id": "7f7407b6",
+      "name": "equals (some object)  "
+    },
+    {
+      "id": "70cb293b",
+      "name": "check that the object of type value type 1  "
+    },
+    {
+      "id": "3b7a833f",
+      "name": "= (object 1, object 2)"
+    },
+    {
+      "id": "4ed67510",
+      "name": "!= (object 1, object 2)"
+    },
+    {
+      "id": "6efeff54",
+      "name": "GetHashCode()"
+    },
+    {
+      "id": "4ff2bc00",
+      "name": "class value object 1"
+    },
+    {
+      "id": "984666c5",
+      "name": "Get Attributes To Include In Equality Check () "
+    },
+    {
+      "id": "c3859673",
+      "name": "attributes "
+    },
+    {
+      "id": "6a976486",
+      "name": "static factory method (params)"
+    },
+    {
+      "id": "772ab029",
+      "name": "validate(params)"
+    },
+    {
+      "id": "ca83f15a",
+      "name": "validate input params"
+    },
+    {
+      "id": "d880babf",
+      "name": "return new instance of value type 1"
+    },
+    {
+      "id": "1edab4d1",
+      "name": "validate(params) (copy)"
+    },
+    {
+      "id": "824ae875",
+      "name": "validate(params) (copy) (copy)"
+    },
+    {
+      "id": "faff1be9",
+      "name": "validate(params) (copy) (copy) (copy)"
+    },
+    {
+      "id": "ce27b31b",
+      "name": "+ (object 1, object 2)"
+    },
+    {
+      "id": "60adf9f8",
+      "name": "return new instance of value type 1"
+    },
+    {
+      "id": "5ebfbe2e",
+      "name": "- (object 1, object 2)"
+    },
+    {
+      "id": "b151e731",
+      "name": "return new instance of value type 1"
+    },
+    {
+      "id": "9d8e0260",
+      "name": "* (object 1, object 2)"
+    },
+    {
+      "id": "b52e8ce5",
+      "name": "return new instance of value type 1"
+    },
+    {
+      "id": "d2e0dc9c",
+      "name": "/ (object 1, object 2)"
+    },
+    {
+      "id": "67bae2ac",
+      "name": "return new instance of value type 1"
+    },
+    {
+      "id": "94fe9cae",
+      "name": "Application Component"
+    },
+    {
+      "id": "dfefd030",
+      "name": "check rule 1(param 1, param2)"
+    },
+    {
+      "id": "306bd69e",
+      "name": "check rule 2 (param 3, param4)"
+    },
+    {
+      "id": "a7ca97a9",
+      "name": "Application Component"
+    },
+    {
+      "id": "461f7ae1",
+      "name": "Identifier unchanged for the object"
+    },
+    {
+      "id": "a905101d",
+      "name": "unique value within the system"
+    },
+    {
+      "id": "3b340d91",
+      "name": "immutable (the value can be assigned only once)"
+    },
+    {
+      "id": "fe018721",
+      "name": "side effect free"
+    },
+    {
+      "id": "ac58f772",
+      "name": "no identity in the domain"
+    }
+  ],
+  "associations": [
+    {
+      "id": "8b1bcd6a",
+      "name": "Assignment",
+      "source": "7e61a483",
+      "target": "e7b676d5"
+    },
+    {
+      "id": "c1e027c7",
+      "name": "Association",
+      "source": "a905101d",
+      "target": "70059bdb"
+    },
+    {
+      "id": "d5a23518",
+      "name": "Access",
+      "source": "e7b676d5",
+      "target": "70059bdb"
+    },
+    {
+      "id": "8147357b",
+      "name": "Access",
+      "source": "7e61a483",
+      "target": "70059bdb"
+    },
+    {
+      "id": "efa60974",
+      "name": "Association",
+      "source": "70059bdb",
+      "target": "461f7ae1"
+    },
+    {
+      "id": "201b896e",
+      "name": "Association",
+      "source": "7e61a483",
+      "target": "6eb9058b"
+    },
+    {
+      "id": "d2e6d12b",
+      "name": "Association",
+      "source": "3b340d91",
+      "target": "6e46a2f5"
+    },
+    {
+      "id": "c74ffaf1",
+      "name": "Assignment",
+      "source": "7e61a483",
+      "target": "aea7f763"
+    },
+    {
+      "id": "b88771cc",
+      "name": "Association",
+      "source": "7e61a483",
+      "target": "aea7f763"
+    },
+    {
+      "id": "0b48a0fb",
+      "name": "Association",
+      "source": "aea7f763",
+      "target": "fe018721"
+    },
+    {
+      "id": "35a2afab",
+      "name": "Composition",
+      "source": "f3b43508",
+      "target": "b5d1af68"
+    },
+    {
+      "id": "f63d19cb",
+      "name": "Access",
+      "source": "9acf22f5",
+      "target": "c45f91a8"
+    },
+    {
+      "id": "9988c57f",
+      "name": "Assignment",
+      "source": "9acf22f5",
+      "target": "982e917d"
+    },
+    {
+      "id": "e9f54641",
+      "name": "Access",
+      "source": "982e917d",
+      "target": "c45f91a8"
+    },
+    {
+      "id": "f1d7741d",
+      "name": "Flow",
+      "source": "f3b43508",
+      "target": "982e917d"
+    },
+    {
+      "id": "c97bb450",
+      "name": "Assignment",
+      "source": "9acf22f5",
+      "target": "f3b43508"
+    },
+    {
+      "id": "01b3ac40",
+      "name": "Composition",
+      "source": "982e917d",
+      "target": "d548697f"
+    },
+    {
+      "id": "90140b02",
+      "name": "Access",
+      "source": "7e61a483",
+      "target": "6e46a2f5"
+    },
+    {
+      "id": "a1114abb",
+      "name": "Flow",
+      "source": "f3e80a50",
+      "target": "3861a506"
+    },
+    {
+      "id": "30c2d011",
+      "name": "Composition",
+      "source": "3861a506",
+      "target": "fc0680fc"
+    },
+    {
+      "id": "5b75a455",
+      "name": "Composition",
+      "source": "f3e80a50",
+      "target": "ccad49c8"
+    },
+    {
+      "id": "0f0eee5a",
+      "name": "Assignment",
+      "source": "7e61a483",
+      "target": "3861a506"
+    },
+    {
+      "id": "d3c08b3a",
+      "name": "Assignment",
+      "source": "7e61a483",
+      "target": "f3e80a50"
+    },
+    {
+      "id": "43e5de05",
+      "name": "Access",
+      "source": "3861a506",
+      "target": "6e46a2f5"
+    },
+    {
+      "id": "de9cceb7",
+      "name": "Association",
+      "source": "ac58f772",
+      "target": "7e61a483"
+    },
+    {
+      "id": "394308dc",
+      "name": "Composition",
+      "source": "aea7f763",
+      "target": "cc78c5a5"
+    },
+    {
+      "id": "50c95fc1",
+      "name": "Flow",
+      "source": "7f7407b6",
+      "target": "795f0cc1"
+    },
+    {
+      "id": "cf75a618",
+      "name": "Composition",
+      "source": "795f0cc1",
+      "target": "10d93fd0"
+    },
+    {
+      "id": "2ab29d36",
+      "name": "Composition",
+      "source": "7f7407b6",
+      "target": "70cb293b"
+    },
+    {
+      "id": "0e1f1f60",
+      "name": "Flow",
+      "source": "10d93fd0",
+      "target": "467670ce"
+    },
+    {
+      "id": "ee2928c0",
+      "name": "Flow",
+      "source": "3b7a833f",
+      "target": "7f7407b6"
+    },
+    {
+      "id": "a891d968",
+      "name": "Flow",
+      "source": "4ed67510",
+      "target": "3b7a833f"
+    },
+    {
+      "id": "0ebcd02d",
+      "name": "Flow",
+      "source": "6efeff54",
+      "target": "467670ce"
+    },
+    {
+      "id": "78acd983",
+      "name": "Realization",
+      "source": "4ff2bc00",
+      "target": "f83fbb40"
+    },
+    {
+      "id": "ae266106",
+      "name": "Assignment",
+      "source": "4ff2bc00",
+      "target": "984666c5"
+    },
+    {
+      "id": "d879796c",
+      "name": "Access",
+      "source": "4ff2bc00",
+      "target": "c3859673"
+    },
+    {
+      "id": "331d2ed6",
+      "name": "Access",
+      "source": "984666c5",
+      "target": "c3859673"
+    },
+    {
+      "id": "b33bdbb1",
+      "name": "Assignment",
+      "source": "4ff2bc00",
+      "target": "6a976486"
+    },
+    {
+      "id": "1acec27f",
+      "name": "Assignment",
+      "source": "4ff2bc00",
+      "target": "772ab029"
+    },
+    {
+      "id": "c5d981c2",
+      "name": "Composition",
+      "source": "6a976486",
+      "target": "ca83f15a"
+    },
+    {
+      "id": "91b56571",
+      "name": "Flow",
+      "source": "ca83f15a",
+      "target": "772ab029"
+    },
+    {
+      "id": "c343d33a",
+      "name": "Composition",
+      "source": "6a976486",
+      "target": "d880babf"
+    },
+    {
+      "id": "6718c094",
+      "name": "Flow",
+      "source": "ca83f15a",
+      "target": "d880babf"
+    },
+    {
+      "id": "ebe798b5",
+      "name": "Access",
+      "source": "d880babf",
+      "target": "c3859673"
+    },
+    {
+      "id": "843ed17f",
+      "name": "Assignment",
+      "source": "4ff2bc00",
+      "target": "1edab4d1"
+    },
+    {
+      "id": "5e92874d",
+      "name": "Assignment",
+      "source": "4ff2bc00",
+      "target": "824ae875"
+    },
+    {
+      "id": "af476701",
+      "name": "Assignment",
+      "source": "4ff2bc00",
+      "target": "faff1be9"
+    },
+    {
+      "id": "314f8284",
+      "name": "Composition",
+      "source": "ce27b31b",
+      "target": "60adf9f8"
+    },
+    {
+      "id": "6b1a77f4",
+      "name": "Assignment",
+      "source": "4ff2bc00",
+      "target": "ce27b31b"
+    },
+    {
+      "id": "fd10ee5d",
+      "name": "Composition",
+      "source": "5ebfbe2e",
+      "target": "b151e731"
+    },
+    {
+      "id": "df754d82",
+      "name": "Assignment",
+      "source": "4ff2bc00",
+      "target": "5ebfbe2e"
+    },
+    {
+      "id": "8eef982a",
+      "name": "Composition",
+      "source": "9d8e0260",
+      "target": "b52e8ce5"
+    },
+    {
+      "id": "a05184b1",
+      "name": "Assignment",
+      "source": "4ff2bc00",
+      "target": "9d8e0260"
+    },
+    {
+      "id": "65395cf9",
+      "name": "Composition",
+      "source": "d2e0dc9c",
+      "target": "67bae2ac"
+    },
+    {
+      "id": "5ebdb90c",
+      "name": "Assignment",
+      "source": "4ff2bc00",
+      "target": "d2e0dc9c"
+    },
+    {
+      "id": "919a5625",
+      "name": "Assignment",
+      "source": "4ff2bc00",
+      "target": "dfefd030"
+    },
+    {
+      "id": "8a525510",
+      "name": "Assignment",
+      "source": "4ff2bc00",
+      "target": "306bd69e"
+    },
+    {
+      "id": "1e7722f4",
+      "name": "Flow",
+      "source": "772ab029",
+      "target": "dfefd030"
+    },
+    {
+      "id": "8cda8c9f",
+      "name": "Flow",
+      "source": "772ab029",
+      "target": "306bd69e"
+    }
+  ],
+  "generalizations": []
+}

@@ -1,0 +1,312 @@
+{
+  "model_id": "ea__HjqWcI2wEe29ie0vpi-P5A",
+  "classes": [
+    {
+      "id": "_haIR8G_fEDuice2txaSuAQ",
+      "name": "Stau"
+    },
+    {
+      "id": "_vHrnEG_fEDuice2txaSuAQ",
+      "name": "Verkehrszentrale"
+    },
+    {
+      "id": "_C3MeoG_gEDuice2txaSuAQ",
+      "name": "Network"
+    },
+    {
+      "id": "_DeUJAG_gEDuice2txaSuAQ",
+      "name": "Traffic Brain"
+    },
+    {
+      "id": "_FenM0G_gEDuice2txaSuAQ",
+      "name": "Road Site Unit"
+    },
+    {
+      "id": "_InQYwG_gEDuice2txaSuAQ",
+      "name": "Device"
+    },
+    {
+      "id": "_LhcR8G_gEDuice2txaSuAQ",
+      "name": "Process"
+    },
+    {
+      "id": "_1btUcG_gEDuice2txaSuAQ",
+      "name": "Anschlusssicherung"
+    },
+    {
+      "id": "_AZepkG_hEDuice2txaSuAQ",
+      "name": "Fahrplaneinhaltung"
+    },
+    {
+      "id": "_inlkoHGBEDuLyvvA-VwluQ",
+      "name": "Generelle \u00d6V-Beschleunigung"
+    },
+    {
+      "id": "_la3kkHGBEDuLyvvA-VwluQ",
+      "name": "Flexibler Betrieb"
+    },
+    {
+      "id": "_L-SAAHGCEDuFiMLZ-_sZ1A",
+      "name": "Stauerkennung"
+    },
+    {
+      "id": "_gZ9aAHGCEDuFiMLZ-_sZ1A",
+      "name": "informiert \u00d6V-Disponent"
+    },
+    {
+      "id": "_L-09IHGDEDuFiMLZ-_sZ1A",
+      "name": "\u00d6V-Disposition"
+    },
+    {
+      "id": "_W0xzAHGDEDuFiMLZ-_sZ1A",
+      "name": "Umleitung / Rerouting"
+    },
+    {
+      "id": "_fBOQAHGDEDuFiMLZ-_sZ1A",
+      "name": "Unf\u00e4lle"
+    },
+    {
+      "id": "_qvIBkHGDEDuFiMLZ-_sZ1A",
+      "name": "Meldet Ver\u00f6gerungen"
+    },
+    {
+      "id": "_wM__gHGDEDuFiMLZ-_sZ1A",
+      "name": "Zentralrechner"
+    },
+    {
+      "id": "_tRVqMHGEEDuFiMLZ-_sZ1A",
+      "name": "Bevorrechtigung an LSA"
+    },
+    {
+      "id": "_1YwdQHGEEDuFiMLZ-_sZ1A",
+      "name": "Ampelsteuerung"
+    },
+    {
+      "id": "_AcAvUHGFEDuFiMLZ-_sZ1A",
+      "name": "Road Site Unit"
+    },
+    {
+      "id": "_CMsp0HGFEDuFiMLZ-_sZ1A",
+      "name": "Induktionsschleifen"
+    },
+    {
+      "id": "_Dxy_YHGFEDuFiMLZ-_sZ1A",
+      "name": "Kameras"
+    },
+    {
+      "id": "_GRG6cHGFEDuFiMLZ-_sZ1A",
+      "name": "Component"
+    },
+    {
+      "id": "_4U8sIHGFEDuFiMLZ-_sZ1A",
+      "name": "Junction"
+    },
+    {
+      "id": "_KVYywHGGEDuFiMLZ-_sZ1A",
+      "name": "Informationszentrale"
+    },
+    {
+      "id": "_Vhb0cHGGEDuFiMLZ-_sZ1A",
+      "name": "Schulbeginn- / schluss"
+    },
+    {
+      "id": "_gdCmYHGGEDuFiMLZ-_sZ1A",
+      "name": "Unf\u00e4lle"
+    },
+    {
+      "id": "_i4D3UHGGEDuFiMLZ-_sZ1A",
+      "name": "Demonstration / Gro\u00dfevent"
+    },
+    {
+      "id": "_VGAnQHGHEDuFiMLZ-_sZ1A",
+      "name": "Ortgiese Mastermind"
+    },
+    {
+      "id": "_CoUHcHGIEDuFiMLZ-_sZ1A",
+      "name": "Polizei"
+    },
+    {
+      "id": "_K2EzEHGIEDuFiMLZ-_sZ1A",
+      "name": "Bildungseinrichtungen"
+    },
+    {
+      "id": "_NBQ4QHGIEDuFiMLZ-_sZ1A",
+      "name": "Verkehrsbetriebe"
+    },
+    {
+      "id": "_lADAwHVmEDuWxutSfNOD_w",
+      "name": "Fahrplaneinhaltung"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_ohVw0HGCEDuFiMLZ-_sZ1A",
+      "name": "Serving",
+      "source": "_L-SAAHGCEDuFiMLZ-_sZ1A",
+      "target": "_gZ9aAHGCEDuFiMLZ-_sZ1A"
+    },
+    {
+      "id": "_qAWFcHGCEDuFiMLZ-_sZ1A",
+      "name": "Flow",
+      "source": "_L-SAAHGCEDuFiMLZ-_sZ1A",
+      "target": "_gZ9aAHGCEDuFiMLZ-_sZ1A"
+    },
+    {
+      "id": "_zsTNYHGCEDuFiMLZ-_sZ1A",
+      "name": "Serving",
+      "source": "_L-SAAHGCEDuFiMLZ-_sZ1A",
+      "target": "_gZ9aAHGCEDuFiMLZ-_sZ1A"
+    },
+    {
+      "id": "_QUTvoHGDEDuFiMLZ-_sZ1A",
+      "name": "Serving",
+      "source": "_L-SAAHGCEDuFiMLZ-_sZ1A",
+      "target": "_L-09IHGDEDuFiMLZ-_sZ1A"
+    },
+    {
+      "id": "_aB6dYHGDEDuFiMLZ-_sZ1A",
+      "name": "Triggering",
+      "source": "_L-09IHGDEDuFiMLZ-_sZ1A",
+      "target": "_W0xzAHGDEDuFiMLZ-_sZ1A"
+    },
+    {
+      "id": "_hMqM0HGDEDuFiMLZ-_sZ1A",
+      "name": "Serving",
+      "source": "_fBOQAHGDEDuFiMLZ-_sZ1A",
+      "target": "_L-09IHGDEDuFiMLZ-_sZ1A"
+    },
+    {
+      "id": "_tfrdoHGDEDuFiMLZ-_sZ1A",
+      "name": "Serving",
+      "source": "_L-09IHGDEDuFiMLZ-_sZ1A",
+      "target": "_qvIBkHGDEDuFiMLZ-_sZ1A"
+    },
+    {
+      "id": "_xyAOcHGDEDuFiMLZ-_sZ1A",
+      "name": "Serving",
+      "source": "_qvIBkHGDEDuFiMLZ-_sZ1A",
+      "target": "_wM__gHGDEDuFiMLZ-_sZ1A"
+    },
+    {
+      "id": "_8nnGEHGDEDuFiMLZ-_sZ1A",
+      "name": "Influence",
+      "source": "_1btUcG_gEDuice2txaSuAQ",
+      "target": "_AZepkG_hEDuice2txaSuAQ"
+    },
+    {
+      "id": "_9UBgIHGDEDuFiMLZ-_sZ1A",
+      "name": "Influence",
+      "source": "_inlkoHGBEDuLyvvA-VwluQ",
+      "target": "_AZepkG_hEDuice2txaSuAQ"
+    },
+    {
+      "id": "_3o9lUHGEEDuFiMLZ-_sZ1A",
+      "name": "Serving",
+      "source": "_wM__gHGDEDuFiMLZ-_sZ1A",
+      "target": "_1YwdQHGEEDuFiMLZ-_sZ1A"
+    },
+    {
+      "id": "_4G7TsHGEEDuFiMLZ-_sZ1A",
+      "name": "Triggering",
+      "source": "_1YwdQHGEEDuFiMLZ-_sZ1A",
+      "target": "_tRVqMHGEEDuFiMLZ-_sZ1A"
+    },
+    {
+      "id": "_eAPpQHGFEDuFiMLZ-_sZ1A",
+      "name": "Flow",
+      "source": "_AcAvUHGFEDuFiMLZ-_sZ1A",
+      "target": "_L-SAAHGCEDuFiMLZ-_sZ1A"
+    },
+    {
+      "id": "_gahTUHGFEDuFiMLZ-_sZ1A",
+      "name": "Flow",
+      "source": "_AcAvUHGFEDuFiMLZ-_sZ1A",
+      "target": "_L-SAAHGCEDuFiMLZ-_sZ1A"
+    },
+    {
+      "id": "_8wuT4HGFEDuFiMLZ-_sZ1A",
+      "name": "Association",
+      "source": "_AZepkG_hEDuice2txaSuAQ",
+      "target": "_W0xzAHGDEDuFiMLZ-_sZ1A"
+    },
+    {
+      "id": "_MoUesHGGEDuFiMLZ-_sZ1A",
+      "name": "Association",
+      "source": "_fBOQAHGDEDuFiMLZ-_sZ1A",
+      "target": "_KVYywHGGEDuFiMLZ-_sZ1A"
+    },
+    {
+      "id": "_OV6o8HGGEDuFiMLZ-_sZ1A",
+      "name": "Serving",
+      "source": "_KVYywHGGEDuFiMLZ-_sZ1A",
+      "target": "_L-09IHGDEDuFiMLZ-_sZ1A"
+    },
+    {
+      "id": "_QHCoUHGGEDuFiMLZ-_sZ1A",
+      "name": "Serving",
+      "source": "_KVYywHGGEDuFiMLZ-_sZ1A",
+      "target": "_wM__gHGDEDuFiMLZ-_sZ1A"
+    },
+    {
+      "id": "_Y8V1EHGGEDuFiMLZ-_sZ1A",
+      "name": "Association",
+      "source": "_Vhb0cHGGEDuFiMLZ-_sZ1A",
+      "target": "_KVYywHGGEDuFiMLZ-_sZ1A"
+    },
+    {
+      "id": "_iNzZYHGGEDuFiMLZ-_sZ1A",
+      "name": "Association",
+      "source": "_gdCmYHGGEDuFiMLZ-_sZ1A",
+      "target": "_Vhb0cHGGEDuFiMLZ-_sZ1A"
+    },
+    {
+      "id": "_oLuwYHGGEDuFiMLZ-_sZ1A",
+      "name": "Flow",
+      "source": "_gdCmYHGGEDuFiMLZ-_sZ1A",
+      "target": "_KVYywHGGEDuFiMLZ-_sZ1A"
+    },
+    {
+      "id": "_pIEc0HGGEDuFiMLZ-_sZ1A",
+      "name": "Flow",
+      "source": "_Vhb0cHGGEDuFiMLZ-_sZ1A",
+      "target": "_KVYywHGGEDuFiMLZ-_sZ1A"
+    },
+    {
+      "id": "_pqbjAHGGEDuFiMLZ-_sZ1A",
+      "name": "Flow",
+      "source": "_i4D3UHGGEDuFiMLZ-_sZ1A",
+      "target": "_KVYywHGGEDuFiMLZ-_sZ1A"
+    },
+    {
+      "id": "_tjSD4HGGEDuFiMLZ-_sZ1A",
+      "name": "Association",
+      "source": "_wM__gHGDEDuFiMLZ-_sZ1A",
+      "target": "_1YwdQHGEEDuFiMLZ-_sZ1A"
+    },
+    {
+      "id": "_YP-B0HGHEDuFiMLZ-_sZ1A",
+      "name": "Triggering",
+      "source": "_VGAnQHGHEDuFiMLZ-_sZ1A",
+      "target": "_Dxy_YHGFEDuFiMLZ-_sZ1A"
+    },
+    {
+      "id": "_Zb3NMHGHEDuFiMLZ-_sZ1A",
+      "name": "Triggering",
+      "source": "_VGAnQHGHEDuFiMLZ-_sZ1A",
+      "target": "_gdCmYHGGEDuFiMLZ-_sZ1A"
+    },
+    {
+      "id": "_ek6xsHGHEDuFiMLZ-_sZ1A",
+      "name": "Triggering",
+      "source": "_VGAnQHGHEDuFiMLZ-_sZ1A",
+      "target": "_AcAvUHGFEDuFiMLZ-_sZ1A"
+    },
+    {
+      "id": "_xE4EkHVmEDuWxutSfNOD_w",
+      "name": "Influence",
+      "source": "_W0xzAHGDEDuFiMLZ-_sZ1A",
+      "target": "_lADAwHVmEDuWxutSfNOD_w"
+    }
+  ],
+  "generalizations": []
+}

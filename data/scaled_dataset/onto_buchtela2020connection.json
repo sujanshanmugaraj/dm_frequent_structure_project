@@ -1,0 +1,162 @@
+{
+  "model_id": "onto_buchtela2020connection",
+  "classes": [
+    {
+      "id": "kXwELH6AUAgInAma",
+      "name": "Unnamed"
+    },
+    {
+      "id": "XLIELH6AUAgInAml",
+      "name": "Unnamed"
+    },
+    {
+      "id": ".iYELH6AUAgInAmw",
+      "name": "Unnamed"
+    },
+    {
+      "id": "a.4ELH6AUAgInAm7",
+      "name": "Unnamed"
+    },
+    {
+      "id": "7CUELH6AUAgInAnG",
+      "name": "Unnamed"
+    },
+    {
+      "id": "7W0ELH6AUAgInAnR",
+      "name": "Unnamed"
+    },
+    {
+      "id": "a8aELH6AUAgInAod",
+      "name": "Unnamed"
+    },
+    {
+      "id": "iUskLH6AUAgInAs5",
+      "name": "Unnamed"
+    },
+    {
+      "id": "n1ckLH6AUAgInAtE",
+      "name": "Unnamed"
+    },
+    {
+      "id": "k0CkLH6AUAgInAtP",
+      "name": "Unnamed"
+    },
+    {
+      "id": "W6ikLH6AUAgInAta",
+      "name": "Unnamed"
+    },
+    {
+      "id": "KjiULH6AUAgInAuE",
+      "name": "Unnamed"
+    },
+    {
+      "id": "CHSULH6AUAgInAuP",
+      "name": "Unnamed"
+    },
+    {
+      "id": "geqULH6AUAgInAuf",
+      "name": "Unnamed"
+    },
+    {
+      "id": "leaULH6AUAgInAuq",
+      "name": "Unnamed"
+    },
+    {
+      "id": "OYGULH6AUAgInAu1",
+      "name": "Unnamed"
+    },
+    {
+      "id": "H3GULH6AUAgInAvA",
+      "name": "Unnamed"
+    },
+    {
+      "id": "C_mULH6AUAgInAvL",
+      "name": "Unnamed"
+    },
+    {
+      "id": "SjWULH6AUAgInAvW",
+      "name": "Unnamed"
+    }
+  ],
+  "associations": [
+    {
+      "id": "nUXELH6AUAgInArS",
+      "name": "study",
+      "source": ".iYELH6AUAgInAmw",
+      "target": "a8aELH6AUAgInAod"
+    },
+    {
+      "id": "KtgkLH6AUAgInAr4",
+      "name": "teaches",
+      "source": "XLIELH6AUAgInAml",
+      "target": "a8aELH6AUAgInAod"
+    },
+    {
+      "id": "u7P0LH6AUAgInA1W",
+      "name": "learns",
+      "source": ".iYELH6AUAgInAmw",
+      "target": "iUskLH6AUAgInAs5"
+    },
+    {
+      "id": "eyv0LH6AUAgInA1g",
+      "name": "submits",
+      "source": ".iYELH6AUAgInAmw",
+      "target": "n1ckLH6AUAgInAtE"
+    },
+    {
+      "id": "odv0LH6AUAgInA1q",
+      "name": "takes attempt",
+      "source": ".iYELH6AUAgInAmw",
+      "target": "k0CkLH6AUAgInAtP"
+    },
+    {
+      "id": "ecf0LH6AUAgInA10",
+      "name": "goes to",
+      "source": ".iYELH6AUAgInAmw",
+      "target": "W6ikLH6AUAgInAta"
+    },
+    {
+      "id": "436aLH6AUAgInA40",
+      "name": null,
+      "source": "a8aELH6AUAgInAod",
+      "target": "iUskLH6AUAgInAs5"
+    },
+    {
+      "id": "H0WaLH6AUAgInA5J",
+      "name": null,
+      "source": "a8aELH6AUAgInAod",
+      "target": "n1ckLH6AUAgInAtE"
+    },
+    {
+      "id": "kB2aLH6AUAgInA5T",
+      "name": null,
+      "source": "a8aELH6AUAgInAod",
+      "target": "k0CkLH6AUAgInAtP"
+    },
+    {
+      "id": "5yOaLH6AUAgInA5d",
+      "name": null,
+      "source": "a8aELH6AUAgInAod",
+      "target": "W6ikLH6AUAgInAta"
+    },
+    {
+      "id": "CXk6LH6AUAgInA6P",
+      "name": "evaluates",
+      "source": "XLIELH6AUAgInAml",
+      "target": "n1ckLH6AUAgInAtE"
+    },
+    {
+      "id": "bTM6LH6AUAgInA6Z",
+      "name": "evaluates",
+      "source": "XLIELH6AUAgInAml",
+      "target": "k0CkLH6AUAgInAtP"
+    },
+    {
+      "id": "ixc6LH6AUAgInA6j",
+      "name": "evaluates",
+      "source": "XLIELH6AUAgInAml",
+      "target": "W6ikLH6AUAgInAta"
+    }
+  ],
+  "generalizations": []
+}

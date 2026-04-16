@@ -1,0 +1,191 @@
+{
+  "model_id": "onto_nascimento2023spacecon",
+  "classes": [
+    {
+      "id": ".6vTWDGGAqACQAkw",
+      "name": "Unnamed"
+    },
+    {
+      "id": "m_XrWDGGAqACQAlC",
+      "name": "Unnamed"
+    },
+    {
+      "id": "h4rfWDGGAqACQAmf",
+      "name": "Unnamed"
+    },
+    {
+      "id": "2ue_WDGGAqACQAnn",
+      "name": "Unnamed"
+    },
+    {
+      "id": "Wl_A2DGGAqACQAop",
+      "name": "Unnamed"
+    },
+    {
+      "id": "WVSg2DGGAqACQAph",
+      "name": "Unnamed"
+    },
+    {
+      "id": "Ox8Q2DGGAqACQArs",
+      "name": "Unnamed"
+    },
+    {
+      "id": "ABqw2DGGAqACQAt7",
+      "name": "Unnamed"
+    },
+    {
+      "id": "ej7w2DGGAqACQAuw",
+      "name": "Unnamed"
+    },
+    {
+      "id": "jMYY2DGGAqACQAwf",
+      "name": "Unnamed"
+    },
+    {
+      "id": "F.uY2DGGAqACQAxZ",
+      "name": "Unnamed"
+    },
+    {
+      "id": "fprY2DGGAqACQAyv",
+      "name": "Unnamed"
+    },
+    {
+      "id": "cEO42DGGAqACQAz3",
+      "name": "Unnamed"
+    },
+    {
+      "id": "EF542DGGAqACQA0R",
+      "name": "Unnamed"
+    },
+    {
+      "id": "CcwE2DGGAqACQA1L",
+      "name": "Unnamed"
+    },
+    {
+      "id": "jy.E2DGGAqACQA2O",
+      "name": "Unnamed"
+    },
+    {
+      "id": "V3jE2DGGAqACQA20",
+      "name": "Unnamed"
+    },
+    {
+      "id": "t8bE2DGGAqACQA29",
+      "name": "Unnamed"
+    }
+  ],
+  "associations": [
+    {
+      "id": "Vz4bWDGGAqACQAlq",
+      "name": "timestamp",
+      "source": ".6vTWDGGAqACQAkw",
+      "target": "m_XrWDGGAqACQAlC"
+    },
+    {
+      "id": "GCQ_WDGGAqACQAm0",
+      "name": "hasContextValue",
+      "source": ".6vTWDGGAqACQAkw",
+      "target": "h4rfWDGGAqACQAmf"
+    },
+    {
+      "id": "a9T_WDGGAqACQAny",
+      "name": "hasContextualElement",
+      "source": ".6vTWDGGAqACQAkw",
+      "target": "2ue_WDGGAqACQAnn"
+    },
+    {
+      "id": "QtYg2DGGAqACQAo6",
+      "name": "hasQoCValue",
+      "source": ".6vTWDGGAqACQAkw",
+      "target": "Wl_A2DGGAqACQAop"
+    },
+    {
+      "id": "blag2DGGAqACQAp2",
+      "name": "hasQoCParameter",
+      "source": "Wl_A2DGGAqACQAop",
+      "target": "WVSg2DGGAqACQAph"
+    },
+    {
+      "id": "TBWQ2DGGAqACQAsl",
+      "name": "qudt:hasQuantity",
+      "source": "Wl_A2DGGAqACQAop",
+      "target": "Ox8Q2DGGAqACQArs"
+    },
+    {
+      "id": "7QWw2DGGAqACQAuM",
+      "name": "hasCategory",
+      "source": ".6vTWDGGAqACQAkw",
+      "target": "ABqw2DGGAqACQAt7"
+    },
+    {
+      "id": "RDvw2DGGAqACQAvF",
+      "name": "hasAspect",
+      "source": "2ue_WDGGAqACQAnn",
+      "target": "ej7w2DGGAqACQAuw"
+    },
+    {
+      "id": "HLLo2DGGAqACQAwE",
+      "name": "hasCategory",
+      "source": "ej7w2DGGAqACQAuw",
+      "target": "ABqw2DGGAqACQAt7"
+    },
+    {
+      "id": "J7EY2DGGAqACQAwq",
+      "name": "characterizes",
+      "source": "2ue_WDGGAqACQAnn",
+      "target": "jMYY2DGGAqACQAwf"
+    },
+    {
+      "id": "eKPY2DGGAqACQAy.",
+      "name": "hasInput",
+      "source": "F.uY2DGGAqACQAxZ",
+      "target": "fprY2DGGAqACQAyv"
+    },
+    {
+      "id": "5R442DGGAqACQAzf",
+      "name": "hasContextualElement",
+      "source": "fprY2DGGAqACQAyv",
+      "target": "2ue_WDGGAqACQAnn"
+    },
+    {
+      "id": "luz42DGGAqACQA0g",
+      "name": "samplingRate",
+      "source": "cEO42DGGAqACQAz3",
+      "target": "EF542DGGAqACQA0R"
+    },
+    {
+      "id": "5KCE2DGGAqACQA1g",
+      "name": "windowSize",
+      "source": "cEO42DGGAqACQAz3",
+      "target": "CcwE2DGGAqACQA1L"
+    },
+    {
+      "id": "YXpE2DGGAqACQA2Z",
+      "name": "overlapPercentage",
+      "source": "cEO42DGGAqACQAz3",
+      "target": "jy.E2DGGAqACQA2O"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "x7FY2DGGAqACQAyS",
+      "parent": "2ue_WDGGAqACQAnn",
+      "child": "F.uY2DGGAqACQAxZ"
+    },
+    {
+      "id": "ooJ42DGGAqACQA0G",
+      "parent": "fprY2DGGAqACQAyv",
+      "child": "cEO42DGGAqACQAz3"
+    },
+    {
+      "id": "MUIk2DGGAqACQA3h",
+      "parent": "ABqw2DGGAqACQAt7",
+      "child": "V3jE2DGGAqACQA20"
+    },
+    {
+      "id": "IWEk2DGGAqACQA38",
+      "parent": "ABqw2DGGAqACQAt7",
+      "child": "t8bE2DGGAqACQA29"
+    }
+  ]
+}

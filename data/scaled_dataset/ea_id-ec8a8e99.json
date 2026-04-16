@@ -1,0 +1,256 @@
+{
+  "model_id": "ea_id-ec8a8e99",
+  "classes": [
+    {
+      "id": "id-95fa9d8b",
+      "name": "Application Component"
+    },
+    {
+      "id": "id-7445a9e6",
+      "name": "Facilitate"
+    },
+    {
+      "id": "id-2a03b513",
+      "name": "Business Collaboration"
+    },
+    {
+      "id": "id-2192c7d6",
+      "name": "Business Interface"
+    },
+    {
+      "id": "id-8ab5a8b7",
+      "name": "Business Function"
+    },
+    {
+      "id": "id-cfbcc332",
+      "name": "Business Process"
+    },
+    {
+      "id": "id-f9e44524",
+      "name": "Business Event"
+    },
+    {
+      "id": "id-a457c8a9",
+      "name": "Business Interaction"
+    },
+    {
+      "id": "id-c3f777dd",
+      "name": "Product"
+    },
+    {
+      "id": "id-fd2fbbfe",
+      "name": "Contract"
+    },
+    {
+      "id": "id-85a9a3bd",
+      "name": "Business Service"
+    },
+    {
+      "id": "id-e9ad208c",
+      "name": "Value"
+    },
+    {
+      "id": "id-9e6afe6e",
+      "name": "Meaning"
+    },
+    {
+      "id": "id-68c0be87",
+      "name": "Representation"
+    },
+    {
+      "id": "id-bd8897e9",
+      "name": "Business Object"
+    },
+    {
+      "id": "id-d270acc3",
+      "name": "Location"
+    },
+    {
+      "id": "id-3af21d53",
+      "name": "Business Actor"
+    },
+    {
+      "id": "id-260b178e",
+      "name": "Business Role"
+    },
+    {
+      "id": "id-7918b8da",
+      "name": "Archi"
+    },
+    {
+      "id": "id-525867ac",
+      "name": "ArchiXL"
+    },
+    {
+      "id": "id-9826197e",
+      "name": "BizzDesign"
+    },
+    {
+      "id": "id-31f38e75",
+      "name": "Corso"
+    },
+    {
+      "id": "id-aacb12cf",
+      "name": "The Collective"
+    },
+    {
+      "id": "id-9ea972c3",
+      "name": "The Open Group"
+    },
+    {
+      "id": "id-15cebe9d",
+      "name": "Application Collaboration"
+    },
+    {
+      "id": "id-f9b98b24",
+      "name": "Application Interface"
+    },
+    {
+      "id": "id-64bf6ae5",
+      "name": "Application Service"
+    },
+    {
+      "id": "id-238dbf6d",
+      "name": "Application Function"
+    },
+    {
+      "id": "id-ad0f23cd",
+      "name": "Application Interaction"
+    },
+    {
+      "id": "id-d51b983e",
+      "name": "Data Object"
+    },
+    {
+      "id": "id-e993c565",
+      "name": "Artifact"
+    },
+    {
+      "id": "id-6d8a95e8",
+      "name": "Communication Path"
+    },
+    {
+      "id": "id-e25411c8",
+      "name": "Network"
+    },
+    {
+      "id": "id-0b6caaaf",
+      "name": "Infrastructure Interface"
+    },
+    {
+      "id": "id-89c6a919",
+      "name": "Infrastructure Function"
+    },
+    {
+      "id": "id-9f106e2b",
+      "name": "Infrastructure Service"
+    },
+    {
+      "id": "id-eb4eeffc",
+      "name": "Node"
+    },
+    {
+      "id": "id-5637cf20",
+      "name": "System Software"
+    },
+    {
+      "id": "id-0c4ed971",
+      "name": "Device"
+    },
+    {
+      "id": "id-2b9f514f",
+      "name": "Stakeholder"
+    },
+    {
+      "id": "id-1071c436",
+      "name": "Driver"
+    },
+    {
+      "id": "id-7ce33b79",
+      "name": "Assessment"
+    },
+    {
+      "id": "id-fa626180",
+      "name": "Goal"
+    },
+    {
+      "id": "id-b5294aab",
+      "name": "Principle"
+    },
+    {
+      "id": "id-ba390b7b",
+      "name": "Requirement"
+    },
+    {
+      "id": "id-c17c685a",
+      "name": "Constraint"
+    },
+    {
+      "id": "id-6cdd6828",
+      "name": "Work Package"
+    },
+    {
+      "id": "id-a3d4c85a",
+      "name": "Deliverable"
+    },
+    {
+      "id": "id-4b797fb9",
+      "name": "Plateau"
+    },
+    {
+      "id": "id-ba867163",
+      "name": "Gap"
+    }
+  ],
+  "associations": [
+    {
+      "id": "id-77413906",
+      "name": "Aggregation",
+      "source": "id-aacb12cf",
+      "target": "id-7918b8da"
+    },
+    {
+      "id": "id-d865088e",
+      "name": "Aggregation",
+      "source": "id-aacb12cf",
+      "target": "id-525867ac"
+    },
+    {
+      "id": "id-64bad72f",
+      "name": "Aggregation",
+      "source": "id-aacb12cf",
+      "target": "id-9826197e"
+    },
+    {
+      "id": "id-b80f2f15",
+      "name": "Aggregation",
+      "source": "id-aacb12cf",
+      "target": "id-31f38e75"
+    },
+    {
+      "id": "id-b2d0cd3f",
+      "name": "Aggregation",
+      "source": "id-aacb12cf",
+      "target": "id-9ea972c3"
+    },
+    {
+      "id": "id-f737b539",
+      "name": "Assignment",
+      "source": "id-9ea972c3",
+      "target": "id-7445a9e6"
+    },
+    {
+      "id": "id-4fa92b8b",
+      "name": "Association",
+      "source": "id-eb4eeffc",
+      "target": "id-e25411c8"
+    },
+    {
+      "id": "id-310040bd",
+      "name": "Realization",
+      "source": "id-0c4ed971",
+      "target": "id-9f106e2b"
+    }
+  ],
+  "generalizations": []
+}

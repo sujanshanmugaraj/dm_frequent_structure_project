@@ -1,0 +1,184 @@
+{
+  "model_id": "ea__SRVyYFvXEeqK2M3E1LfZ7Q",
+  "classes": [
+    {
+      "id": "_dReoQD4FEDi8ZqKqLhGosw",
+      "name": "servicios"
+    },
+    {
+      "id": "_jgXzcT4FEDi8ZqKqLhGosw",
+      "name": "apis rest"
+    },
+    {
+      "id": "_upYIMD4FEDi8ZqKqLhGosw",
+      "name": "starage"
+    },
+    {
+      "id": "_yJCF8T4FEDi8ZqKqLhGosw",
+      "name": "proyeto app"
+    },
+    {
+      "id": "_7yQqAT4FEDi8ZqKqLhGosw",
+      "name": "plataforma "
+    },
+    {
+      "id": "_DyyK4T4GEDi8ZqKqLhGosw",
+      "name": "nube"
+    },
+    {
+      "id": "_PsF7MD4GEDi8ZqKqLhGosw",
+      "name": "oracle"
+    },
+    {
+      "id": "_S3YLcD4GEDi8ZqKqLhGosw",
+      "name": "web apop"
+    },
+    {
+      "id": "_gDN6oT4GEDi8ZqKqLhGosw",
+      "name": "angular"
+    },
+    {
+      "id": "_hnDr8D4GEDi8ZqKqLhGosw",
+      "name": "backend apis"
+    },
+    {
+      "id": "_DwhEkT4HEDi8ZqKqLhGosw",
+      "name": "complement"
+    },
+    {
+      "id": "_VM7RET4HEDi8ZqKqLhGosw",
+      "name": "api rest docs"
+    },
+    {
+      "id": "_v0Rbwj4KEDi8ZqKqLhGosw",
+      "name": "angular"
+    },
+    {
+      "id": "_v0RbxD4KEDi8ZqKqLhGosw",
+      "name": "backend apis"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_nHNXQD4FEDi8ZqKqLhGosw",
+      "name": "Association",
+      "source": "_jgXzcT4FEDi8ZqKqLhGosw",
+      "target": "_dReoQD4FEDi8ZqKqLhGosw"
+    },
+    {
+      "id": "_3sj_8z4FEDi8ZqKqLhGosw",
+      "name": "Association",
+      "source": "_yJCF8T4FEDi8ZqKqLhGosw",
+      "target": "_upYIMD4FEDi8ZqKqLhGosw"
+    },
+    {
+      "id": "__oDP0T4FEDi8ZqKqLhGosw",
+      "name": "Composition",
+      "source": "_7yQqAT4FEDi8ZqKqLhGosw",
+      "target": "_dReoQD4FEDi8ZqKqLhGosw"
+    },
+    {
+      "id": "__-pK4z4FEDi8ZqKqLhGosw",
+      "name": "Composition",
+      "source": "_7yQqAT4FEDi8ZqKqLhGosw",
+      "target": "_jgXzcT4FEDi8ZqKqLhGosw"
+    },
+    {
+      "id": "_EwODgT4GEDi8ZqKqLhGosw",
+      "name": "Composition",
+      "source": "_DyyK4T4GEDi8ZqKqLhGosw",
+      "target": "_yJCF8T4FEDi8ZqKqLhGosw"
+    },
+    {
+      "id": "_E5Edgz4GEDi8ZqKqLhGosw",
+      "name": "Composition",
+      "source": "_DyyK4T4GEDi8ZqKqLhGosw",
+      "target": "_upYIMD4FEDi8ZqKqLhGosw"
+    },
+    {
+      "id": "_PsIXcj4GEDi8ZqKqLhGosw",
+      "name": "Composition",
+      "source": "_7yQqAT4FEDi8ZqKqLhGosw",
+      "target": "_PsF7MD4GEDi8ZqKqLhGosw"
+    },
+    {
+      "id": "_RqBAcz4GEDi8ZqKqLhGosw",
+      "name": "Association",
+      "source": "_dReoQD4FEDi8ZqKqLhGosw",
+      "target": "_PsF7MD4GEDi8ZqKqLhGosw"
+    },
+    {
+      "id": "_S3YyiT4GEDi8ZqKqLhGosw",
+      "name": "Composition",
+      "source": "_7yQqAT4FEDi8ZqKqLhGosw",
+      "target": "_S3YLcD4GEDi8ZqKqLhGosw"
+    },
+    {
+      "id": "_T2Uf8z4GEDi8ZqKqLhGosw",
+      "name": "Association",
+      "source": "_S3YLcD4GEDi8ZqKqLhGosw",
+      "target": "_dReoQD4FEDi8ZqKqLhGosw"
+    },
+    {
+      "id": "_gDQW5z4GEDi8ZqKqLhGosw",
+      "name": "Composition",
+      "source": "_yJCF8T4FEDi8ZqKqLhGosw",
+      "target": "_gDN6oT4GEDi8ZqKqLhGosw"
+    },
+    {
+      "id": "_hnFhIj4GEDi8ZqKqLhGosw",
+      "name": "Composition",
+      "source": "_yJCF8T4FEDi8ZqKqLhGosw",
+      "target": "_hnDr8D4GEDi8ZqKqLhGosw"
+    },
+    {
+      "id": "_l7Fs8j4GEDi8ZqKqLhGosw",
+      "name": "Association",
+      "source": "_gDN6oT4GEDi8ZqKqLhGosw",
+      "target": "_hnDr8D4GEDi8ZqKqLhGosw"
+    },
+    {
+      "id": "_uTWYYz4GEDi8ZqKqLhGosw",
+      "name": "Association",
+      "source": "_jgXzcT4FEDi8ZqKqLhGosw",
+      "target": "_hnDr8D4GEDi8ZqKqLhGosw"
+    },
+    {
+      "id": "_DwkH4D4HEDi8ZqKqLhGosw",
+      "name": "Composition",
+      "source": "_DyyK4T4GEDi8ZqKqLhGosw",
+      "target": "_DwhEkT4HEDi8ZqKqLhGosw"
+    },
+    {
+      "id": "_GM5AYj4HEDi8ZqKqLhGosw",
+      "name": "Association",
+      "source": "_yJCF8T4FEDi8ZqKqLhGosw",
+      "target": "_DwhEkT4HEDi8ZqKqLhGosw"
+    },
+    {
+      "id": "_VM-UZz4HEDi8ZqKqLhGosw",
+      "name": "Composition",
+      "source": "_7yQqAT4FEDi8ZqKqLhGosw",
+      "target": "_VM7RET4HEDi8ZqKqLhGosw"
+    },
+    {
+      "id": "_X09qUz4HEDi8ZqKqLhGosw",
+      "name": "Association",
+      "source": "_dReoQD4FEDi8ZqKqLhGosw",
+      "target": "_VM7RET4HEDi8ZqKqLhGosw"
+    },
+    {
+      "id": "_YlkA0z4HEDi8ZqKqLhGosw",
+      "name": "Association",
+      "source": "_VM7RET4HEDi8ZqKqLhGosw",
+      "target": "_hnDr8D4GEDi8ZqKqLhGosw"
+    },
+    {
+      "id": "_v0SC0T4KEDi8ZqKqLhGosw",
+      "name": "Association",
+      "source": "_v0Rbwj4KEDi8ZqKqLhGosw",
+      "target": "_v0RbxD4KEDi8ZqKqLhGosw"
+    }
+  ],
+  "generalizations": []
+}

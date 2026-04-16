@@ -1,0 +1,780 @@
+{
+  "model_id": "ea_2b51c929",
+  "classes": [
+    {
+      "id": "36cea18c",
+      "name": "Agent"
+    },
+    {
+      "id": "39ebf4fa",
+      "name": "Operator"
+    },
+    {
+      "id": "61df7923",
+      "name": "sms-center"
+    },
+    {
+      "id": "1ecd8847",
+      "name": "wmpu"
+    },
+    {
+      "id": "8d9bdc78",
+      "name": "wmpupt"
+    },
+    {
+      "id": "27c6898b",
+      "name": "email-center"
+    },
+    {
+      "id": "f9459f9c",
+      "name": "reporter"
+    },
+    {
+      "id": "50557230",
+      "name": "external-payment"
+    },
+    {
+      "id": "3e66746a",
+      "name": "robokassa"
+    },
+    {
+      "id": "a329eeca",
+      "name": "wmpu-common"
+    },
+    {
+      "id": "8b2c376e",
+      "name": "wmpupc"
+    },
+    {
+      "id": "33b404c5",
+      "name": "reporter-common"
+    },
+    {
+      "id": "cc55b117",
+      "name": "generateUrl"
+    },
+    {
+      "id": "6c4187b6",
+      "name": "ExternalListenerResource"
+    },
+    {
+      "id": "74425c77",
+      "name": "RobokassaResource"
+    },
+    {
+      "id": "08af9788",
+      "name": "External system: robokassa.ru"
+    },
+    {
+      "id": "0c3906b8",
+      "name": "find payment(s)"
+    },
+    {
+      "id": "1afc7e3c",
+      "name": "check status of payment"
+    },
+    {
+      "id": "a8b87208",
+      "name": "confirmPayment"
+    },
+    {
+      "id": "a969fd66",
+      "name": "payment-common"
+    },
+    {
+      "id": "0b9a935e",
+      "name": "RobokassaRedirectAware"
+    },
+    {
+      "id": "11383625",
+      "name": "redirect data"
+    },
+    {
+      "id": "cfdc08d6",
+      "name": "External system: city-pay"
+    },
+    {
+      "id": "ed0bba2a",
+      "name": "Per day report"
+    },
+    {
+      "id": "02feabd4",
+      "name": "pay/check/cancel"
+    },
+    {
+      "id": "3a1ed444",
+      "name": "Report"
+    },
+    {
+      "id": "ebd6a9dd",
+      "name": "Pay/Check/Cancel data"
+    },
+    {
+      "id": "0a98a733",
+      "name": "PaymentService"
+    },
+    {
+      "id": "de0134d7",
+      "name": "External system: Sberbank"
+    },
+    {
+      "id": "c2124a7f",
+      "name": "check ability to pay"
+    },
+    {
+      "id": "4ec8d801",
+      "name": "payment"
+    },
+    {
+      "id": "4f682ee5",
+      "name": "day report creation"
+    },
+    {
+      "id": "ba4278f1",
+      "name": "Day report"
+    },
+    {
+      "id": "3553a705",
+      "name": "Sberbank Service"
+    },
+    {
+      "id": "70cd85d8",
+      "name": "external-payment-sber-report"
+    },
+    {
+      "id": "6bd29ddb",
+      "name": "wmpuws"
+    },
+    {
+      "id": "a3bf68c8",
+      "name": "CentOS 6.6 ( 64bit )"
+    },
+    {
+      "id": "48c1d1ce",
+      "name": "ssh: port 22"
+    },
+    {
+      "id": "d1366e8f",
+      "name": "maven"
+    },
+    {
+      "id": "477976cf",
+      "name": "ant"
+    },
+    {
+      "id": "881a1ae3",
+      "name": "nginx"
+    },
+    {
+      "id": "1f5bbf9a",
+      "name": "Enterprise Java Bean Certificate Authority 6.2.0 ( CE )"
+    },
+    {
+      "id": "105a4064",
+      "name": "servlet container"
+    },
+    {
+      "id": "93662c0d",
+      "name": "application server"
+    },
+    {
+      "id": "db3b1606",
+      "name": "JDK 1.6.0_45"
+    },
+    {
+      "id": "cbe06da1",
+      "name": "oracle"
+    },
+    {
+      "id": "83cb2be1",
+      "name": "database.properties"
+    },
+    {
+      "id": "036d606e",
+      "name": "jasper"
+    },
+    {
+      "id": "d19df76f",
+      "name": "templates"
+    },
+    {
+      "id": "1296fd45",
+      "name": "output"
+    },
+    {
+      "id": "5cce2aad",
+      "name": "documents"
+    },
+    {
+      "id": "314fa387",
+      "name": "uploaded"
+    },
+    {
+      "id": "72347b02",
+      "name": "templates"
+    },
+    {
+      "id": "4b8792fd",
+      "name": "temp"
+    },
+    {
+      "id": "8ba5d27c",
+      "name": "http: 8080"
+    },
+    {
+      "id": "5cfcdc94",
+      "name": "jenkins"
+    },
+    {
+      "id": "6e24e2e1",
+      "name": "http: 8338"
+    },
+    {
+      "id": "82d51843",
+      "name": "database.properties"
+    },
+    {
+      "id": "b7958dbd",
+      "name": "reporter.properties"
+    },
+    {
+      "id": "4b87e8c2",
+      "name": "vc_robokassa_redirect"
+    },
+    {
+      "id": "39dabbed",
+      "name": "servlet container ( external payment )"
+    },
+    {
+      "id": "07b7b3a5",
+      "name": "http: 38080"
+    },
+    {
+      "id": "0dac471b",
+      "name": "vc_city_pay_report"
+    },
+    {
+      "id": "a27cc859",
+      "name": "Artifact"
+    },
+    {
+      "id": "072ab577",
+      "name": "E-mail"
+    },
+    {
+      "id": "6638c62e",
+      "name": "vc_sberbank_account_payment"
+    },
+    {
+      "id": "b064ebc4",
+      "name": "vc_sberbank_account_info"
+    },
+    {
+      "id": "0da11fe4",
+      "name": "cron job"
+    },
+    {
+      "id": "cf5de67f",
+      "name": "cron job"
+    },
+    {
+      "id": "86451f94",
+      "name": "Report archive"
+    }
+  ],
+  "associations": [
+    {
+      "id": "9902d60a",
+      "name": "Composition",
+      "source": "a3bf68c8",
+      "target": "48c1d1ce"
+    },
+    {
+      "id": "4703f825",
+      "name": "Aggregation",
+      "source": "a3bf68c8",
+      "target": "477976cf"
+    },
+    {
+      "id": "54ae5c77",
+      "name": "Aggregation",
+      "source": "a3bf68c8",
+      "target": "d1366e8f"
+    },
+    {
+      "id": "7bfb189e",
+      "name": "Aggregation",
+      "source": "a3bf68c8",
+      "target": "881a1ae3"
+    },
+    {
+      "id": "32c860c3",
+      "name": "Aggregation",
+      "source": "a3bf68c8",
+      "target": "1f5bbf9a"
+    },
+    {
+      "id": "8c58d7f2",
+      "name": "Association",
+      "source": "a3bf68c8",
+      "target": "61df7923"
+    },
+    {
+      "id": "2ac37760",
+      "name": "Aggregation",
+      "source": "a3bf68c8",
+      "target": "105a4064"
+    },
+    {
+      "id": "d7aaacaa",
+      "name": "Aggregation",
+      "source": "a3bf68c8",
+      "target": "93662c0d"
+    },
+    {
+      "id": "7587f90f",
+      "name": "Aggregation",
+      "source": "a3bf68c8",
+      "target": "db3b1606"
+    },
+    {
+      "id": "aaf2511f",
+      "name": "Aggregation",
+      "source": "a3bf68c8",
+      "target": "cbe06da1"
+    },
+    {
+      "id": "4acac12c",
+      "name": "Composition",
+      "source": "036d606e",
+      "target": "d19df76f"
+    },
+    {
+      "id": "fb65db19",
+      "name": "Composition",
+      "source": "036d606e",
+      "target": "1296fd45"
+    },
+    {
+      "id": "cbd9aef5",
+      "name": "Serving",
+      "source": "036d606e",
+      "target": "8d9bdc78"
+    },
+    {
+      "id": "e6aff2a7",
+      "name": "Composition",
+      "source": "5cce2aad",
+      "target": "314fa387"
+    },
+    {
+      "id": "15aea61a",
+      "name": "Composition",
+      "source": "5cce2aad",
+      "target": "72347b02"
+    },
+    {
+      "id": "91e55bfb",
+      "name": "Serving",
+      "source": "5cce2aad",
+      "target": "8d9bdc78"
+    },
+    {
+      "id": "92af29a7",
+      "name": "Association",
+      "source": "4b8792fd",
+      "target": "105a4064"
+    },
+    {
+      "id": "69f3db00",
+      "name": "Composition",
+      "source": "105a4064",
+      "target": "8ba5d27c"
+    },
+    {
+      "id": "2593cb26",
+      "name": "Composition",
+      "source": "5cfcdc94",
+      "target": "6e24e2e1"
+    },
+    {
+      "id": "1a9f4ae2",
+      "name": "Aggregation",
+      "source": "a3bf68c8",
+      "target": "5cfcdc94"
+    },
+    {
+      "id": "a5fa7bc2",
+      "name": "Association",
+      "source": "a3bf68c8",
+      "target": "27c6898b"
+    },
+    {
+      "id": "157e523e",
+      "name": "Serving",
+      "source": "b7958dbd",
+      "target": "f9459f9c"
+    },
+    {
+      "id": "c335c0ba",
+      "name": "Serving",
+      "source": "a329eeca",
+      "target": "8b2c376e"
+    },
+    {
+      "id": "b13ae2c1",
+      "name": "Serving",
+      "source": "a329eeca",
+      "target": "1ecd8847"
+    },
+    {
+      "id": "1f48c1a1",
+      "name": "Serving",
+      "source": "a329eeca",
+      "target": "8d9bdc78"
+    },
+    {
+      "id": "9853c64f",
+      "name": "Serving",
+      "source": "33b404c5",
+      "target": "f9459f9c"
+    },
+    {
+      "id": "a3ad424e",
+      "name": "Serving",
+      "source": "33b404c5",
+      "target": "a329eeca"
+    },
+    {
+      "id": "12c789cb",
+      "name": "Composition",
+      "source": "3e66746a",
+      "target": "6c4187b6"
+    },
+    {
+      "id": "fec5edd5",
+      "name": "Composition",
+      "source": "3e66746a",
+      "target": "74425c77"
+    },
+    {
+      "id": "a78834c6",
+      "name": "Triggering",
+      "source": "08af9788",
+      "target": "6c4187b6"
+    },
+    {
+      "id": "b3645fa2",
+      "name": "Assignment",
+      "source": "74425c77",
+      "target": "cc55b117"
+    },
+    {
+      "id": "0a4ad4fa",
+      "name": "Assignment",
+      "source": "74425c77",
+      "target": "0c3906b8"
+    },
+    {
+      "id": "8aa9709e",
+      "name": "Assignment",
+      "source": "74425c77",
+      "target": "1afc7e3c"
+    },
+    {
+      "id": "af4cbedf",
+      "name": "Assignment",
+      "source": "6c4187b6",
+      "target": "a8b87208"
+    },
+    {
+      "id": "0308c410",
+      "name": "Serving",
+      "source": "a969fd66",
+      "target": "a329eeca"
+    },
+    {
+      "id": "e17d43f2",
+      "name": "Serving",
+      "source": "a969fd66",
+      "target": "3e66746a"
+    },
+    {
+      "id": "614dae2a",
+      "name": "Triggering",
+      "source": "08af9788",
+      "target": "0b9a935e"
+    },
+    {
+      "id": "8c0c5e61",
+      "name": "Composition",
+      "source": "3e66746a",
+      "target": "0b9a935e"
+    },
+    {
+      "id": "d8a34a21",
+      "name": "Assignment",
+      "source": "cbe06da1",
+      "target": "4b87e8c2"
+    },
+    {
+      "id": "4389707a",
+      "name": "Realization",
+      "source": "4b87e8c2",
+      "target": "11383625"
+    },
+    {
+      "id": "57d5033a",
+      "name": "Access",
+      "source": "0b9a935e",
+      "target": "11383625"
+    },
+    {
+      "id": "eb4a941d",
+      "name": "Triggering",
+      "source": "0b9a935e",
+      "target": "8b2c376e"
+    },
+    {
+      "id": "d4bbd312",
+      "name": "Triggering",
+      "source": "0b9a935e",
+      "target": "8d9bdc78"
+    },
+    {
+      "id": "541fc892",
+      "name": "Triggering",
+      "source": "0b9a935e",
+      "target": "1ecd8847"
+    },
+    {
+      "id": "ca3b930d",
+      "name": "Composition",
+      "source": "39dabbed",
+      "target": "07b7b3a5"
+    },
+    {
+      "id": "2f04ccc0",
+      "name": "Triggering",
+      "source": "3e66746a",
+      "target": "08af9788"
+    },
+    {
+      "id": "f6e4cdf1",
+      "name": "Triggering",
+      "source": "cfdc08d6",
+      "target": "ed0bba2a"
+    },
+    {
+      "id": "19c80870",
+      "name": "Composition",
+      "source": "50557230",
+      "target": "ed0bba2a"
+    },
+    {
+      "id": "f219354a",
+      "name": "Triggering",
+      "source": "cfdc08d6",
+      "target": "02feabd4"
+    },
+    {
+      "id": "53b619fd",
+      "name": "Composition",
+      "source": "50557230",
+      "target": "02feabd4"
+    },
+    {
+      "id": "e89834fe",
+      "name": "Access",
+      "source": "ed0bba2a",
+      "target": "3a1ed444"
+    },
+    {
+      "id": "d72bd254",
+      "name": "Access",
+      "source": "cfdc08d6",
+      "target": "3a1ed444"
+    },
+    {
+      "id": "5a2f0166",
+      "name": "Access",
+      "source": "cfdc08d6",
+      "target": "ebd6a9dd"
+    },
+    {
+      "id": "fc0193c8",
+      "name": "Access",
+      "source": "02feabd4",
+      "target": "ebd6a9dd"
+    },
+    {
+      "id": "54eff968",
+      "name": "Assignment",
+      "source": "cbe06da1",
+      "target": "0dac471b"
+    },
+    {
+      "id": "fdf88e1a",
+      "name": "Realization",
+      "source": "0dac471b",
+      "target": "3a1ed444"
+    },
+    {
+      "id": "011950c8",
+      "name": "Assignment",
+      "source": "cbe06da1",
+      "target": "a27cc859"
+    },
+    {
+      "id": "5158aa97",
+      "name": "Serving",
+      "source": "a27cc859",
+      "target": "0a98a733"
+    },
+    {
+      "id": "cf762b7b",
+      "name": "Assignment",
+      "source": "02feabd4",
+      "target": "0a98a733"
+    },
+    {
+      "id": "f15184d4",
+      "name": "Composition",
+      "source": "50557230",
+      "target": "c2124a7f"
+    },
+    {
+      "id": "e747e5a3",
+      "name": "Composition",
+      "source": "50557230",
+      "target": "4ec8d801"
+    },
+    {
+      "id": "fc105a44",
+      "name": "Triggering",
+      "source": "de0134d7",
+      "target": "c2124a7f"
+    },
+    {
+      "id": "0c4c4243",
+      "name": "Triggering",
+      "source": "de0134d7",
+      "target": "4ec8d801"
+    },
+    {
+      "id": "5d147692",
+      "name": "Assignment",
+      "source": "50557230",
+      "target": "4f682ee5"
+    },
+    {
+      "id": "bccd188c",
+      "name": "Access",
+      "source": "4f682ee5",
+      "target": "ba4278f1"
+    },
+    {
+      "id": "d632f546",
+      "name": "Access",
+      "source": "de0134d7",
+      "target": "ba4278f1"
+    },
+    {
+      "id": "5780ef8d",
+      "name": "Realization",
+      "source": "072ab577",
+      "target": "ba4278f1"
+    },
+    {
+      "id": "a907cca9",
+      "name": "Serving",
+      "source": "3553a705",
+      "target": "c2124a7f"
+    },
+    {
+      "id": "0f66e15c",
+      "name": "Serving",
+      "source": "3553a705",
+      "target": "4ec8d801"
+    },
+    {
+      "id": "1ccbf30c",
+      "name": "Assignment",
+      "source": "cbe06da1",
+      "target": "6638c62e"
+    },
+    {
+      "id": "c33622dd",
+      "name": "Assignment",
+      "source": "cbe06da1",
+      "target": "b064ebc4"
+    },
+    {
+      "id": "2b32abfb",
+      "name": "Serving",
+      "source": "b064ebc4",
+      "target": "3553a705"
+    },
+    {
+      "id": "049bfc5f",
+      "name": "Serving",
+      "source": "6638c62e",
+      "target": "3553a705"
+    },
+    {
+      "id": "f05705e2",
+      "name": "Association",
+      "source": "c2124a7f",
+      "target": "b064ebc4"
+    },
+    {
+      "id": "7a420473",
+      "name": "Association",
+      "source": "4ec8d801",
+      "target": "6638c62e"
+    },
+    {
+      "id": "7f7b67fc",
+      "name": "Realization",
+      "source": "cf5de67f",
+      "target": "4f682ee5"
+    },
+    {
+      "id": "1a05589f",
+      "name": "Association",
+      "source": "36cea18c",
+      "target": "de0134d7"
+    },
+    {
+      "id": "a0211045",
+      "name": "Association",
+      "source": "50557230",
+      "target": "39ebf4fa"
+    },
+    {
+      "id": "52ef3366",
+      "name": "Serving",
+      "source": "a969fd66",
+      "target": "50557230"
+    },
+    {
+      "id": "525ab69d",
+      "name": "Access",
+      "source": "70cd85d8",
+      "target": "ba4278f1"
+    },
+    {
+      "id": "ec2cd08f",
+      "name": "Serving",
+      "source": "86451f94",
+      "target": "70cd85d8"
+    },
+    {
+      "id": "9ae063b4",
+      "name": "Serving",
+      "source": "a969fd66",
+      "target": "6bd29ddb"
+    }
+  ],
+  "generalizations": []
+}

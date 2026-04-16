@@ -1,0 +1,426 @@
+{
+  "model_id": "ea__7nIBMLSfEeqEM7mFKilpXw",
+  "classes": [
+    {
+      "id": "_ff0sEJbOEDi0O-x1dj1krg",
+      "name": "dynamiche Wetteranpassung"
+    },
+    {
+      "id": "_vC-Q4JbOEDi0O-x1dj1krg",
+      "name": "F\u00f6rderung der Wartezeitenqualit\u00e4t"
+    },
+    {
+      "id": "_wLm7sJh1EDiGdIUOmFGwCQ",
+      "name": "Qualit\u00e4tserh\u00f6hung"
+    },
+    {
+      "id": "_kGbdIJh2EDiGdIUOmFGwCQ",
+      "name": "Kundenservice"
+    },
+    {
+      "id": "_3GtQIJh2EDiGdIUOmFGwCQ",
+      "name": "c"
+    },
+    {
+      "id": "_87MXQJh2EDiGdIUOmFGwCQ",
+      "name": "Qualit\u00e4tserh\u00f6hung"
+    },
+    {
+      "id": "_rtVusZh3EDiGdIUOmFGwCQ",
+      "name": "lokale Verarbeitung"
+    },
+    {
+      "id": "_sA3HoZh3EDiGdIUOmFGwCQ",
+      "name": "geb\u00fcndelte Verarbeitung"
+    },
+    {
+      "id": "_sajaAJh3EDiGdIUOmFGwCQ",
+      "name": "Junction"
+    },
+    {
+      "id": "_tNkyYZh3EDiGdIUOmFGwCQ",
+      "name": "Junction"
+    },
+    {
+      "id": "_SRBP4Jh4EDiGdIUOmFGwCQ",
+      "name": "Smarte Partizipation"
+    },
+    {
+      "id": "_wpoNEJh4EDiGdIUOmFGwCQ",
+      "name": "Wetterdienst"
+    },
+    {
+      "id": "_3iDdcJh4EDiGdIUOmFGwCQ",
+      "name": "Meteorologe"
+    },
+    {
+      "id": "_pzkewJh5EDiGdIUOmFGwCQ",
+      "name": "st\u00e4rker werdende Konkurrenz"
+    },
+    {
+      "id": "__PEXAJh5EDiGdIUOmFGwCQ",
+      "name": "Regierung"
+    },
+    {
+      "id": "_DBCz0Jh6EDiGdIUOmFGwCQ",
+      "name": "Kunden"
+    },
+    {
+      "id": "_ELSZYJh6EDiGdIUOmFGwCQ",
+      "name": "Kunden"
+    },
+    {
+      "id": "_jpSRUZh6EDiGdIUOmFGwCQ",
+      "name": "Verkehrsverbund und Verkehrsbetrieb"
+    },
+    {
+      "id": "_5RHVYZh6EDiGdIUOmFGwCQ",
+      "name": "Kundenabteilung"
+    },
+    {
+      "id": "_gXWKAJh7EDiGdIUOmFGwCQ",
+      "name": "Facility"
+    },
+    {
+      "id": "_2m7xoZh7EDiGdIUOmFGwCQ",
+      "name": "Dienstleistungs-unternehmen"
+    },
+    {
+      "id": "_3D_hEJh7EDiGdIUOmFGwCQ",
+      "name": "Installateur Techniker Bauarbeiter"
+    },
+    {
+      "id": "_Oa5WEZh8EDiGdIUOmFGwCQ",
+      "name": "Einzelhandel Gastronomie"
+    },
+    {
+      "id": "_dS5sIZh8EDiGdIUOmFGwCQ",
+      "name": "Kiosk"
+    },
+    {
+      "id": "_hRbXMZh8EDiGdIUOmFGwCQ",
+      "name": "Imbiss"
+    },
+    {
+      "id": "_q_G9cJh8EDiGdIUOmFGwCQ",
+      "name": "Haltestellen-abteilung"
+    },
+    {
+      "id": "_fbuH4Jh-EDiGdIUOmFGwCQ",
+      "name": "Qualit\u00e4tserh\u00f6hung"
+    },
+    {
+      "id": "_voss0Zh-EDiGdIUOmFGwCQ",
+      "name": "Hohe Nachfrage"
+    },
+    {
+      "id": "_yydTEJh-EDiGdIUOmFGwCQ",
+      "name": "Angenehme Fahrt"
+    },
+    {
+      "id": "_ftdisZh_EDiGdIUOmFGwCQ",
+      "name": "Verarbeitung"
+    },
+    {
+      "id": "_8eZXcJh_EDiGdIUOmFGwCQ",
+      "name": "Anpassung an die Bedingungen"
+    },
+    {
+      "id": "_PwHfwZiAEDiGdIUOmFGwCQ",
+      "name": "Witterungsmeldung"
+    },
+    {
+      "id": "_XR9gkZiAEDiGdIUOmFGwCQ",
+      "name": "Datensammlung"
+    },
+    {
+      "id": "_298KIJiAEDiGdIUOmFGwCQ",
+      "name": "Klimawandel"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_ZeIzUZh3EDiGdIUOmFGwCQ",
+      "name": "Composition",
+      "source": "_kGbdIJh2EDiGdIUOmFGwCQ",
+      "target": "_ff0sEJbOEDi0O-x1dj1krg"
+    },
+    {
+      "id": "_kYvfs5h3EDiGdIUOmFGwCQ",
+      "name": "Composition",
+      "source": "_kGbdIJh2EDiGdIUOmFGwCQ",
+      "target": "_vC-Q4JbOEDi0O-x1dj1krg"
+    },
+    {
+      "id": "_tf6fkZh3EDiGdIUOmFGwCQ",
+      "name": "Composition",
+      "source": "_sA3HoZh3EDiGdIUOmFGwCQ",
+      "target": "_tNkyYZh3EDiGdIUOmFGwCQ"
+    },
+    {
+      "id": "_xVAh0Zh3EDiGdIUOmFGwCQ",
+      "name": "Flow",
+      "source": "_sajaAJh3EDiGdIUOmFGwCQ",
+      "target": "_rtVusZh3EDiGdIUOmFGwCQ"
+    },
+    {
+      "id": "_9YC145h3EDiGdIUOmFGwCQ",
+      "name": "Flow",
+      "source": "_sajaAJh3EDiGdIUOmFGwCQ",
+      "target": "_rtVusZh3EDiGdIUOmFGwCQ"
+    },
+    {
+      "id": "_99Y-o5h3EDiGdIUOmFGwCQ",
+      "name": "Flow",
+      "source": "_sajaAJh3EDiGdIUOmFGwCQ",
+      "target": "_sA3HoZh3EDiGdIUOmFGwCQ"
+    },
+    {
+      "id": "_f6UXIZh4EDiGdIUOmFGwCQ",
+      "name": "Serving",
+      "source": "_vC-Q4JbOEDi0O-x1dj1krg",
+      "target": "_SRBP4Jh4EDiGdIUOmFGwCQ"
+    },
+    {
+      "id": "_iAI0IZh4EDiGdIUOmFGwCQ",
+      "name": "Serving",
+      "source": "_SRBP4Jh4EDiGdIUOmFGwCQ",
+      "target": "_vC-Q4JbOEDi0O-x1dj1krg"
+    },
+    {
+      "id": "_i_yTQJh4EDiGdIUOmFGwCQ",
+      "name": "Realization",
+      "source": "_SRBP4Jh4EDiGdIUOmFGwCQ",
+      "target": "_vC-Q4JbOEDi0O-x1dj1krg"
+    },
+    {
+      "id": "_nzpD0Jh4EDiGdIUOmFGwCQ",
+      "name": "Triggering",
+      "source": "_SRBP4Jh4EDiGdIUOmFGwCQ",
+      "target": "_vC-Q4JbOEDi0O-x1dj1krg"
+    },
+    {
+      "id": "_zQT7cZh4EDiGdIUOmFGwCQ",
+      "name": "Assignment",
+      "source": "_wpoNEJh4EDiGdIUOmFGwCQ",
+      "target": "_ff0sEJbOEDi0O-x1dj1krg"
+    },
+    {
+      "id": "_SaseYZh6EDiGdIUOmFGwCQ",
+      "name": "Association",
+      "source": "_ff0sEJbOEDi0O-x1dj1krg",
+      "target": "_kGbdIJh2EDiGdIUOmFGwCQ"
+    },
+    {
+      "id": "_T4pDEZh6EDiGdIUOmFGwCQ",
+      "name": "Composition",
+      "source": "_kGbdIJh2EDiGdIUOmFGwCQ",
+      "target": "_ff0sEJbOEDi0O-x1dj1krg"
+    },
+    {
+      "id": "_aqkp4Zh6EDiGdIUOmFGwCQ",
+      "name": "Serving",
+      "source": "_3iDdcJh4EDiGdIUOmFGwCQ",
+      "target": "_wpoNEJh4EDiGdIUOmFGwCQ"
+    },
+    {
+      "id": "_epq8s5h6EDiGdIUOmFGwCQ",
+      "name": "Triggering",
+      "source": "_3iDdcJh4EDiGdIUOmFGwCQ",
+      "target": "_wpoNEJh4EDiGdIUOmFGwCQ"
+    },
+    {
+      "id": "_fXH4k5h6EDiGdIUOmFGwCQ",
+      "name": "Assignment",
+      "source": "_3iDdcJh4EDiGdIUOmFGwCQ",
+      "target": "_wpoNEJh4EDiGdIUOmFGwCQ"
+    },
+    {
+      "id": "_khFcA5h6EDiGdIUOmFGwCQ",
+      "name": "Assignment",
+      "source": "_jpSRUZh6EDiGdIUOmFGwCQ",
+      "target": "_ff0sEJbOEDi0O-x1dj1krg"
+    },
+    {
+      "id": "_38Y-I5h6EDiGdIUOmFGwCQ",
+      "name": "Assignment",
+      "source": "_jpSRUZh6EDiGdIUOmFGwCQ",
+      "target": "_vC-Q4JbOEDi0O-x1dj1krg"
+    },
+    {
+      "id": "_8Fb3IZh6EDiGdIUOmFGwCQ",
+      "name": "Assignment",
+      "source": "_5RHVYZh6EDiGdIUOmFGwCQ",
+      "target": "_jpSRUZh6EDiGdIUOmFGwCQ"
+    },
+    {
+      "id": "_AWXrYZh8EDiGdIUOmFGwCQ",
+      "name": "Assignment",
+      "source": "_3D_hEJh7EDiGdIUOmFGwCQ",
+      "target": "_2m7xoZh7EDiGdIUOmFGwCQ"
+    },
+    {
+      "id": "_BRB805h8EDiGdIUOmFGwCQ",
+      "name": "Assignment",
+      "source": "_2m7xoZh7EDiGdIUOmFGwCQ",
+      "target": "_ff0sEJbOEDi0O-x1dj1krg"
+    },
+    {
+      "id": "_T_4Bkph8EDiGdIUOmFGwCQ",
+      "name": "Assignment",
+      "source": "_Oa5WEZh8EDiGdIUOmFGwCQ",
+      "target": "_vC-Q4JbOEDi0O-x1dj1krg"
+    },
+    {
+      "id": "_f_UPE5h8EDiGdIUOmFGwCQ",
+      "name": "Assignment",
+      "source": "_dS5sIZh8EDiGdIUOmFGwCQ",
+      "target": "_Oa5WEZh8EDiGdIUOmFGwCQ"
+    },
+    {
+      "id": "_iHSoMJh8EDiGdIUOmFGwCQ",
+      "name": "Assignment",
+      "source": "_hRbXMZh8EDiGdIUOmFGwCQ",
+      "target": "_Oa5WEZh8EDiGdIUOmFGwCQ"
+    },
+    {
+      "id": "_sbSAgph8EDiGdIUOmFGwCQ",
+      "name": "Assignment",
+      "source": "_q_G9cJh8EDiGdIUOmFGwCQ",
+      "target": "_jpSRUZh6EDiGdIUOmFGwCQ"
+    },
+    {
+      "id": "_h8ZU45h-EDiGdIUOmFGwCQ",
+      "name": "Influence",
+      "source": "_pzkewJh5EDiGdIUOmFGwCQ",
+      "target": "_fbuH4Jh-EDiGdIUOmFGwCQ"
+    },
+    {
+      "id": "_ijyFAZh-EDiGdIUOmFGwCQ",
+      "name": "Influence",
+      "source": "_kGbdIJh2EDiGdIUOmFGwCQ",
+      "target": "_fbuH4Jh-EDiGdIUOmFGwCQ"
+    },
+    {
+      "id": "_jSiocZh-EDiGdIUOmFGwCQ",
+      "name": "Association",
+      "source": "_DBCz0Jh6EDiGdIUOmFGwCQ",
+      "target": "_fbuH4Jh-EDiGdIUOmFGwCQ"
+    },
+    {
+      "id": "_kBmt45h-EDiGdIUOmFGwCQ",
+      "name": "Association",
+      "source": "__PEXAJh5EDiGdIUOmFGwCQ",
+      "target": "_fbuH4Jh-EDiGdIUOmFGwCQ"
+    },
+    {
+      "id": "_2Bc-oZh-EDiGdIUOmFGwCQ",
+      "name": "Influence",
+      "source": "_yydTEJh-EDiGdIUOmFGwCQ",
+      "target": "_fbuH4Jh-EDiGdIUOmFGwCQ"
+    },
+    {
+      "id": "_3GG5kZh-EDiGdIUOmFGwCQ",
+      "name": "Association",
+      "source": "_DBCz0Jh6EDiGdIUOmFGwCQ",
+      "target": "_yydTEJh-EDiGdIUOmFGwCQ"
+    },
+    {
+      "id": "_4uQjI5h-EDiGdIUOmFGwCQ",
+      "name": "Association",
+      "source": "_voss0Zh-EDiGdIUOmFGwCQ",
+      "target": "__PEXAJh5EDiGdIUOmFGwCQ"
+    },
+    {
+      "id": "_5kMFkph-EDiGdIUOmFGwCQ",
+      "name": "Association",
+      "source": "_voss0Zh-EDiGdIUOmFGwCQ",
+      "target": "_fbuH4Jh-EDiGdIUOmFGwCQ"
+    },
+    {
+      "id": "_6H2MQZh-EDiGdIUOmFGwCQ",
+      "name": "Association",
+      "source": "_yydTEJh-EDiGdIUOmFGwCQ",
+      "target": "_fbuH4Jh-EDiGdIUOmFGwCQ"
+    },
+    {
+      "id": "_lszO8Zh_EDiGdIUOmFGwCQ",
+      "name": "Access",
+      "source": "_sA3HoZh3EDiGdIUOmFGwCQ",
+      "target": "_ftdisZh_EDiGdIUOmFGwCQ"
+    },
+    {
+      "id": "_mj4A4Jh_EDiGdIUOmFGwCQ",
+      "name": "Access",
+      "source": "_rtVusZh3EDiGdIUOmFGwCQ",
+      "target": "_ftdisZh_EDiGdIUOmFGwCQ"
+    },
+    {
+      "id": "_1p49wZh_EDiGdIUOmFGwCQ",
+      "name": "Association",
+      "source": "_ftdisZh_EDiGdIUOmFGwCQ",
+      "target": "_ff0sEJbOEDi0O-x1dj1krg"
+    },
+    {
+      "id": "__Guroph_EDiGdIUOmFGwCQ",
+      "name": "Serving",
+      "source": "_8eZXcJh_EDiGdIUOmFGwCQ",
+      "target": "_ff0sEJbOEDi0O-x1dj1krg"
+    },
+    {
+      "id": "_Cd40sZiAEDiGdIUOmFGwCQ",
+      "name": "Realization",
+      "source": "_8eZXcJh_EDiGdIUOmFGwCQ",
+      "target": "_ff0sEJbOEDi0O-x1dj1krg"
+    },
+    {
+      "id": "_NNB38ZiAEDiGdIUOmFGwCQ",
+      "name": "Association",
+      "source": "_ftdisZh_EDiGdIUOmFGwCQ",
+      "target": "_8eZXcJh_EDiGdIUOmFGwCQ"
+    },
+    {
+      "id": "_ZZcxgpiAEDiGdIUOmFGwCQ",
+      "name": "Association",
+      "source": "_XR9gkZiAEDiGdIUOmFGwCQ",
+      "target": "_sA3HoZh3EDiGdIUOmFGwCQ"
+    },
+    {
+      "id": "_aeUu45iAEDiGdIUOmFGwCQ",
+      "name": "Association",
+      "source": "_XR9gkZiAEDiGdIUOmFGwCQ",
+      "target": "_rtVusZh3EDiGdIUOmFGwCQ"
+    },
+    {
+      "id": "_clP_IJiAEDiGdIUOmFGwCQ",
+      "name": "Access",
+      "source": "_PwHfwZiAEDiGdIUOmFGwCQ",
+      "target": "_XR9gkZiAEDiGdIUOmFGwCQ"
+    },
+    {
+      "id": "_eBqSw5iAEDiGdIUOmFGwCQ",
+      "name": "Access",
+      "source": "_PwHfwZiAEDiGdIUOmFGwCQ",
+      "target": "_XR9gkZiAEDiGdIUOmFGwCQ"
+    },
+    {
+      "id": "_kxExEZiAEDiGdIUOmFGwCQ",
+      "name": "Composition",
+      "source": "_XR9gkZiAEDiGdIUOmFGwCQ",
+      "target": "_ftdisZh_EDiGdIUOmFGwCQ"
+    },
+    {
+      "id": "_9pfcI5iAEDiGdIUOmFGwCQ",
+      "name": "Influence",
+      "source": "_ff0sEJbOEDi0O-x1dj1krg",
+      "target": "_298KIJiAEDiGdIUOmFGwCQ"
+    },
+    {
+      "id": "_-g4-MZiAEDiGdIUOmFGwCQ",
+      "name": "Association",
+      "source": "_298KIJiAEDiGdIUOmFGwCQ",
+      "target": "_ff0sEJbOEDi0O-x1dj1krg"
+    }
+  ],
+  "generalizations": []
+}

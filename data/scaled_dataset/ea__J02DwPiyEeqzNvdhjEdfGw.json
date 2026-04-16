@@ -1,0 +1,250 @@
+{
+  "model_id": "ea__J02DwPiyEeqzNvdhjEdfGw",
+  "classes": [
+    {
+      "id": "_J034-PiyEeqzNvdhjEdfGw",
+      "name": "SAP FTP Service"
+    },
+    {
+      "id": "_J034-viyEeqzNvdhjEdfGw",
+      "name": "SAP AP Server"
+    },
+    {
+      "id": "_J034_PiyEeqzNvdhjEdfGw",
+      "name": "SAP PRD Server"
+    },
+    {
+      "id": "_J034_viyEeqzNvdhjEdfGw",
+      "name": "Tibco"
+    },
+    {
+      "id": "_J035APiyEeqzNvdhjEdfGw",
+      "name": "Tibco Server"
+    },
+    {
+      "id": "_J035AviyEeqzNvdhjEdfGw",
+      "name": "Oracle \u6570\u636e\u5e93 (Data Center)"
+    },
+    {
+      "id": "_J035BPiyEeqzNvdhjEdfGw",
+      "name": "KS_PRD_DC"
+    },
+    {
+      "id": "_J035BviyEeqzNvdhjEdfGw",
+      "name": "KS_PRD_STG"
+    },
+    {
+      "id": "_J035CPiyEeqzNvdhjEdfGw",
+      "name": "Oracle \u6570\u636e\u5e93 (Interface)"
+    },
+    {
+      "id": "_J035CviyEeqzNvdhjEdfGw",
+      "name": "MES \u8d44\u6599\u4ea4\u6362\u8fdb\u7a0b"
+    },
+    {
+      "id": "_J035DPiyEeqzNvdhjEdfGw",
+      "name": "B2B \u8d44\u6599\u4ea4\u6362\u8fdb\u7a0b"
+    },
+    {
+      "id": "_J035DviyEeqzNvdhjEdfGw",
+      "name": "Cronjobs"
+    },
+    {
+      "id": "_J035EPiyEeqzNvdhjEdfGw",
+      "name": "Notes AP \u8d44\u6599\u4ea4\u6362\u8fdb\u7a0b"
+    },
+    {
+      "id": "_J035EviyEeqzNvdhjEdfGw",
+      "name": "Hardware"
+    },
+    {
+      "id": "_J035FPiyEeqzNvdhjEdfGw",
+      "name": "Software"
+    },
+    {
+      "id": "_J035FviyEeqzNvdhjEdfGw",
+      "name": "Grouping"
+    },
+    {
+      "id": "_STEWgNrgEDiI2t4zNoRvxw",
+      "name": "Role"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_J035GPiyEeqzNvdhjEdfGw",
+      "name": "Composition",
+      "source": "_J034_PiyEeqzNvdhjEdfGw",
+      "target": "_J034-viyEeqzNvdhjEdfGw"
+    },
+    {
+      "id": "_J035GfiyEeqzNvdhjEdfGw",
+      "name": "Composition",
+      "source": "_J034_PiyEeqzNvdhjEdfGw",
+      "target": "_J034-PiyEeqzNvdhjEdfGw"
+    },
+    {
+      "id": "_J035GviyEeqzNvdhjEdfGw",
+      "name": "Composition",
+      "source": "_J035APiyEeqzNvdhjEdfGw",
+      "target": "_J034_viyEeqzNvdhjEdfGw"
+    },
+    {
+      "id": "_J035G_iyEeqzNvdhjEdfGw",
+      "name": "Serving",
+      "source": "_J034-PiyEeqzNvdhjEdfGw",
+      "target": "_J034-viyEeqzNvdhjEdfGw"
+    },
+    {
+      "id": "_J035HPiyEeqzNvdhjEdfGw",
+      "name": "Serving",
+      "source": "_J034-viyEeqzNvdhjEdfGw",
+      "target": "_J034-PiyEeqzNvdhjEdfGw"
+    },
+    {
+      "id": "_J035HfiyEeqzNvdhjEdfGw",
+      "name": "Serving",
+      "source": "_J034_viyEeqzNvdhjEdfGw",
+      "target": "_J034-viyEeqzNvdhjEdfGw"
+    },
+    {
+      "id": "_J035HviyEeqzNvdhjEdfGw",
+      "name": "Serving",
+      "source": "_J034-viyEeqzNvdhjEdfGw",
+      "target": "_J034_viyEeqzNvdhjEdfGw"
+    },
+    {
+      "id": "_J035H_iyEeqzNvdhjEdfGw",
+      "name": "Serving",
+      "source": "_J034_viyEeqzNvdhjEdfGw",
+      "target": "_J035AviyEeqzNvdhjEdfGw"
+    },
+    {
+      "id": "_J035IPiyEeqzNvdhjEdfGw",
+      "name": "Composition",
+      "source": "_J035BPiyEeqzNvdhjEdfGw",
+      "target": "_J035AviyEeqzNvdhjEdfGw"
+    },
+    {
+      "id": "_J035IfiyEeqzNvdhjEdfGw",
+      "name": "Serving",
+      "source": "_J035AviyEeqzNvdhjEdfGw",
+      "target": "_J034_viyEeqzNvdhjEdfGw"
+    },
+    {
+      "id": "_J035IviyEeqzNvdhjEdfGw",
+      "name": "Composition",
+      "source": "_J035BviyEeqzNvdhjEdfGw",
+      "target": "_J035CPiyEeqzNvdhjEdfGw"
+    },
+    {
+      "id": "_J035I_iyEeqzNvdhjEdfGw",
+      "name": "Serving",
+      "source": "_J035CPiyEeqzNvdhjEdfGw",
+      "target": "_J034_viyEeqzNvdhjEdfGw"
+    },
+    {
+      "id": "_J035JPiyEeqzNvdhjEdfGw",
+      "name": "Serving",
+      "source": "_J034_viyEeqzNvdhjEdfGw",
+      "target": "_J035CPiyEeqzNvdhjEdfGw"
+    },
+    {
+      "id": "_J035JfiyEeqzNvdhjEdfGw",
+      "name": "Serving",
+      "source": "_J035CviyEeqzNvdhjEdfGw",
+      "target": "_J035CPiyEeqzNvdhjEdfGw"
+    },
+    {
+      "id": "_J035JviyEeqzNvdhjEdfGw",
+      "name": "Serving",
+      "source": "_J035CPiyEeqzNvdhjEdfGw",
+      "target": "_J035CviyEeqzNvdhjEdfGw"
+    },
+    {
+      "id": "_J035J_iyEeqzNvdhjEdfGw",
+      "name": "Serving",
+      "source": "_J035AviyEeqzNvdhjEdfGw",
+      "target": "_J035DPiyEeqzNvdhjEdfGw"
+    },
+    {
+      "id": "_J035KPiyEeqzNvdhjEdfGw",
+      "name": "Serving",
+      "source": "_J035DPiyEeqzNvdhjEdfGw",
+      "target": "_J035AviyEeqzNvdhjEdfGw"
+    },
+    {
+      "id": "_J035KfiyEeqzNvdhjEdfGw",
+      "name": "Serving",
+      "source": "_J035CviyEeqzNvdhjEdfGw",
+      "target": "_J034-PiyEeqzNvdhjEdfGw"
+    },
+    {
+      "id": "_J035KviyEeqzNvdhjEdfGw",
+      "name": "Serving",
+      "source": "_J034-PiyEeqzNvdhjEdfGw",
+      "target": "_J035CviyEeqzNvdhjEdfGw"
+    },
+    {
+      "id": "_J035K_iyEeqzNvdhjEdfGw",
+      "name": "Serving",
+      "source": "_J034-PiyEeqzNvdhjEdfGw",
+      "target": "_J035DPiyEeqzNvdhjEdfGw"
+    },
+    {
+      "id": "_J035LPiyEeqzNvdhjEdfGw",
+      "name": "Serving",
+      "source": "_J035CPiyEeqzNvdhjEdfGw",
+      "target": "_J035DPiyEeqzNvdhjEdfGw"
+    },
+    {
+      "id": "_J035LfiyEeqzNvdhjEdfGw",
+      "name": "Composition",
+      "source": "_J035BviyEeqzNvdhjEdfGw",
+      "target": "_J035DviyEeqzNvdhjEdfGw"
+    },
+    {
+      "id": "_J035LviyEeqzNvdhjEdfGw",
+      "name": "Composition",
+      "source": "_J035BPiyEeqzNvdhjEdfGw",
+      "target": "_J035DviyEeqzNvdhjEdfGw"
+    },
+    {
+      "id": "_J035L_iyEeqzNvdhjEdfGw",
+      "name": "Triggering",
+      "source": "_J035DviyEeqzNvdhjEdfGw",
+      "target": "_J035CviyEeqzNvdhjEdfGw"
+    },
+    {
+      "id": "_J035MPiyEeqzNvdhjEdfGw",
+      "name": "Triggering",
+      "source": "_J035DviyEeqzNvdhjEdfGw",
+      "target": "_J034-PiyEeqzNvdhjEdfGw"
+    },
+    {
+      "id": "_J035MfiyEeqzNvdhjEdfGw",
+      "name": "Triggering",
+      "source": "_J035DviyEeqzNvdhjEdfGw",
+      "target": "_J035DPiyEeqzNvdhjEdfGw"
+    },
+    {
+      "id": "_J035MviyEeqzNvdhjEdfGw",
+      "name": "Serving",
+      "source": "_J035EPiyEeqzNvdhjEdfGw",
+      "target": "_J035AviyEeqzNvdhjEdfGw"
+    },
+    {
+      "id": "_J035M_iyEeqzNvdhjEdfGw",
+      "name": "Serving",
+      "source": "_J035AviyEeqzNvdhjEdfGw",
+      "target": "_J035EPiyEeqzNvdhjEdfGw"
+    },
+    {
+      "id": "_TLbh4NrgEDiI2t4zNoRvxw",
+      "name": "Triggering",
+      "source": "_STEWgNrgEDiI2t4zNoRvxw",
+      "target": "_J035APiyEeqzNvdhjEdfGw"
+    }
+  ],
+  "generalizations": []
+}

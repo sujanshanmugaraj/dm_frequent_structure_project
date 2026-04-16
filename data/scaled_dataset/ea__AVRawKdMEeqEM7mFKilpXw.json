@@ -1,0 +1,120 @@
+{
+  "model_id": "ea__AVRawKdMEeqEM7mFKilpXw",
+  "classes": [
+    {
+      "id": "_I-ysoIl8EDikNYRaX4CapQ",
+      "name": "PBX"
+    },
+    {
+      "id": "_YKB5AImCEDikNYRaX4CapQ",
+      "name": "Pub\\Sub Provider"
+    },
+    {
+      "id": "_buooMImCEDikNYRaX4CapQ",
+      "name": "Call (999999100)"
+    },
+    {
+      "id": "_nUHdkImCEDikNYRaX4CapQ",
+      "name": "Subscriber"
+    },
+    {
+      "id": "_vISkgImCEDikNYRaX4CapQ",
+      "name": "Subscriber"
+    },
+    {
+      "id": "_VMMkAImEEDikNYRaX4CapQ",
+      "name": "Api REST"
+    },
+    {
+      "id": "_iEJG0ImEEDikNYRaX4CapQ",
+      "name": "Subscriber"
+    },
+    {
+      "id": "_l4gwUImEEDikNYRaX4CapQ",
+      "name": "Jobs"
+    },
+    {
+      "id": "_nlfPgYmEEDikNYRaX4CapQ",
+      "name": "job"
+    },
+    {
+      "id": "_sY7JUImEEDikNYRaX4CapQ",
+      "name": "job"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_hqgJsImCEDikNYRaX4CapQ",
+      "name": "Flow",
+      "source": "_I-ysoIl8EDikNYRaX4CapQ",
+      "target": "_buooMImCEDikNYRaX4CapQ"
+    },
+    {
+      "id": "_lMIdYYmCEDikNYRaX4CapQ",
+      "name": "Flow",
+      "source": "_buooMImCEDikNYRaX4CapQ",
+      "target": "_YKB5AImCEDikNYRaX4CapQ"
+    },
+    {
+      "id": "_rbI9UYmCEDikNYRaX4CapQ",
+      "name": "Association",
+      "source": "_nUHdkImCEDikNYRaX4CapQ",
+      "target": "_YKB5AImCEDikNYRaX4CapQ"
+    },
+    {
+      "id": "_wtExAYmCEDikNYRaX4CapQ",
+      "name": "Association",
+      "source": "_vISkgImCEDikNYRaX4CapQ",
+      "target": "_YKB5AImCEDikNYRaX4CapQ"
+    },
+    {
+      "id": "_jphJMImEEDikNYRaX4CapQ",
+      "name": "Association",
+      "source": "_iEJG0ImEEDikNYRaX4CapQ",
+      "target": "_YKB5AImCEDikNYRaX4CapQ"
+    },
+    {
+      "id": "_nlhEtImEEDikNYRaX4CapQ",
+      "name": "Composition",
+      "source": "_l4gwUImEEDikNYRaX4CapQ",
+      "target": "_nlfPgYmEEDikNYRaX4CapQ"
+    },
+    {
+      "id": "_sY8-g4mEEDikNYRaX4CapQ",
+      "name": "Composition",
+      "source": "_l4gwUImEEDikNYRaX4CapQ",
+      "target": "_sY7JUImEEDikNYRaX4CapQ"
+    },
+    {
+      "id": "_ETQbgYmFEDip9ar7rNd3qA",
+      "name": "Triggering",
+      "source": "_iEJG0ImEEDikNYRaX4CapQ",
+      "target": "_l4gwUImEEDikNYRaX4CapQ"
+    },
+    {
+      "id": "_E-i0MImFEDip9ar7rNd3qA",
+      "name": "Triggering",
+      "source": "_nlfPgYmEEDikNYRaX4CapQ",
+      "target": "_VMMkAImEEDikNYRaX4CapQ"
+    },
+    {
+      "id": "_GBSDk4mFEDip9ar7rNd3qA",
+      "name": "Triggering",
+      "source": "_sY7JUImEEDikNYRaX4CapQ",
+      "target": "_VMMkAImEEDikNYRaX4CapQ"
+    },
+    {
+      "id": "_GDJkcImIEDip9ar7rNd3qA",
+      "name": "Flow",
+      "source": "_I-ysoIl8EDikNYRaX4CapQ",
+      "target": "_iEJG0ImEEDikNYRaX4CapQ"
+    },
+    {
+      "id": "_XMpX0YmPEDip9ar7rNd3qA",
+      "name": "Flow",
+      "source": "_VMMkAImEEDikNYRaX4CapQ",
+      "target": "_vISkgImCEDikNYRaX4CapQ"
+    }
+  ],
+  "generalizations": []
+}

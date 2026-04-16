@@ -1,0 +1,834 @@
+{
+  "model_id": "ea_id-m-dce25409-8342-4632-858c-11cba75a4154",
+  "classes": [
+    {
+      "id": "id-Resource",
+      "name": "Resource"
+    },
+    {
+      "id": "id-Capability",
+      "name": "Capability"
+    },
+    {
+      "id": "id-CourseOfAction",
+      "name": "CourseOfAcion"
+    },
+    {
+      "id": "id-Resource2",
+      "name": "Resource2"
+    },
+    {
+      "id": "id-Capability2",
+      "name": "Capability2"
+    },
+    {
+      "id": "id-CourseOfAction2",
+      "name": "CourseOfAction2"
+    },
+    {
+      "id": "id-BusinessActor",
+      "name": "BusinessActor"
+    },
+    {
+      "id": "id-BusinessRole",
+      "name": "BusinessRole"
+    },
+    {
+      "id": "id-BusinessCollaboration",
+      "name": "BusinessCollaboration"
+    },
+    {
+      "id": "id-BusinessInterface",
+      "name": "BusinessInterface"
+    },
+    {
+      "id": "id-BusinessProcess",
+      "name": "BusinessProcess"
+    },
+    {
+      "id": "id-BusinessFunction",
+      "name": "BusinessFunction"
+    },
+    {
+      "id": "id-BusinessInteraction",
+      "name": "BusinessInteraction"
+    },
+    {
+      "id": "id-BusinessEvent",
+      "name": "BusinessEvent"
+    },
+    {
+      "id": "id-BusinessService",
+      "name": "BusinessService"
+    },
+    {
+      "id": "id-BusinessObject",
+      "name": "BusinessObject"
+    },
+    {
+      "id": "id-Contract",
+      "name": "Contract"
+    },
+    {
+      "id": "id-Representation",
+      "name": "Representation"
+    },
+    {
+      "id": "id-Product",
+      "name": "Product"
+    },
+    {
+      "id": "id-BusinessActor2",
+      "name": "BusinessActor2"
+    },
+    {
+      "id": "id-BusinessRole2",
+      "name": "BusinessRole2"
+    },
+    {
+      "id": "id-BusinessCollaboration2",
+      "name": "BusinessCollaboration2"
+    },
+    {
+      "id": "id-BusinessInterface2",
+      "name": "BusinessInterface2"
+    },
+    {
+      "id": "id-BusinessProcess2",
+      "name": "BusinessProcess2"
+    },
+    {
+      "id": "id-BusinessFunction2",
+      "name": "BusinessFunction2"
+    },
+    {
+      "id": "id-BusinessInteraction2",
+      "name": "BusinessInteraction2"
+    },
+    {
+      "id": "id-BusinessEvent2",
+      "name": "BusinessEvent2"
+    },
+    {
+      "id": "id-BusinessService2",
+      "name": "BusinessService2"
+    },
+    {
+      "id": "id-BusinessObject2",
+      "name": "BusinessObject2"
+    },
+    {
+      "id": "id-Contract2",
+      "name": "Contract2"
+    },
+    {
+      "id": "id-Representation2",
+      "name": "Representation2"
+    },
+    {
+      "id": "id-Product2",
+      "name": "Product2"
+    },
+    {
+      "id": "id-ApplicationComponent",
+      "name": "ApplicationComponent"
+    },
+    {
+      "id": "id-ApplicationCollaboration",
+      "name": "ApplicationCollaboration"
+    },
+    {
+      "id": "id-ApplicationInterface",
+      "name": "ApplicationInterface"
+    },
+    {
+      "id": "id-ApplicationFunction",
+      "name": "ApplicationFunction"
+    },
+    {
+      "id": "id-ApplicationInteraction",
+      "name": "ApplicationInteraction"
+    },
+    {
+      "id": "id-ApplicationProcess",
+      "name": "ApplicationProcess"
+    },
+    {
+      "id": "id-ApplicationEvent",
+      "name": "ApplicationEvent"
+    },
+    {
+      "id": "id-ApplicationService",
+      "name": "ApplicationService"
+    },
+    {
+      "id": "id-DataObject",
+      "name": "DataObject"
+    },
+    {
+      "id": "id-ApplicationComponent2",
+      "name": "ApplicationComponent2"
+    },
+    {
+      "id": "id-ApplicationCollaboration2",
+      "name": "ApplicationCollaboration2"
+    },
+    {
+      "id": "id-ApplicationInterface2",
+      "name": "ApplicationInterface2"
+    },
+    {
+      "id": "id-ApplicationFunction2",
+      "name": "ApplicationFunction2"
+    },
+    {
+      "id": "id-ApplicationInteraction2",
+      "name": "ApplicationInteraction2"
+    },
+    {
+      "id": "id-ApplicationProcess2",
+      "name": "ApplicationProcess2"
+    },
+    {
+      "id": "id-ApplicationEvent2",
+      "name": "ApplicationEvent2"
+    },
+    {
+      "id": "id-ApplicationService2",
+      "name": "ApplicationService2"
+    },
+    {
+      "id": "id-DataObject2",
+      "name": "DataObject2"
+    },
+    {
+      "id": "id-Node",
+      "name": "Node"
+    },
+    {
+      "id": "id-Device",
+      "name": "Device"
+    },
+    {
+      "id": "id-SystemSoftware",
+      "name": "SystemSoftware"
+    },
+    {
+      "id": "id-TechnologyCollaboration",
+      "name": "TechnologyCollaboration"
+    },
+    {
+      "id": "id-TechnologyInterface",
+      "name": "TechnologyInterface"
+    },
+    {
+      "id": "id-Path",
+      "name": "Path"
+    },
+    {
+      "id": "id-CommunicationNetwork",
+      "name": "CommunicationNetwork"
+    },
+    {
+      "id": "id-TechnologyFunction",
+      "name": "TechnologyFunction"
+    },
+    {
+      "id": "id-TechnologyProcess",
+      "name": "TechnologyProcess"
+    },
+    {
+      "id": "id-TechnologyInteraction",
+      "name": "TechnologyInteraction"
+    },
+    {
+      "id": "id-TechnologyEvent",
+      "name": "TechnologyEvent"
+    },
+    {
+      "id": "id-TechnologyService",
+      "name": "TechnologyService"
+    },
+    {
+      "id": "id-Artifact",
+      "name": "Artifact"
+    },
+    {
+      "id": "id-Equipment",
+      "name": "Equipment"
+    },
+    {
+      "id": "id-Facility",
+      "name": "Facility"
+    },
+    {
+      "id": "id-DistributionNetwork",
+      "name": "FaciDistributionNetworklity"
+    },
+    {
+      "id": "id-Material",
+      "name": "Material"
+    },
+    {
+      "id": "id-Node2",
+      "name": "Node2"
+    },
+    {
+      "id": "id-Device2",
+      "name": "Device2"
+    },
+    {
+      "id": "id-SystemSoftware2",
+      "name": "SystemSoftware2"
+    },
+    {
+      "id": "id-TechnologyCollaboration2",
+      "name": "TechnologyCollaboration2"
+    },
+    {
+      "id": "id-TechnologyInterface2",
+      "name": "TechnologyInterface2"
+    },
+    {
+      "id": "id-Path2",
+      "name": "Path2"
+    },
+    {
+      "id": "id-CommunicationNetwork2",
+      "name": "CommunicationNetwork2"
+    },
+    {
+      "id": "id-TechnologyFunction2",
+      "name": "TechnologyFunction2"
+    },
+    {
+      "id": "id-TechnologyProcess2",
+      "name": "TechnologyProcess2"
+    },
+    {
+      "id": "id-TechnologyInteraction2",
+      "name": "TechnologyInteraction2"
+    },
+    {
+      "id": "id-TechnologyEvent2",
+      "name": "TechnologyEvent2"
+    },
+    {
+      "id": "id-TechnologyService2",
+      "name": "TechnologyService2"
+    },
+    {
+      "id": "id-Artifact2",
+      "name": "Artifact2"
+    },
+    {
+      "id": "id-Equipment2",
+      "name": "Equipment2"
+    },
+    {
+      "id": "id-Facility2",
+      "name": "Facility2"
+    },
+    {
+      "id": "id-DistributionNetwork2",
+      "name": "DistributionNetwork2"
+    },
+    {
+      "id": "id-Material2",
+      "name": "Material2"
+    },
+    {
+      "id": "id-Stakeholder",
+      "name": "Stakeholder"
+    },
+    {
+      "id": "id-Driver",
+      "name": "Driver"
+    },
+    {
+      "id": "id-Assessment",
+      "name": "Assessment"
+    },
+    {
+      "id": "id-Goal",
+      "name": "Goal"
+    },
+    {
+      "id": "id-Outcome",
+      "name": "Outcome"
+    },
+    {
+      "id": "id-Principle",
+      "name": "Principle"
+    },
+    {
+      "id": "id-Requirement",
+      "name": "Requirement"
+    },
+    {
+      "id": "id-Constraint",
+      "name": "Constraint"
+    },
+    {
+      "id": "id-Meaning",
+      "name": "Meaning"
+    },
+    {
+      "id": "id-Value",
+      "name": "Value"
+    },
+    {
+      "id": "id-Stakeholder2",
+      "name": "Stakeholder2"
+    },
+    {
+      "id": "id-Driver2",
+      "name": "Driver2"
+    },
+    {
+      "id": "id-Assessment2",
+      "name": "Assessment2"
+    },
+    {
+      "id": "id-Goal2",
+      "name": "Goal2"
+    },
+    {
+      "id": "id-Outcome2",
+      "name": "Outcome2"
+    },
+    {
+      "id": "id-Principle2",
+      "name": "Principle2"
+    },
+    {
+      "id": "id-Requirement2",
+      "name": "Requirement2"
+    },
+    {
+      "id": "id-Constraint2",
+      "name": "Constraint2"
+    },
+    {
+      "id": "id-Meaning2",
+      "name": "Meaning2"
+    },
+    {
+      "id": "id-Value2",
+      "name": "Value2"
+    },
+    {
+      "id": "id-WorkPackage",
+      "name": "WorkPackage"
+    },
+    {
+      "id": "id-Deliverable",
+      "name": "Deliverable"
+    },
+    {
+      "id": "id-ImplementationEvent",
+      "name": "ImplementationEvent"
+    },
+    {
+      "id": "id-Plateau",
+      "name": "Plateau"
+    },
+    {
+      "id": "id-Gap",
+      "name": "Gap"
+    },
+    {
+      "id": "id-WorkPackage2",
+      "name": "WorkPackage2"
+    },
+    {
+      "id": "id-Deliverable2",
+      "name": "Deliverable2"
+    },
+    {
+      "id": "id-ImplementationEvent2",
+      "name": "ImplementationEvent2"
+    },
+    {
+      "id": "id-Plateau2",
+      "name": "Plateau2"
+    },
+    {
+      "id": "id-Gap2",
+      "name": "Gap2"
+    },
+    {
+      "id": "id-Location",
+      "name": "Location"
+    },
+    {
+      "id": "id-Grouping",
+      "name": "Grouping"
+    },
+    {
+      "id": "id-Location2",
+      "name": "Location2"
+    },
+    {
+      "id": "id-Grouping2",
+      "name": "Grouping2"
+    }
+  ],
+  "associations": [
+    {
+      "id": "id-Association_Resource_Resource2",
+      "name": "Association",
+      "source": "id-Resource",
+      "target": "id-Resource2"
+    },
+    {
+      "id": "id-Association_Capability_Capability2",
+      "name": "Association",
+      "source": "id-Capability",
+      "target": "id-Capability2"
+    },
+    {
+      "id": "id-Association_CourseOfAction_CourseOfAction2",
+      "name": "Association",
+      "source": "id-CourseOfAction",
+      "target": "id-CourseOfAction2"
+    },
+    {
+      "id": "id-Association_BusinessActor_BusinessActor2",
+      "name": "Association",
+      "source": "id-BusinessActor",
+      "target": "id-BusinessActor2"
+    },
+    {
+      "id": "id-Association_BusinessRole_BusinessRole2",
+      "name": "Association",
+      "source": "id-BusinessRole",
+      "target": "id-BusinessRole2"
+    },
+    {
+      "id": "id-Association_BusinessCollaboration_BusinessCollaboration2",
+      "name": "Association",
+      "source": "id-BusinessCollaboration",
+      "target": "id-BusinessCollaboration2"
+    },
+    {
+      "id": "id-Association_BusinessInterface_BusinessInterface2",
+      "name": "Association",
+      "source": "id-BusinessInterface",
+      "target": "id-BusinessInterface2"
+    },
+    {
+      "id": "id-Association_BusinessProcess_BusinessProcess2",
+      "name": "Association",
+      "source": "id-BusinessProcess",
+      "target": "id-BusinessProcess2"
+    },
+    {
+      "id": "id-Association_BusinessFunction_BusinessFunction2",
+      "name": "Association",
+      "source": "id-BusinessFunction",
+      "target": "id-BusinessFunction2"
+    },
+    {
+      "id": "id-Association_BusinessInteraction_BusinessInteraction2",
+      "name": "Association",
+      "source": "id-BusinessInteraction",
+      "target": "id-BusinessInteraction2"
+    },
+    {
+      "id": "id-Association_BusinessEvent_BusinessEvent2",
+      "name": "Association",
+      "source": "id-BusinessEvent",
+      "target": "id-BusinessEvent2"
+    },
+    {
+      "id": "id-Association_BusinessService_BusinessService2",
+      "name": "Association",
+      "source": "id-BusinessService",
+      "target": "id-BusinessService2"
+    },
+    {
+      "id": "id-Association_BusinessObject_BusinessObject2",
+      "name": "Association",
+      "source": "id-BusinessObject",
+      "target": "id-BusinessObject2"
+    },
+    {
+      "id": "id-Association_Contract_Contract2",
+      "name": "Association",
+      "source": "id-Contract",
+      "target": "id-Contract2"
+    },
+    {
+      "id": "id-Association_Representation_Representation2",
+      "name": "Association",
+      "source": "id-Representation",
+      "target": "id-Representation2"
+    },
+    {
+      "id": "id-Association_Product_Product2",
+      "name": "Association",
+      "source": "id-Product",
+      "target": "id-Product2"
+    },
+    {
+      "id": "id-Association_ApplicationComponent_ApplicationComponent2",
+      "name": "Association",
+      "source": "id-ApplicationComponent",
+      "target": "id-ApplicationComponent2"
+    },
+    {
+      "id": "id-Association_ApplicationCollaboration_ApplicationCollaboration2",
+      "name": "Association",
+      "source": "id-ApplicationCollaboration",
+      "target": "id-ApplicationCollaboration2"
+    },
+    {
+      "id": "id-Association_ApplicationInterface_ApplicationInterface2",
+      "name": "Association",
+      "source": "id-ApplicationInterface",
+      "target": "id-ApplicationInterface2"
+    },
+    {
+      "id": "id-Association_ApplicationFunction_ApplicationFunction2",
+      "name": "Association",
+      "source": "id-ApplicationFunction",
+      "target": "id-ApplicationFunction2"
+    },
+    {
+      "id": "id-Association_ApplicationInteraction_ApplicationInteraction2",
+      "name": "Association",
+      "source": "id-ApplicationInteraction",
+      "target": "id-ApplicationInteraction2"
+    },
+    {
+      "id": "id-Association_ApplicationProcess_ApplicationProcess2",
+      "name": "Association",
+      "source": "id-ApplicationProcess",
+      "target": "id-ApplicationProcess2"
+    },
+    {
+      "id": "id-Association_ApplicationEvent_ApplicationEvent2",
+      "name": "Association",
+      "source": "id-ApplicationEvent",
+      "target": "id-ApplicationEvent2"
+    },
+    {
+      "id": "id-Association_ApplicationService_ApplicationService2",
+      "name": "Association",
+      "source": "id-ApplicationService",
+      "target": "id-ApplicationService2"
+    },
+    {
+      "id": "id-Association_DataObject_DataObject2",
+      "name": "Association",
+      "source": "id-DataObject",
+      "target": "id-DataObject2"
+    },
+    {
+      "id": "id-Association_Node_Node2",
+      "name": "Association",
+      "source": "id-Node",
+      "target": "id-Node2"
+    },
+    {
+      "id": "id-Association_Device_Device2",
+      "name": "Association",
+      "source": "id-Device",
+      "target": "id-Device2"
+    },
+    {
+      "id": "id-Association_SystemSoftware_SystemSoftware2",
+      "name": "Association",
+      "source": "id-SystemSoftware",
+      "target": "id-SystemSoftware2"
+    },
+    {
+      "id": "id-Association_TechnologyCollaboration_TechnologyCollaboration2",
+      "name": "Association",
+      "source": "id-TechnologyCollaboration",
+      "target": "id-TechnologyCollaboration2"
+    },
+    {
+      "id": "id-Association_TechnologyInterface_TechnologyInterface2",
+      "name": "Association",
+      "source": "id-TechnologyInterface",
+      "target": "id-TechnologyInterface2"
+    },
+    {
+      "id": "id-Association_Path_Path2",
+      "name": "Association",
+      "source": "id-Path",
+      "target": "id-Path2"
+    },
+    {
+      "id": "id-Association_CommunicationNetwork_CommunicationNetwork2",
+      "name": "Association",
+      "source": "id-CommunicationNetwork",
+      "target": "id-CommunicationNetwork2"
+    },
+    {
+      "id": "id-Association_TechnologyFunction_TechnologyFunction2",
+      "name": "Association",
+      "source": "id-TechnologyFunction",
+      "target": "id-TechnologyFunction2"
+    },
+    {
+      "id": "id-Association_TechnologyProcess_TechnologyProcess2",
+      "name": "Association",
+      "source": "id-TechnologyProcess",
+      "target": "id-TechnologyProcess2"
+    },
+    {
+      "id": "id-Association_TechnologyInteraction_TechnologyInteraction2",
+      "name": "Association",
+      "source": "id-TechnologyInteraction",
+      "target": "id-TechnologyInteraction2"
+    },
+    {
+      "id": "id-Association_TechnologyEvent_TechnologyEvent2",
+      "name": "Association",
+      "source": "id-TechnologyEvent",
+      "target": "id-TechnologyEvent2"
+    },
+    {
+      "id": "id-Association_TechnologyService_TechnologyService2",
+      "name": "Association",
+      "source": "id-TechnologyService",
+      "target": "id-TechnologyService2"
+    },
+    {
+      "id": "id-Association_Artifact_Artifact2",
+      "name": "Association",
+      "source": "id-Artifact",
+      "target": "id-Artifact2"
+    },
+    {
+      "id": "id-Association_Equipment_Equipment2",
+      "name": "Association",
+      "source": "id-Equipment",
+      "target": "id-Equipment2"
+    },
+    {
+      "id": "id-Association_Facility_Facility2",
+      "name": "Association",
+      "source": "id-Facility",
+      "target": "id-Facility2"
+    },
+    {
+      "id": "id-Association_DistributionNetwork_DistributionNetwork2",
+      "name": "Association",
+      "source": "id-DistributionNetwork",
+      "target": "id-DistributionNetwork2"
+    },
+    {
+      "id": "id-Association_Material_Material2",
+      "name": "Association",
+      "source": "id-Material",
+      "target": "id-Material2"
+    },
+    {
+      "id": "id-Association_Stakeholder_Stakeholder2",
+      "name": "Association",
+      "source": "id-Stakeholder",
+      "target": "id-Stakeholder2"
+    },
+    {
+      "id": "id-Association_Driver_Driver2",
+      "name": "Association",
+      "source": "id-Driver",
+      "target": "id-Driver2"
+    },
+    {
+      "id": "id-Association_Assessment_Assessment2",
+      "name": "Association",
+      "source": "id-Assessment",
+      "target": "id-Assessment2"
+    },
+    {
+      "id": "id-Association_Goal_Goal2",
+      "name": "Association",
+      "source": "id-Goal",
+      "target": "id-Goal2"
+    },
+    {
+      "id": "id-Association_Outcome_Outcome2",
+      "name": "Association",
+      "source": "id-Outcome",
+      "target": "id-Outcome2"
+    },
+    {
+      "id": "id-Association_Principle_Principle2",
+      "name": "Association",
+      "source": "id-Principle",
+      "target": "id-Principle2"
+    },
+    {
+      "id": "id-Association_Requirement_Requirement2",
+      "name": "Association",
+      "source": "id-Requirement",
+      "target": "id-Requirement2"
+    },
+    {
+      "id": "id-Association_Constraint_Constraint2",
+      "name": "Association",
+      "source": "id-Constraint",
+      "target": "id-Constraint2"
+    },
+    {
+      "id": "id-Association_Meaning_Meaning2",
+      "name": "Association",
+      "source": "id-Meaning",
+      "target": "id-Meaning2"
+    },
+    {
+      "id": "id-Association_Value_Value2",
+      "name": "Association",
+      "source": "id-Value",
+      "target": "id-Value2"
+    },
+    {
+      "id": "id-Association_WorkPackage_WorkPackage2",
+      "name": "Association",
+      "source": "id-WorkPackage",
+      "target": "id-WorkPackage2"
+    },
+    {
+      "id": "id-Association_Deliverable_Deliverable2",
+      "name": "Association",
+      "source": "id-Deliverable",
+      "target": "id-Deliverable2"
+    },
+    {
+      "id": "id-Association_ImplementationEvent_ImplementationEvent2",
+      "name": "Association",
+      "source": "id-ImplementationEvent",
+      "target": "id-ImplementationEvent2"
+    },
+    {
+      "id": "id-Association_Plateau_Plateau2",
+      "name": "Association",
+      "source": "id-Plateau",
+      "target": "id-Plateau2"
+    },
+    {
+      "id": "id-Association_Location_Location2",
+      "name": "Association",
+      "source": "id-Location",
+      "target": "id-Location2"
+    },
+    {
+      "id": "id-Association_Gap_Gap2",
+      "name": "Association",
+      "source": "id-Gap",
+      "target": "id-Gap2"
+    },
+    {
+      "id": "id-Association_Grouping_Grouping2",
+      "name": "Association",
+      "source": "id-Grouping",
+      "target": "id-Grouping2"
+    }
+  ],
+  "generalizations": []
+}

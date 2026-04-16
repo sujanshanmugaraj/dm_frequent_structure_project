@@ -1,0 +1,324 @@
+{
+  "model_id": "ea__-GYt4C-VEeqqcaoAsxFIeg",
+  "classes": [
+    {
+      "id": "_37dN0BHiEDi89MqxQPLTEA",
+      "name": "Misher"
+    },
+    {
+      "id": "_6WS4kRHiEDi89MqxQPLTEA",
+      "name": "Product Developer"
+    },
+    {
+      "id": "_9bV98RHiEDi89MqxQPLTEA",
+      "name": "Library Developer"
+    },
+    {
+      "id": "_U8y2EBHjEDi89MqxQPLTEA",
+      "name": "Mishlang Local Platform"
+    },
+    {
+      "id": "_coAOQBHjEDi89MqxQPLTEA",
+      "name": "Product Application Build Interface"
+    },
+    {
+      "id": "_lZTr0BHjEDi89MqxQPLTEA",
+      "name": "Product Application Build Service"
+    },
+    {
+      "id": "_qeKs0RHjEDi89MqxQPLTEA",
+      "name": "Building Application Product"
+    },
+    {
+      "id": "_QROpYBHkEDi89MqxQPLTEA",
+      "name": "Automated Test Interface"
+    },
+    {
+      "id": "_V2khQBHkEDi89MqxQPLTEA",
+      "name": "Automated Test Service"
+    },
+    {
+      "id": "_Xw5f8RHkEDi89MqxQPLTEA",
+      "name": "Automated Testing"
+    },
+    {
+      "id": "_ouebYBHkEDi89MqxQPLTEA",
+      "name": "Example Application Build Interface"
+    },
+    {
+      "id": "_xekYABHkEDi89MqxQPLTEA",
+      "name": "Example Application Build Service"
+    },
+    {
+      "id": "_0N-kkRHkEDi89MqxQPLTEA",
+      "name": "Building Example Application "
+    },
+    {
+      "id": "_AHyrMBHlEDi89MqxQPLTEA",
+      "name": "Product Application"
+    },
+    {
+      "id": "_Ats_MRHmEDi89MqxQPLTEA",
+      "name": "Example Application"
+    },
+    {
+      "id": "_Zp5XABHmEDi89MqxQPLTEA",
+      "name": "Native Application Platform"
+    },
+    {
+      "id": "_uKnpEBHmEDi89MqxQPLTEA",
+      "name": "Application Execution"
+    },
+    {
+      "id": "_BISM8RHnEDi89MqxQPLTEA",
+      "name": "Application User"
+    },
+    {
+      "id": "_C7QmcBHnEDi89MqxQPLTEA",
+      "name": "Consumer"
+    },
+    {
+      "id": "_z0M10BHoEDi89MqxQPLTEA",
+      "name": "Developer"
+    },
+    {
+      "id": "_i7ldcBHpEDi89MqxQPLTEA",
+      "name": "Automated Test Result"
+    },
+    {
+      "id": "_-V_HoRHqEDi89MqxQPLTEA",
+      "name": "Library Build Interface"
+    },
+    {
+      "id": "_xjXjYBIvEDitK7JbsydJVg",
+      "name": "Library Build Service"
+    },
+    {
+      "id": "_8tEbsBIvEDitK7JbsydJVg",
+      "name": "Building Library"
+    },
+    {
+      "id": "_CWgwcRIwEDitK7JbsydJVg",
+      "name": "Library Object"
+    },
+    {
+      "id": "_2J3X8BIwEDi9JOmfP9sipQ",
+      "name": "CLI Application Publish Interface"
+    },
+    {
+      "id": "_CJd9gBIxEDi9JOmfP9sipQ",
+      "name": "CLI Application Publish Service"
+    },
+    {
+      "id": "_XLatURIxEDi9JOmfP9sipQ",
+      "name": "Publishing CLI Application"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_lZZLYBHjEDi89MqxQPLTEA",
+      "name": "Composition",
+      "source": "_U8y2EBHjEDi89MqxQPLTEA",
+      "target": "_lZTr0BHjEDi89MqxQPLTEA"
+    },
+    {
+      "id": "_pmNKEBHjEDi89MqxQPLTEA",
+      "name": "Assignment",
+      "source": "_coAOQBHjEDi89MqxQPLTEA",
+      "target": "_lZTr0BHjEDi89MqxQPLTEA"
+    },
+    {
+      "id": "_2M8BExHjEDi89MqxQPLTEA",
+      "name": "Serving",
+      "source": "_lZTr0BHjEDi89MqxQPLTEA",
+      "target": "_qeKs0RHjEDi89MqxQPLTEA"
+    },
+    {
+      "id": "_V2qA0BHkEDi89MqxQPLTEA",
+      "name": "Composition",
+      "source": "_U8y2EBHjEDi89MqxQPLTEA",
+      "target": "_V2khQBHkEDi89MqxQPLTEA"
+    },
+    {
+      "id": "_Wrwc0RHkEDi89MqxQPLTEA",
+      "name": "Assignment",
+      "source": "_QROpYBHkEDi89MqxQPLTEA",
+      "target": "_V2khQBHkEDi89MqxQPLTEA"
+    },
+    {
+      "id": "_xe3S8hHkEDi89MqxQPLTEA",
+      "name": "Composition",
+      "source": "_U8y2EBHjEDi89MqxQPLTEA",
+      "target": "_xekYABHkEDi89MqxQPLTEA"
+    },
+    {
+      "id": "_zkkbMBHkEDi89MqxQPLTEA",
+      "name": "Assignment",
+      "source": "_ouebYBHkEDi89MqxQPLTEA",
+      "target": "_xekYABHkEDi89MqxQPLTEA"
+    },
+    {
+      "id": "_Dk5rQxHlEDi89MqxQPLTEA",
+      "name": "Access",
+      "source": "_qeKs0RHjEDi89MqxQPLTEA",
+      "target": "_AHyrMBHlEDi89MqxQPLTEA"
+    },
+    {
+      "id": "_GDYqcRHmEDi89MqxQPLTEA",
+      "name": "Access",
+      "source": "_0N-kkRHkEDi89MqxQPLTEA",
+      "target": "_Ats_MRHmEDi89MqxQPLTEA"
+    },
+    {
+      "id": "_FzafUBHnEDi89MqxQPLTEA",
+      "name": "Assignment",
+      "source": "_C7QmcBHnEDi89MqxQPLTEA",
+      "target": "_BISM8RHnEDi89MqxQPLTEA"
+    },
+    {
+      "id": "_HgrSYxHnEDi89MqxQPLTEA",
+      "name": "Assignment",
+      "source": "_BISM8RHnEDi89MqxQPLTEA",
+      "target": "_uKnpEBHmEDi89MqxQPLTEA"
+    },
+    {
+      "id": "_KxC28xHnEDi89MqxQPLTEA",
+      "name": "Serving",
+      "source": "_Zp5XABHmEDi89MqxQPLTEA",
+      "target": "_uKnpEBHmEDi89MqxQPLTEA"
+    },
+    {
+      "id": "_MIZrcxHnEDi89MqxQPLTEA",
+      "name": "Access",
+      "source": "_uKnpEBHmEDi89MqxQPLTEA",
+      "target": "_Ats_MRHmEDi89MqxQPLTEA"
+    },
+    {
+      "id": "_Oo9jsBHnEDi89MqxQPLTEA",
+      "name": "Access",
+      "source": "_uKnpEBHmEDi89MqxQPLTEA",
+      "target": "_AHyrMBHlEDi89MqxQPLTEA"
+    },
+    {
+      "id": "_QNhGsBHnEDi89MqxQPLTEA",
+      "name": "Serving",
+      "source": "_xekYABHkEDi89MqxQPLTEA",
+      "target": "_0N-kkRHkEDi89MqxQPLTEA"
+    },
+    {
+      "id": "_Q3nMkRHnEDi89MqxQPLTEA",
+      "name": "Serving",
+      "source": "_V2khQBHkEDi89MqxQPLTEA",
+      "target": "_Xw5f8RHkEDi89MqxQPLTEA"
+    },
+    {
+      "id": "_E4s4oRHpEDi89MqxQPLTEA",
+      "name": "Composition",
+      "source": "_z0M10BHoEDi89MqxQPLTEA",
+      "target": "_9bV98RHiEDi89MqxQPLTEA"
+    },
+    {
+      "id": "_FSYj8RHpEDi89MqxQPLTEA",
+      "name": "Composition",
+      "source": "_z0M10BHoEDi89MqxQPLTEA",
+      "target": "_6WS4kRHiEDi89MqxQPLTEA"
+    },
+    {
+      "id": "_M8eh0RHpEDi89MqxQPLTEA",
+      "name": "Assignment",
+      "source": "_37dN0BHiEDi89MqxQPLTEA",
+      "target": "_z0M10BHoEDi89MqxQPLTEA"
+    },
+    {
+      "id": "_Rs15gBHpEDi89MqxQPLTEA",
+      "name": "Serving",
+      "source": "_coAOQBHjEDi89MqxQPLTEA",
+      "target": "_6WS4kRHiEDi89MqxQPLTEA"
+    },
+    {
+      "id": "_094lQBHpEDi89MqxQPLTEA",
+      "name": "Access",
+      "source": "_Xw5f8RHkEDi89MqxQPLTEA",
+      "target": "_i7ldcBHpEDi89MqxQPLTEA"
+    },
+    {
+      "id": "_8I72sRHpEDi89MqxQPLTEA",
+      "name": "Assignment",
+      "source": "_z0M10BHoEDi89MqxQPLTEA",
+      "target": "_uKnpEBHmEDi89MqxQPLTEA"
+    },
+    {
+      "id": "_NbEs4hHqEDi89MqxQPLTEA",
+      "name": "Serving",
+      "source": "_QROpYBHkEDi89MqxQPLTEA",
+      "target": "_z0M10BHoEDi89MqxQPLTEA"
+    },
+    {
+      "id": "_OKleQxHqEDi89MqxQPLTEA",
+      "name": "Serving",
+      "source": "_ouebYBHkEDi89MqxQPLTEA",
+      "target": "_z0M10BHoEDi89MqxQPLTEA"
+    },
+    {
+      "id": "_anwJkBHqEDi89MqxQPLTEA",
+      "name": "Access",
+      "source": "_z0M10BHoEDi89MqxQPLTEA",
+      "target": "_i7ldcBHpEDi89MqxQPLTEA"
+    },
+    {
+      "id": "_oCBI8BIvEDitK7JbsydJVg",
+      "name": "Serving",
+      "source": "_-V_HoRHqEDi89MqxQPLTEA",
+      "target": "_9bV98RHiEDi89MqxQPLTEA"
+    },
+    {
+      "id": "_xjxzEhIvEDitK7JbsydJVg",
+      "name": "Composition",
+      "source": "_U8y2EBHjEDi89MqxQPLTEA",
+      "target": "_xjXjYBIvEDitK7JbsydJVg"
+    },
+    {
+      "id": "_EpITURIwEDitK7JbsydJVg",
+      "name": "Access",
+      "source": "_8tEbsBIvEDitK7JbsydJVg",
+      "target": "_CWgwcRIwEDitK7JbsydJVg"
+    },
+    {
+      "id": "_Har08xIwEDitK7JbsydJVg",
+      "name": "Assignment",
+      "source": "_-V_HoRHqEDi89MqxQPLTEA",
+      "target": "_xjXjYBIvEDitK7JbsydJVg"
+    },
+    {
+      "id": "_IHFn8xIwEDitK7JbsydJVg",
+      "name": "Serving",
+      "source": "_xjXjYBIvEDitK7JbsydJVg",
+      "target": "_8tEbsBIvEDitK7JbsydJVg"
+    },
+    {
+      "id": "_CJ4NMBIxEDi9JOmfP9sipQ",
+      "name": "Composition",
+      "source": "_U8y2EBHjEDi89MqxQPLTEA",
+      "target": "_CJd9gBIxEDi9JOmfP9sipQ"
+    },
+    {
+      "id": "_SkOfwBIxEDi9JOmfP9sipQ",
+      "name": "Assignment",
+      "source": "_2J3X8BIwEDi9JOmfP9sipQ",
+      "target": "_CJd9gBIxEDi9JOmfP9sipQ"
+    },
+    {
+      "id": "_a8qxYBIxEDi9JOmfP9sipQ",
+      "name": "Serving",
+      "source": "_CJd9gBIxEDi9JOmfP9sipQ",
+      "target": "_XLatURIxEDi9JOmfP9sipQ"
+    },
+    {
+      "id": "_jIkb0xIxEDi9JOmfP9sipQ",
+      "name": "Serving",
+      "source": "_2J3X8BIwEDi9JOmfP9sipQ",
+      "target": "_6WS4kRHiEDi89MqxQPLTEA"
+    }
+  ],
+  "generalizations": []
+}

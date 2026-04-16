@@ -1,0 +1,162 @@
+{
+  "model_id": "ea__Vqe6kPQIEeqygJczXaaxEQ",
+  "classes": [
+    {
+      "id": "_4J3XMNY4EDiGxMqOsUXGTA",
+      "name": "Qualification"
+    },
+    {
+      "id": "_dL4_wNY2EDiGxMqOsUXGTA",
+      "name": "Type approval (certification)"
+    },
+    {
+      "id": "_fz3AMNY5EDiGxMqOsUXGTA",
+      "name": "Suitability analysis (SA)"
+    },
+    {
+      "id": "_vip0UNY5EDiGxMqOsUXGTA",
+      "name": "Type tests"
+    },
+    {
+      "id": "_4VSuoNY5EDiGxMqOsUXGTA",
+      "name": "Third party"
+    },
+    {
+      "id": "_6iyg8NY5EDiGxMqOsUXGTA",
+      "name": "Test laboratory"
+    },
+    {
+      "id": "_Jm4yQNY6EDiGxMqOsUXGTA",
+      "name": "Electrical SA"
+    },
+    {
+      "id": "_MNmV0NY6EDiGxMqOsUXGTA",
+      "name": "Mechanical SA"
+    },
+    {
+      "id": "_oN_ecNY6EDiGxMqOsUXGTA",
+      "name": "Hardware"
+    },
+    {
+      "id": "_p0DdUNY6EDiGxMqOsUXGTA",
+      "name": "Software"
+    },
+    {
+      "id": "_-FmD4NY6EDiGxMqOsUXGTA",
+      "name": "Preliminari SA"
+    },
+    {
+      "id": "_DeurwNY7EDiGxMqOsUXGTA",
+      "name": "Final SA"
+    },
+    {
+      "id": "_U30pENY8EDiGxMqOsUXGTA",
+      "name": "SA assessment by STUK"
+    },
+    {
+      "id": "_j3iJoNY8EDiGxMqOsUXGTA",
+      "name": "I&C"
+    },
+    {
+      "id": "_lzaAcNY8EDiGxMqOsUXGTA",
+      "name": "Pre-Inspection Documentation"
+    },
+    {
+      "id": "_78n6UNY8EDiGxMqOsUXGTA",
+      "name": "Plant FSAR"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_5xdxsNY5EDiGxMqOsUXGTA",
+      "name": "Association",
+      "source": "_dL4_wNY2EDiGxMqOsUXGTA",
+      "target": "_4VSuoNY5EDiGxMqOsUXGTA"
+    },
+    {
+      "id": "_8qMSUNY5EDiGxMqOsUXGTA",
+      "name": "Association",
+      "source": "_vip0UNY5EDiGxMqOsUXGTA",
+      "target": "_6iyg8NY5EDiGxMqOsUXGTA"
+    },
+    {
+      "id": "_OSm6gNY6EDiGxMqOsUXGTA",
+      "name": "Association",
+      "source": "_fz3AMNY5EDiGxMqOsUXGTA",
+      "target": "_Jm4yQNY6EDiGxMqOsUXGTA"
+    },
+    {
+      "id": "_PCSrANY6EDiGxMqOsUXGTA",
+      "name": "Association",
+      "source": "_fz3AMNY5EDiGxMqOsUXGTA",
+      "target": "_MNmV0NY6EDiGxMqOsUXGTA"
+    },
+    {
+      "id": "_F2UOMNY7EDiGxMqOsUXGTA",
+      "name": "Association",
+      "source": "_-FmD4NY6EDiGxMqOsUXGTA",
+      "target": "_fz3AMNY5EDiGxMqOsUXGTA"
+    },
+    {
+      "id": "_GNibYNY7EDiGxMqOsUXGTA",
+      "name": "Association",
+      "source": "_fz3AMNY5EDiGxMqOsUXGTA",
+      "target": "_DeurwNY7EDiGxMqOsUXGTA"
+    },
+    {
+      "id": "__a6bkNY7EDiGxMqOsUXGTA",
+      "name": "Triggering",
+      "source": "_dL4_wNY2EDiGxMqOsUXGTA",
+      "target": "_fz3AMNY5EDiGxMqOsUXGTA"
+    },
+    {
+      "id": "_XsYbYNY8EDiGxMqOsUXGTA",
+      "name": "Triggering",
+      "source": "_fz3AMNY5EDiGxMqOsUXGTA",
+      "target": "_U30pENY8EDiGxMqOsUXGTA"
+    },
+    {
+      "id": "_wkEGoNY8EDiGxMqOsUXGTA",
+      "name": "Association",
+      "source": "_fz3AMNY5EDiGxMqOsUXGTA",
+      "target": "_oN_ecNY6EDiGxMqOsUXGTA"
+    },
+    {
+      "id": "_ysTlgNY8EDiGxMqOsUXGTA",
+      "name": "Association",
+      "source": "_dL4_wNY2EDiGxMqOsUXGTA",
+      "target": "_p0DdUNY6EDiGxMqOsUXGTA"
+    },
+    {
+      "id": "_zNVO8NY8EDiGxMqOsUXGTA",
+      "name": "Association",
+      "source": "_dL4_wNY2EDiGxMqOsUXGTA",
+      "target": "_oN_ecNY6EDiGxMqOsUXGTA"
+    },
+    {
+      "id": "_9DQLMNY8EDiGxMqOsUXGTA",
+      "name": "Association",
+      "source": "_j3iJoNY8EDiGxMqOsUXGTA",
+      "target": "_lzaAcNY8EDiGxMqOsUXGTA"
+    },
+    {
+      "id": "_9fk60NY8EDiGxMqOsUXGTA",
+      "name": "Association",
+      "source": "_j3iJoNY8EDiGxMqOsUXGTA",
+      "target": "_78n6UNY8EDiGxMqOsUXGTA"
+    },
+    {
+      "id": "_Q5f84NY9EDiGxMqOsUXGTA",
+      "name": "Triggering",
+      "source": "_fz3AMNY5EDiGxMqOsUXGTA",
+      "target": "_78n6UNY8EDiGxMqOsUXGTA"
+    },
+    {
+      "id": "_RfAdsNY9EDiGxMqOsUXGTA",
+      "name": "Triggering",
+      "source": "_fz3AMNY5EDiGxMqOsUXGTA",
+      "target": "_lzaAcNY8EDiGxMqOsUXGTA"
+    }
+  ],
+  "generalizations": []
+}

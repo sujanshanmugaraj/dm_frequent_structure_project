@@ -1,0 +1,156 @@
+{
+  "model_id": "ea___3vtMKbVEe2vW5IAILnJcQ",
+  "classes": [
+    {
+      "id": "_YqXbgIkEEDufU4UHbS4ogA",
+      "name": "E1 Connexion"
+    },
+    {
+      "id": "_jujhsIkEEDufU4UHbS4ogA",
+      "name": "E2 Accueil"
+    },
+    {
+      "id": "_9eDlwIkEEDufU4UHbS4ogA",
+      "name": "Gestion des actifs : Acc\u00e9der au calendrier, Affecter une t\u00e2che au personnel"
+    },
+    {
+      "id": "_9w4bIIkEEDufU4UHbS4ogA",
+      "name": "Fonction financi\u00e8re : Modifier transaction financi\u00e8re, Acc\u00e9der \u00e0 la comptabilit\u00e9"
+    },
+    {
+      "id": "_-BwIsIkEEDufU4UHbS4ogA",
+      "name": "Ventes : Acc\u00e9der \u00e0 l'inventaire, Acc\u00e9der au donn\u00e9es de vente, Acc\u00e9der, modifier le catalogue d'articles, Acc\u00e9der \u00e0 l'historique d'achats"
+    },
+    {
+      "id": "_lFxNAI56EDuWuKFTlJo7nw",
+      "name": "Service : Liste service (co voiturage, parking, trottinette v\u00e9lo, ect), Modifier services, Acc\u00e9der au statu de l'\u00e9quipement"
+    },
+    {
+      "id": "_mssukI56EDuWuKFTlJo7nw",
+      "name": "Cha\u00eene logistique : Enregistrer l'entr\u00e9e des marchandises, Pr\u00e9voir une date de livraison, Acc\u00e9der \u00e0 l'historique des r\u00e9approvisionnement en temps r\u00e9el, Demande livraison si besoin de r\u00e9approvisionnement "
+    },
+    {
+      "id": "_mssuko56EDuWuKFTlJo7nw",
+      "name": "Object"
+    },
+    {
+      "id": "__1mv4I5-EDuWuKFTlJo7nw",
+      "name": "E3 Gestion des actifs"
+    },
+    {
+      "id": "_De6Y4I5_EDuWuKFTlJo7nw",
+      "name": "Affecter une t\u00e2che au personnel"
+    },
+    {
+      "id": "_LMYa4I5_EDuWuKFTlJo7nw",
+      "name": "Acc\u00e9der au calendrier"
+    },
+    {
+      "id": "_Y0X6kI5_EDuWuKFTlJo7nw",
+      "name": "E5 Ventes"
+    },
+    {
+      "id": "_Y0X6lI5_EDuWuKFTlJo7nw",
+      "name": "Acc\u00e9der \u00e0 l'inventaire"
+    },
+    {
+      "id": "_Za354I5_EDuWuKFTlJo7nw",
+      "name": "E7 Cha\u00eene logistique"
+    },
+    {
+      "id": "_hfieco6AEDuWuKFTlJo7nw",
+      "name": "Enregistrer l'entr\u00e9e des marchandises"
+    },
+    {
+      "id": "_i7b0sI6AEDuWuKFTlJo7nw",
+      "name": "demande livraison si besoin de r\u00e9approvisionnement "
+    },
+    {
+      "id": "_i7b0so6AEDuWuKFTlJo7nw",
+      "name": "Acc\u00e9der \u00e0 l'historique des r\u00e9approvisionnement en temps r\u00e9el"
+    },
+    {
+      "id": "_hfiecI6AEDuWuKFTlJo7nw",
+      "name": "Pr\u00e9voir une date de livraison"
+    },
+    {
+      "id": "_63IOQI5_EDuWuKFTlJo7nw",
+      "name": "Acc\u00e9der au donn\u00e9es de vente"
+    },
+    {
+      "id": "_9ISYkI5_EDuWuKFTlJo7nw",
+      "name": "Acc\u00e9der, modifier le catalogue d'articles"
+    },
+    {
+      "id": "_9WDHwI5_EDuWuKFTlJo7nw",
+      "name": "Acc\u00e9der \u00e0 l'historique d'achats"
+    },
+    {
+      "id": "_bGo4II5_EDuWuKFTlJo7nw",
+      "name": "E6 Service"
+    },
+    {
+      "id": "_K7_qMJ8BEDuqe4gOyszmUw",
+      "name": "Acc\u00e9der au statut de l'\u00e9quipement"
+    },
+    {
+      "id": "_bGo4JI5_EDuWuKFTlJo7nw",
+      "name": "Modifier Services"
+    },
+    {
+      "id": "_fKmmoJ8DEDuqe4gOyszmUw",
+      "name": "Liste service (co voiturage, parking, trottinette v\u00e9lo, ect)"
+    },
+    {
+      "id": "_cvvj8I5_EDuWuKFTlJo7nw",
+      "name": "E4 Fonction financi\u00e8re"
+    },
+    {
+      "id": "_cvwLAY5_EDuWuKFTlJo7nw",
+      "name": "Acc\u00e9der \u00e0 la comptabilit\u00e9"
+    },
+    {
+      "id": "_cvwLA45_EDuWuKFTlJo7nw",
+      "name": "modifier transaction financi\u00e8re"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_YtpWEJl4EDutIrzg8ZxFXQ",
+      "name": "Association",
+      "source": "_Za354I5_EDuWuKFTlJo7nw",
+      "target": "_mssukI56EDuWuKFTlJo7nw"
+    },
+    {
+      "id": "_v9bSUIkEEDufU4UHbS4ogA",
+      "name": "Association",
+      "source": "_YqXbgIkEEDufU4UHbS4ogA",
+      "target": "_jujhsIkEEDufU4UHbS4ogA"
+    },
+    {
+      "id": "_ZMPWkJl4EDutIrzg8ZxFXQ",
+      "name": "Association",
+      "source": "_bGo4II5_EDuWuKFTlJo7nw",
+      "target": "_lFxNAI56EDuWuKFTlJo7nw"
+    },
+    {
+      "id": "_ZslqkJl4EDutIrzg8ZxFXQ",
+      "name": "Association",
+      "source": "_cvvj8I5_EDuWuKFTlJo7nw",
+      "target": "_9w4bIIkEEDufU4UHbS4ogA"
+    },
+    {
+      "id": "_aI0TkJl4EDutIrzg8ZxFXQ",
+      "name": "Association",
+      "source": "__1mv4I5-EDuWuKFTlJo7nw",
+      "target": "_9eDlwIkEEDufU4UHbS4ogA"
+    },
+    {
+      "id": "_aqA8IJl4EDutIrzg8ZxFXQ",
+      "name": "Association",
+      "source": "_Y0X6kI5_EDuWuKFTlJo7nw",
+      "target": "_-BwIsIkEEDufU4UHbS4ogA"
+    }
+  ],
+  "generalizations": []
+}

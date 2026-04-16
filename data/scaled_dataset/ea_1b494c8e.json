@@ -1,0 +1,1148 @@
+{
+  "model_id": "ea_1b494c8e",
+  "classes": [
+    {
+      "id": "978c6331",
+      "name": "Pacemaker User"
+    },
+    {
+      "id": "62416aba",
+      "name": "Activity Capabilities"
+    },
+    {
+      "id": "b80da905",
+      "name": "List, Log, Create and Delete Activities"
+    },
+    {
+      "id": "c7214f66",
+      "name": "Progress Reports on Finished Activities"
+    },
+    {
+      "id": "368ac454",
+      "name": "Suggested Workouts Based on Desired Results and Previous Activities"
+    },
+    {
+      "id": "37c9e605",
+      "name": "Compare Workouts with Friends"
+    },
+    {
+      "id": "37c60a8c",
+      "name": "Friend Capabilities"
+    },
+    {
+      "id": "b7c91763",
+      "name": "List and Add/Delete Friends"
+    },
+    {
+      "id": "fe62888a",
+      "name": "Dashboard List"
+    },
+    {
+      "id": "f08de984",
+      "name": "New Activity Created in Android App"
+    },
+    {
+      "id": "8a03d2d5",
+      "name": "Activity Edited in Android App"
+    },
+    {
+      "id": "bc34587d",
+      "name": "Friend Accepted in Android App"
+    },
+    {
+      "id": "561ad9a2",
+      "name": "Friend Added in Android App"
+    },
+    {
+      "id": "7a5e7c12",
+      "name": "Friend Deleted in Android App"
+    },
+    {
+      "id": "eac12f97",
+      "name": "REST POST/PUT/DELETE Request"
+    },
+    {
+      "id": "13607afb",
+      "name": "Pacemaker Website"
+    },
+    {
+      "id": "70443a4e",
+      "name": "DELETE request"
+    },
+    {
+      "id": "76aaba18",
+      "name": "DELETE Request"
+    },
+    {
+      "id": "38634daa",
+      "name": "If Item is Found"
+    },
+    {
+      "id": "85b1a746",
+      "name": "Process Request"
+    },
+    {
+      "id": "91299eaf",
+      "name": "PUT Request"
+    },
+    {
+      "id": "738452bd",
+      "name": "POST Request"
+    },
+    {
+      "id": "7d2acee8",
+      "name": "JSON to Object Parser If Needed"
+    },
+    {
+      "id": "a21ed30e",
+      "name": "Log In"
+    },
+    {
+      "id": "07ab1dec",
+      "name": "Select a Displaying Option in Dashboard"
+    },
+    {
+      "id": "1d36f3b5",
+      "name": "Android (Local) Data Processing"
+    },
+    {
+      "id": "da23df9f",
+      "name": "List Activities"
+    },
+    {
+      "id": "d12efb7e",
+      "name": "GET Activities Request to Website"
+    },
+    {
+      "id": "663a47fe",
+      "name": "Render Obtained Activites via an Activity Adapter"
+    },
+    {
+      "id": "3edb29cd",
+      "name": "Render Obtained Results to Screen"
+    },
+    {
+      "id": "972e80d6",
+      "name": "JSON to Activity Objects"
+    },
+    {
+      "id": "75cea3b2",
+      "name": "Get Activities"
+    },
+    {
+      "id": "6b8eecdb",
+      "name": "GET Activity Request to Website"
+    },
+    {
+      "id": "ee310135",
+      "name": "JSON to Activity Objects"
+    },
+    {
+      "id": "7c4bd915",
+      "name": "Get Friends"
+    },
+    {
+      "id": "2965925a",
+      "name": "GET Friends Request to Website"
+    },
+    {
+      "id": "f9d73313",
+      "name": "JSON to Friend Objects"
+    },
+    {
+      "id": "034ed501",
+      "name": "Progress Reports"
+    },
+    {
+      "id": "60990ebd",
+      "name": "Process Finished Activities"
+    },
+    {
+      "id": "7bf89b59",
+      "name": "Calculate Progress"
+    },
+    {
+      "id": "1d4fc2cb",
+      "name": "Suggested Workouts"
+    },
+    {
+      "id": "ef9acb01",
+      "name": "Get Finished Activities"
+    },
+    {
+      "id": "38958b33",
+      "name": "Calculate Suggested Workouts"
+    },
+    {
+      "id": "4a4002be",
+      "name": "Compare Workouts"
+    },
+    {
+      "id": "b13be432",
+      "name": "User"
+    },
+    {
+      "id": "32d1c70c",
+      "name": "Friend"
+    },
+    {
+      "id": "eb9e2266",
+      "name": "Compare"
+    },
+    {
+      "id": "1a06f27b",
+      "name": "Extract"
+    },
+    {
+      "id": "ce03f4a8",
+      "name": "Transform"
+    },
+    {
+      "id": "50b79f4a",
+      "name": "Load"
+    },
+    {
+      "id": "b106e071",
+      "name": "Android Screen"
+    },
+    {
+      "id": "616d7129",
+      "name": "Pacemaker Database (MySQL)"
+    },
+    {
+      "id": "bda0aa0d",
+      "name": "User Activities"
+    },
+    {
+      "id": "9f783976",
+      "name": "Distnace (km)"
+    },
+    {
+      "id": "e2a11390",
+      "name": "Exercise Type (Run, Walk, etc.)"
+    },
+    {
+      "id": "18b01dd8",
+      "name": "Location"
+    },
+    {
+      "id": "3f9d2fb7",
+      "name": "Activity Start Time"
+    },
+    {
+      "id": "b75ce66c",
+      "name": "Activity Duration"
+    },
+    {
+      "id": "a29bac60",
+      "name": "User Friends"
+    },
+    {
+      "id": "5cb5a2dc",
+      "name": "User Id"
+    },
+    {
+      "id": "e0421bf6",
+      "name": "Friend Id"
+    },
+    {
+      "id": "485e08f7",
+      "name": "Has Friend Accepted Request"
+    },
+    {
+      "id": "1bb71afd",
+      "name": "Activity Functions"
+    },
+    {
+      "id": "add89549",
+      "name": "Pacemaker Dashboard"
+    },
+    {
+      "id": "721a92ff",
+      "name": "List Activities"
+    },
+    {
+      "id": "4dbf1be8",
+      "name": "Edit Activity"
+    },
+    {
+      "id": "0147da37",
+      "name": "Create Activity"
+    },
+    {
+      "id": "40b8f964",
+      "name": "Progress Reports"
+    },
+    {
+      "id": "57ac8972",
+      "name": "Suggested Workouts"
+    },
+    {
+      "id": "307e9789",
+      "name": "Friends List"
+    },
+    {
+      "id": "504cd33f",
+      "name": "Accept Friends"
+    },
+    {
+      "id": "f8f555bd",
+      "name": "Add Friends"
+    },
+    {
+      "id": "f12d7f4b",
+      "name": "Logout"
+    },
+    {
+      "id": "520f8ee9",
+      "name": "User Authentication"
+    },
+    {
+      "id": "3502aa1d",
+      "name": "Inbound Port ( HTTP : REST)"
+    },
+    {
+      "id": "288a1950",
+      "name": "Inbound Adapters"
+    },
+    {
+      "id": "adf8f973",
+      "name": "JSON to Object"
+    },
+    {
+      "id": "5c5e9c4d",
+      "name": "Pacemaker Website"
+    },
+    {
+      "id": "a5672327",
+      "name": "Application Components"
+    },
+    {
+      "id": "3b54763c",
+      "name": "Outbound Adapter"
+    },
+    {
+      "id": "b20aa0ab",
+      "name": "Object to JSON"
+    },
+    {
+      "id": "1f423739",
+      "name": "Outbound Port (HTTP : REST)"
+    },
+    {
+      "id": "ce687eac",
+      "name": "Web Desktop UI"
+    },
+    {
+      "id": "8974e93e",
+      "name": "Android Mobile App"
+    },
+    {
+      "id": "9cce3ebf",
+      "name": "Activity Tracking"
+    },
+    {
+      "id": "410fa20d",
+      "name": "Friends"
+    },
+    {
+      "id": "9f835ad9",
+      "name": "Pacemaker Website Endpoint"
+    },
+    {
+      "id": "217e033f",
+      "name": "Activities"
+    },
+    {
+      "id": "fd416fed",
+      "name": "Users"
+    },
+    {
+      "id": "344ea9d9",
+      "name": "Friends"
+    },
+    {
+      "id": "c3e63403",
+      "name": "Activity Calculations"
+    },
+    {
+      "id": "f48f1186",
+      "name": "Android Application"
+    },
+    {
+      "id": "37f21007",
+      "name": "Webserver Component"
+    },
+    {
+      "id": "d433ecf6",
+      "name": "Request Activities"
+    },
+    {
+      "id": "48e3c3fe",
+      "name": "Request Users"
+    },
+    {
+      "id": "85ea1089",
+      "name": "REST Request"
+    },
+    {
+      "id": "75abbe0c",
+      "name": "Pacemaker MySQL Database"
+    },
+    {
+      "id": "2dcebf5c",
+      "name": "Persist Data to DB"
+    },
+    {
+      "id": "c9f6dda1",
+      "name": "Channel"
+    },
+    {
+      "id": "c62bf266",
+      "name": "Challen"
+    },
+    {
+      "id": "c69bca7e",
+      "name": "Web Server"
+    },
+    {
+      "id": "b5d9dfae",
+      "name": "colmcarew.com"
+    },
+    {
+      "id": "a0304ba3",
+      "name": "Android"
+    },
+    {
+      "id": "a52e9d05",
+      "name": "Web"
+    },
+    {
+      "id": "768ab3cf",
+      "name": "Firewall"
+    },
+    {
+      "id": "aac85a21",
+      "name": "Communication Path"
+    },
+    {
+      "id": "824e1657",
+      "name": "Raspberry Pi 1b, Debian Jesse Image"
+    },
+    {
+      "id": "d90290f8",
+      "name": "Java 1.8.0_65-b17 (running the Jar files obtained from Play)"
+    },
+    {
+      "id": "6ec68dd1",
+      "name": "MySQL Server 5.5.44"
+    }
+  ],
+  "associations": [
+    {
+      "id": "ef22784b",
+      "name": "Composition",
+      "source": "bda0aa0d",
+      "target": "9f783976"
+    },
+    {
+      "id": "93dc0455",
+      "name": "Composition",
+      "source": "bda0aa0d",
+      "target": "e2a11390"
+    },
+    {
+      "id": "636875c3",
+      "name": "Composition",
+      "source": "bda0aa0d",
+      "target": "18b01dd8"
+    },
+    {
+      "id": "9bd2de80",
+      "name": "Composition",
+      "source": "bda0aa0d",
+      "target": "3f9d2fb7"
+    },
+    {
+      "id": "486a9fbd",
+      "name": "Composition",
+      "source": "bda0aa0d",
+      "target": "b75ce66c"
+    },
+    {
+      "id": "6778af10",
+      "name": "Composition",
+      "source": "a29bac60",
+      "target": "5cb5a2dc"
+    },
+    {
+      "id": "ee823f7b",
+      "name": "Composition",
+      "source": "a29bac60",
+      "target": "e0421bf6"
+    },
+    {
+      "id": "dd740c54",
+      "name": "Composition",
+      "source": "a29bac60",
+      "target": "485e08f7"
+    },
+    {
+      "id": "481dd589",
+      "name": "Flow",
+      "source": "978c6331",
+      "target": "62416aba"
+    },
+    {
+      "id": "e9b4e077",
+      "name": "Association",
+      "source": "bda0aa0d",
+      "target": "62416aba"
+    },
+    {
+      "id": "27f79d41",
+      "name": "Composition",
+      "source": "62416aba",
+      "target": "b80da905"
+    },
+    {
+      "id": "c68fa150",
+      "name": "Composition",
+      "source": "62416aba",
+      "target": "c7214f66"
+    },
+    {
+      "id": "c6bc8c27",
+      "name": "Composition",
+      "source": "62416aba",
+      "target": "368ac454"
+    },
+    {
+      "id": "82b6a2ba",
+      "name": "Serving",
+      "source": "37c9e605",
+      "target": "62416aba"
+    },
+    {
+      "id": "6065efb6",
+      "name": "Serving",
+      "source": "37c9e605",
+      "target": "37c60a8c"
+    },
+    {
+      "id": "7baa5701",
+      "name": "Association",
+      "source": "37c60a8c",
+      "target": "a29bac60"
+    },
+    {
+      "id": "ac023a32",
+      "name": "Composition",
+      "source": "37c60a8c",
+      "target": "b7c91763"
+    },
+    {
+      "id": "190e071e",
+      "name": "Flow",
+      "source": "978c6331",
+      "target": "37c60a8c"
+    },
+    {
+      "id": "09b8e89e",
+      "name": "Flow",
+      "source": "978c6331",
+      "target": "37c9e605"
+    },
+    {
+      "id": "019e000c",
+      "name": "Assignment",
+      "source": "add89549",
+      "target": "62416aba"
+    },
+    {
+      "id": "1f4acfd5",
+      "name": "Triggering",
+      "source": "add89549",
+      "target": "978c6331"
+    },
+    {
+      "id": "c8e0b9b9",
+      "name": "Assignment",
+      "source": "add89549",
+      "target": "fe62888a"
+    },
+    {
+      "id": "140160b5",
+      "name": "Composition",
+      "source": "721a92ff",
+      "target": "4dbf1be8"
+    },
+    {
+      "id": "9d363604",
+      "name": "Flow",
+      "source": "616d7129",
+      "target": "add89549"
+    },
+    {
+      "id": "02ce387a",
+      "name": "Triggering",
+      "source": "eac12f97",
+      "target": "13607afb"
+    },
+    {
+      "id": "2f377f02",
+      "name": "Composition",
+      "source": "13607afb",
+      "target": "70443a4e"
+    },
+    {
+      "id": "3bb88bec",
+      "name": "Composition",
+      "source": "13607afb",
+      "target": "76aaba18"
+    },
+    {
+      "id": "f1587509",
+      "name": "Composition",
+      "source": "13607afb",
+      "target": "38634daa"
+    },
+    {
+      "id": "375b05ec",
+      "name": "Composition",
+      "source": "13607afb",
+      "target": "85b1a746"
+    },
+    {
+      "id": "4e2ee339",
+      "name": "Association",
+      "source": "85b1a746",
+      "target": "2dcebf5c"
+    },
+    {
+      "id": "12331198",
+      "name": "Composition",
+      "source": "13607afb",
+      "target": "91299eaf"
+    },
+    {
+      "id": "5770d7ca",
+      "name": "Composition",
+      "source": "13607afb",
+      "target": "738452bd"
+    },
+    {
+      "id": "93a5e139",
+      "name": "Triggering",
+      "source": "76aaba18",
+      "target": "38634daa"
+    },
+    {
+      "id": "80044df4",
+      "name": "Triggering",
+      "source": "91299eaf",
+      "target": "38634daa"
+    },
+    {
+      "id": "99ce39ca",
+      "name": "Triggering",
+      "source": "38634daa",
+      "target": "85b1a746"
+    },
+    {
+      "id": "7504912a",
+      "name": "Triggering",
+      "source": "738452bd",
+      "target": "85b1a746"
+    },
+    {
+      "id": "7e650c7a",
+      "name": "Composition",
+      "source": "13607afb",
+      "target": "7d2acee8"
+    },
+    {
+      "id": "4212e9b3",
+      "name": "Triggering",
+      "source": "38634daa",
+      "target": "7d2acee8"
+    },
+    {
+      "id": "a7bc2c9a",
+      "name": "Triggering",
+      "source": "738452bd",
+      "target": "7d2acee8"
+    },
+    {
+      "id": "edb3cb3d",
+      "name": "Triggering",
+      "source": "7d2acee8",
+      "target": "85b1a746"
+    },
+    {
+      "id": "ea9529fc",
+      "name": "Triggering",
+      "source": "a21ed30e",
+      "target": "978c6331"
+    },
+    {
+      "id": "29f04a68",
+      "name": "Association",
+      "source": "520f8ee9",
+      "target": "a21ed30e"
+    },
+    {
+      "id": "4a9d2b84",
+      "name": "Triggering",
+      "source": "a21ed30e",
+      "target": "07ab1dec"
+    },
+    {
+      "id": "fae4df31",
+      "name": "Triggering",
+      "source": "07ab1dec",
+      "target": "1d36f3b5"
+    },
+    {
+      "id": "3375fef8",
+      "name": "Composition",
+      "source": "1d36f3b5",
+      "target": "da23df9f"
+    },
+    {
+      "id": "1d775ab9",
+      "name": "Composition",
+      "source": "1d36f3b5",
+      "target": "d12efb7e"
+    },
+    {
+      "id": "b239dce3",
+      "name": "Composition",
+      "source": "1d36f3b5",
+      "target": "663a47fe"
+    },
+    {
+      "id": "2ec0263d",
+      "name": "Triggering",
+      "source": "1d36f3b5",
+      "target": "3edb29cd"
+    },
+    {
+      "id": "ae124373",
+      "name": "Composition",
+      "source": "1d36f3b5",
+      "target": "972e80d6"
+    },
+    {
+      "id": "d3ae2506",
+      "name": "Triggering",
+      "source": "da23df9f",
+      "target": "d12efb7e"
+    },
+    {
+      "id": "c769e40e",
+      "name": "Triggering",
+      "source": "d12efb7e",
+      "target": "972e80d6"
+    },
+    {
+      "id": "c74a2b8e",
+      "name": "Composition",
+      "source": "1d36f3b5",
+      "target": "75cea3b2"
+    },
+    {
+      "id": "f456d047",
+      "name": "Composition",
+      "source": "75cea3b2",
+      "target": "6b8eecdb"
+    },
+    {
+      "id": "a1345766",
+      "name": "Composition",
+      "source": "75cea3b2",
+      "target": "ee310135"
+    },
+    {
+      "id": "2b6ab7ca",
+      "name": "Triggering",
+      "source": "6b8eecdb",
+      "target": "ee310135"
+    },
+    {
+      "id": "3b81b4aa",
+      "name": "Composition",
+      "source": "1d36f3b5",
+      "target": "7c4bd915"
+    },
+    {
+      "id": "cf510ab5",
+      "name": "Composition",
+      "source": "7c4bd915",
+      "target": "2965925a"
+    },
+    {
+      "id": "8128571e",
+      "name": "Composition",
+      "source": "7c4bd915",
+      "target": "f9d73313"
+    },
+    {
+      "id": "01f72fac",
+      "name": "Triggering",
+      "source": "2965925a",
+      "target": "f9d73313"
+    },
+    {
+      "id": "61204ac7",
+      "name": "Composition",
+      "source": "1d36f3b5",
+      "target": "034ed501"
+    },
+    {
+      "id": "48f3a72e",
+      "name": "Composition",
+      "source": "034ed501",
+      "target": "75cea3b2"
+    },
+    {
+      "id": "8d438842",
+      "name": "Composition",
+      "source": "034ed501",
+      "target": "60990ebd"
+    },
+    {
+      "id": "8931a29f",
+      "name": "Composition",
+      "source": "034ed501",
+      "target": "7bf89b59"
+    },
+    {
+      "id": "b88ec2ec",
+      "name": "Triggering",
+      "source": "75cea3b2",
+      "target": "60990ebd"
+    },
+    {
+      "id": "044bc2fd",
+      "name": "Triggering",
+      "source": "60990ebd",
+      "target": "7bf89b59"
+    },
+    {
+      "id": "4bacda4f",
+      "name": "Composition",
+      "source": "1d36f3b5",
+      "target": "1d4fc2cb"
+    },
+    {
+      "id": "8e0850f1",
+      "name": "Composition",
+      "source": "1d36f3b5",
+      "target": "ef9acb01"
+    },
+    {
+      "id": "02f80771",
+      "name": "Composition",
+      "source": "ef9acb01",
+      "target": "75cea3b2"
+    },
+    {
+      "id": "bc0010e5",
+      "name": "Composition",
+      "source": "ef9acb01",
+      "target": "60990ebd"
+    },
+    {
+      "id": "875bbce7",
+      "name": "Composition",
+      "source": "034ed501",
+      "target": "ef9acb01"
+    },
+    {
+      "id": "3fe8aedd",
+      "name": "Triggering",
+      "source": "ef9acb01",
+      "target": "7bf89b59"
+    },
+    {
+      "id": "3e2cc3da",
+      "name": "Composition",
+      "source": "1d4fc2cb",
+      "target": "ef9acb01"
+    },
+    {
+      "id": "af7bd2f2",
+      "name": "Composition",
+      "source": "1d4fc2cb",
+      "target": "38958b33"
+    },
+    {
+      "id": "bbf9d76a",
+      "name": "Triggering",
+      "source": "ef9acb01",
+      "target": "38958b33"
+    },
+    {
+      "id": "672759aa",
+      "name": "Composition",
+      "source": "1d36f3b5",
+      "target": "4a4002be"
+    },
+    {
+      "id": "dfc55a64",
+      "name": "Composition",
+      "source": "4a4002be",
+      "target": "b13be432"
+    },
+    {
+      "id": "5addb87a",
+      "name": "Composition",
+      "source": "4a4002be",
+      "target": "32d1c70c"
+    },
+    {
+      "id": "1c1ee5af",
+      "name": "Composition",
+      "source": "4a4002be",
+      "target": "034ed501"
+    },
+    {
+      "id": "2e24650d",
+      "name": "Triggering",
+      "source": "b13be432",
+      "target": "034ed501"
+    },
+    {
+      "id": "98368b87",
+      "name": "Triggering",
+      "source": "32d1c70c",
+      "target": "034ed501"
+    },
+    {
+      "id": "e3481ad2",
+      "name": "Composition",
+      "source": "4a4002be",
+      "target": "eb9e2266"
+    },
+    {
+      "id": "d39c7ffb",
+      "name": "Triggering",
+      "source": "034ed501",
+      "target": "eb9e2266"
+    },
+    {
+      "id": "98db8aca",
+      "name": "Assignment",
+      "source": "288a1950",
+      "target": "adf8f973"
+    },
+    {
+      "id": "8d57beaf",
+      "name": "Serving",
+      "source": "3502aa1d",
+      "target": "288a1950"
+    },
+    {
+      "id": "c1b41d97",
+      "name": "Serving",
+      "source": "288a1950",
+      "target": "5c5e9c4d"
+    },
+    {
+      "id": "f3fa909b",
+      "name": "Composition",
+      "source": "5c5e9c4d",
+      "target": "a5672327"
+    },
+    {
+      "id": "e3df7576",
+      "name": "Assignment",
+      "source": "3b54763c",
+      "target": "b20aa0ab"
+    },
+    {
+      "id": "0c4ca4e2",
+      "name": "Serving",
+      "source": "3b54763c",
+      "target": "5c5e9c4d"
+    },
+    {
+      "id": "2b0aa281",
+      "name": "Serving",
+      "source": "1f423739",
+      "target": "3b54763c"
+    },
+    {
+      "id": "3c695820",
+      "name": "Composition",
+      "source": "5c5e9c4d",
+      "target": "ce687eac"
+    },
+    {
+      "id": "9c152987",
+      "name": "Serving",
+      "source": "8974e93e",
+      "target": "1f423739"
+    },
+    {
+      "id": "68d2afa0",
+      "name": "Serving",
+      "source": "8974e93e",
+      "target": "3502aa1d"
+    },
+    {
+      "id": "5e5eb0ae",
+      "name": "Assignment",
+      "source": "a5672327",
+      "target": "9cce3ebf"
+    },
+    {
+      "id": "d73387a2",
+      "name": "Assignment",
+      "source": "a5672327",
+      "target": "410fa20d"
+    },
+    {
+      "id": "9aaf3230",
+      "name": "Composition",
+      "source": "5c5e9c4d",
+      "target": "616d7129"
+    },
+    {
+      "id": "23360561",
+      "name": "Flow",
+      "source": "616d7129",
+      "target": "9f835ad9"
+    },
+    {
+      "id": "5ddf86e5",
+      "name": "Assignment",
+      "source": "c3e63403",
+      "target": "57ac8972"
+    },
+    {
+      "id": "0c381b2e",
+      "name": "Assignment",
+      "source": "c3e63403",
+      "target": "40b8f964"
+    },
+    {
+      "id": "02fa8219",
+      "name": "Flow",
+      "source": "9f835ad9",
+      "target": "c3e63403"
+    },
+    {
+      "id": "5413d758",
+      "name": "Flow",
+      "source": "c3e63403",
+      "target": "8974e93e"
+    },
+    {
+      "id": "e507b752",
+      "name": "Flow",
+      "source": "f48f1186",
+      "target": "ce687eac"
+    },
+    {
+      "id": "5221a4ad",
+      "name": "Flow",
+      "source": "ce687eac",
+      "target": "616d7129"
+    },
+    {
+      "id": "20b6cafe",
+      "name": "Flow",
+      "source": "616d7129",
+      "target": "ce687eac"
+    },
+    {
+      "id": "4381db4d",
+      "name": "Flow",
+      "source": "ce687eac",
+      "target": "37f21007"
+    },
+    {
+      "id": "ed984cd5",
+      "name": "Flow",
+      "source": "37f21007",
+      "target": "616d7129"
+    },
+    {
+      "id": "d6d44c8f",
+      "name": "Flow",
+      "source": "616d7129",
+      "target": "37f21007"
+    },
+    {
+      "id": "3df0585f",
+      "name": "Assignment",
+      "source": "37f21007",
+      "target": "d433ecf6"
+    },
+    {
+      "id": "4b55245a",
+      "name": "Assignment",
+      "source": "37f21007",
+      "target": "48e3c3fe"
+    },
+    {
+      "id": "02f6b72f",
+      "name": "Association",
+      "source": "c69bca7e",
+      "target": "b5d9dfae"
+    },
+    {
+      "id": "032b7cc5",
+      "name": "Association",
+      "source": "a52e9d05",
+      "target": "768ab3cf"
+    },
+    {
+      "id": "a7deb135",
+      "name": "Association",
+      "source": "768ab3cf",
+      "target": "aac85a21"
+    },
+    {
+      "id": "8a8ea4cd",
+      "name": "Composition",
+      "source": "824e1657",
+      "target": "d90290f8"
+    },
+    {
+      "id": "9373e330",
+      "name": "Composition",
+      "source": "824e1657",
+      "target": "6ec68dd1"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "92d6dfd0",
+      "child": "f08de984",
+      "parent": "eac12f97"
+    },
+    {
+      "id": "4878b56a",
+      "child": "8a03d2d5",
+      "parent": "eac12f97"
+    },
+    {
+      "id": "9fbe86f1",
+      "child": "bc34587d",
+      "parent": "eac12f97"
+    },
+    {
+      "id": "3d527844",
+      "child": "561ad9a2",
+      "parent": "eac12f97"
+    },
+    {
+      "id": "9fcd02a4",
+      "child": "7a5e7c12",
+      "parent": "eac12f97"
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "model_id": "ea_6e740d83-313a-41a8-8df5-5d59fe2bb596",
+  "classes": [
+    {
+      "id": "4fdf2165-fa47-4026-8957-648a978a4b6c",
+      "name": ""
+    },
+    {
+      "id": "21a91b96-7fc8-4937-ae49-1c230c3dd5ff",
+      "name": "web ui"
+    },
+    {
+      "id": "a1349b74-d8f4-485f-a4c9-ddc010606425",
+      "name": "Application Collaboration"
+    },
+    {
+      "id": "90a41426-42d8-44e3-8407-e2c80ba06a76",
+      "name": "Application Event"
+    },
+    {
+      "id": "5f749041-d50f-4f57-afb8-7916acff9e77",
+      "name": "authentication service"
+    },
+    {
+      "id": "3c84eb66-38ef-4cb5-98d7-9bde0c6a6243",
+      "name": "marketplace service"
+    },
+    {
+      "id": "8f8bf9da-468e-4d9d-bef2-82603d32a766",
+      "name": "chat service"
+    },
+    {
+      "id": "ca040819-97a4-41c8-ab4f-706008962e60",
+      "name": "account management service"
+    },
+    {
+      "id": "a45ba4d6-7bf8-405a-832a-2b14a1bdd29f",
+      "name": "sidechain explorer service"
+    },
+    {
+      "id": "6d4e48f2-e3bf-4392-9f1c-91dacf808f2c",
+      "name": "payment service"
+    },
+    {
+      "id": "29d6ac2b-e663-40da-83e5-aeb696307f54",
+      "name": "Own sidechain implementation"
+    },
+    {
+      "id": "8deb66e4-f026-4e3f-9f27-c3f3d57d76a0",
+      "name": "email service"
+    },
+    {
+      "id": "64eedff5-8844-42d8-900a-b42ef92dfdec",
+      "name": "delegates verification service"
+    },
+    {
+      "id": "466b7c40-448d-4a6c-b6b5-c9fe4de3de1d",
+      "name": "payment verification service"
+    },
+    {
+      "id": "850f317e-94ff-4191-aab0-662ffc8ef7e5",
+      "name": "Application Component"
+    },
+    {
+      "id": "4079e378-6600-4306-bcfe-f78ea2d16c67",
+      "name": "message queue"
+    },
+    {
+      "id": "cec1e801-72ef-441e-b444-1fc36a42edf7",
+      "name": "message queue"
+    },
+    {
+      "id": "145e8029-c8f1-4c88-9b01-91cd9fe192d7",
+      "name": "Lisk blockchain node"
+    },
+    {
+      "id": "76a07de2-1326-40fa-b275-9ffbd81cc5fa",
+      "name": "3th party sidechains"
+    },
+    {
+      "id": "fa822bbd-474f-45b4-a9a3-0270029b9ba3",
+      "name": "Databases"
+    }
+  ],
+  "associations": [
+    {
+      "id": "61648160-8b38-4c74-90d7-918a5bc0cd77",
+      "name": "Triggering",
+      "source": "466b7c40-448d-4a6c-b6b5-c9fe4de3de1d",
+      "target": "76a07de2-1326-40fa-b275-9ffbd81cc5fa"
+    },
+    {
+      "id": "99e6aa0a-b61e-4243-926f-08d1123fd6cf",
+      "name": "Triggering",
+      "source": "64eedff5-8844-42d8-900a-b42ef92dfdec",
+      "target": "145e8029-c8f1-4c88-9b01-91cd9fe192d7"
+    },
+    {
+      "id": "087b81c9-5c03-4a7f-bd53-be1cba7b2a63",
+      "name": "Triggering",
+      "source": "4079e378-6600-4306-bcfe-f78ea2d16c67",
+      "target": "466b7c40-448d-4a6c-b6b5-c9fe4de3de1d"
+    },
+    {
+      "id": "5a9221e7-dd5c-4d1c-bdd7-857f977dbaca",
+      "name": "Triggering",
+      "source": "4079e378-6600-4306-bcfe-f78ea2d16c67",
+      "target": "29d6ac2b-e663-40da-83e5-aeb696307f54"
+    },
+    {
+      "id": "186d62b7-5f5f-478e-8aa4-fafac9136aa6",
+      "name": "Triggering",
+      "source": "4079e378-6600-4306-bcfe-f78ea2d16c67",
+      "target": "4079e378-6600-4306-bcfe-f78ea2d16c67"
+    },
+    {
+      "id": "1ed8fae4-ba09-4d6f-a182-bb0315f544cc",
+      "name": "Triggering",
+      "source": "4079e378-6600-4306-bcfe-f78ea2d16c67",
+      "target": "8deb66e4-f026-4e3f-9f27-c3f3d57d76a0"
+    },
+    {
+      "id": "e043fe39-85d7-47f8-b491-e4601405fe6e",
+      "name": "Triggering",
+      "source": "4079e378-6600-4306-bcfe-f78ea2d16c67",
+      "target": "64eedff5-8844-42d8-900a-b42ef92dfdec"
+    },
+    {
+      "id": "1e795f8f-be10-4bf7-835d-fe9d1120c072",
+      "name": "Triggering",
+      "source": "6d4e48f2-e3bf-4392-9f1c-91dacf808f2c",
+      "target": "4079e378-6600-4306-bcfe-f78ea2d16c67"
+    },
+    {
+      "id": "0e9686fb-6cbc-477e-8e7a-4503880fb106",
+      "name": "Triggering",
+      "source": "cec1e801-72ef-441e-b444-1fc36a42edf7",
+      "target": "6d4e48f2-e3bf-4392-9f1c-91dacf808f2c"
+    },
+    {
+      "id": "227358fe-ad47-463f-98f6-fc5cc91e3cec",
+      "name": "Triggering",
+      "source": "3c84eb66-38ef-4cb5-98d7-9bde0c6a6243",
+      "target": "cec1e801-72ef-441e-b444-1fc36a42edf7"
+    },
+    {
+      "id": "7641a81e-e424-41c1-8fc9-17408bd5c409",
+      "name": "Triggering",
+      "source": "ca040819-97a4-41c8-ab4f-706008962e60",
+      "target": "cec1e801-72ef-441e-b444-1fc36a42edf7"
+    },
+    {
+      "id": "cc883d2b-606a-4123-b954-edc78bbf26ac",
+      "name": "Triggering",
+      "source": "3c84eb66-38ef-4cb5-98d7-9bde0c6a6243",
+      "target": "5f749041-d50f-4f57-afb8-7916acff9e77"
+    },
+    {
+      "id": "865034bc-330a-4a43-9cac-8e10c32909e4",
+      "name": "Triggering",
+      "source": "ca040819-97a4-41c8-ab4f-706008962e60",
+      "target": "5f749041-d50f-4f57-afb8-7916acff9e77"
+    },
+    {
+      "id": "868e3dc8-060e-413f-90d9-072af48dd276",
+      "name": "Triggering",
+      "source": "8f8bf9da-468e-4d9d-bef2-82603d32a766",
+      "target": "5f749041-d50f-4f57-afb8-7916acff9e77"
+    },
+    {
+      "id": "332d305a-d3a9-4f96-bf1d-95e23fe26598",
+      "name": "Triggering",
+      "source": "a45ba4d6-7bf8-405a-832a-2b14a1bdd29f",
+      "target": "5f749041-d50f-4f57-afb8-7916acff9e77"
+    },
+    {
+      "id": "44a2c9f8-019d-4665-b623-a81b535a26db",
+      "name": "Triggering",
+      "source": "21a91b96-7fc8-4937-ae49-1c230c3dd5ff",
+      "target": "ca040819-97a4-41c8-ab4f-706008962e60"
+    },
+    {
+      "id": "582365ac-36e6-4cd9-b3f9-7721fb1d9f19",
+      "name": "Triggering",
+      "source": "21a91b96-7fc8-4937-ae49-1c230c3dd5ff",
+      "target": "3c84eb66-38ef-4cb5-98d7-9bde0c6a6243"
+    },
+    {
+      "id": "260e1eb6-4090-4a40-a812-6f6b97df2485",
+      "name": "Triggering",
+      "source": "21a91b96-7fc8-4937-ae49-1c230c3dd5ff",
+      "target": "8f8bf9da-468e-4d9d-bef2-82603d32a766"
+    },
+    {
+      "id": "a217cc17-7e30-46b4-97de-d20ce4cb947d",
+      "name": "Triggering",
+      "source": "21a91b96-7fc8-4937-ae49-1c230c3dd5ff",
+      "target": "a45ba4d6-7bf8-405a-832a-2b14a1bdd29f"
+    },
+    {
+      "id": "da71edcd-e46e-45bb-92a1-f5e215f5a667",
+      "name": "Access",
+      "source": "ca040819-97a4-41c8-ab4f-706008962e60",
+      "target": "fa822bbd-474f-45b4-a9a3-0270029b9ba3"
+    },
+    {
+      "id": "0f5ccaf1-8dc5-43bd-a269-f15f82b3cdb3",
+      "name": "Access",
+      "source": "3c84eb66-38ef-4cb5-98d7-9bde0c6a6243",
+      "target": "fa822bbd-474f-45b4-a9a3-0270029b9ba3"
+    },
+    {
+      "id": "92b16db5-ed51-4080-a617-538b4ad89575",
+      "name": "Access",
+      "source": "8f8bf9da-468e-4d9d-bef2-82603d32a766",
+      "target": "fa822bbd-474f-45b4-a9a3-0270029b9ba3"
+    },
+    {
+      "id": "00578266-0905-4666-8505-5a4160946300",
+      "name": "Access",
+      "source": "a45ba4d6-7bf8-405a-832a-2b14a1bdd29f",
+      "target": "fa822bbd-474f-45b4-a9a3-0270029b9ba3"
+    },
+    {
+      "id": "f8ecdd96-650a-4cca-a166-a8de2599d42c",
+      "name": "Access",
+      "source": "6d4e48f2-e3bf-4392-9f1c-91dacf808f2c",
+      "target": "fa822bbd-474f-45b4-a9a3-0270029b9ba3"
+    },
+    {
+      "id": "d6e6021b-aa71-491b-a9c4-82e48bb0b77d",
+      "name": "Access",
+      "source": "64eedff5-8844-42d8-900a-b42ef92dfdec",
+      "target": "fa822bbd-474f-45b4-a9a3-0270029b9ba3"
+    },
+    {
+      "id": "26189059-d3f2-4fe2-a816-9a577b9ba0e4",
+      "name": "Access",
+      "source": "466b7c40-448d-4a6c-b6b5-c9fe4de3de1d",
+      "target": "fa822bbd-474f-45b4-a9a3-0270029b9ba3"
+    },
+    {
+      "id": "6de59002-ce69-42b9-a8c3-e7b616e2a6bf",
+      "name": "Triggering",
+      "source": "3c84eb66-38ef-4cb5-98d7-9bde0c6a6243",
+      "target": "4079e378-6600-4306-bcfe-f78ea2d16c67"
+    },
+    {
+      "id": "537695e8-7b37-4ace-8068-52aa0638d7f7",
+      "name": "Triggering",
+      "source": "ca040819-97a4-41c8-ab4f-706008962e60",
+      "target": "4079e378-6600-4306-bcfe-f78ea2d16c67"
+    },
+    {
+      "id": "a935c99d-77e2-4562-a296-78863cab22cb",
+      "name": "Triggering",
+      "source": "8f8bf9da-468e-4d9d-bef2-82603d32a766",
+      "target": "4079e378-6600-4306-bcfe-f78ea2d16c67"
+    },
+    {
+      "id": "c191e612-cc30-4984-b0c1-ded73b02a2c9",
+      "name": "Triggering",
+      "source": "a45ba4d6-7bf8-405a-832a-2b14a1bdd29f",
+      "target": "4079e378-6600-4306-bcfe-f78ea2d16c67"
+    }
+  ],
+  "generalizations": []
+}

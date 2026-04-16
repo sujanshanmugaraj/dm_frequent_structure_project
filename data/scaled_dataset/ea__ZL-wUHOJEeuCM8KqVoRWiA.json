@@ -1,0 +1,184 @@
+{
+  "model_id": "ea__ZL-wUHOJEeuCM8KqVoRWiA",
+  "classes": [
+    {
+      "id": "_eZNMYFW3EDmebKMSuzoSJQ",
+      "name": "Certification object: measuring equipment, measuring devices, instrumentation"
+    },
+    {
+      "id": "_Zm3XYFW6EDmebKMSuzoSJQ",
+      "name": "Devices certification of which isn't required"
+    },
+    {
+      "id": "_bEBR4FW6EDmebKMSuzoSJQ",
+      "name": "Measurement devices related to 43/2016"
+    },
+    {
+      "id": "_uIjaIFW3EDmebKMSuzoSJQ",
+      "name": "Metrology certification"
+    },
+    {
+      "id": "_s4lnEFW3EDmebKMSuzoSJQ",
+      "name": "Calibration"
+    },
+    {
+      "id": "_AYbq8FW4EDmebKMSuzoSJQ",
+      "name": "Initial national obligatory certification in Hungary"
+    },
+    {
+      "id": "_B3ZjUFW4EDmebKMSuzoSJQ",
+      "name": "Periodical update of national certification"
+    },
+    {
+      "id": "_qpnkEFc2EDmaDagGO6GngQ",
+      "name": "Declaratoin of conformity to requirements of Decree 43/2016 (EU certification)"
+    },
+    {
+      "id": "_6X3loFc2EDmaDagGO6GngQ",
+      "name": "Periodical metrology verification"
+    },
+    {
+      "id": "_bx5WcFW4EDmebKMSuzoSJQ",
+      "name": "Act XLV 1991 on metrology"
+    },
+    {
+      "id": "_m41OoFW4EDmebKMSuzoSJQ",
+      "name": "Government Decree 127/1991 (X.9)"
+    },
+    {
+      "id": "_ysH2gFW4EDmebKMSuzoSJQ",
+      "name": "Dosimeters for radiation protection dosimetry, for medical use; for detection of  surface contamination"
+    },
+    {
+      "id": "_MeBR0FW6EDmebKMSuzoSJQ",
+      "name": "Ministerial Decree 43/2016 (XI. 23.)"
+    },
+    {
+      "id": "_vbd-wFcQEDmaDagGO6GngQ",
+      "name": "Certification object: software for data processing and presentation of results (measurement data)"
+    },
+    {
+      "id": "_4ZbYQFcQEDmaDagGO6GngQ",
+      "name": "Certification object: documentation related to measurements"
+    },
+    {
+      "id": "__TM3MFc2EDmaDagGO6GngQ",
+      "name": "Measurement type"
+    },
+    {
+      "id": "_A3mpMFc3EDmaDagGO6GngQ",
+      "name": "Measurement type"
+    },
+    {
+      "id": "_F4d7AFc3EDmaDagGO6GngQ",
+      "name": "Each measurement item"
+    },
+    {
+      "id": "_ID0YQFc3EDmaDagGO6GngQ",
+      "name": "Measurement type"
+    },
+    {
+      "id": "_PX4bwFc3EDmaDagGO6GngQ",
+      "name": "Each measurement item"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_xfPYEFc2EDmaDagGO6GngQ",
+      "name": "Association",
+      "source": "_bEBR4FW6EDmebKMSuzoSJQ",
+      "target": "_qpnkEFc2EDmaDagGO6GngQ"
+    },
+    {
+      "id": "_pHtEgFW5EDmebKMSuzoSJQ",
+      "name": "Triggering",
+      "source": "_AYbq8FW4EDmebKMSuzoSJQ",
+      "target": "_B3ZjUFW4EDmebKMSuzoSJQ"
+    },
+    {
+      "id": "_7jFbkFc2EDmaDagGO6GngQ",
+      "name": "Triggering",
+      "source": "_s4lnEFW3EDmebKMSuzoSJQ",
+      "target": "_6X3loFc2EDmaDagGO6GngQ"
+    },
+    {
+      "id": "_CPwu8Fc3EDmaDagGO6GngQ",
+      "name": "Association",
+      "source": "_AYbq8FW4EDmebKMSuzoSJQ",
+      "target": "_A3mpMFc3EDmaDagGO6GngQ"
+    },
+    {
+      "id": "_C5g2kFc3EDmaDagGO6GngQ",
+      "name": "Association",
+      "source": "_qpnkEFc2EDmaDagGO6GngQ",
+      "target": "__TM3MFc2EDmaDagGO6GngQ"
+    },
+    {
+      "id": "_L0so4Fc3EDmaDagGO6GngQ",
+      "name": "Triggering",
+      "source": "_qpnkEFc2EDmaDagGO6GngQ",
+      "target": "_AYbq8FW4EDmebKMSuzoSJQ"
+    },
+    {
+      "id": "_O8F3oFc3EDmaDagGO6GngQ",
+      "name": "Association",
+      "source": "_s4lnEFW3EDmebKMSuzoSJQ",
+      "target": "_F4d7AFc3EDmaDagGO6GngQ"
+    },
+    {
+      "id": "_Q-NgYFc3EDmaDagGO6GngQ",
+      "name": "Association",
+      "source": "_6X3loFc2EDmaDagGO6GngQ",
+      "target": "_PX4bwFc3EDmaDagGO6GngQ"
+    },
+    {
+      "id": "_VG_ToFc3EDmaDagGO6GngQ",
+      "name": "Association",
+      "source": "_B3ZjUFW4EDmebKMSuzoSJQ",
+      "target": "_ID0YQFc3EDmaDagGO6GngQ"
+    },
+    {
+      "id": "_CWZXAFW5EDmebKMSuzoSJQ",
+      "name": "Association",
+      "source": "_ysH2gFW4EDmebKMSuzoSJQ",
+      "target": "_bx5WcFW4EDmebKMSuzoSJQ"
+    },
+    {
+      "id": "_CtuR4FW5EDmebKMSuzoSJQ",
+      "name": "Association",
+      "source": "_ysH2gFW4EDmebKMSuzoSJQ",
+      "target": "_m41OoFW4EDmebKMSuzoSJQ"
+    },
+    {
+      "id": "_EytBYFW5EDmebKMSuzoSJQ",
+      "name": "Association",
+      "source": "_ysH2gFW4EDmebKMSuzoSJQ",
+      "target": "_AYbq8FW4EDmebKMSuzoSJQ"
+    },
+    {
+      "id": "_crsaUFW6EDmebKMSuzoSJQ",
+      "name": "Association",
+      "source": "_MeBR0FW6EDmebKMSuzoSJQ",
+      "target": "_bEBR4FW6EDmebKMSuzoSJQ"
+    },
+    {
+      "id": "_Jr2iUFcREDmaDagGO6GngQ",
+      "name": "Association",
+      "source": "_eZNMYFW3EDmebKMSuzoSJQ",
+      "target": "_s4lnEFW3EDmebKMSuzoSJQ"
+    },
+    {
+      "id": "_tSXu0FcREDmaDagGO6GngQ",
+      "name": "Composition",
+      "source": "_eZNMYFW3EDmebKMSuzoSJQ",
+      "target": "_4ZbYQFcQEDmaDagGO6GngQ"
+    },
+    {
+      "id": "_t1DlIFcREDmaDagGO6GngQ",
+      "name": "Composition",
+      "source": "_eZNMYFW3EDmebKMSuzoSJQ",
+      "target": "_vbd-wFcQEDmaDagGO6GngQ"
+    }
+  ],
+  "generalizations": []
+}

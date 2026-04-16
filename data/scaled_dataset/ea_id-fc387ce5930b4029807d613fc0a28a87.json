@@ -1,0 +1,196 @@
+{
+  "model_id": "ea_id-fc387ce5930b4029807d613fc0a28a87",
+  "classes": [
+    {
+      "id": "id-f98d3aea5c644cc0b75d4b132602f099",
+      "name": "PICK"
+    },
+    {
+      "id": "id-0dbee588c61f4cc095f9bf5d01682574",
+      "name": "PICK"
+    },
+    {
+      "id": "id-e0e0f15942914e188ce2db5375aa199e",
+      "name": "PICK"
+    },
+    {
+      "id": "id-5b15d7f1b23040aaadd6c921c2e55090",
+      "name": "PICKTRU"
+    },
+    {
+      "id": "id-3917ea0a02534a7f96217aa51680387d",
+      "name": "Store owner"
+    },
+    {
+      "id": "id-91ff254fccd44266a4c7334dbff1af9f",
+      "name": "Client"
+    },
+    {
+      "id": "id-e8c76ae0bd8a46c0b9368fb54ab5987e",
+      "name": "Potencial client"
+    },
+    {
+      "id": "id-60e96016310c41d9be3789dce2d08e09",
+      "name": "Visitors: Buyers"
+    },
+    {
+      "id": "id-1f01d70019374735bd062587db6468a7",
+      "name": "Visitors: ReStcckers"
+    },
+    {
+      "id": "id-af78fe0153a9478d92c028de408ddd8f",
+      "name": "Visitors: Buy"
+    },
+    {
+      "id": "id-7aa1751406044ea0a6df93f3baccf5bc",
+      "name": "Visitors: Repo"
+    },
+    {
+      "id": "id-620adbbfb36844e5a21772ab6af91ab6",
+      "name": "P-SET"
+    },
+    {
+      "id": "id-dc71be2f83a746458a9a4a1d4a31a962",
+      "name": "P-GO"
+    },
+    {
+      "id": "id-8c7eb04ede834a49ab7c4fe60c38df53",
+      "name": "P-ON"
+    },
+    {
+      "id": "id-f34ef6af28654f26bc55d08bd2fe5a90",
+      "name": "Chefe_de_Equipa"
+    },
+    {
+      "id": "id-54b90f0ecb654d19be83c9550eff7c6b",
+      "name": "Funcion\u00e1rios"
+    },
+    {
+      "id": "id-8f9a69c6cbf14da3a2607a188b620a9b",
+      "name": "Equipa de instala\u00e7\u00e3o"
+    },
+    {
+      "id": "id-3e98f5c923924361b571dc0e06b8b8dd",
+      "name": "Contact PICK"
+    },
+    {
+      "id": "id-c3b47e2e85474a80a89cc4ab075ece85",
+      "name": "Provide PICK"
+    },
+    {
+      "id": "id-c364bbd2075f4379b3115dcda71c9afb",
+      "name": "Negocia\u00e7\u00e3o"
+    },
+    {
+      "id": "id-fc79b247ff334434804ad10ae2409861",
+      "name": "Departamento de vendas"
+    },
+    {
+      "id": "id-09511af35a03453284856e7444c4c0f0",
+      "name": "New client"
+    },
+    {
+      "id": "id-5ecb23a79bc34ee3ad0f1d193026ed3b",
+      "name": "Failed"
+    },
+    {
+      "id": "id-26aae7e42d6942d883eef879a0fe402e",
+      "name": "Junction"
+    },
+    {
+      "id": "id-ec1f70851bea4fbd880315d92a8e754d",
+      "name": "Location"
+    },
+    {
+      "id": "id-78dcd818683646b0b0c6eb0807d7253d",
+      "name": "Junction"
+    }
+  ],
+  "associations": [
+    {
+      "id": "id-c44db385974d43518b109ab3f2b58ed7",
+      "name": "Triggering",
+      "source": "id-54b90f0ecb654d19be83c9550eff7c6b",
+      "target": "id-8f9a69c6cbf14da3a2607a188b620a9b"
+    },
+    {
+      "id": "id-6f4f4ff1678748a6b36823005b80e949",
+      "name": "Aggregation",
+      "source": "id-8f9a69c6cbf14da3a2607a188b620a9b",
+      "target": "id-f34ef6af28654f26bc55d08bd2fe5a90"
+    },
+    {
+      "id": "id-a4c442ef1fe845359cb30116dcb7e193",
+      "name": "Aggregation",
+      "source": "id-8f9a69c6cbf14da3a2607a188b620a9b",
+      "target": "id-54b90f0ecb654d19be83c9550eff7c6b"
+    },
+    {
+      "id": "id-f5ee7e0381e6440daeb8b4ed1442eea1",
+      "name": "Assignment",
+      "source": "id-e8c76ae0bd8a46c0b9368fb54ab5987e",
+      "target": "id-3e98f5c923924361b571dc0e06b8b8dd"
+    },
+    {
+      "id": "id-b227c6289a774d4dbe827667209a5ad6",
+      "name": "Flow",
+      "source": "id-f98d3aea5c644cc0b75d4b132602f099",
+      "target": "id-3e98f5c923924361b571dc0e06b8b8dd"
+    },
+    {
+      "id": "id-bc49a170d84d4075872992a733385fb1",
+      "name": "Access",
+      "source": "id-c3b47e2e85474a80a89cc4ab075ece85",
+      "target": "id-5b15d7f1b23040aaadd6c921c2e55090"
+    },
+    {
+      "id": "id-fb50f657e0e041be8394df6fa1474d8b",
+      "name": "Assignment",
+      "source": "id-f98d3aea5c644cc0b75d4b132602f099",
+      "target": "id-c3b47e2e85474a80a89cc4ab075ece85"
+    },
+    {
+      "id": "id-ebad499f0d0348f4888f79044cc0fb30",
+      "name": "Access",
+      "source": "id-91ff254fccd44266a4c7334dbff1af9f",
+      "target": "id-5b15d7f1b23040aaadd6c921c2e55090"
+    },
+    {
+      "id": "id-362ea5bbe0ed43be9f17d8c098d53939",
+      "name": "Triggering",
+      "source": "id-3e98f5c923924361b571dc0e06b8b8dd",
+      "target": "id-c364bbd2075f4379b3115dcda71c9afb"
+    },
+    {
+      "id": "id-f2c5ab3bb8a441aa99340de240932cd2",
+      "name": "Assignment",
+      "source": "id-e8c76ae0bd8a46c0b9368fb54ab5987e",
+      "target": "id-c364bbd2075f4379b3115dcda71c9afb"
+    },
+    {
+      "id": "id-ee61dc76a34c4f0692f1b37950ebee28",
+      "name": "Triggering",
+      "source": "id-fc79b247ff334434804ad10ae2409861",
+      "target": "id-c364bbd2075f4379b3115dcda71c9afb"
+    },
+    {
+      "id": "id-dc4c38db15bf4ca7920b04ed4f5de53c",
+      "name": "Triggering",
+      "source": "id-c364bbd2075f4379b3115dcda71c9afb",
+      "target": "id-78dcd818683646b0b0c6eb0807d7253d"
+    },
+    {
+      "id": "id-be3411ee2ad64fae9be044698937c3f6",
+      "name": "Triggering",
+      "source": "id-78dcd818683646b0b0c6eb0807d7253d",
+      "target": "id-09511af35a03453284856e7444c4c0f0"
+    },
+    {
+      "id": "id-b9cc894e249943e99407b7db99eac294",
+      "name": "Triggering",
+      "source": "id-78dcd818683646b0b0c6eb0807d7253d",
+      "target": "id-5ecb23a79bc34ee3ad0f1d193026ed3b"
+    }
+  ],
+  "generalizations": []
+}

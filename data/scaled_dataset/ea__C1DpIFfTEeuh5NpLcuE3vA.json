@@ -1,0 +1,868 @@
+{
+  "model_id": "ea__C1DpIFfTEeuh5NpLcuE3vA",
+  "classes": [
+    {
+      "id": "_C1KXKlfTEeuh5NpLcuE3vA",
+      "name": "C-ITS f\u00fcr automatisiertes Fahren"
+    },
+    {
+      "id": "_C1KXLFfTEeuh5NpLcuE3vA",
+      "name": "Klimawandel"
+    },
+    {
+      "id": "_C1KXLlfTEeuh5NpLcuE3vA",
+      "name": "Stadt"
+    },
+    {
+      "id": "_C1KXMFfTEeuh5NpLcuE3vA",
+      "name": "Service, der Ziel unterst\u00fctzt"
+    },
+    {
+      "id": "_C1KXMlfTEeuh5NpLcuE3vA",
+      "name": "Process"
+    },
+    {
+      "id": "_C1KXNFfTEeuh5NpLcuE3vA",
+      "name": "Component"
+    },
+    {
+      "id": "_C1KXNlfTEeuh5NpLcuE3vA",
+      "name": "Interface"
+    },
+    {
+      "id": "_C1KXOFfTEeuh5NpLcuE3vA",
+      "name": "Component 2"
+    },
+    {
+      "id": "_C1KXOlfTEeuh5NpLcuE3vA",
+      "name": "Data Object"
+    },
+    {
+      "id": "_C1KXPFfTEeuh5NpLcuE3vA",
+      "name": "Device"
+    },
+    {
+      "id": "_C1KXPlfTEeuh5NpLcuE3vA",
+      "name": "Node"
+    },
+    {
+      "id": "_C1KXQFfTEeuh5NpLcuE3vA",
+      "name": "Service im Fahrzeug HMI"
+    },
+    {
+      "id": "_C1KXQlfTEeuh5NpLcuE3vA",
+      "name": "Seervice im Fahrzeug f\u00fcr auto. Fahren"
+    },
+    {
+      "id": "_C1KXRFfTEeuh5NpLcuE3vA",
+      "name": "Fahrer "
+    },
+    {
+      "id": "_C1KXRlfTEeuh5NpLcuE3vA",
+      "name": "System Automatisierung"
+    },
+    {
+      "id": "_C1KXSFfTEeuh5NpLcuE3vA",
+      "name": "Component Datenverarbeitung"
+    },
+    {
+      "id": "_C1KXSlfTEeuh5NpLcuE3vA",
+      "name": "Anzeige"
+    },
+    {
+      "id": "_C1KXTFfTEeuh5NpLcuE3vA",
+      "name": "VMZ"
+    },
+    {
+      "id": "_C1KXTlfTEeuh5NpLcuE3vA",
+      "name": "VR"
+    },
+    {
+      "id": "_C1KXUFfTEeuh5NpLcuE3vA",
+      "name": "PLS"
+    },
+    {
+      "id": "_C1KXUlfTEeuh5NpLcuE3vA",
+      "name": "Stream -> \u00d6PNV Priorisierung"
+    },
+    {
+      "id": "_C1KXVFfTEeuh5NpLcuE3vA",
+      "name": "Central C-ITS Station"
+    },
+    {
+      "id": "_C1KXVlfTEeuh5NpLcuE3vA",
+      "name": "MDM"
+    },
+    {
+      "id": "_C1KXWFfTEeuh5NpLcuE3vA",
+      "name": "\"private\" Service Provider"
+    },
+    {
+      "id": "_C1KXWlfTEeuh5NpLcuE3vA",
+      "name": "SP unabh\u00e4ngig vom Automobilhersteller"
+    },
+    {
+      "id": "_C1KXXFfTEeuh5NpLcuE3vA",
+      "name": "OEM Gateway"
+    },
+    {
+      "id": "_C1KXXlfTEeuh5NpLcuE3vA",
+      "name": "Fahrzeuge"
+    },
+    {
+      "id": "_C1KXYFfTEeuh5NpLcuE3vA",
+      "name": "Pkw"
+    },
+    {
+      "id": "_C1KXYlfTEeuh5NpLcuE3vA",
+      "name": "\u00d6PNV"
+    },
+    {
+      "id": "_C1KXZFfTEeuh5NpLcuE3vA",
+      "name": "LSA im Feld"
+    },
+    {
+      "id": "_C1KXZlfTEeuh5NpLcuE3vA",
+      "name": "Steuerger\u00e4t"
+    },
+    {
+      "id": "_C1KXaFfTEeuh5NpLcuE3vA",
+      "name": "Signalgeber"
+    },
+    {
+      "id": "_C1KXalfTEeuh5NpLcuE3vA",
+      "name": "Fixed C-Station \"RSU\""
+    },
+    {
+      "id": "_C1KXbFfTEeuh5NpLcuE3vA",
+      "name": "SPAT / MAP Generator"
+    },
+    {
+      "id": "_C1KXblfTEeuh5NpLcuE3vA",
+      "name": "\u00d6PNV Prio "
+    },
+    {
+      "id": "_C1KXcFfTEeuh5NpLcuE3vA",
+      "name": "Schaltzeitprognose dezentral"
+    },
+    {
+      "id": "_C1KXclfTEeuh5NpLcuE3vA",
+      "name": "Bereitstellung von LSA Schalzeiten im Fahrzeug"
+    },
+    {
+      "id": "_C1KXdFfTEeuh5NpLcuE3vA",
+      "name": "\u00d6PNV Priorisierung"
+    },
+    {
+      "id": "_C1KXdlfTEeuh5NpLcuE3vA",
+      "name": "SPAT / MAP"
+    },
+    {
+      "id": "_C1KXeFfTEeuh5NpLcuE3vA",
+      "name": "Mobile C-ITS Station"
+    },
+    {
+      "id": "_C1KXelfTEeuh5NpLcuE3vA",
+      "name": "SPAT - MAP In-Car Service"
+    },
+    {
+      "id": "_C1KXfFfTEeuh5NpLcuE3vA",
+      "name": "Component f\u00fcr automatisierte Fahren"
+    },
+    {
+      "id": "_C1KXflfTEeuh5NpLcuE3vA",
+      "name": "HMI"
+    },
+    {
+      "id": "_C1KYEFfTEeuh5NpLcuE3vA",
+      "name": "Bereitstellung von SZP in der zentrale"
+    },
+    {
+      "id": "_C1KYElfTEeuh5NpLcuE3vA",
+      "name": "Bereitstellung eines Services f\u00fcr SZ"
+    },
+    {
+      "id": "_C1KYFFfTEeuh5NpLcuE3vA",
+      "name": "Prognose der Schaltzeiten zentralseitig."
+    },
+    {
+      "id": "_C1KYFlfTEeuh5NpLcuE3vA",
+      "name": "Generierung von SPAT / Map"
+    },
+    {
+      "id": "_C1KYGFfTEeuh5NpLcuE3vA",
+      "name": "Interface Schaltzeiten"
+    },
+    {
+      "id": "_C1KYGlfTEeuh5NpLcuE3vA",
+      "name": "Dezentrale Prio "
+    },
+    {
+      "id": "_C1KYHFfTEeuh5NpLcuE3vA",
+      "name": "Zentrale Prio (Weiterleitung)"
+    },
+    {
+      "id": "_C1KYHlfTEeuh5NpLcuE3vA",
+      "name": "Anforderung einer Prio"
+    },
+    {
+      "id": "_C1KYIFfTEeuh5NpLcuE3vA",
+      "name": "Bereitstellung zentralseitiger LSA Services"
+    },
+    {
+      "id": "_C1KYIlfTEeuh5NpLcuE3vA",
+      "name": "Steuerung Antriebsstrang"
+    },
+    {
+      "id": "_be5nMDoHEDmcnIL4BHdSGg",
+      "name": "Mobile C-ITS-Station \u00d6PNV"
+    },
+    {
+      "id": "_jUpbcDoHEDmcnIL4BHdSGg",
+      "name": "C-ITS In-CraServices"
+    },
+    {
+      "id": "_pqgKQDoHEDmcnIL4BHdSGg",
+      "name": "C-ITS In-CraServices \u00d6PNV-Prio"
+    },
+    {
+      "id": "_-9zv0DoHEDmcnIL4BHdSGg",
+      "name": "C-ITS \u00d6PNV Prio Manager"
+    },
+    {
+      "id": "_O2SEYDoIEDmcnIL4BHdSGg",
+      "name": "Optimierung des \u00d6PNV Betriebes"
+    },
+    {
+      "id": "_mmkigEJHEDmnz8DZrZ_Z0Q",
+      "name": "Signifikanter Modal Sift zugunstern \u00d6PNV"
+    },
+    {
+      "id": "_rCX_cEJHEDmnz8DZrZ_Z0Q",
+      "name": "Absicherung des automatisierten \u00d6PNV auch C-ITS"
+    },
+    {
+      "id": "_wn3oUEJHEDmnz8DZrZ_Z0Q",
+      "name": "Attraktivit\u00e4tssteigerung tangentialer Linien"
+    },
+    {
+      "id": "_3RrN4EJHEDmnz8DZrZ_Z0Q",
+      "name": "Klimaschutz "
+    },
+    {
+      "id": "_9CA00EJHEDmnz8DZrZ_Z0Q",
+      "name": "Stadt"
+    },
+    {
+      "id": "_Aa6qUEJIEDmnz8DZrZ_Z0Q",
+      "name": "Verkehrsbetriebe"
+    },
+    {
+      "id": "_IMvA0EJIEDmnz8DZrZ_Z0Q",
+      "name": "Soll-Ist-abgleichen"
+    },
+    {
+      "id": "_Oy3nUEJIEDmnz8DZrZ_Z0Q",
+      "name": "\u00d6PNV priorisieren"
+    },
+    {
+      "id": "_UrTaUEJIEDmnz8DZrZ_Z0Q",
+      "name": "Anschl\u00fcsse sichern"
+    },
+    {
+      "id": "_ZEqnQEJIEDmnz8DZrZ_Z0Q",
+      "name": "Daten Verkehrszustand bereitstellen"
+    },
+    {
+      "id": "_kK8_MEJIEDmnz8DZrZ_Z0Q",
+      "name": "Umfelddaten bereitstellen"
+    },
+    {
+      "id": "_pQMasEJIEDmnz8DZrZ_Z0Q",
+      "name": "Geschwindigkeit beeinflussen"
+    },
+    {
+      "id": "_vORisEJIEDmnz8DZrZ_Z0Q",
+      "name": "Meldungen Event bereitstellen"
+    },
+    {
+      "id": "_3mEUEEJIEDmnz8DZrZ_Z0Q",
+      "name": "Level 4 LSA"
+    },
+    {
+      "id": "_50mBIEJIEDmnz8DZrZ_Z0Q",
+      "name": "LSAProgramm f\u00fcr Absicherung optimieren"
+    },
+    {
+      "id": "_OQp1oEJJEDmnz8DZrZ_Z0Q",
+      "name": "VMZ Stadt"
+    },
+    {
+      "id": "_QklAEEJJEDmnz8DZrZ_Z0Q",
+      "name": "Cloud Service"
+    },
+    {
+      "id": "_UPZsAEJJEDmnz8DZrZ_Z0Q",
+      "name": "HD VBA"
+    },
+    {
+      "id": "_ZG_tEEJJEDmnz8DZrZ_Z0Q",
+      "name": "Knotenpilot"
+    },
+    {
+      "id": "_40-SUEhKEDm-wJBHuN5pPw",
+      "name": "Stakeholder"
+    },
+    {
+      "id": "_vYqtcFFKEDq3YPLSaz8nTw",
+      "name": "Role"
+    },
+    {
+      "id": "_zcXzcFFKEDq3YPLSaz8nTw",
+      "name": "Actor"
+    },
+    {
+      "id": "_wYqdUFG3EDqmW4ks-vZopA",
+      "name": "Function"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_C1KYJFfTEeuh5NpLcuE3vA",
+      "name": "Influence",
+      "source": "_C1KXLFfTEeuh5NpLcuE3vA",
+      "target": "_C1KXKlfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYJlfTEeuh5NpLcuE3vA",
+      "name": "Association",
+      "source": "_C1KXLlfTEeuh5NpLcuE3vA",
+      "target": "_C1KXKlfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYKFfTEeuh5NpLcuE3vA",
+      "name": "Association",
+      "source": "_C1KXMFfTEeuh5NpLcuE3vA",
+      "target": "_C1KXKlfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYKlfTEeuh5NpLcuE3vA",
+      "name": "Realization",
+      "source": "_C1KXMlfTEeuh5NpLcuE3vA",
+      "target": "_C1KXMFfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYLFfTEeuh5NpLcuE3vA",
+      "name": "Realization",
+      "source": "_C1KXNFfTEeuh5NpLcuE3vA",
+      "target": "_C1KXMFfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYLlfTEeuh5NpLcuE3vA",
+      "name": "Realization",
+      "source": "_C1KXNFfTEeuh5NpLcuE3vA",
+      "target": "_C1KXNlfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYMFfTEeuh5NpLcuE3vA",
+      "name": "Flow",
+      "source": "_C1KXNlfTEeuh5NpLcuE3vA",
+      "target": "_C1KXOFfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYMlfTEeuh5NpLcuE3vA",
+      "name": "Association",
+      "source": "_C1KXOlfTEeuh5NpLcuE3vA",
+      "target": "_C1KXNlfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYNFfTEeuh5NpLcuE3vA",
+      "name": "Realization",
+      "source": "_C1KXPFfTEeuh5NpLcuE3vA",
+      "target": "_C1KXNFfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYNlfTEeuh5NpLcuE3vA",
+      "name": "Realization",
+      "source": "_C1KXPlfTEeuh5NpLcuE3vA",
+      "target": "_C1KXPFfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYPFfTEeuh5NpLcuE3vA",
+      "name": "Association",
+      "source": "_C1KXRFfTEeuh5NpLcuE3vA",
+      "target": "_C1KXQFfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYPlfTEeuh5NpLcuE3vA",
+      "name": "Association",
+      "source": "_C1KXRlfTEeuh5NpLcuE3vA",
+      "target": "_C1KXQlfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYQFfTEeuh5NpLcuE3vA",
+      "name": "Aggregation",
+      "source": "_C1KXNFfTEeuh5NpLcuE3vA",
+      "target": "_C1KXSFfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYQlfTEeuh5NpLcuE3vA",
+      "name": "Composition",
+      "source": "_C1KXNFfTEeuh5NpLcuE3vA",
+      "target": "_C1KXSlfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYRFfTEeuh5NpLcuE3vA",
+      "name": "Realization",
+      "source": "_C1KXTFfTEeuh5NpLcuE3vA",
+      "target": "_C1KXTlfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYRlfTEeuh5NpLcuE3vA",
+      "name": "Realization",
+      "source": "_C1KXTFfTEeuh5NpLcuE3vA",
+      "target": "_C1KXUFfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYSlfTEeuh5NpLcuE3vA",
+      "name": "Realization",
+      "source": "_C1KXTFfTEeuh5NpLcuE3vA",
+      "target": "_C1KXVFfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYVFfTEeuh5NpLcuE3vA",
+      "name": "Flow",
+      "source": "_C1KXTlfTEeuh5NpLcuE3vA",
+      "target": "_C1KXZFfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYVlfTEeuh5NpLcuE3vA",
+      "name": "Flow",
+      "source": "_C1KXZFfTEeuh5NpLcuE3vA",
+      "target": "_C1KXTlfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYWFfTEeuh5NpLcuE3vA",
+      "name": "Composition",
+      "source": "_C1KXZFfTEeuh5NpLcuE3vA",
+      "target": "_C1KXZlfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYWlfTEeuh5NpLcuE3vA",
+      "name": "Composition",
+      "source": "_C1KXZFfTEeuh5NpLcuE3vA",
+      "target": "_C1KXaFfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYXFfTEeuh5NpLcuE3vA",
+      "name": "Aggregation",
+      "source": "_C1KXZFfTEeuh5NpLcuE3vA",
+      "target": "_C1KXalfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYXlfTEeuh5NpLcuE3vA",
+      "name": "Realization",
+      "source": "_C1KXalfTEeuh5NpLcuE3vA",
+      "target": "_C1KXbFfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYYFfTEeuh5NpLcuE3vA",
+      "name": "Realization",
+      "source": "_C1KXalfTEeuh5NpLcuE3vA",
+      "target": "_C1KXblfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYYlfTEeuh5NpLcuE3vA",
+      "name": "Realization",
+      "source": "_C1KXalfTEeuh5NpLcuE3vA",
+      "target": "_C1KXcFfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYZFfTEeuh5NpLcuE3vA",
+      "name": "Flow",
+      "source": "_C1KXcFfTEeuh5NpLcuE3vA",
+      "target": "_C1KXbFfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYZlfTEeuh5NpLcuE3vA",
+      "name": "Realization",
+      "source": "_C1KXbFfTEeuh5NpLcuE3vA",
+      "target": "_C1KXclfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYaFfTEeuh5NpLcuE3vA",
+      "name": "Realization",
+      "source": "_C1KXblfTEeuh5NpLcuE3vA",
+      "target": "_C1KXdFfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYalfTEeuh5NpLcuE3vA",
+      "name": "Association",
+      "source": "_C1KXdFfTEeuh5NpLcuE3vA",
+      "target": "_C1KXKlfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYbFfTEeuh5NpLcuE3vA",
+      "name": "Association",
+      "source": "_C1KXclfTEeuh5NpLcuE3vA",
+      "target": "_C1KXKlfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYblfTEeuh5NpLcuE3vA",
+      "name": "Realization",
+      "source": "_C1KXbFfTEeuh5NpLcuE3vA",
+      "target": "_C1KXdlfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYcFfTEeuh5NpLcuE3vA",
+      "name": "Realization",
+      "source": "_C1KXXlfTEeuh5NpLcuE3vA",
+      "target": "_C1KXeFfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYclfTEeuh5NpLcuE3vA",
+      "name": "Flow",
+      "source": "_C1KXdlfTEeuh5NpLcuE3vA",
+      "target": "_C1KXelfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYdlfTEeuh5NpLcuE3vA",
+      "name": "Flow",
+      "source": "_C1KXelfTEeuh5NpLcuE3vA",
+      "target": "_C1KXfFfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYeFfTEeuh5NpLcuE3vA",
+      "name": "Flow",
+      "source": "_C1KXelfTEeuh5NpLcuE3vA",
+      "target": "_C1KXflfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1K-K1fTEeuh5NpLcuE3vA",
+      "name": "Realization",
+      "source": "_C1KXWFfTEeuh5NpLcuE3vA",
+      "target": "_C1KYElfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1K-LVfTEeuh5NpLcuE3vA",
+      "name": "Composition",
+      "source": "_C1KYElfTEeuh5NpLcuE3vA",
+      "target": "_C1KYFlfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1K-L1fTEeuh5NpLcuE3vA",
+      "name": "Realization",
+      "source": "_C1KYEFfTEeuh5NpLcuE3vA",
+      "target": "_C1KYGFfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1K-MVfTEeuh5NpLcuE3vA",
+      "name": "Flow",
+      "source": "_C1KYGFfTEeuh5NpLcuE3vA",
+      "target": "_C1KYElfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1K-M1fTEeuh5NpLcuE3vA",
+      "name": "Association",
+      "source": "_C1KXVlfTEeuh5NpLcuE3vA",
+      "target": "_C1KYGFfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1K-NVfTEeuh5NpLcuE3vA",
+      "name": "Aggregation",
+      "source": "_C1KYElfTEeuh5NpLcuE3vA",
+      "target": "_C1KYFFfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1K-N1fTEeuh5NpLcuE3vA",
+      "name": "Flow",
+      "source": "_C1KXVFfTEeuh5NpLcuE3vA",
+      "target": "_C1KXalfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1K-OVfTEeuh5NpLcuE3vA",
+      "name": "Flow",
+      "source": "_C1KXUlfTEeuh5NpLcuE3vA",
+      "target": "_C1KXalfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1K-P1fTEeuh5NpLcuE3vA",
+      "name": "Realization",
+      "source": "_C1KXVFfTEeuh5NpLcuE3vA",
+      "target": "_C1KYIFfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1K-QVfTEeuh5NpLcuE3vA",
+      "name": "Aggregation",
+      "source": "_C1KYIFfTEeuh5NpLcuE3vA",
+      "target": "_C1KYFFfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1K-Q1fTEeuh5NpLcuE3vA",
+      "name": "Realization",
+      "source": "_C1KYFlfTEeuh5NpLcuE3vA",
+      "target": "_C1KXdlfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1K-RVfTEeuh5NpLcuE3vA",
+      "name": "Aggregation",
+      "source": "_C1KYIFfTEeuh5NpLcuE3vA",
+      "target": "_C1KYEFfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1K-R1fTEeuh5NpLcuE3vA",
+      "name": "Flow",
+      "source": "_C1KYEFfTEeuh5NpLcuE3vA",
+      "target": "_C1KYFFfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1K-SVfTEeuh5NpLcuE3vA",
+      "name": "Flow",
+      "source": "_C1KXelfTEeuh5NpLcuE3vA",
+      "target": "_C1KYIlfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_DJ2rwDoDEDmcnIL4BHdSGg",
+      "name": "Realization",
+      "source": "_C1KXTFfTEeuh5NpLcuE3vA",
+      "target": "_C1KXUlfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_mlzqMDoHEDmcnIL4BHdSGg",
+      "name": "Realization",
+      "source": "_C1KXeFfTEeuh5NpLcuE3vA",
+      "target": "_jUpbcDoHEDmcnIL4BHdSGg"
+    },
+    {
+      "id": "_uwl6UDoHEDmcnIL4BHdSGg",
+      "name": "Realization",
+      "source": "_be5nMDoHEDmcnIL4BHdSGg",
+      "target": "_pqgKQDoHEDmcnIL4BHdSGg"
+    },
+    {
+      "id": "_whLHIDoHEDmcnIL4BHdSGg",
+      "name": "Realization",
+      "source": "_pqgKQDoHEDmcnIL4BHdSGg",
+      "target": "_C1KYHlfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_EFrBgDoIEDmcnIL4BHdSGg",
+      "name": "Flow",
+      "source": "_C1KYHlfTEeuh5NpLcuE3vA",
+      "target": "_-9zv0DoHEDmcnIL4BHdSGg"
+    },
+    {
+      "id": "_InK2wDoIEDmcnIL4BHdSGg",
+      "name": "Realization",
+      "source": "_C1KXalfTEeuh5NpLcuE3vA",
+      "target": "_-9zv0DoHEDmcnIL4BHdSGg"
+    },
+    {
+      "id": "_SaqxIDoIEDmcnIL4BHdSGg",
+      "name": "Association",
+      "source": "_C1KXdFfTEeuh5NpLcuE3vA",
+      "target": "_O2SEYDoIEDmcnIL4BHdSGg"
+    },
+    {
+      "id": "_6akRcEJHEDmnz8DZrZ_Z0Q",
+      "name": "Influence",
+      "source": "_3RrN4EJHEDmnz8DZrZ_Z0Q",
+      "target": "_rCX_cEJHEDmnz8DZrZ_Z0Q"
+    },
+    {
+      "id": "_6-fd4EJHEDmnz8DZrZ_Z0Q",
+      "name": "Influence",
+      "source": "_3RrN4EJHEDmnz8DZrZ_Z0Q",
+      "target": "_mmkigEJHEDmnz8DZrZ_Z0Q"
+    },
+    {
+      "id": "_7lelYEJHEDmnz8DZrZ_Z0Q",
+      "name": "Influence",
+      "source": "_3RrN4EJHEDmnz8DZrZ_Z0Q",
+      "target": "_wn3oUEJHEDmnz8DZrZ_Z0Q"
+    },
+    {
+      "id": "_-ouT8EJHEDmnz8DZrZ_Z0Q",
+      "name": "Association",
+      "source": "_9CA00EJHEDmnz8DZrZ_Z0Q",
+      "target": "_3RrN4EJHEDmnz8DZrZ_Z0Q"
+    },
+    {
+      "id": "_Czvi4EJIEDmnz8DZrZ_Z0Q",
+      "name": "Association",
+      "source": "_Aa6qUEJIEDmnz8DZrZ_Z0Q",
+      "target": "_3RrN4EJHEDmnz8DZrZ_Z0Q"
+    },
+    {
+      "id": "_NZNswEJIEDmnz8DZrZ_Z0Q",
+      "name": "Realization",
+      "source": "_IMvA0EJIEDmnz8DZrZ_Z0Q",
+      "target": "_wn3oUEJHEDmnz8DZrZ_Z0Q"
+    },
+    {
+      "id": "_TnTmsEJIEDmnz8DZrZ_Z0Q",
+      "name": "Realization",
+      "source": "_Oy3nUEJIEDmnz8DZrZ_Z0Q",
+      "target": "_wn3oUEJHEDmnz8DZrZ_Z0Q"
+    },
+    {
+      "id": "_WjiHQEJIEDmnz8DZrZ_Z0Q",
+      "name": "Realization",
+      "source": "_UrTaUEJIEDmnz8DZrZ_Z0Q",
+      "target": "_mmkigEJHEDmnz8DZrZ_Z0Q"
+    },
+    {
+      "id": "_b6ZeQEJIEDmnz8DZrZ_Z0Q",
+      "name": "Realization",
+      "source": "_ZEqnQEJIEDmnz8DZrZ_Z0Q",
+      "target": "_mmkigEJHEDmnz8DZrZ_Z0Q"
+    },
+    {
+      "id": "_cswIQEJIEDmnz8DZrZ_Z0Q",
+      "name": "Realization",
+      "source": "_ZEqnQEJIEDmnz8DZrZ_Z0Q",
+      "target": "_rCX_cEJHEDmnz8DZrZ_Z0Q"
+    },
+    {
+      "id": "_oC_nwEJIEDmnz8DZrZ_Z0Q",
+      "name": "Realization",
+      "source": "_kK8_MEJIEDmnz8DZrZ_Z0Q",
+      "target": "_rCX_cEJHEDmnz8DZrZ_Z0Q"
+    },
+    {
+      "id": "_sarZsEJIEDmnz8DZrZ_Z0Q",
+      "name": "Realization",
+      "source": "_pQMasEJIEDmnz8DZrZ_Z0Q",
+      "target": "_rCX_cEJHEDmnz8DZrZ_Z0Q"
+    },
+    {
+      "id": "_wQplsEJIEDmnz8DZrZ_Z0Q",
+      "name": "Realization",
+      "source": "_vORisEJIEDmnz8DZrZ_Z0Q",
+      "target": "_rCX_cEJHEDmnz8DZrZ_Z0Q"
+    },
+    {
+      "id": "_8WMbMEJIEDmnz8DZrZ_Z0Q",
+      "name": "Realization",
+      "source": "_50mBIEJIEDmnz8DZrZ_Z0Q",
+      "target": "_rCX_cEJHEDmnz8DZrZ_Z0Q"
+    },
+    {
+      "id": "_F4eCsEJJEDmnz8DZrZ_Z0Q",
+      "name": "Realization",
+      "source": "_3mEUEEJIEDmnz8DZrZ_Z0Q",
+      "target": "_Oy3nUEJIEDmnz8DZrZ_Z0Q"
+    },
+    {
+      "id": "_He6cEEJJEDmnz8DZrZ_Z0Q",
+      "name": "Realization",
+      "source": "_3mEUEEJIEDmnz8DZrZ_Z0Q",
+      "target": "_50mBIEJIEDmnz8DZrZ_Z0Q"
+    },
+    {
+      "id": "_PuLjkEJJEDmnz8DZrZ_Z0Q",
+      "name": "Realization",
+      "source": "_OQp1oEJJEDmnz8DZrZ_Z0Q",
+      "target": "_3mEUEEJIEDmnz8DZrZ_Z0Q"
+    },
+    {
+      "id": "_SaicIEJJEDmnz8DZrZ_Z0Q",
+      "name": "Realization",
+      "source": "_QklAEEJJEDmnz8DZrZ_Z0Q",
+      "target": "_3mEUEEJIEDmnz8DZrZ_Z0Q"
+    },
+    {
+      "id": "_YooWEEJJEDmnz8DZrZ_Z0Q",
+      "name": "Realization",
+      "source": "_UPZsAEJJEDmnz8DZrZ_Z0Q",
+      "target": "_pQMasEJIEDmnz8DZrZ_Z0Q"
+    },
+    {
+      "id": "_bCcGEEJJEDmnz8DZrZ_Z0Q",
+      "name": "Realization",
+      "source": "_ZG_tEEJJEDmnz8DZrZ_Z0Q",
+      "target": "_kK8_MEJIEDmnz8DZrZ_Z0Q"
+    },
+    {
+      "id": "_5lg-cEhKEDm-wJBHuN5pPw",
+      "name": "Association",
+      "source": "_40-SUEhKEDm-wJBHuN5pPw",
+      "target": "_C1KXKlfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_wbs3wFFKEDq3YPLSaz8nTw",
+      "name": "Realization",
+      "source": "_vYqtcFFKEDq3YPLSaz8nTw",
+      "target": "_C1KXMFfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_1GP7UFFKEDq3YPLSaz8nTw",
+      "name": "Association",
+      "source": "_zcXzcFFKEDq3YPLSaz8nTw",
+      "target": "_vYqtcFFKEDq3YPLSaz8nTw"
+    },
+    {
+      "id": "_xrMcMFG3EDqmW4ks-vZopA",
+      "name": "Serving",
+      "source": "_wYqdUFG3EDqmW4ks-vZopA",
+      "target": "_C1KXSFfTEeuh5NpLcuE3vA"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "_C1KYOFfTEeuh5NpLcuE3vA",
+      "child": "_C1KXQFfTEeuh5NpLcuE3vA",
+      "parent": "_C1KXMFfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYOlfTEeuh5NpLcuE3vA",
+      "child": "_C1KXQlfTEeuh5NpLcuE3vA",
+      "parent": "_C1KXMFfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYTFfTEeuh5NpLcuE3vA",
+      "child": "_C1KXWlfTEeuh5NpLcuE3vA",
+      "parent": "_C1KXWFfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYTlfTEeuh5NpLcuE3vA",
+      "child": "_C1KXXFfTEeuh5NpLcuE3vA",
+      "parent": "_C1KXWFfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYUFfTEeuh5NpLcuE3vA",
+      "child": "_C1KXYFfTEeuh5NpLcuE3vA",
+      "parent": "_C1KXXlfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1KYUlfTEeuh5NpLcuE3vA",
+      "child": "_C1KXYlfTEeuh5NpLcuE3vA",
+      "parent": "_C1KXXlfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1K-O1fTEeuh5NpLcuE3vA",
+      "child": "_C1KYGlfTEeuh5NpLcuE3vA",
+      "parent": "_C1KXblfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_C1K-PVfTEeuh5NpLcuE3vA",
+      "child": "_C1KYHFfTEeuh5NpLcuE3vA",
+      "parent": "_C1KXblfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_f9huoDoHEDmcnIL4BHdSGg",
+      "child": "_be5nMDoHEDmcnIL4BHdSGg",
+      "parent": "_C1KXeFfTEeuh5NpLcuE3vA"
+    },
+    {
+      "id": "_nivzkDoHEDmcnIL4BHdSGg",
+      "child": "_C1KXelfTEeuh5NpLcuE3vA",
+      "parent": "_jUpbcDoHEDmcnIL4BHdSGg"
+    },
+    {
+      "id": "_q2QLsDoHEDmcnIL4BHdSGg",
+      "child": "_pqgKQDoHEDmcnIL4BHdSGg",
+      "parent": "_jUpbcDoHEDmcnIL4BHdSGg"
+    }
+  ]
+}

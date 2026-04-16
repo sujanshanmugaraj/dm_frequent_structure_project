@@ -1,0 +1,178 @@
+{
+  "model_id": "ea__R9YW8PsVEeu7hPXs3WEKMA",
+  "classes": [
+    {
+      "id": "_R9ZlY_sVEeu7hPXs3WEKMA",
+      "name": "CICS"
+    },
+    {
+      "id": "_R9Zlb_sVEeu7hPXs3WEKMA",
+      "name": "Payment System"
+    },
+    {
+      "id": "_R9ZlcfsVEeu7hPXs3WEKMA",
+      "name": "Acceptance System"
+    },
+    {
+      "id": "_R9Zld_sVEeu7hPXs3WEKMA",
+      "name": "Acceptance Service"
+    },
+    {
+      "id": "_R9ZlefsVEeu7hPXs3WEKMA",
+      "name": "Pasa Si/No"
+    },
+    {
+      "id": "_R9ZlffsVEeu7hPXs3WEKMA",
+      "name": "Nuevo desarrollo"
+    },
+    {
+      "id": "_R9Zlf_sVEeu7hPXs3WEKMA",
+      "name": "Analisis"
+    },
+    {
+      "id": "_R9ZlgfsVEeu7hPXs3WEKMA",
+      "name": "\u00c1rea QA"
+    },
+    {
+      "id": "_R9ZlhfsVEeu7hPXs3WEKMA",
+      "name": "Declaration Service"
+    },
+    {
+      "id": "_R9Zlh_sVEeu7hPXs3WEKMA",
+      "name": "Payment Service"
+    },
+    {
+      "id": "_b1wooN1FEDm3hc0EzjvQsw",
+      "name": "Aprobado"
+    },
+    {
+      "id": "_OyLoIN1GEDm3hc0EzjvQsw",
+      "name": "Automatizar"
+    },
+    {
+      "id": "_sKB8wN4TEDmlAP7-uQ6Jqg",
+      "name": "Developer"
+    },
+    {
+      "id": "_ec-hcN4UEDmlAP7-uQ6Jqg",
+      "name": "New Software"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_R9ZlmfsVEeu7hPXs3WEKMA",
+      "name": "Realization",
+      "source": "_R9ZlcfsVEeu7hPXs3WEKMA",
+      "target": "_R9Zld_sVEeu7hPXs3WEKMA"
+    },
+    {
+      "id": "_R9ZlpfsVEeu7hPXs3WEKMA",
+      "name": "Realization",
+      "source": "_R9Zlf_sVEeu7hPXs3WEKMA",
+      "target": "_R9ZlhfsVEeu7hPXs3WEKMA"
+    },
+    {
+      "id": "_R9ZlqfsVEeu7hPXs3WEKMA",
+      "name": "Triggering",
+      "source": "_R9Zlf_sVEeu7hPXs3WEKMA",
+      "target": "_R9ZlgfsVEeu7hPXs3WEKMA"
+    },
+    {
+      "id": "_R9ZlrfsVEeu7hPXs3WEKMA",
+      "name": "Serving",
+      "source": "_R9Zlb_sVEeu7hPXs3WEKMA",
+      "target": "_R9ZlcfsVEeu7hPXs3WEKMA"
+    },
+    {
+      "id": "_R9Zlr_sVEeu7hPXs3WEKMA",
+      "name": "Triggering",
+      "source": "_R9ZlffsVEeu7hPXs3WEKMA",
+      "target": "_R9Zlf_sVEeu7hPXs3WEKMA"
+    },
+    {
+      "id": "_vhNVAN1EEDm3hc0EzjvQsw",
+      "name": "Serving",
+      "source": "_R9ZlgfsVEeu7hPXs3WEKMA",
+      "target": "_R9ZlgfsVEeu7hPXs3WEKMA"
+    },
+    {
+      "id": "_xLzOkN1EEDm3hc0EzjvQsw",
+      "name": "Serving",
+      "source": "_R9ZlgfsVEeu7hPXs3WEKMA",
+      "target": "_R9ZlefsVEeu7hPXs3WEKMA"
+    },
+    {
+      "id": "_b1woot1FEDm3hc0EzjvQsw",
+      "name": "Serving",
+      "source": "_b1wooN1FEDm3hc0EzjvQsw",
+      "target": "_b1wooN1FEDm3hc0EzjvQsw"
+    },
+    {
+      "id": "_tIEd8N1FEDm3hc0EzjvQsw",
+      "name": "Triggering",
+      "source": "_R9ZlefsVEeu7hPXs3WEKMA",
+      "target": "_b1wooN1FEDm3hc0EzjvQsw"
+    },
+    {
+      "id": "_7m7UMN1FEDm3hc0EzjvQsw",
+      "name": "Triggering",
+      "source": "_R9ZlgfsVEeu7hPXs3WEKMA",
+      "target": "_R9Zlf_sVEeu7hPXs3WEKMA"
+    },
+    {
+      "id": "_8Xi40N1FEDm3hc0EzjvQsw",
+      "name": "Triggering",
+      "source": "_R9Zlf_sVEeu7hPXs3WEKMA",
+      "target": "_R9ZlefsVEeu7hPXs3WEKMA"
+    },
+    {
+      "id": "_OyLoIt1GEDm3hc0EzjvQsw",
+      "name": "Serving",
+      "source": "_OyLoIN1GEDm3hc0EzjvQsw",
+      "target": "_OyLoIN1GEDm3hc0EzjvQsw"
+    },
+    {
+      "id": "_UotWoN1GEDm3hc0EzjvQsw",
+      "name": "Triggering",
+      "source": "_R9Zlf_sVEeu7hPXs3WEKMA",
+      "target": "_OyLoIN1GEDm3hc0EzjvQsw"
+    },
+    {
+      "id": "_gqa1AN1GEDm3hc0EzjvQsw",
+      "name": "Triggering",
+      "source": "_OyLoIN1GEDm3hc0EzjvQsw",
+      "target": "_R9ZlefsVEeu7hPXs3WEKMA"
+    },
+    {
+      "id": "_It60AN4UEDmlAP7-uQ6Jqg",
+      "name": "Triggering",
+      "source": "_R9ZlefsVEeu7hPXs3WEKMA",
+      "target": "_sKB8wN4TEDmlAP7-uQ6Jqg"
+    },
+    {
+      "id": "_ZwoHEN4UEDmlAP7-uQ6Jqg",
+      "name": "Triggering",
+      "source": "_R9ZlffsVEeu7hPXs3WEKMA",
+      "target": "_sKB8wN4TEDmlAP7-uQ6Jqg"
+    },
+    {
+      "id": "_aaeVUN4UEDmlAP7-uQ6Jqg",
+      "name": "Triggering",
+      "source": "_sKB8wN4TEDmlAP7-uQ6Jqg",
+      "target": "_R9ZlgfsVEeu7hPXs3WEKMA"
+    },
+    {
+      "id": "_fu2ZAN4UEDmlAP7-uQ6Jqg",
+      "name": "Triggering",
+      "source": "_ec-hcN4UEDmlAP7-uQ6Jqg",
+      "target": "_sKB8wN4TEDmlAP7-uQ6Jqg"
+    },
+    {
+      "id": "_lYVKAN4UEDmlAP7-uQ6Jqg",
+      "name": "Triggering",
+      "source": "_R9Zlf_sVEeu7hPXs3WEKMA",
+      "target": "_R9ZlefsVEeu7hPXs3WEKMA"
+    }
+  ],
+  "generalizations": []
+}

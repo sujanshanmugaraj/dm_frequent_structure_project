@@ -1,0 +1,248 @@
+{
+  "model_id": "ea_e87126e7",
+  "classes": [
+    {
+      "id": "id-84acb4a4",
+      "name": "Business Object"
+    },
+    {
+      "id": "ea0e8bad",
+      "name": "Business Process"
+    },
+    {
+      "id": "d7adedb9",
+      "name": "Business Service"
+    },
+    {
+      "id": "id-50e68c70",
+      "name": "Business Event"
+    },
+    {
+      "id": "ac04ff49",
+      "name": "Business Interface"
+    },
+    {
+      "id": "id-99f862af",
+      "name": "Business Role"
+    },
+    {
+      "id": "e4afc5e6",
+      "name": "Business Actor"
+    },
+    {
+      "id": "efd5059d",
+      "name": "Data Object"
+    },
+    {
+      "id": "id-7c5a6f6f",
+      "name": "Application Service"
+    },
+    {
+      "id": "id-1b80e28b",
+      "name": "Application Interface"
+    },
+    {
+      "id": "c64411e3",
+      "name": "Application Function"
+    },
+    {
+      "id": "id-5a85ac42",
+      "name": "Application Component"
+    },
+    {
+      "id": "ca81f780",
+      "name": "Artifact"
+    },
+    {
+      "id": "dfbde591",
+      "name": "Infrastructure Service"
+    },
+    {
+      "id": "b27449c6",
+      "name": "System Software"
+    },
+    {
+      "id": "id-277b4c20",
+      "name": "Device"
+    },
+    {
+      "id": "ffd20d33",
+      "name": "Network"
+    },
+    {
+      "id": "ee4917e0",
+      "name": "Infrastructure Interface"
+    },
+    {
+      "id": "id-73af879c",
+      "name": "Meaning"
+    },
+    {
+      "id": "id-96ede6ac",
+      "name": "Value"
+    },
+    {
+      "id": "b975bcd0",
+      "name": "Plateau"
+    }
+  ],
+  "associations": [
+    {
+      "id": "id-68ed00c4",
+      "name": "Association",
+      "source": "id-84acb4a4",
+      "target": "id-73af879c"
+    },
+    {
+      "id": "id-309b2ed7",
+      "name": "Realization",
+      "source": "efd5059d",
+      "target": "id-84acb4a4"
+    },
+    {
+      "id": "id-4dae70de",
+      "name": "Realization",
+      "source": "ca81f780",
+      "target": "efd5059d"
+    },
+    {
+      "id": "id-215ea0fb",
+      "name": "Access",
+      "source": "ea0e8bad",
+      "target": "id-84acb4a4"
+    },
+    {
+      "id": "f7dfcfa7",
+      "name": "Realization",
+      "source": "ea0e8bad",
+      "target": "d7adedb9"
+    },
+    {
+      "id": "id-5e550fc5",
+      "name": "Triggering",
+      "source": "id-50e68c70",
+      "target": "ea0e8bad"
+    },
+    {
+      "id": "id-4f5edb1c",
+      "name": "Association",
+      "source": "d7adedb9",
+      "target": "id-96ede6ac"
+    },
+    {
+      "id": "id-6a317d64",
+      "name": "Assignment",
+      "source": "ac04ff49",
+      "target": "d7adedb9"
+    },
+    {
+      "id": "id-50f00f92",
+      "name": "Association",
+      "source": "id-99f862af",
+      "target": "ac04ff49"
+    },
+    {
+      "id": "id-6dee007e",
+      "name": "Assignment",
+      "source": "id-99f862af",
+      "target": "ea0e8bad"
+    },
+    {
+      "id": "id-616a20de",
+      "name": "Assignment",
+      "source": "e4afc5e6",
+      "target": "id-99f862af"
+    },
+    {
+      "id": "db5a34c5",
+      "name": "Serving",
+      "source": "id-7c5a6f6f",
+      "target": "ea0e8bad"
+    },
+    {
+      "id": "id-35a6a497",
+      "name": "Serving",
+      "source": "id-1b80e28b",
+      "target": "id-99f862af"
+    },
+    {
+      "id": "b333bd12",
+      "name": "Assignment",
+      "source": "id-1b80e28b",
+      "target": "id-7c5a6f6f"
+    },
+    {
+      "id": "id-58b803ca",
+      "name": "Realization",
+      "source": "c64411e3",
+      "target": "id-7c5a6f6f"
+    },
+    {
+      "id": "id-22b40893",
+      "name": "Association",
+      "source": "id-5a85ac42",
+      "target": "id-1b80e28b"
+    },
+    {
+      "id": "id-59a6b26b",
+      "name": "Assignment",
+      "source": "id-5a85ac42",
+      "target": "c64411e3"
+    },
+    {
+      "id": "id-68123c86",
+      "name": "Access",
+      "source": "c64411e3",
+      "target": "efd5059d"
+    },
+    {
+      "id": "f81f7adc",
+      "name": "Serving",
+      "source": "dfbde591",
+      "target": "c64411e3"
+    },
+    {
+      "id": "id-35f7dc11",
+      "name": "Realization",
+      "source": "b27449c6",
+      "target": "dfbde591"
+    },
+    {
+      "id": "id-0eaddc0f",
+      "name": "Assignment",
+      "source": "b27449c6",
+      "target": "ca81f780"
+    },
+    {
+      "id": "id-0fee44ca",
+      "name": "Assignment",
+      "source": "id-277b4c20",
+      "target": "b27449c6"
+    },
+    {
+      "id": "id-22cc910d",
+      "name": "Association",
+      "source": "id-277b4c20",
+      "target": "ffd20d33"
+    },
+    {
+      "id": "id-5d340644",
+      "name": "Association",
+      "source": "id-277b4c20",
+      "target": "ee4917e0"
+    },
+    {
+      "id": "id-8280526a",
+      "name": "Serving",
+      "source": "ee4917e0",
+      "target": "id-5a85ac42"
+    },
+    {
+      "id": "id-1cc5bddc",
+      "name": "Assignment",
+      "source": "ee4917e0",
+      "target": "dfbde591"
+    }
+  ],
+  "generalizations": []
+}

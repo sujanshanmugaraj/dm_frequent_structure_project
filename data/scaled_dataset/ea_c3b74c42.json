@@ -1,0 +1,200 @@
+{
+  "model_id": "ea_c3b74c42",
+  "classes": [
+    {
+      "id": "a28ebea3",
+      "name": "API"
+    },
+    {
+      "id": "6469dabd",
+      "name": "Elastic Search"
+    },
+    {
+      "id": "17a80aa0",
+      "name": "Database"
+    },
+    {
+      "id": "b396a912",
+      "name": "Web Layer"
+    },
+    {
+      "id": "6708f887",
+      "name": "Web Node"
+    },
+    {
+      "id": "0906bf77",
+      "name": "PostgreS Database"
+    },
+    {
+      "id": "46ed967d",
+      "name": "Read Service"
+    },
+    {
+      "id": "b80f71d0",
+      "name": "Ingest Service"
+    },
+    {
+      "id": "6111cb2b",
+      "name": "Search Service"
+    },
+    {
+      "id": "4ed3c046",
+      "name": "Amazon S3"
+    },
+    {
+      "id": "8ef11f9b",
+      "name": "ES Node"
+    },
+    {
+      "id": "cb689315",
+      "name": "Article PDF"
+    },
+    {
+      "id": "81e2b63a",
+      "name": "Read Node"
+    },
+    {
+      "id": "ab156dd5",
+      "name": "Search Node"
+    },
+    {
+      "id": "7dae834c",
+      "name": "Ingest Node"
+    },
+    {
+      "id": "200b815b",
+      "name": "Client Browser"
+    },
+    {
+      "id": "852b3ed7",
+      "name": "Cache"
+    },
+    {
+      "id": "428e28f8",
+      "name": "Cache Node"
+    }
+  ],
+  "associations": [
+    {
+      "id": "39accf88",
+      "name": "Flow",
+      "source": "b396a912",
+      "target": "a28ebea3"
+    },
+    {
+      "id": "0f0f94af",
+      "name": "Flow",
+      "source": "a28ebea3",
+      "target": "17a80aa0"
+    },
+    {
+      "id": "5d2d031c",
+      "name": "Flow",
+      "source": "a28ebea3",
+      "target": "6469dabd"
+    },
+    {
+      "id": "ca36084b",
+      "name": "Composition",
+      "source": "a28ebea3",
+      "target": "46ed967d"
+    },
+    {
+      "id": "8a62d2c3",
+      "name": "Composition",
+      "source": "a28ebea3",
+      "target": "b80f71d0"
+    },
+    {
+      "id": "5617eb53",
+      "name": "Composition",
+      "source": "a28ebea3",
+      "target": "6111cb2b"
+    },
+    {
+      "id": "37f92151",
+      "name": "Flow",
+      "source": "46ed967d",
+      "target": "17a80aa0"
+    },
+    {
+      "id": "37ca5d9a",
+      "name": "Flow",
+      "source": "46ed967d",
+      "target": "4ed3c046"
+    },
+    {
+      "id": "fe958237",
+      "name": "Flow",
+      "source": "6111cb2b",
+      "target": "6469dabd"
+    },
+    {
+      "id": "838e6731",
+      "name": "Flow",
+      "source": "6111cb2b",
+      "target": "17a80aa0"
+    },
+    {
+      "id": "b9964ff9",
+      "name": "Flow",
+      "source": "b80f71d0",
+      "target": "17a80aa0"
+    },
+    {
+      "id": "daf9a7c9",
+      "name": "Flow",
+      "source": "b80f71d0",
+      "target": "6469dabd"
+    },
+    {
+      "id": "a5631c3d",
+      "name": "Serving",
+      "source": "200b815b",
+      "target": "b396a912"
+    },
+    {
+      "id": "aaf9e316",
+      "name": "Serving",
+      "source": "200b815b",
+      "target": "b396a912"
+    },
+    {
+      "id": "432ed683",
+      "name": "Serving",
+      "source": "200b815b",
+      "target": "b396a912"
+    },
+    {
+      "id": "76033273",
+      "name": "Serving",
+      "source": "200b815b",
+      "target": "b396a912"
+    },
+    {
+      "id": "c22c2692",
+      "name": "Flow",
+      "source": "46ed967d",
+      "target": "852b3ed7"
+    },
+    {
+      "id": "afd1c856",
+      "name": "Flow",
+      "source": "6111cb2b",
+      "target": "852b3ed7"
+    },
+    {
+      "id": "7b95807b",
+      "name": "Flow",
+      "source": "b80f71d0",
+      "target": "852b3ed7"
+    },
+    {
+      "id": "be8a35a4",
+      "name": "Flow",
+      "source": "852b3ed7",
+      "target": "17a80aa0"
+    }
+  ],
+  "generalizations": []
+}

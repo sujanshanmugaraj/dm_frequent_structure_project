@@ -1,0 +1,520 @@
+{
+  "model_id": "ea_331497f3",
+  "classes": [
+    {
+      "id": "21fb2ce3",
+      "name": "class money"
+    },
+    {
+      "id": "aba25289",
+      "name": "amount LONG"
+    },
+    {
+      "id": "7ed92f97",
+      "name": "REF to currency"
+    },
+    {
+      "id": "f2abd58e",
+      "name": "+ (money object)"
+    },
+    {
+      "id": "1d08ac9a",
+      "name": "- (money object)"
+    },
+    {
+      "id": "3cb65afe",
+      "name": "* (bigdecimal, rounding mode)"
+    },
+    {
+      "id": "65841406",
+      "name": "allocate(proportions X:Y:Z)"
+    },
+    {
+      "id": "c0338fec",
+      "name": ">"
+    },
+    {
+      "id": "ba5e9d70",
+      "name": "<"
+    },
+    {
+      "id": "98c75c3d",
+      "name": ">="
+    },
+    {
+      "id": "4001b3a0",
+      "name": "<="
+    },
+    {
+      "id": "b64ba578",
+      "name": "="
+    },
+    {
+      "id": "36132d44",
+      "name": "Application Process"
+    },
+    {
+      "id": "34328e8c",
+      "name": "money left over after rounding distributed between all parts of the proportion $:$:$ of randomly"
+    },
+    {
+      "id": "19f9348a",
+      "name": "return $,$,$"
+    },
+    {
+      "id": "312f0e35",
+      "name": " find $,$,$                        where    $:$:$=X:Y:Z             and  $+$+$=amount "
+    },
+    {
+      "id": "f81b343d",
+      "name": "class currency"
+    },
+    {
+      "id": "39fe1275",
+      "name": "get default fraction digits"
+    },
+    {
+      "id": "dc9d47db",
+      "name": "currency"
+    },
+    {
+      "id": "31e83fad",
+      "name": "construnctor (amount, currency obj)"
+    },
+    {
+      "id": "96001353",
+      "name": "amount *10^currencyObj.getDefaultFractionDigits"
+    },
+    {
+      "id": "8d2aee58",
+      "name": "fabric for dollars (amount)"
+    },
+    {
+      "id": "7ec0541c",
+      "name": "return Money(amount, Currency.USD)"
+    },
+    {
+      "id": "ffe5adda",
+      "name": "equals (some object)"
+    },
+    {
+      "id": "3a83d854",
+      "name": "equals (money object)"
+    },
+    {
+      "id": "0ba19a9b",
+      "name": "validate that object of Money type"
+    },
+    {
+      "id": "94ae56d1",
+      "name": "some object EQUAL this"
+    },
+    {
+      "id": "0517fd9a",
+      "name": "validate that  object.currency EQUAL this.currency"
+    },
+    {
+      "id": "48d26aba",
+      "name": "validate that  object.amount == this.amount"
+    },
+    {
+      "id": "5f781f9e",
+      "name": "hashCode ()"
+    },
+    {
+      "id": "4cf8022b",
+      "name": "return (int) (amount ^ (amount >>> 32))"
+    },
+    {
+      "id": "c19c7fd3",
+      "name": "check that the money in the same currency"
+    },
+    {
+      "id": "596e2af0",
+      "name": "return Money (this.amount +moneyObj.amount)"
+    },
+    {
+      "id": "fe93d6dd",
+      "name": "check that the money in the same currency"
+    },
+    {
+      "id": "2bb210fc",
+      "name": "return Money (this.amount - moneyObj.amount )"
+    },
+    {
+      "id": "9446333b",
+      "name": "check that the money in the same currency"
+    },
+    {
+      "id": "8a5a6c74",
+      "name": "return Money (this.amount *moneyObj.amount, currency,rounding mode) "
+    },
+    {
+      "id": "74e410f7",
+      "name": "Currency Converter"
+    },
+    {
+      "id": "1723971b",
+      "name": "compare (some object)"
+    },
+    {
+      "id": "9f683978",
+      "name": "compare (money object)"
+    },
+    {
+      "id": "e1a642d8",
+      "name": "call"
+    },
+    {
+      "id": "76bfbc4b",
+      "name": "check that the money in the same currency"
+    },
+    {
+      "id": "81f6e521",
+      "name": "if this.amount>object.amount"
+    },
+    {
+      "id": "5ce7b2ee",
+      "name": "return true"
+    },
+    {
+      "id": "0daaebae",
+      "name": "else return false"
+    },
+    {
+      "id": "c7d49d32-2acf-46ef-8917-42b7e960396e",
+      "name": "amount()"
+    },
+    {
+      "id": "10fd17f6-eae9-4cd6-8431-9379dc0e633e",
+      "name": "return amount *10^(-currencyObj.getDefaultFractionDigits)"
+    }
+  ],
+  "associations": [
+    {
+      "id": "da43ca9e",
+      "name": "Access",
+      "source": "21fb2ce3",
+      "target": "aba25289"
+    },
+    {
+      "id": "d47aa070",
+      "name": "Access",
+      "source": "21fb2ce3",
+      "target": "7ed92f97"
+    },
+    {
+      "id": "cfa73f61",
+      "name": "Assignment",
+      "source": "21fb2ce3",
+      "target": "f2abd58e"
+    },
+    {
+      "id": "6e07808d",
+      "name": "Assignment",
+      "source": "21fb2ce3",
+      "target": "1d08ac9a"
+    },
+    {
+      "id": "124362ab",
+      "name": "Assignment",
+      "source": "21fb2ce3",
+      "target": "3cb65afe"
+    },
+    {
+      "id": "a706f368",
+      "name": "Assignment",
+      "source": "21fb2ce3",
+      "target": "65841406"
+    },
+    {
+      "id": "0570a2bf",
+      "name": "Assignment",
+      "source": "21fb2ce3",
+      "target": "c0338fec"
+    },
+    {
+      "id": "5379fb17",
+      "name": "Assignment",
+      "source": "21fb2ce3",
+      "target": "ba5e9d70"
+    },
+    {
+      "id": "232eef49",
+      "name": "Assignment",
+      "source": "21fb2ce3",
+      "target": "98c75c3d"
+    },
+    {
+      "id": "bdee38ce",
+      "name": "Assignment",
+      "source": "21fb2ce3",
+      "target": "4001b3a0"
+    },
+    {
+      "id": "395c970a",
+      "name": "Assignment",
+      "source": "21fb2ce3",
+      "target": "b64ba578"
+    },
+    {
+      "id": "916a7630",
+      "name": "Composition",
+      "source": "65841406",
+      "target": "36132d44"
+    },
+    {
+      "id": "d3182254",
+      "name": "Composition",
+      "source": "65841406",
+      "target": "34328e8c"
+    },
+    {
+      "id": "dae596a7",
+      "name": "Composition",
+      "source": "65841406",
+      "target": "19f9348a"
+    },
+    {
+      "id": "7d4d3022",
+      "name": "Composition",
+      "source": "65841406",
+      "target": "312f0e35"
+    },
+    {
+      "id": "45930da5",
+      "name": "Assignment",
+      "source": "f81b343d",
+      "target": "39fe1275"
+    },
+    {
+      "id": "2b2c1f23",
+      "name": "Association",
+      "source": "7ed92f97",
+      "target": "f81b343d"
+    },
+    {
+      "id": "e3e56127",
+      "name": "Access",
+      "source": "f81b343d",
+      "target": "dc9d47db"
+    },
+    {
+      "id": "314aca76",
+      "name": "Assignment",
+      "source": "21fb2ce3",
+      "target": "31e83fad"
+    },
+    {
+      "id": "9aef9514",
+      "name": "Composition",
+      "source": "31e83fad",
+      "target": "96001353"
+    },
+    {
+      "id": "50a0c84c",
+      "name": "Triggering",
+      "source": "96001353",
+      "target": "39fe1275"
+    },
+    {
+      "id": "60a1152a",
+      "name": "Assignment",
+      "source": "21fb2ce3",
+      "target": "8d2aee58"
+    },
+    {
+      "id": "b20e4fc7",
+      "name": "Composition",
+      "source": "8d2aee58",
+      "target": "7ec0541c"
+    },
+    {
+      "id": "ca99e40e",
+      "name": "Triggering",
+      "source": "7ec0541c",
+      "target": "31e83fad"
+    },
+    {
+      "id": "3338c4e7",
+      "name": "Assignment",
+      "source": "21fb2ce3",
+      "target": "ffe5adda"
+    },
+    {
+      "id": "8582dc4e",
+      "name": "Assignment",
+      "source": "21fb2ce3",
+      "target": "3a83d854"
+    },
+    {
+      "id": "5806bfa4",
+      "name": "Composition",
+      "source": "ffe5adda",
+      "target": "0ba19a9b"
+    },
+    {
+      "id": "f6e84fe0",
+      "name": "Composition",
+      "source": "ffe5adda",
+      "target": "94ae56d1"
+    },
+    {
+      "id": "20f5617b",
+      "name": "Triggering",
+      "source": "94ae56d1",
+      "target": "3a83d854"
+    },
+    {
+      "id": "6e90b884",
+      "name": "Composition",
+      "source": "3a83d854",
+      "target": "0517fd9a"
+    },
+    {
+      "id": "7e5c833b",
+      "name": "Composition",
+      "source": "3a83d854",
+      "target": "48d26aba"
+    },
+    {
+      "id": "4c794baa",
+      "name": "Assignment",
+      "source": "21fb2ce3",
+      "target": "5f781f9e"
+    },
+    {
+      "id": "6efea019",
+      "name": "Composition",
+      "source": "5f781f9e",
+      "target": "4cf8022b"
+    },
+    {
+      "id": "76072d6d",
+      "name": "Composition",
+      "source": "f2abd58e",
+      "target": "c19c7fd3"
+    },
+    {
+      "id": "ad0c0c31",
+      "name": "Composition",
+      "source": "f2abd58e",
+      "target": "596e2af0"
+    },
+    {
+      "id": "a7c59f5a",
+      "name": "Composition",
+      "source": "1d08ac9a",
+      "target": "fe93d6dd"
+    },
+    {
+      "id": "10720e9a",
+      "name": "Composition",
+      "source": "1d08ac9a",
+      "target": "2bb210fc"
+    },
+    {
+      "id": "263047da",
+      "name": "Composition",
+      "source": "3cb65afe",
+      "target": "9446333b"
+    },
+    {
+      "id": "a447baef",
+      "name": "Composition",
+      "source": "3cb65afe",
+      "target": "8a5a6c74"
+    },
+    {
+      "id": "fae8c7eb",
+      "name": "Assignment",
+      "source": "21fb2ce3",
+      "target": "1723971b"
+    },
+    {
+      "id": "315d2698",
+      "name": "Assignment",
+      "source": "21fb2ce3",
+      "target": "9f683978"
+    },
+    {
+      "id": "d09e187b",
+      "name": "Composition",
+      "source": "1723971b",
+      "target": "e1a642d8"
+    },
+    {
+      "id": "00b2568b",
+      "name": "Triggering",
+      "source": "e1a642d8",
+      "target": "9f683978"
+    },
+    {
+      "id": "8769bb04",
+      "name": "Composition",
+      "source": "9f683978",
+      "target": "76bfbc4b"
+    },
+    {
+      "id": "67ca0c56",
+      "name": "Composition",
+      "source": "9f683978",
+      "target": "81f6e521"
+    },
+    {
+      "id": "fdb654ff",
+      "name": "Composition",
+      "source": "81f6e521",
+      "target": "5ce7b2ee"
+    },
+    {
+      "id": "d79a6718",
+      "name": "Composition",
+      "source": "81f6e521",
+      "target": "0daaebae"
+    },
+    {
+      "id": "8a6e74e2",
+      "name": "Triggering",
+      "source": "c0338fec",
+      "target": "9f683978"
+    },
+    {
+      "id": "748e0945",
+      "name": "Triggering",
+      "source": "ba5e9d70",
+      "target": "9f683978"
+    },
+    {
+      "id": "ee315675",
+      "name": "Triggering",
+      "source": "21fb2ce3",
+      "target": "9f683978"
+    },
+    {
+      "id": "d9862f9d",
+      "name": "Triggering",
+      "source": "4001b3a0",
+      "target": "9f683978"
+    },
+    {
+      "id": "0ecdd05f",
+      "name": "Triggering",
+      "source": "98c75c3d",
+      "target": "9f683978"
+    },
+    {
+      "id": "600181f3-8d05-4fc6-b52a-43deb22c56fb",
+      "name": "Composition",
+      "source": "c7d49d32-2acf-46ef-8917-42b7e960396e",
+      "target": "10fd17f6-eae9-4cd6-8431-9379dc0e633e"
+    },
+    {
+      "id": "24e19d51-4c57-4234-9541-75e62491e300",
+      "name": "Triggering",
+      "source": "10fd17f6-eae9-4cd6-8431-9379dc0e633e",
+      "target": "39fe1275"
+    }
+  ],
+  "generalizations": []
+}

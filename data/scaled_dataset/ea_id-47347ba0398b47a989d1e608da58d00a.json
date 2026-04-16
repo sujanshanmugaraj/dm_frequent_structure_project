@@ -1,0 +1,330 @@
+{
+  "model_id": "ea_id-47347ba0398b47a989d1e608da58d00a",
+  "classes": [
+    {
+      "id": "id-d56815c7dc394289a80289834a1a6fcd",
+      "name": "Codegen/Jar creation (Kogito, kie-maven-plugin)"
+    },
+    {
+      "id": "id-feb9ee4e047344c9837e1891c9776229",
+      "name": "Class usage (KieServer, Kogito execution)"
+    },
+    {
+      "id": "id-47adf0207ab24d81ad4cb56b7c166715",
+      "name": "CompositeKnowledgeBuilder"
+    },
+    {
+      "id": "id-69d6a79052cc4539a2c71c56b5048018",
+      "name": "CompositeKnowledgeBuilder"
+    },
+    {
+      "id": "id-c5152ba85f8c4cd48db8674d23de0d40",
+      "name": "KnowledgeBuilder"
+    },
+    {
+      "id": "id-ebea879f22ce45f7a826828011efb333",
+      "name": "KieAssemblers"
+    },
+    {
+      "id": "id-6bb384fdc741428988b34ca6024186b4",
+      "name": "KieCompilerService"
+    },
+    {
+      "id": "id-f34ffbc29b884082b929b0962a112317",
+      "name": "KieCompilerService"
+    },
+    {
+      "id": "id-8e371da204924161a5bef060d900752f",
+      "name": "KieCompilerService"
+    },
+    {
+      "id": "id-80be4113d62d47a3bba297c6b9f40af0",
+      "name": "KnowledgeBuilder/KieCompileBase"
+    },
+    {
+      "id": "id-ddb5658959c648c5a78f912da320b3b5",
+      "name": "KnowledgeBuilder/KieCompileBase"
+    },
+    {
+      "id": "id-2db98fc022684f368f2582624f474548",
+      "name": "Jar creation"
+    },
+    {
+      "id": "id-1bc228e53fb045499579e353be953edc",
+      "name": "In-memory class-loading"
+    },
+    {
+      "id": "id-b8b3793efa3b475ab8c368fb1b44ed91",
+      "name": "CompositeKnowledgeLoader"
+    },
+    {
+      "id": "id-1db9140babef437790279a8a1f8bebbc",
+      "name": "KnowledgeLoader"
+    },
+    {
+      "id": "id-94ea83b0c909439b93828b9674e7492f",
+      "name": "KnowledgeLoader/KieRuntimeBase"
+    },
+    {
+      "id": "id-0a256d7be336450a8972ae3695c30c56",
+      "name": "KieLoaders"
+    },
+    {
+      "id": "id-cf9696658bdc46ffbf4fa30f9c079411",
+      "name": "KnowledgeLoader/KieRuntimeBase"
+    },
+    {
+      "id": "id-44e1c8769cc54012aa35eb1c2f6f3587",
+      "name": "KieLoaderService"
+    },
+    {
+      "id": "id-5c32f10248644b47aa34c2432828a829",
+      "name": "KieLoaderService"
+    },
+    {
+      "id": "id-9690487b277d48bca4cb7e908131390a",
+      "name": "KieLoaderService"
+    },
+    {
+      "id": "id-293cb75004bd42528065888d7ff85093",
+      "name": "CompilationManager"
+    },
+    {
+      "id": "id-579d178a64a7471ca86884852f9334d8",
+      "name": "Runtime Manager"
+    },
+    {
+      "id": "id-261ec1e93b274144acb4ebfa99643e3f",
+      "name": "Compiled classes"
+    },
+    {
+      "id": "id-7b29225911fa4f49a06695daf85beff3",
+      "name": "Compiled classes"
+    },
+    {
+      "id": "id-922f0d25762b4fa4b2994471b807b831",
+      "name": "Stored classes"
+    },
+    {
+      "id": "id-f1036317a77e43cc9701d4419f5f509b",
+      "name": "FileSystem"
+    },
+    {
+      "id": "id-d4243fb84ef1458280e469eae6213c4d",
+      "name": "Business Service"
+    }
+  ],
+  "associations": [
+    {
+      "id": "id-910092c3084647859e55ccf218a70f34",
+      "name": "Triggering",
+      "source": "id-d56815c7dc394289a80289834a1a6fcd",
+      "target": "id-69d6a79052cc4539a2c71c56b5048018"
+    },
+    {
+      "id": "id-6cdd4b77455b48b58212c2d44e8ddf81",
+      "name": "Triggering",
+      "source": "id-feb9ee4e047344c9837e1891c9776229",
+      "target": "id-69d6a79052cc4539a2c71c56b5048018"
+    },
+    {
+      "id": "id-67d79e562b974194b2938344f0660145",
+      "name": "Triggering",
+      "source": "id-69d6a79052cc4539a2c71c56b5048018",
+      "target": "id-c5152ba85f8c4cd48db8674d23de0d40"
+    },
+    {
+      "id": "id-f9ced97a318b425cad170f79c37b0cb1",
+      "name": "Triggering",
+      "source": "id-69d6a79052cc4539a2c71c56b5048018",
+      "target": "id-ebea879f22ce45f7a826828011efb333"
+    },
+    {
+      "id": "id-ffe80ab230174251849623dba98404a9",
+      "name": "Triggering",
+      "source": "id-ebea879f22ce45f7a826828011efb333",
+      "target": "id-6bb384fdc741428988b34ca6024186b4"
+    },
+    {
+      "id": "id-548d19e4518a4a9386a65ad5ecac89bc",
+      "name": "Triggering",
+      "source": "id-ebea879f22ce45f7a826828011efb333",
+      "target": "id-f34ffbc29b884082b929b0962a112317"
+    },
+    {
+      "id": "id-46e3277e136f45be8d72d4a31184bfcf",
+      "name": "Triggering",
+      "source": "id-ebea879f22ce45f7a826828011efb333",
+      "target": "id-8e371da204924161a5bef060d900752f"
+    },
+    {
+      "id": "id-fb290fd5f17947b3964f2fe60e40ad40",
+      "name": "Triggering",
+      "source": "id-6bb384fdc741428988b34ca6024186b4",
+      "target": "id-c5152ba85f8c4cd48db8674d23de0d40"
+    },
+    {
+      "id": "id-c6dbf318395d428fa80c2771560c3f6e",
+      "name": "Triggering",
+      "source": "id-f34ffbc29b884082b929b0962a112317",
+      "target": "id-c5152ba85f8c4cd48db8674d23de0d40"
+    },
+    {
+      "id": "id-d1fbdfb111ca47dd883158dc0ca2ec32",
+      "name": "Triggering",
+      "source": "id-8e371da204924161a5bef060d900752f",
+      "target": "id-c5152ba85f8c4cd48db8674d23de0d40"
+    },
+    {
+      "id": "id-f30edccb1e7b427aab60c4fe8525ceb9",
+      "name": "Triggering",
+      "source": "id-b8b3793efa3b475ab8c368fb1b44ed91",
+      "target": "id-1db9140babef437790279a8a1f8bebbc"
+    },
+    {
+      "id": "id-b387cdeb2a094add9f2f6402c3dac55e",
+      "name": "Triggering",
+      "source": "id-b8b3793efa3b475ab8c368fb1b44ed91",
+      "target": "id-0a256d7be336450a8972ae3695c30c56"
+    },
+    {
+      "id": "id-3029e8398fb7423e8d537b0b2289343f",
+      "name": "Triggering",
+      "source": "id-5c32f10248644b47aa34c2432828a829",
+      "target": "id-1db9140babef437790279a8a1f8bebbc"
+    },
+    {
+      "id": "id-ac1f08a1c5f84d5e813c1728cc6dd268",
+      "name": "Triggering",
+      "source": "id-9690487b277d48bca4cb7e908131390a",
+      "target": "id-1db9140babef437790279a8a1f8bebbc"
+    },
+    {
+      "id": "id-3e92dfa1e2aa424480dd3124fc39afd5",
+      "name": "Triggering",
+      "source": "id-0a256d7be336450a8972ae3695c30c56",
+      "target": "id-5c32f10248644b47aa34c2432828a829"
+    },
+    {
+      "id": "id-1853bc64922f4f8a901ccb7369de7c04",
+      "name": "Triggering",
+      "source": "id-44e1c8769cc54012aa35eb1c2f6f3587",
+      "target": "id-1db9140babef437790279a8a1f8bebbc"
+    },
+    {
+      "id": "id-7e7a98aaae2a4493b7f4909c964ad6ab",
+      "name": "Triggering",
+      "source": "id-0a256d7be336450a8972ae3695c30c56",
+      "target": "id-44e1c8769cc54012aa35eb1c2f6f3587"
+    },
+    {
+      "id": "id-5cdfd829d51f407fab406da31aff3ba5",
+      "name": "Triggering",
+      "source": "id-0a256d7be336450a8972ae3695c30c56",
+      "target": "id-9690487b277d48bca4cb7e908131390a"
+    },
+    {
+      "id": "id-1c2d231b0af84c38bc848e2552d5792b",
+      "name": "Triggering",
+      "source": "id-293cb75004bd42528065888d7ff85093",
+      "target": "id-2db98fc022684f368f2582624f474548"
+    },
+    {
+      "id": "id-1e4ab6d3954341a2b2481f9f2bd63ee2",
+      "name": "Triggering",
+      "source": "id-293cb75004bd42528065888d7ff85093",
+      "target": "id-1bc228e53fb045499579e353be953edc"
+    },
+    {
+      "id": "id-881d838cdba046b097717aefd63c5bf8",
+      "name": "Triggering",
+      "source": "id-579d178a64a7471ca86884852f9334d8",
+      "target": "id-1bc228e53fb045499579e353be953edc"
+    },
+    {
+      "id": "id-1e7303cd2e2145409eb6441e5258bdf5",
+      "name": "Triggering",
+      "source": "id-feb9ee4e047344c9837e1891c9776229",
+      "target": "id-b8b3793efa3b475ab8c368fb1b44ed91"
+    },
+    {
+      "id": "id-bc3fe378a17f4e83a836b0404d03c06f",
+      "name": "Triggering",
+      "source": "id-293cb75004bd42528065888d7ff85093",
+      "target": "id-6bb384fdc741428988b34ca6024186b4"
+    },
+    {
+      "id": "id-28797b0d85b240f8bc255b9559172929",
+      "name": "Triggering",
+      "source": "id-293cb75004bd42528065888d7ff85093",
+      "target": "id-f34ffbc29b884082b929b0962a112317"
+    },
+    {
+      "id": "id-0316acbe67e849fea16c58f44c887092",
+      "name": "Triggering",
+      "source": "id-293cb75004bd42528065888d7ff85093",
+      "target": "id-8e371da204924161a5bef060d900752f"
+    },
+    {
+      "id": "id-869fb7eef34241899495ee97b9c049c4",
+      "name": "Triggering",
+      "source": "id-293cb75004bd42528065888d7ff85093",
+      "target": "id-2db98fc022684f368f2582624f474548"
+    },
+    {
+      "id": "id-c8e2015be035420b88d9ff67d8f34220",
+      "name": "Triggering",
+      "source": "id-579d178a64a7471ca86884852f9334d8",
+      "target": "id-44e1c8769cc54012aa35eb1c2f6f3587"
+    },
+    {
+      "id": "id-096665ac74cb41cd96b34d8018c2632d",
+      "name": "Triggering",
+      "source": "id-579d178a64a7471ca86884852f9334d8",
+      "target": "id-5c32f10248644b47aa34c2432828a829"
+    },
+    {
+      "id": "id-7be12257129246b9b043ac52cd510b67",
+      "name": "Triggering",
+      "source": "id-579d178a64a7471ca86884852f9334d8",
+      "target": "id-9690487b277d48bca4cb7e908131390a"
+    },
+    {
+      "id": "id-84c92a593d9446c5a0b9536003d7da67",
+      "name": "Triggering",
+      "source": "id-44e1c8769cc54012aa35eb1c2f6f3587",
+      "target": "id-1db9140babef437790279a8a1f8bebbc"
+    },
+    {
+      "id": "id-564fa868265945ac9b15982c07d156be",
+      "name": "Triggering",
+      "source": "id-5c32f10248644b47aa34c2432828a829",
+      "target": "id-1db9140babef437790279a8a1f8bebbc"
+    },
+    {
+      "id": "id-b97dfcad6e02493bb30207763bf8f6d2",
+      "name": "Triggering",
+      "source": "id-9690487b277d48bca4cb7e908131390a",
+      "target": "id-1db9140babef437790279a8a1f8bebbc"
+    },
+    {
+      "id": "id-ff869a4f457b4a909c2cff185638bc4a",
+      "name": "Triggering",
+      "source": "id-1db9140babef437790279a8a1f8bebbc",
+      "target": "id-1bc228e53fb045499579e353be953edc"
+    },
+    {
+      "id": "id-cf070fbd13774cc98406e4cf6fc0c4f5",
+      "name": "Serving",
+      "source": "id-f1036317a77e43cc9701d4419f5f509b",
+      "target": "id-1db9140babef437790279a8a1f8bebbc"
+    },
+    {
+      "id": "id-7554966b7586459cb39062de30c345ca",
+      "name": "Serving",
+      "source": "id-293cb75004bd42528065888d7ff85093",
+      "target": "id-1db9140babef437790279a8a1f8bebbc"
+    }
+  ],
+  "generalizations": []
+}

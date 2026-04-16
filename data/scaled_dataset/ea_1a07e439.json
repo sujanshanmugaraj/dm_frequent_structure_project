@@ -1,0 +1,123 @@
+{
+  "model_id": "ea_1a07e439",
+  "classes": [
+    {
+      "id": "aea9cf4d",
+      "name": "MainDB"
+    },
+    {
+      "id": "aa5e8a44",
+      "name": "ArchiveDB"
+    },
+    {
+      "id": "adc90c4d",
+      "name": "DOC"
+    },
+    {
+      "id": "451ea5cc",
+      "name": "DOC_XXXXXX"
+    },
+    {
+      "id": "4c536f98",
+      "name": "ARCH_DOC"
+    },
+    {
+      "id": "abba3ab4",
+      "name": "ARCH_DATA"
+    },
+    {
+      "id": "decb4443",
+      "name": "RPC_DATA"
+    },
+    {
+      "id": "46665850",
+      "name": "OWS"
+    },
+    {
+      "id": "7843cb83",
+      "name": "RPCHSK"
+    },
+    {
+      "id": "f9c576b4",
+      "name": "ARCH_API"
+    },
+    {
+      "id": "4905c71d",
+      "name": "PAR_ARCH_TABLES"
+    },
+    {
+      "id": "fe7185c7",
+      "name": "ARCH_PROCESS"
+    },
+    {
+      "id": "de080c24",
+      "name": "ARCH_PROCESS_TABLE"
+    },
+    {
+      "id": "8b3b960c",
+      "name": "ARCH_TABLE_OPERATION"
+    }
+  ],
+  "associations": [
+    {
+      "id": "b8d033b3",
+      "name": "Composition",
+      "source": "aa5e8a44",
+      "target": "abba3ab4"
+    },
+    {
+      "id": "7144c92c",
+      "name": "Composition",
+      "source": "aea9cf4d",
+      "target": "46665850"
+    },
+    {
+      "id": "433f95de",
+      "name": "Composition",
+      "source": "aea9cf4d",
+      "target": "decb4443"
+    },
+    {
+      "id": "42f31cfc",
+      "name": "Composition",
+      "source": "aea9cf4d",
+      "target": "7843cb83"
+    },
+    {
+      "id": "c1b29942",
+      "name": "Composition",
+      "source": "abba3ab4",
+      "target": "f9c576b4"
+    },
+    {
+      "id": "e6170db7",
+      "name": "Composition",
+      "source": "fe7185c7",
+      "target": "de080c24"
+    },
+    {
+      "id": "e519f238",
+      "name": "Composition",
+      "source": "de080c24",
+      "target": "8b3b960c"
+    },
+    {
+      "id": "5b92bfea",
+      "name": "Composition",
+      "source": "de080c24",
+      "target": "4905c71d"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "997ef645",
+      "child": "adc90c4d",
+      "parent": "451ea5cc"
+    },
+    {
+      "id": "915cb672",
+      "child": "451ea5cc",
+      "parent": "4c536f98"
+    }
+  ]
+}

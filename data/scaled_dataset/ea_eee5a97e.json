@@ -1,0 +1,120 @@
+{
+  "model_id": "ea_eee5a97e",
+  "classes": [
+    {
+      "id": "id-6534cff6",
+      "name": "Web Service Provider"
+    },
+    {
+      "id": "c7decce2",
+      "name": "Web Service Consumer"
+    },
+    {
+      "id": "id-6708e1ff",
+      "name": "Web Service"
+    },
+    {
+      "id": "daae90cb",
+      "name": "Web Service Consumer Program"
+    },
+    {
+      "id": "id-9872bd1e",
+      "name": "Web Service API"
+    },
+    {
+      "id": "f8c2a606",
+      "name": "World-Wide Web"
+    },
+    {
+      "id": "id-8df13bec",
+      "name": "Web Service Platform"
+    },
+    {
+      "id": "c0368c02",
+      "name": "Web Service Consumer Platform"
+    },
+    {
+      "id": "ddbbc8d5",
+      "name": "Web Service Consumer Infrastructure"
+    },
+    {
+      "id": "id-18c25b67",
+      "name": "Web Service Infrastructure"
+    }
+  ],
+  "associations": [
+    {
+      "id": "id-3df38047",
+      "name": "Association",
+      "source": "id-6708e1ff",
+      "target": "id-6534cff6"
+    },
+    {
+      "id": "bef926fb",
+      "name": "Assignment",
+      "source": "id-9872bd1e",
+      "target": "id-6708e1ff"
+    },
+    {
+      "id": "id-45dfcaee",
+      "name": "Serving",
+      "source": "daae90cb",
+      "target": "id-9872bd1e"
+    },
+    {
+      "id": "id-39e003b2",
+      "name": "Association",
+      "source": "daae90cb",
+      "target": "c7decce2"
+    },
+    {
+      "id": "c9b4864e",
+      "name": "Association",
+      "source": "id-6534cff6",
+      "target": "c7decce2"
+    },
+    {
+      "id": "efd487e6",
+      "name": "Serving",
+      "source": "id-6708e1ff",
+      "target": "c7decce2"
+    },
+    {
+      "id": "id-01413b20",
+      "name": "Serving",
+      "source": "c0368c02",
+      "target": "daae90cb"
+    },
+    {
+      "id": "id-7fbe69b2",
+      "name": "Serving",
+      "source": "id-8df13bec",
+      "target": "id-6708e1ff"
+    },
+    {
+      "id": "c9ef01c2",
+      "name": "Serving",
+      "source": "ddbbc8d5",
+      "target": "c0368c02"
+    },
+    {
+      "id": "id-285d3d42",
+      "name": "Serving",
+      "source": "id-18c25b67",
+      "target": "id-8df13bec"
+    },
+    {
+      "id": "a4b146e1",
+      "name": "Association",
+      "source": "f8c2a606",
+      "target": "ddbbc8d5"
+    },
+    {
+      "id": "id-8e45ace6",
+      "name": "Association",
+      "source": "f8c2a606",
+      "target": "id-18c25b67"
+    }
+  ],
+  "generalizations": []
+}

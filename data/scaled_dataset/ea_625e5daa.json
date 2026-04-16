@@ -1,0 +1,148 @@
+{
+  "model_id": "ea_625e5daa",
+  "classes": [
+    {
+      "id": "5ecb963a",
+      "name": "entity 1"
+    },
+    {
+      "id": "0475f579",
+      "name": "entity 2"
+    },
+    {
+      "id": "0befcc6a",
+      "name": "entity 3"
+    },
+    {
+      "id": "bb904048",
+      "name": "class 1"
+    },
+    {
+      "id": "565ed6e9",
+      "name": "class 2"
+    },
+    {
+      "id": "e3bfe936",
+      "name": "class 3"
+    },
+    {
+      "id": "bcb862a8",
+      "name": "conceptual contour 1"
+    },
+    {
+      "id": "9159209a",
+      "name": "conceptual contour 2"
+    },
+    {
+      "id": "ac1ffbef",
+      "name": "conceptual contour 3"
+    },
+    {
+      "id": "b18c93f2",
+      "name": "Domain consistency"
+    },
+    {
+      "id": "6f26e633",
+      "name": "high cohesion inside class "
+    },
+    {
+      "id": "76ad652d",
+      "name": "high cohesion inside class"
+    },
+    {
+      "id": "01193a3b",
+      "name": "high cohesion inside class "
+    },
+    {
+      "id": "f83e0b72",
+      "name": "low coupling between classes"
+    },
+    {
+      "id": "a1bf60bd",
+      "name": "module 1"
+    },
+    {
+      "id": "a844bd36",
+      "name": "module 2"
+    },
+    {
+      "id": "fca16dc7",
+      "name": "module 3"
+    }
+  ],
+  "associations": [
+    {
+      "id": "d60f90c8",
+      "name": "Association",
+      "source": "565ed6e9",
+      "target": "0475f579"
+    },
+    {
+      "id": "656c8f85",
+      "name": "Association",
+      "source": "0befcc6a",
+      "target": "e3bfe936"
+    },
+    {
+      "id": "419f7705",
+      "name": "Association",
+      "source": "0befcc6a",
+      "target": "b18c93f2"
+    },
+    {
+      "id": "c565f0ee",
+      "name": "Association",
+      "source": "e3bfe936",
+      "target": "f83e0b72"
+    },
+    {
+      "id": "cafbce18",
+      "name": "Association",
+      "source": "0475f579",
+      "target": "b18c93f2"
+    },
+    {
+      "id": "8f4963ea",
+      "name": "Association",
+      "source": "bb904048",
+      "target": "5ecb963a"
+    },
+    {
+      "id": "961a29a2",
+      "name": "Association",
+      "source": "5ecb963a",
+      "target": "b18c93f2"
+    },
+    {
+      "id": "46c6a76c",
+      "name": "Association",
+      "source": "565ed6e9",
+      "target": "f83e0b72"
+    },
+    {
+      "id": "8f7c8295",
+      "name": "Association",
+      "source": "bb904048",
+      "target": "f83e0b72"
+    },
+    {
+      "id": "833684c4",
+      "name": "Composition",
+      "source": "a1bf60bd",
+      "target": "bb904048"
+    },
+    {
+      "id": "9ef65e03",
+      "name": "Composition",
+      "source": "a844bd36",
+      "target": "565ed6e9"
+    },
+    {
+      "id": "9eb7bea1",
+      "name": "Composition",
+      "source": "fca16dc7",
+      "target": "e3bfe936"
+    }
+  ],
+  "generalizations": []
+}

@@ -1,0 +1,186 @@
+{
+  "model_id": "ea__AvkigFWSEeuh5NpLcuE3vA",
+  "classes": [
+    {
+      "id": "_-zD7wDe_EDmNWJfDuqlDmA",
+      "name": "Requirements manager 1"
+    },
+    {
+      "id": "_APhSsDfAEDmNWJfDuqlDmA",
+      "name": "Requirements manager 2"
+    },
+    {
+      "id": "_BzDiADfAEDmNWJfDuqlDmA",
+      "name": "External stakeholders requirements to system level"
+    },
+    {
+      "id": "_qW6LMDfAEDmNWJfDuqlDmA",
+      "name": "Requirements management"
+    },
+    {
+      "id": "_FeSoMDfBEDmNWJfDuqlDmA",
+      "name": "System level"
+    },
+    {
+      "id": "_yJG8MDfAEDmNWJfDuqlDmA",
+      "name": "Defines architecture"
+    },
+    {
+      "id": "_tSDGoDfAEDmNWJfDuqlDmA",
+      "name": "Processes stakeholders requirements"
+    },
+    {
+      "id": "_vEJWYDfAEDmNWJfDuqlDmA",
+      "name": "Develops technical requirements"
+    },
+    {
+      "id": "_qwbB8DfBEDmNWJfDuqlDmA",
+      "name": "Technical requirements to the system"
+    },
+    {
+      "id": "_k7PsYDfDEDmNWJfDuqlDmA",
+      "name": "Internal stakeholders requirements"
+    },
+    {
+      "id": "_JkdMUDfBEDmNWJfDuqlDmA",
+      "name": "Component level"
+    },
+    {
+      "id": "_VFZf8DfBEDmNWJfDuqlDmA",
+      "name": "Processes stakeholders requirements"
+    },
+    {
+      "id": "_VZ5JQDfBEDmNWJfDuqlDmA",
+      "name": "Defines architecture"
+    },
+    {
+      "id": "_VuuJwDfBEDmNWJfDuqlDmA",
+      "name": "Develops technical requirements"
+    },
+    {
+      "id": "_EyoUsDfEEDmNWJfDuqlDmA",
+      "name": "Technical requirements to the component"
+    },
+    {
+      "id": "_jlyAMDfBEDmNWJfDuqlDmA",
+      "name": "External stakeholders requirements to component level"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_rBOMIDfDEDmNWJfDuqlDmA",
+      "name": "Flow",
+      "source": "_k7PsYDfDEDmNWJfDuqlDmA",
+      "target": "_JkdMUDfBEDmNWJfDuqlDmA"
+    },
+    {
+      "id": "_KD5aADfEEDmNWJfDuqlDmA",
+      "name": "Flow",
+      "source": "_vEJWYDfAEDmNWJfDuqlDmA",
+      "target": "_qwbB8DfBEDmNWJfDuqlDmA"
+    },
+    {
+      "id": "_8wAiEDfDEDmNWJfDuqlDmA",
+      "name": "Triggering",
+      "source": "_VZ5JQDfBEDmNWJfDuqlDmA",
+      "target": "_VuuJwDfBEDmNWJfDuqlDmA"
+    },
+    {
+      "id": "_9falwDfDEDmNWJfDuqlDmA",
+      "name": "Triggering",
+      "source": "_VuuJwDfBEDmNWJfDuqlDmA",
+      "target": "_VZ5JQDfBEDmNWJfDuqlDmA"
+    },
+    {
+      "id": "_99zK4DfDEDmNWJfDuqlDmA",
+      "name": "Triggering",
+      "source": "_VFZf8DfBEDmNWJfDuqlDmA",
+      "target": "_VuuJwDfBEDmNWJfDuqlDmA"
+    },
+    {
+      "id": "_-ZKRMDfDEDmNWJfDuqlDmA",
+      "name": "Triggering",
+      "source": "_VFZf8DfBEDmNWJfDuqlDmA",
+      "target": "_VZ5JQDfBEDmNWJfDuqlDmA"
+    },
+    {
+      "id": "_Mo5tYDfEEDmNWJfDuqlDmA",
+      "name": "Flow",
+      "source": "_VuuJwDfBEDmNWJfDuqlDmA",
+      "target": "_EyoUsDfEEDmNWJfDuqlDmA"
+    },
+    {
+      "id": "_xlRPUDfAEDmNWJfDuqlDmA",
+      "name": "Triggering",
+      "source": "_tSDGoDfAEDmNWJfDuqlDmA",
+      "target": "_vEJWYDfAEDmNWJfDuqlDmA"
+    },
+    {
+      "id": "_0P0xEDfAEDmNWJfDuqlDmA",
+      "name": "Triggering",
+      "source": "_tSDGoDfAEDmNWJfDuqlDmA",
+      "target": "_yJG8MDfAEDmNWJfDuqlDmA"
+    },
+    {
+      "id": "_0pGMsDfAEDmNWJfDuqlDmA",
+      "name": "Triggering",
+      "source": "_yJG8MDfAEDmNWJfDuqlDmA",
+      "target": "_vEJWYDfAEDmNWJfDuqlDmA"
+    },
+    {
+      "id": "_1IwkMDfAEDmNWJfDuqlDmA",
+      "name": "Triggering",
+      "source": "_vEJWYDfAEDmNWJfDuqlDmA",
+      "target": "_yJG8MDfAEDmNWJfDuqlDmA"
+    },
+    {
+      "id": "_2mFd0DfAEDmNWJfDuqlDmA",
+      "name": "Association",
+      "source": "_-zD7wDe_EDmNWJfDuqlDmA",
+      "target": "_tSDGoDfAEDmNWJfDuqlDmA"
+    },
+    {
+      "id": "_3orjQDfAEDmNWJfDuqlDmA",
+      "name": "Association",
+      "source": "_-zD7wDe_EDmNWJfDuqlDmA",
+      "target": "_vEJWYDfAEDmNWJfDuqlDmA"
+    },
+    {
+      "id": "_9jMZ4DfAEDmNWJfDuqlDmA",
+      "name": "Association",
+      "source": "_-zD7wDe_EDmNWJfDuqlDmA",
+      "target": "_yJG8MDfAEDmNWJfDuqlDmA"
+    },
+    {
+      "id": "_cC6EoDfBEDmNWJfDuqlDmA",
+      "name": "Association",
+      "source": "_APhSsDfAEDmNWJfDuqlDmA",
+      "target": "_VFZf8DfBEDmNWJfDuqlDmA"
+    },
+    {
+      "id": "_cbu0UDfBEDmNWJfDuqlDmA",
+      "name": "Association",
+      "source": "_APhSsDfAEDmNWJfDuqlDmA",
+      "target": "_VZ5JQDfBEDmNWJfDuqlDmA"
+    },
+    {
+      "id": "_c2dBcDfBEDmNWJfDuqlDmA",
+      "name": "Association",
+      "source": "_APhSsDfAEDmNWJfDuqlDmA",
+      "target": "_VuuJwDfBEDmNWJfDuqlDmA"
+    },
+    {
+      "id": "_uIqeMDfDEDmNWJfDuqlDmA",
+      "name": "Flow",
+      "source": "_BzDiADfAEDmNWJfDuqlDmA",
+      "target": "_FeSoMDfBEDmNWJfDuqlDmA"
+    },
+    {
+      "id": "_vfdSADfDEDmNWJfDuqlDmA",
+      "name": "Flow",
+      "source": "_jlyAMDfBEDmNWJfDuqlDmA",
+      "target": "_JkdMUDfBEDmNWJfDuqlDmA"
+    }
+  ],
+  "generalizations": []
+}

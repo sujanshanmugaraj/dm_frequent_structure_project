@@ -1,0 +1,208 @@
+{
+  "model_id": "ea__bTKQwNEcEeib2vfQ4l86Yg",
+  "classes": [
+    {
+      "id": "_-svWsbNKEDaE05iLdBT4qg",
+      "name": "Any car"
+    },
+    {
+      "id": "_glLbULNMEDaE05iLdBT4qg",
+      "name": "wheels"
+    },
+    {
+      "id": "_mrvw8bNMEDaE05iLdBT4qg",
+      "name": " wipers"
+    },
+    {
+      "id": "_0AAcUbNMEDaE05iLdBT4qg",
+      "name": "bumpers"
+    },
+    {
+      "id": "_y3RDcbiuEDaXBopKq8GuiA",
+      "name": "controls"
+    },
+    {
+      "id": "_6KCtgLiuEDaXBopKq8GuiA",
+      "name": "compartment"
+    },
+    {
+      "id": "_9C_QkbiuEDaXBopKq8GuiA",
+      "name": "Data Object"
+    },
+    {
+      "id": "__nDv0LiuEDaXBopKq8GuiA",
+      "name": "car"
+    },
+    {
+      "id": "_H4zjkLivEDaXBopKq8GuiA",
+      "name": "exhaust pipe"
+    },
+    {
+      "id": "_PdgrILivEDaXBopKq8GuiA",
+      "name": "engine"
+    },
+    {
+      "id": "_Qo3D8LivEDaXBopKq8GuiA",
+      "name": "seats"
+    },
+    {
+      "id": "_Q_tdsLivEDaXBopKq8GuiA",
+      "name": "doors"
+    },
+    {
+      "id": "_YJFUILivEDaXBopKq8GuiA",
+      "name": "windshield"
+    },
+    {
+      "id": "_Y4L10LivEDaXBopKq8GuiA",
+      "name": "horn"
+    },
+    {
+      "id": "_ZmVVQLivEDaXBopKq8GuiA",
+      "name": "light switch"
+    },
+    {
+      "id": "_s0OGcLivEDaXBopKq8GuiA",
+      "name": "pedals"
+    },
+    {
+      "id": "_tIhigLivEDaXBopKq8GuiA",
+      "name": "shifter/transmission"
+    },
+    {
+      "id": "_tf4SkLivEDaXBopKq8GuiA",
+      "name": "wheel"
+    },
+    {
+      "id": "_7ZE3ALivEDaXBopKq8GuiA",
+      "name": "index"
+    },
+    {
+      "id": "_2qun0bjLEDaXBopKq8GuiA",
+      "name": "Company "
+    }
+  ],
+  "associations": [
+    {
+      "id": "_hOKt8LNMEDaE05iLdBT4qg",
+      "name": "Composition",
+      "source": "_-svWsbNKEDaE05iLdBT4qg",
+      "target": "_glLbULNMEDaE05iLdBT4qg"
+    },
+    {
+      "id": "_qA5H0bNMEDaE05iLdBT4qg",
+      "name": "Composition",
+      "source": "_-svWsbNKEDaE05iLdBT4qg",
+      "target": "_mrvw8bNMEDaE05iLdBT4qg"
+    },
+    {
+      "id": "_16PUYLNMEDaE05iLdBT4qg",
+      "name": "Composition",
+      "source": "_-svWsbNKEDaE05iLdBT4qg",
+      "target": "_0AAcUbNMEDaE05iLdBT4qg"
+    },
+    {
+      "id": "_9DBs0biuEDaXBopKq8GuiA",
+      "name": "Composition",
+      "source": "_-svWsbNKEDaE05iLdBT4qg",
+      "target": "_9C_QkbiuEDaXBopKq8GuiA"
+    },
+    {
+      "id": "_BQfLwbivEDaXBopKq8GuiA",
+      "name": "Composition",
+      "source": "__nDv0LiuEDaXBopKq8GuiA",
+      "target": "_glLbULNMEDaE05iLdBT4qg"
+    },
+    {
+      "id": "_DIcy8LivEDaXBopKq8GuiA",
+      "name": "Composition",
+      "source": "__nDv0LiuEDaXBopKq8GuiA",
+      "target": "_mrvw8bNMEDaE05iLdBT4qg"
+    },
+    {
+      "id": "_DyBUYLivEDaXBopKq8GuiA",
+      "name": "Composition",
+      "source": "__nDv0LiuEDaXBopKq8GuiA",
+      "target": "_6KCtgLiuEDaXBopKq8GuiA"
+    },
+    {
+      "id": "_EW-bkLivEDaXBopKq8GuiA",
+      "name": "Composition",
+      "source": "__nDv0LiuEDaXBopKq8GuiA",
+      "target": "_0AAcUbNMEDaE05iLdBT4qg"
+    },
+    {
+      "id": "_KTYIkLivEDaXBopKq8GuiA",
+      "name": "Composition",
+      "source": "__nDv0LiuEDaXBopKq8GuiA",
+      "target": "_H4zjkLivEDaXBopKq8GuiA"
+    },
+    {
+      "id": "_cjS1obivEDaXBopKq8GuiA",
+      "name": "Composition",
+      "source": "_6KCtgLiuEDaXBopKq8GuiA",
+      "target": "_PdgrILivEDaXBopKq8GuiA"
+    },
+    {
+      "id": "_dBt3AbivEDaXBopKq8GuiA",
+      "name": "Composition",
+      "source": "_6KCtgLiuEDaXBopKq8GuiA",
+      "target": "_Qo3D8LivEDaXBopKq8GuiA"
+    },
+    {
+      "id": "_dijTMrivEDaXBopKq8GuiA",
+      "name": "Composition",
+      "source": "_6KCtgLiuEDaXBopKq8GuiA",
+      "target": "_y3RDcbiuEDaXBopKq8GuiA"
+    },
+    {
+      "id": "_eG-O4LivEDaXBopKq8GuiA",
+      "name": "Composition",
+      "source": "_6KCtgLiuEDaXBopKq8GuiA",
+      "target": "_Q_tdsLivEDaXBopKq8GuiA"
+    },
+    {
+      "id": "_evSzI7ivEDaXBopKq8GuiA",
+      "name": "Composition",
+      "source": "_6KCtgLiuEDaXBopKq8GuiA",
+      "target": "_YJFUILivEDaXBopKq8GuiA"
+    },
+    {
+      "id": "_0siGgLivEDaXBopKq8GuiA",
+      "name": "Composition",
+      "source": "_y3RDcbiuEDaXBopKq8GuiA",
+      "target": "_tIhigLivEDaXBopKq8GuiA"
+    },
+    {
+      "id": "_1_CQMLivEDaXBopKq8GuiA",
+      "name": "Composition",
+      "source": "_y3RDcbiuEDaXBopKq8GuiA",
+      "target": "_tf4SkLivEDaXBopKq8GuiA"
+    },
+    {
+      "id": "_2jUpALivEDaXBopKq8GuiA",
+      "name": "Composition",
+      "source": "_y3RDcbiuEDaXBopKq8GuiA",
+      "target": "_Y4L10LivEDaXBopKq8GuiA"
+    },
+    {
+      "id": "_3F0SELivEDaXBopKq8GuiA",
+      "name": "Composition",
+      "source": "_y3RDcbiuEDaXBopKq8GuiA",
+      "target": "_ZmVVQLivEDaXBopKq8GuiA"
+    },
+    {
+      "id": "_3oXlgLivEDaXBopKq8GuiA",
+      "name": "Composition",
+      "source": "_y3RDcbiuEDaXBopKq8GuiA",
+      "target": "_s0OGcLivEDaXBopKq8GuiA"
+    },
+    {
+      "id": "_-nkMQLivEDaXBopKq8GuiA",
+      "name": "Composition",
+      "source": "_y3RDcbiuEDaXBopKq8GuiA",
+      "target": "_7ZE3ALivEDaXBopKq8GuiA"
+    }
+  ],
+  "generalizations": []
+}

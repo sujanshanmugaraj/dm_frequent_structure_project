@@ -1,0 +1,146 @@
+{
+  "model_id": "ea__jhm2sIv9Ee29ie0vpi-P5A",
+  "classes": [
+    {
+      "id": "_xCt0gG4rEDuF38KxSQkIUw",
+      "name": "HAproxySSL termination"
+    },
+    {
+      "id": "_1UnukG4rEDuF38KxSQkIUw",
+      "name": "lb02"
+    },
+    {
+      "id": "_CO2JUG4sEDuF38KxSQkIUw",
+      "name": "DNSedumeet.nordu.net"
+    },
+    {
+      "id": "_SQYTQG4sEDuF38KxSQkIUw",
+      "name": "Kubernetes"
+    },
+    {
+      "id": "_T8yKsG4sEDuF38KxSQkIUw",
+      "name": "run02k8s worker2"
+    },
+    {
+      "id": "_Xw0dAG4sEDuF38KxSQkIUw",
+      "name": "Process"
+    },
+    {
+      "id": "_ZJ2FcG4sEDuF38KxSQkIUw",
+      "name": "Node"
+    },
+    {
+      "id": "_cR5bgG4sEDuF38KxSQkIUw",
+      "name": "run01worker1"
+    },
+    {
+      "id": "_eNp9kG4sEDuF38KxSQkIUw",
+      "name": "run02worker2"
+    },
+    {
+      "id": "_h7PCkG4sEDuF38KxSQkIUw",
+      "name": "lb01"
+    },
+    {
+      "id": "_jEnFcG4sEDuF38KxSQkIUw",
+      "name": "lb02"
+    },
+    {
+      "id": "_qLtD8G4sEDuF38KxSQkIUw",
+      "name": "Clients"
+    },
+    {
+      "id": "_wVklMG4sEDuF38KxSQkIUw",
+      "name": "cp01control-plane1"
+    },
+    {
+      "id": "_5kS-kG4sEDuF38KxSQkIUw",
+      "name": "Network"
+    },
+    {
+      "id": "_7RPokG4sEDuF38KxSQkIUw",
+      "name": "nginx ingressrouting to edumeet services"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_JQ520G4sEDuF38KxSQkIUw",
+      "name": "Flow",
+      "source": "_CO2JUG4sEDuF38KxSQkIUw",
+      "target": "_xCt0gG4rEDuF38KxSQkIUw"
+    },
+    {
+      "id": "_JrbPoG4sEDuF38KxSQkIUw",
+      "name": "Flow",
+      "source": "_CO2JUG4sEDuF38KxSQkIUw",
+      "target": "_1UnukG4rEDuF38KxSQkIUw"
+    },
+    {
+      "id": "_r3Hc4G4sEDuF38KxSQkIUw",
+      "name": "Flow",
+      "source": "_qLtD8G4sEDuF38KxSQkIUw",
+      "target": "_CO2JUG4sEDuF38KxSQkIUw"
+    },
+    {
+      "id": "_C3oLIG4tEDuF38KxSQkIUw",
+      "name": "Association",
+      "source": "_xCt0gG4rEDuF38KxSQkIUw",
+      "target": "_7RPokG4sEDuF38KxSQkIUw"
+    },
+    {
+      "id": "_FZr4MG4tEDuF38KxSQkIUw",
+      "name": "Association",
+      "source": "_wVklMG4sEDuF38KxSQkIUw",
+      "target": "_eNp9kG4sEDuF38KxSQkIUw"
+    },
+    {
+      "id": "_GaIokG4tEDuF38KxSQkIUw",
+      "name": "Flow",
+      "source": "_wVklMG4sEDuF38KxSQkIUw",
+      "target": "_eNp9kG4sEDuF38KxSQkIUw"
+    },
+    {
+      "id": "_N632IG4tEDuF38KxSQkIUw",
+      "name": "Flow",
+      "source": "_wVklMG4sEDuF38KxSQkIUw",
+      "target": "_cR5bgG4sEDuF38KxSQkIUw"
+    },
+    {
+      "id": "_Sj0-QG4tEDuF38KxSQkIUw",
+      "name": "Association",
+      "source": "_qLtD8G4sEDuF38KxSQkIUw",
+      "target": "_CO2JUG4sEDuF38KxSQkIUw"
+    },
+    {
+      "id": "_TIysgG4tEDuF38KxSQkIUw",
+      "name": "Association",
+      "source": "_CO2JUG4sEDuF38KxSQkIUw",
+      "target": "_xCt0gG4rEDuF38KxSQkIUw"
+    },
+    {
+      "id": "_Ut96kG4tEDuF38KxSQkIUw",
+      "name": "Association",
+      "source": "_wVklMG4sEDuF38KxSQkIUw",
+      "target": "_cR5bgG4sEDuF38KxSQkIUw"
+    },
+    {
+      "id": "_VJsNQG4tEDuF38KxSQkIUw",
+      "name": "Association",
+      "source": "_wVklMG4sEDuF38KxSQkIUw",
+      "target": "_eNp9kG4sEDuF38KxSQkIUw"
+    },
+    {
+      "id": "_V5IGIG4tEDuF38KxSQkIUw",
+      "name": "Association",
+      "source": "_7RPokG4sEDuF38KxSQkIUw",
+      "target": "_cR5bgG4sEDuF38KxSQkIUw"
+    },
+    {
+      "id": "_WkCrYG4tEDuF38KxSQkIUw",
+      "name": "Association",
+      "source": "_7RPokG4sEDuF38KxSQkIUw",
+      "target": "_eNp9kG4sEDuF38KxSQkIUw"
+    }
+  ],
+  "generalizations": []
+}

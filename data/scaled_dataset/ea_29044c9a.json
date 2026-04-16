@@ -1,0 +1,576 @@
+{
+  "model_id": "ea_29044c9a",
+  "classes": [
+    {
+      "id": "5df011a1",
+      "name": "Sales"
+    },
+    {
+      "id": "1edbbd84",
+      "name": "Purchase"
+    },
+    {
+      "id": "2b0c982a",
+      "name": "Production"
+    },
+    {
+      "id": "b887d1c8",
+      "name": "Shipping"
+    },
+    {
+      "id": "786f1984",
+      "name": "Customer"
+    },
+    {
+      "id": "deb13fc6",
+      "name": "ACME Insurance"
+    },
+    {
+      "id": "c6b32c55",
+      "name": "Request car insurance quote"
+    },
+    {
+      "id": "489b5a93",
+      "name": "Business Service"
+    },
+    {
+      "id": "ce9e57d8",
+      "name": "Quote Insurance"
+    },
+    {
+      "id": "031fa3ad",
+      "name": "Gather Information for quote"
+    },
+    {
+      "id": "8650212d",
+      "name": "Underwrite the quote"
+    },
+    {
+      "id": "5b7500e1",
+      "name": "Price the quote"
+    },
+    {
+      "id": "ec864b87",
+      "name": "Present quote"
+    },
+    {
+      "id": "a2eee9f4",
+      "name": "Business Service"
+    },
+    {
+      "id": "a4ba99a4",
+      "name": "Insurant"
+    },
+    {
+      "id": "ac21bf64",
+      "name": "Insurer"
+    },
+    {
+      "id": "cffae3d1",
+      "name": "ACME Insurance"
+    },
+    {
+      "id": "ec9ef1a5",
+      "name": "Insurance quote registration"
+    },
+    {
+      "id": "f9351908",
+      "name": "Insurance "
+    },
+    {
+      "id": "1d0d681a",
+      "name": "Insurance quote notification"
+    },
+    {
+      "id": "92535dd4",
+      "name": "Event"
+    },
+    {
+      "id": "dd70e07d",
+      "name": ""
+    },
+    {
+      "id": "b04a876a",
+      "name": "Business Process"
+    },
+    {
+      "id": "b7ad12d4",
+      "name": "Business Service"
+    },
+    {
+      "id": "f382af1b",
+      "name": "Business Role"
+    },
+    {
+      "id": "bdba9c41",
+      "name": "Business Actor"
+    },
+    {
+      "id": "f7ed4ed4",
+      "name": "Commercial auto policy administration"
+    },
+    {
+      "id": "8bbcf457",
+      "name": "Policy Notice Generation"
+    },
+    {
+      "id": "03564540",
+      "name": "Policy management service"
+    },
+    {
+      "id": "a071c5d9",
+      "name": "Driver management service"
+    },
+    {
+      "id": "fa0567f8",
+      "name": "Motor vehicle report"
+    },
+    {
+      "id": "69aa2d2f",
+      "name": "Secure VPN"
+    },
+    {
+      "id": "60eb9d4f",
+      "name": "State Motor Vehicle"
+    },
+    {
+      "id": "1e9c0589",
+      "name": "State Motor Vehicle service "
+    },
+    {
+      "id": "cb04ec7c",
+      "name": "State Motor Vehicle Application"
+    },
+    {
+      "id": "61bb4a8b",
+      "name": "Document management service"
+    },
+    {
+      "id": "1669781e",
+      "name": "Content management system"
+    },
+    {
+      "id": "b5e02c65",
+      "name": "Application Interface"
+    },
+    {
+      "id": "0f6f1792",
+      "name": "Application interface"
+    },
+    {
+      "id": "1e06ddee",
+      "name": "Application Component"
+    },
+    {
+      "id": "a6117f31",
+      "name": "Application Service"
+    },
+    {
+      "id": "1eb8d63f",
+      "name": "Application Interaction"
+    },
+    {
+      "id": "b13d346e",
+      "name": "Motor vehicle retrieval service"
+    },
+    {
+      "id": "1a64e488",
+      "name": "Motor vehicle reporting service"
+    },
+    {
+      "id": "57c27846",
+      "name": "CICS Mainframe"
+    },
+    {
+      "id": "359c413e",
+      "name": "Policy Financials Database"
+    },
+    {
+      "id": "9683ccae",
+      "name": "CICS mainframe"
+    },
+    {
+      "id": "1393c9e1",
+      "name": "High volume transaction processing service"
+    },
+    {
+      "id": "19211c44",
+      "name": "Policy records service"
+    },
+    {
+      "id": "074b8100",
+      "name": "VPN"
+    },
+    {
+      "id": "51fbf6c3",
+      "name": "Policy Financials Database"
+    },
+    {
+      "id": "5cb93031",
+      "name": "General purpose  Database "
+    },
+    {
+      "id": "dac66201",
+      "name": "General Storage service "
+    },
+    {
+      "id": "690acf77",
+      "name": "JDBC"
+    },
+    {
+      "id": "145714cd",
+      "name": "CICS middleware"
+    },
+    {
+      "id": "c52c4d4f",
+      "name": "JDBC"
+    },
+    {
+      "id": "5b49fc52",
+      "name": "Infrastructure interface"
+    },
+    {
+      "id": "7b271e2b",
+      "name": "Node"
+    },
+    {
+      "id": "a9f9beef",
+      "name": "IBM Z9 Server "
+    },
+    {
+      "id": "ba96b82a",
+      "name": "System Software"
+    },
+    {
+      "id": "7c6e36f8",
+      "name": "Websphere MQ  middleware  "
+    },
+    {
+      "id": "ac77c4f4",
+      "name": "CICS middleware (copy)"
+    },
+    {
+      "id": "e9478b00",
+      "name": "CICS 3.1 web services"
+    },
+    {
+      "id": "63fce345",
+      "name": "Infrastructure Service"
+    }
+  ],
+  "associations": [
+    {
+      "id": "5cafbd91",
+      "name": "Realization",
+      "source": "57c27846",
+      "target": "f7ed4ed4"
+    },
+    {
+      "id": "e86a0aeb",
+      "name": "Composition",
+      "source": "ce9e57d8",
+      "target": "031fa3ad"
+    },
+    {
+      "id": "24c4771f",
+      "name": "Composition",
+      "source": "ce9e57d8",
+      "target": "8650212d"
+    },
+    {
+      "id": "19be74d6",
+      "name": "Composition",
+      "source": "ce9e57d8",
+      "target": "5b7500e1"
+    },
+    {
+      "id": "7ffe1ebc",
+      "name": "Composition",
+      "source": "ce9e57d8",
+      "target": "ec864b87"
+    },
+    {
+      "id": "fa4ccea9",
+      "name": "Triggering",
+      "source": "031fa3ad",
+      "target": "8650212d"
+    },
+    {
+      "id": "1b4ffd66",
+      "name": "Triggering",
+      "source": "8650212d",
+      "target": "5b7500e1"
+    },
+    {
+      "id": "700fdb7d",
+      "name": "Triggering",
+      "source": "5b7500e1",
+      "target": "ec864b87"
+    },
+    {
+      "id": "77e2abc4",
+      "name": "Triggering",
+      "source": "c6b32c55",
+      "target": "031fa3ad"
+    },
+    {
+      "id": "7c173afa",
+      "name": "Association",
+      "source": "cffae3d1",
+      "target": "ac21bf64"
+    },
+    {
+      "id": "28073eec",
+      "name": "Association",
+      "source": "ac21bf64",
+      "target": "ce9e57d8"
+    },
+    {
+      "id": "61905d03",
+      "name": "Association",
+      "source": "786f1984",
+      "target": "a4ba99a4"
+    },
+    {
+      "id": "0b4091aa",
+      "name": "Triggering",
+      "source": "a4ba99a4",
+      "target": "c6b32c55"
+    },
+    {
+      "id": "b58d5a27",
+      "name": "Realization",
+      "source": "ec864b87",
+      "target": "1d0d681a"
+    },
+    {
+      "id": "cea3a5e9",
+      "name": "Realization",
+      "source": "031fa3ad",
+      "target": "ec9ef1a5"
+    },
+    {
+      "id": "ef3e4f3f",
+      "name": "Assignment",
+      "source": "a4ba99a4",
+      "target": "ec9ef1a5"
+    },
+    {
+      "id": "d9205ecf",
+      "name": "Assignment",
+      "source": "a4ba99a4",
+      "target": "1d0d681a"
+    },
+    {
+      "id": "bad41472",
+      "name": "Association",
+      "source": "a4ba99a4",
+      "target": "c6b32c55"
+    },
+    {
+      "id": "382b3470",
+      "name": "Serving",
+      "source": "fa0567f8",
+      "target": "69aa2d2f"
+    },
+    {
+      "id": "7a4fad29",
+      "name": "Serving",
+      "source": "69aa2d2f",
+      "target": "1e9c0589"
+    },
+    {
+      "id": "be5d90a7",
+      "name": "Serving",
+      "source": "cb04ec7c",
+      "target": "69aa2d2f"
+    },
+    {
+      "id": "b4b48bae",
+      "name": "Serving",
+      "source": "dac66201",
+      "target": "fa0567f8"
+    },
+    {
+      "id": "77b881a3",
+      "name": "Serving",
+      "source": "1393c9e1",
+      "target": "f7ed4ed4"
+    },
+    {
+      "id": "ec9ad4c9",
+      "name": "Serving",
+      "source": "19211c44",
+      "target": "8bbcf457"
+    },
+    {
+      "id": "ec912af3",
+      "name": "Serving",
+      "source": "9683ccae",
+      "target": "145714cd"
+    },
+    {
+      "id": "65294e9d",
+      "name": "Serving",
+      "source": "690acf77",
+      "target": "8bbcf457"
+    },
+    {
+      "id": "fe8b6a88",
+      "name": "Serving",
+      "source": "c52c4d4f",
+      "target": "fa0567f8"
+    },
+    {
+      "id": "3f0e8458",
+      "name": "Serving",
+      "source": "c52c4d4f",
+      "target": "1669781e"
+    },
+    {
+      "id": "646a7a46",
+      "name": "Association",
+      "source": "51fbf6c3",
+      "target": "690acf77"
+    },
+    {
+      "id": "e0d8cf35",
+      "name": "Association",
+      "source": "9683ccae",
+      "target": "145714cd"
+    },
+    {
+      "id": "6b284d92",
+      "name": "Serving",
+      "source": "7c6e36f8",
+      "target": "f7ed4ed4"
+    },
+    {
+      "id": "eda73379",
+      "name": "Realization",
+      "source": "fa0567f8",
+      "target": "a071c5d9"
+    },
+    {
+      "id": "6bb3f6cc",
+      "name": "Realization",
+      "source": "1669781e",
+      "target": "61bb4a8b"
+    },
+    {
+      "id": "01b9c1c5",
+      "name": "Realization",
+      "source": "8bbcf457",
+      "target": "03564540"
+    },
+    {
+      "id": "5423518e",
+      "name": "Realization",
+      "source": "f7ed4ed4",
+      "target": "03564540"
+    },
+    {
+      "id": "f2d99603",
+      "name": "Association",
+      "source": "5cb93031",
+      "target": "c52c4d4f"
+    },
+    {
+      "id": "2d858311",
+      "name": "Serving",
+      "source": "03564540",
+      "target": "8650212d"
+    },
+    {
+      "id": "2f338269",
+      "name": "Serving",
+      "source": "61bb4a8b",
+      "target": "031fa3ad"
+    },
+    {
+      "id": "11c57a4f",
+      "name": "Serving",
+      "source": "03564540",
+      "target": "031fa3ad"
+    },
+    {
+      "id": "48693233",
+      "name": "Serving",
+      "source": "a071c5d9",
+      "target": "8650212d"
+    },
+    {
+      "id": "146196db",
+      "name": "Triggering",
+      "source": "8650212d",
+      "target": "ec864b87"
+    },
+    {
+      "id": "d03db701",
+      "name": "Association",
+      "source": "a9f9beef",
+      "target": "145714cd"
+    },
+    {
+      "id": "1f1a60fd",
+      "name": "Association",
+      "source": "145714cd",
+      "target": "7c6e36f8"
+    },
+    {
+      "id": "f1d402ff",
+      "name": "Serving",
+      "source": "51fbf6c3",
+      "target": "8bbcf457"
+    },
+    {
+      "id": "a33b5488",
+      "name": "Serving",
+      "source": "5cb93031",
+      "target": "fa0567f8"
+    },
+    {
+      "id": "93b0171c",
+      "name": "Association",
+      "source": "145714cd",
+      "target": "e9478b00"
+    },
+    {
+      "id": "fa632d7f",
+      "name": "Serving",
+      "source": "e9478b00",
+      "target": "f7ed4ed4"
+    },
+    {
+      "id": "efe81250",
+      "name": "Serving",
+      "source": "fa0567f8",
+      "target": "b13d346e"
+    },
+    {
+      "id": "d8be9f7c",
+      "name": "Serving",
+      "source": "cb04ec7c",
+      "target": "b13d346e"
+    },
+    {
+      "id": "c911d458",
+      "name": "Association",
+      "source": "cb04ec7c",
+      "target": "b13d346e"
+    },
+    {
+      "id": "1305d5f9",
+      "name": "Realization",
+      "source": "cb04ec7c",
+      "target": "1a64e488"
+    },
+    {
+      "id": "387c9bdb",
+      "name": "Serving",
+      "source": "b13d346e",
+      "target": "1a64e488"
+    }
+  ],
+  "generalizations": []
+}

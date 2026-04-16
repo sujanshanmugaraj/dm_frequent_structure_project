@@ -1,0 +1,170 @@
+{
+  "model_id": "ea__tbf2AK8cEeyVi7WGkDHboQ",
+  "classes": [
+    {
+      "id": "_z0x1gJFKEDqF2uFX3eEjsw",
+      "name": "airopay mobile app (wallet/payment gateway)"
+    },
+    {
+      "id": "_EwdTgJFLEDqF2uFX3eEjsw",
+      "name": "sprint_1, april 4, 2022 (Monday)"
+    },
+    {
+      "id": "_ISOxIJFLEDqF2uFX3eEjsw",
+      "name": "sms id = airopay,official email address,domain and server setup,binance public api,authentication & password,custodial wallet (php),kyc levels & limitations,3rd party merchant\u2019s api,security assessment."
+    },
+    {
+      "id": "_mfMI4JFUEDqF2uFX3eEjsw",
+      "name": "Product demo, sign off and deployment."
+    },
+    {
+      "id": "_3fo8sJFVEDqF2uFX3eEjsw",
+      "name": "sprint_2, april 25, 2022 (Monday)"
+    },
+    {
+      "id": "_TfWI0JFWEDqF2uFX3eEjsw",
+      "name": "enhance settings (mobile),connect with biller\u2019s api,machine learning,POC,close by security assessment."
+    },
+    {
+      "id": "_8BpLcJFZEDqF2uFX3eEjsw",
+      "name": "Product demo, sign off and deployment."
+    },
+    {
+      "id": "_PgV_0JFaEDqF2uFX3eEjsw",
+      "name": "sprint_3, may 16, 2022 (Monday)"
+    },
+    {
+      "id": "_b0SrcJFfEDqF2uFX3eEjsw",
+      "name": "binance product integration,dedicated QR for p2p and merchants,custodial wallet (usdt),token exchange (usdt/php),peer-to-peer"
+    },
+    {
+      "id": "_IKT-sJFgEDqF2uFX3eEjsw",
+      "name": "trading platform (mobile exchange)"
+    },
+    {
+      "id": "_dHNPYJFgEDqF2uFX3eEjsw",
+      "name": "app auditing and security enhancements."
+    },
+    {
+      "id": "_HjKiUJFkEDqF2uFX3eEjsw",
+      "name": "sprint_5, june 6, 2022 (Monday)"
+    },
+    {
+      "id": "_TedPoJFkEDqF2uFX3eEjsw",
+      "name": "spot trading,QR to login"
+    },
+    {
+      "id": "_cY-TkJFkEDqF2uFX3eEjsw",
+      "name": "Product demo, sign off and deployment."
+    },
+    {
+      "id": "_sDgn4JFmEDqF2uFX3eEjsw",
+      "name": "trading platform (web exchange)"
+    },
+    {
+      "id": "_uKpTgJFmEDqF2uFX3eEjsw",
+      "name": "sprint_5, june 27, 2022 (Monday)"
+    },
+    {
+      "id": "_5mpcwJFmEDqF2uFX3eEjsw",
+      "name": "spot trading,QR to login"
+    },
+    {
+      "id": "_8fhHUJFmEDqF2uFX3eEjsw",
+      "name": "Product demo, sign off and deployment."
+    }
+  ],
+  "associations": [
+    {
+      "id": "_TSOT0JFLEDqF2uFX3eEjsw",
+      "name": "Flow",
+      "source": "_z0x1gJFKEDqF2uFX3eEjsw",
+      "target": "_EwdTgJFLEDqF2uFX3eEjsw"
+    },
+    {
+      "id": "_X6voAJFUEDqF2uFX3eEjsw",
+      "name": "Association",
+      "source": "_EwdTgJFLEDqF2uFX3eEjsw",
+      "target": "_ISOxIJFLEDqF2uFX3eEjsw"
+    },
+    {
+      "id": "_rzD2QJFUEDqF2uFX3eEjsw",
+      "name": "Flow",
+      "source": "_EwdTgJFLEDqF2uFX3eEjsw",
+      "target": "_mfMI4JFUEDqF2uFX3eEjsw"
+    },
+    {
+      "id": "_SK9IwJFWEDqF2uFX3eEjsw",
+      "name": "Flow",
+      "source": "_mfMI4JFUEDqF2uFX3eEjsw",
+      "target": "_3fo8sJFVEDqF2uFX3eEjsw"
+    },
+    {
+      "id": "_62N6IJFZEDqF2uFX3eEjsw",
+      "name": "Association",
+      "source": "_3fo8sJFVEDqF2uFX3eEjsw",
+      "target": "_TfWI0JFWEDqF2uFX3eEjsw"
+    },
+    {
+      "id": "_85GX4JFZEDqF2uFX3eEjsw",
+      "name": "Flow",
+      "source": "_3fo8sJFVEDqF2uFX3eEjsw",
+      "target": "_8BpLcJFZEDqF2uFX3eEjsw"
+    },
+    {
+      "id": "_Qs-LAJFaEDqF2uFX3eEjsw",
+      "name": "Flow",
+      "source": "_8BpLcJFZEDqF2uFX3eEjsw",
+      "target": "_PgV_0JFaEDqF2uFX3eEjsw"
+    },
+    {
+      "id": "_B4hQgJFgEDqF2uFX3eEjsw",
+      "name": "Association",
+      "source": "_PgV_0JFaEDqF2uFX3eEjsw",
+      "target": "_b0SrcJFfEDqF2uFX3eEjsw"
+    },
+    {
+      "id": "_hoRm0JFgEDqF2uFX3eEjsw",
+      "name": "Flow",
+      "source": "_PgV_0JFaEDqF2uFX3eEjsw",
+      "target": "_dHNPYJFgEDqF2uFX3eEjsw"
+    },
+    {
+      "id": "_ShROoJFkEDqF2uFX3eEjsw",
+      "name": "Flow",
+      "source": "_IKT-sJFgEDqF2uFX3eEjsw",
+      "target": "_HjKiUJFkEDqF2uFX3eEjsw"
+    },
+    {
+      "id": "_YARN8JFkEDqF2uFX3eEjsw",
+      "name": "Association",
+      "source": "_HjKiUJFkEDqF2uFX3eEjsw",
+      "target": "_TedPoJFkEDqF2uFX3eEjsw"
+    },
+    {
+      "id": "_d16ysJFkEDqF2uFX3eEjsw",
+      "name": "Flow",
+      "source": "_HjKiUJFkEDqF2uFX3eEjsw",
+      "target": "_cY-TkJFkEDqF2uFX3eEjsw"
+    },
+    {
+      "id": "_vTSWkJFmEDqF2uFX3eEjsw",
+      "name": "Flow",
+      "source": "_sDgn4JFmEDqF2uFX3eEjsw",
+      "target": "_uKpTgJFmEDqF2uFX3eEjsw"
+    },
+    {
+      "id": "_7eRFsJFmEDqF2uFX3eEjsw",
+      "name": "Association",
+      "source": "_uKpTgJFmEDqF2uFX3eEjsw",
+      "target": "_5mpcwJFmEDqF2uFX3eEjsw"
+    },
+    {
+      "id": "_9gPkgJFmEDqF2uFX3eEjsw",
+      "name": "Flow",
+      "source": "_uKpTgJFmEDqF2uFX3eEjsw",
+      "target": "_8fhHUJFmEDqF2uFX3eEjsw"
+    }
+  ],
+  "generalizations": []
+}

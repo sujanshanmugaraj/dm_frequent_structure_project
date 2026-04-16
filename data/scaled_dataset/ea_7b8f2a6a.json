@@ -1,0 +1,186 @@
+{
+  "model_id": "ea_7b8f2a6a",
+  "classes": [
+    {
+      "id": "f31aa324",
+      "name": "Object Manager Operator"
+    },
+    {
+      "id": "3308cbdc",
+      "name": "Managed Object User Operator"
+    },
+    {
+      "id": "d30d3230",
+      "name": "Managed Object Operator"
+    },
+    {
+      "id": "89783ecd",
+      "name": "Object Manager"
+    },
+    {
+      "id": "8ba2b12e",
+      "name": "Manager Interface"
+    },
+    {
+      "id": "eb4d53c4",
+      "name": "Managed Object User"
+    },
+    {
+      "id": "ff166617",
+      "name": "Object Manager Platform"
+    },
+    {
+      "id": "80a4569f",
+      "name": "Object Manager Infrastructure"
+    },
+    {
+      "id": "a6416861",
+      "name": "Local Connection"
+    },
+    {
+      "id": "ae980dcc",
+      "name": "Managed Object"
+    },
+    {
+      "id": "c79d262b",
+      "name": "Sensor"
+    },
+    {
+      "id": "516086db",
+      "name": "Control"
+    },
+    {
+      "id": "cb3f8c5d",
+      "name": "Internet Connection"
+    },
+    {
+      "id": "9f86cdfe",
+      "name": "Object Identifier"
+    },
+    {
+      "id": "7c868174",
+      "name": "Managed Object User Platform"
+    },
+    {
+      "id": "212bd2de",
+      "name": "Managed Object User Infrastructure"
+    }
+  ],
+  "associations": [
+    {
+      "id": "17deb8c3",
+      "name": "Serving",
+      "source": "ff166617",
+      "target": "89783ecd"
+    },
+    {
+      "id": "ed2a9baa",
+      "name": "Serving",
+      "source": "80a4569f",
+      "target": "ff166617"
+    },
+    {
+      "id": "96f0eba0",
+      "name": "Association",
+      "source": "a6416861",
+      "target": "ae980dcc"
+    },
+    {
+      "id": "63440386",
+      "name": "Association",
+      "source": "a6416861",
+      "target": "80a4569f"
+    },
+    {
+      "id": "60133f10",
+      "name": "Serving",
+      "source": "ae980dcc",
+      "target": "89783ecd"
+    },
+    {
+      "id": "a69c219a",
+      "name": "Aggregation",
+      "source": "ae980dcc",
+      "target": "c79d262b"
+    },
+    {
+      "id": "ed224132",
+      "name": "Aggregation",
+      "source": "ae980dcc",
+      "target": "516086db"
+    },
+    {
+      "id": "846363a7",
+      "name": "Association",
+      "source": "cb3f8c5d",
+      "target": "80a4569f"
+    },
+    {
+      "id": "af368b03",
+      "name": "Association",
+      "source": "89783ecd",
+      "target": "8ba2b12e"
+    },
+    {
+      "id": "5a3f9ccb",
+      "name": "Aggregation",
+      "source": "ae980dcc",
+      "target": "9f86cdfe"
+    },
+    {
+      "id": "073e4b91",
+      "name": "Association",
+      "source": "89783ecd",
+      "target": "f31aa324"
+    },
+    {
+      "id": "d1608623",
+      "name": "Serving",
+      "source": "8ba2b12e",
+      "target": "eb4d53c4"
+    },
+    {
+      "id": "525317db",
+      "name": "Serving",
+      "source": "7c868174",
+      "target": "eb4d53c4"
+    },
+    {
+      "id": "8da45d1e",
+      "name": "Association",
+      "source": "cb3f8c5d",
+      "target": "212bd2de"
+    },
+    {
+      "id": "2016a409",
+      "name": "Serving",
+      "source": "212bd2de",
+      "target": "7c868174"
+    },
+    {
+      "id": "3b7014e3",
+      "name": "Association",
+      "source": "eb4d53c4",
+      "target": "3308cbdc"
+    },
+    {
+      "id": "c57e70e3",
+      "name": "Association",
+      "source": "3308cbdc",
+      "target": "f31aa324"
+    },
+    {
+      "id": "48813ad4",
+      "name": "Association",
+      "source": "f31aa324",
+      "target": "d30d3230"
+    },
+    {
+      "id": "179c8847",
+      "name": "Association",
+      "source": "ae980dcc",
+      "target": "d30d3230"
+    }
+  ],
+  "generalizations": []
+}

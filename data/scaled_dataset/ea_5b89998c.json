@@ -1,0 +1,434 @@
+{
+  "model_id": "ea_5b89998c",
+  "classes": [
+    {
+      "id": "f0178dd6",
+      "name": "create subclass"
+    },
+    {
+      "id": "58474efc",
+      "name": "construct some object"
+    },
+    {
+      "id": "c11a49a4",
+      "name": "get result"
+    },
+    {
+      "id": "332dc3be",
+      "name": "Application Process"
+    },
+    {
+      "id": "65e8c2fb",
+      "name": " class creator"
+    },
+    {
+      "id": "75517e16",
+      "name": ""
+    },
+    {
+      "id": "3438cb90",
+      "name": "ABSTRACT fabric method"
+    },
+    {
+      "id": "fca74ac2",
+      "name": "construct algoritm"
+    },
+    {
+      "id": "f57c3dc4",
+      "name": "construct algoritm"
+    },
+    {
+      "id": "de51f2fe",
+      "name": "step"
+    },
+    {
+      "id": "23ab14f4",
+      "name": "step"
+    },
+    {
+      "id": "10090f3d",
+      "name": "subclass concrete creator A"
+    },
+    {
+      "id": "15a55d10",
+      "name": "fabric method"
+    },
+    {
+      "id": "4ca8af6e",
+      "name": "construct algoritm (copy)"
+    },
+    {
+      "id": "426d61c5",
+      "name": "step (copy)"
+    },
+    {
+      "id": "0c9ad89b",
+      "name": "step (copy)"
+    },
+    {
+      "id": "dd317821",
+      "name": "method 1"
+    },
+    {
+      "id": "86b0b487",
+      "name": "method 3"
+    },
+    {
+      "id": "0ee48ef4",
+      "name": "method 2"
+    },
+    {
+      "id": "b07d7a0d",
+      "name": "subclass concrete product A"
+    },
+    {
+      "id": "be7baef4",
+      "name": "getResult A"
+    },
+    {
+      "id": "7193d7a1",
+      "name": " interface product"
+    },
+    {
+      "id": "15a5997e",
+      "name": "method 1"
+    },
+    {
+      "id": "8c065b8e",
+      "name": "method 2"
+    },
+    {
+      "id": "5a812095",
+      "name": "method 3"
+    },
+    {
+      "id": "d61802f9",
+      "name": "create concrete product A"
+    },
+    {
+      "id": "6498e4ad",
+      "name": "step (copy)"
+    },
+    {
+      "id": "1fc316dc",
+      "name": "call fabric"
+    },
+    {
+      "id": "a9dc5fcf",
+      "name": "subclass concrete creator B"
+    },
+    {
+      "id": "9c157b91",
+      "name": "fabric method"
+    },
+    {
+      "id": "8353b3d9",
+      "name": "create concrete product B"
+    },
+    {
+      "id": "8030101a",
+      "name": "method 1"
+    },
+    {
+      "id": "242ffb34",
+      "name": "method 3"
+    },
+    {
+      "id": "d86b17d7",
+      "name": "method 2"
+    },
+    {
+      "id": "ec8780de",
+      "name": "subclass concrete product B"
+    }
+  ],
+  "associations": [
+    {
+      "id": "9708f0d0",
+      "name": "Realization",
+      "source": "f57c3dc4",
+      "target": "23ab14f4"
+    },
+    {
+      "id": "609e8f54",
+      "name": "Realization",
+      "source": "f57c3dc4",
+      "target": "de51f2fe"
+    },
+    {
+      "id": "afa8bf16",
+      "name": "Flow",
+      "source": "de51f2fe",
+      "target": "23ab14f4"
+    },
+    {
+      "id": "5aed6700",
+      "name": "Assignment",
+      "source": "65e8c2fb",
+      "target": "3438cb90"
+    },
+    {
+      "id": "812b0741",
+      "name": "Assignment",
+      "source": "65e8c2fb",
+      "target": "f57c3dc4"
+    },
+    {
+      "id": "720abe53",
+      "name": "Assignment",
+      "source": "10090f3d",
+      "target": "4ca8af6e"
+    },
+    {
+      "id": "27082ac2",
+      "name": "Realization",
+      "source": "4ca8af6e",
+      "target": "426d61c5"
+    },
+    {
+      "id": "ca149613",
+      "name": "Flow",
+      "source": "426d61c5",
+      "target": "0c9ad89b"
+    },
+    {
+      "id": "e3ef8e5e",
+      "name": "Assignment",
+      "source": "10090f3d",
+      "target": "15a55d10"
+    },
+    {
+      "id": "0b5d2e3c",
+      "name": "Realization",
+      "source": "4ca8af6e",
+      "target": "0c9ad89b"
+    },
+    {
+      "id": "7e182290",
+      "name": "Realization",
+      "source": "b07d7a0d",
+      "target": "7193d7a1"
+    },
+    {
+      "id": "1ffa31d7",
+      "name": "Association",
+      "source": "7193d7a1",
+      "target": "15a5997e"
+    },
+    {
+      "id": "fdde9057",
+      "name": "Assignment",
+      "source": "b07d7a0d",
+      "target": "dd317821"
+    },
+    {
+      "id": "59c9f4d6",
+      "name": "Association",
+      "source": "7193d7a1",
+      "target": "8c065b8e"
+    },
+    {
+      "id": "b467239c",
+      "name": "Assignment",
+      "source": "b07d7a0d",
+      "target": "86b0b487"
+    },
+    {
+      "id": "c8ff4aac",
+      "name": "Assignment",
+      "source": "b07d7a0d",
+      "target": "be7baef4"
+    },
+    {
+      "id": "e017caa7",
+      "name": "Association",
+      "source": "7193d7a1",
+      "target": "5a812095"
+    },
+    {
+      "id": "836d7a40",
+      "name": "Assignment",
+      "source": "b07d7a0d",
+      "target": "0ee48ef4"
+    },
+    {
+      "id": "a7d29e82",
+      "name": "Flow",
+      "source": "d61802f9",
+      "target": "6498e4ad"
+    },
+    {
+      "id": "2850a0b4",
+      "name": "Composition",
+      "source": "15a55d10",
+      "target": "d61802f9"
+    },
+    {
+      "id": "ea031341",
+      "name": "Composition",
+      "source": "15a55d10",
+      "target": "6498e4ad"
+    },
+    {
+      "id": "ede14cbb",
+      "name": "Serving",
+      "source": "5a812095",
+      "target": "de51f2fe"
+    },
+    {
+      "id": "f41f67c7",
+      "name": "Serving",
+      "source": "8c065b8e",
+      "target": "23ab14f4"
+    },
+    {
+      "id": "3a4e3273",
+      "name": "Serving",
+      "source": "b07d7a0d",
+      "target": "d61802f9"
+    },
+    {
+      "id": "d8c1e366",
+      "name": "Composition",
+      "source": "f57c3dc4",
+      "target": "1fc316dc"
+    },
+    {
+      "id": "64ac7a87",
+      "name": "Flow",
+      "source": "1fc316dc",
+      "target": "de51f2fe"
+    },
+    {
+      "id": "229f0c64",
+      "name": "Serving",
+      "source": "3438cb90",
+      "target": "1fc316dc"
+    },
+    {
+      "id": "7701c614",
+      "name": "Serving",
+      "source": "10090f3d",
+      "target": "f0178dd6"
+    },
+    {
+      "id": "de7ef2a5",
+      "name": "Serving",
+      "source": "f57c3dc4",
+      "target": "58474efc"
+    },
+    {
+      "id": "442636ef",
+      "name": "Serving",
+      "source": "f57c3dc4",
+      "target": "c11a49a4"
+    },
+    {
+      "id": "7ab9cc92",
+      "name": "Assignment",
+      "source": "a9dc5fcf",
+      "target": "9c157b91"
+    },
+    {
+      "id": "df9bc263",
+      "name": "Assignment",
+      "source": "ec8780de",
+      "target": "8030101a"
+    },
+    {
+      "id": "b6fbca26",
+      "name": "Assignment",
+      "source": "ec8780de",
+      "target": "d86b17d7"
+    },
+    {
+      "id": "3339ff48",
+      "name": "Assignment",
+      "source": "ec8780de",
+      "target": "242ffb34"
+    },
+    {
+      "id": "e79f2885",
+      "name": "Serving",
+      "source": "ec8780de",
+      "target": "8353b3d9"
+    },
+    {
+      "id": "190d221f",
+      "name": "Composition",
+      "source": "9c157b91",
+      "target": "8353b3d9"
+    },
+    {
+      "id": "e1832044",
+      "name": "Realization",
+      "source": "ec8780de",
+      "target": "7193d7a1"
+    },
+    {
+      "id": "efebe453",
+      "name": "Flow",
+      "source": "f0178dd6",
+      "target": "58474efc"
+    },
+    {
+      "id": "14d245fe",
+      "name": "Serving",
+      "source": "b07d7a0d",
+      "target": "10090f3d"
+    },
+    {
+      "id": "ef87ef20",
+      "name": "Flow",
+      "source": "1fc316dc",
+      "target": "3438cb90"
+    },
+    {
+      "id": "87c3c6f4",
+      "name": "Flow",
+      "source": "3438cb90",
+      "target": "15a55d10"
+    },
+    {
+      "id": "27d59870",
+      "name": "Flow",
+      "source": "de51f2fe",
+      "target": "5a812095"
+    },
+    {
+      "id": "ab4e2a40",
+      "name": "Flow",
+      "source": "23ab14f4",
+      "target": "8c065b8e"
+    },
+    {
+      "id": "74f9192b",
+      "name": "Flow",
+      "source": "5a812095",
+      "target": "86b0b487"
+    },
+    {
+      "id": "a1cd8b4d",
+      "name": "Flow",
+      "source": "8c065b8e",
+      "target": "0ee48ef4"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "11fd6307",
+      "child": "10090f3d",
+      "parent": "65e8c2fb"
+    },
+    {
+      "id": "932442f2",
+      "child": "15a55d10",
+      "parent": "3438cb90"
+    },
+    {
+      "id": "a29abed1",
+      "child": "a9dc5fcf",
+      "parent": "65e8c2fb"
+    }
+  ]
+}

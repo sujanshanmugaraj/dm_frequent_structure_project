@@ -1,0 +1,204 @@
+{
+  "model_id": "ea__vLFnkN0YEe24pIyRZ_lLDw",
+  "classes": [
+    {
+      "id": "_vLIEQt0YEe24pIyRZ_lLDw",
+      "name": "COBOT not integrated"
+    },
+    {
+      "id": "_vLIERN0YEe24pIyRZ_lLDw",
+      "name": "AGV not integrated"
+    },
+    {
+      "id": "_vLIERt0YEe24pIyRZ_lLDw",
+      "name": "Reduce downtime"
+    },
+    {
+      "id": "_vLIESN0YEe24pIyRZ_lLDw",
+      "name": "Work Units not fully integrated"
+    },
+    {
+      "id": "_vLIESt0YEe24pIyRZ_lLDw",
+      "name": "Junction"
+    },
+    {
+      "id": "_vLIETN0YEe24pIyRZ_lLDw",
+      "name": "High Lead Time"
+    },
+    {
+      "id": "_vLIETt0YEe24pIyRZ_lLDw",
+      "name": "Increase Efficiency"
+    },
+    {
+      "id": "_vLIEUN0YEe24pIyRZ_lLDw",
+      "name": "Incomplete Data Acquisition"
+    },
+    {
+      "id": "_vLIEWN0YEe24pIyRZ_lLDw",
+      "name": "Decrease number of quality claims"
+    },
+    {
+      "id": "_vLIEWt0YEe24pIyRZ_lLDw",
+      "name": "Increase Quality Ratio (QR)"
+    },
+    {
+      "id": "_vLIEXN0YEe24pIyRZ_lLDw",
+      "name": "Increase Good Quantity (GQ)"
+    },
+    {
+      "id": "_vLIEXt0YEe24pIyRZ_lLDw",
+      "name": "Increase Produced Quantity (PQ)"
+    },
+    {
+      "id": "_vLIEYN0YEe24pIyRZ_lLDw",
+      "name": "Increase the Quality Ratio by 10% in Q3 2023"
+    },
+    {
+      "id": "_vLIEYt0YEe24pIyRZ_lLDw",
+      "name": "Increase Throughput Rate (TR)"
+    },
+    {
+      "id": "_vLIEZN0YEe24pIyRZ_lLDw",
+      "name": "Decrease Actual Order Execution Time (AOET)"
+    },
+    {
+      "id": "_vLIEZt0YEe24pIyRZ_lLDw",
+      "name": "Increase number of orders delivered"
+    },
+    {
+      "id": "_vLIEaN0YEe24pIyRZ_lLDw",
+      "name": "Increase Throughput Rate by 15% in Q3 2023"
+    },
+    {
+      "id": "_vLIEbN0YEe24pIyRZ_lLDw",
+      "name": "Value"
+    },
+    {
+      "id": "_qBILYL9cEDuQOLR0rVlHrg",
+      "name": "Base TR Value"
+    },
+    {
+      "id": "_-OxJYL9cEDuQOLR0rVlHrg",
+      "name": "Base QR Value"
+    },
+    {
+      "id": "_fNlNsMEnEDunLemJuJGh9Q",
+      "name": "Factory closed during  August 2023 for vacations"
+    },
+    {
+      "id": "_268zMMEtEDuTtL1t7kLMdg",
+      "name": "No aditional CAPEX available"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_vLIEbt0YEe24pIyRZ_lLDw",
+      "name": "Aggregation",
+      "source": "_vLIESN0YEe24pIyRZ_lLDw",
+      "target": "_vLIEQt0YEe24pIyRZ_lLDw"
+    },
+    {
+      "id": "_vLIEcN0YEe24pIyRZ_lLDw",
+      "name": "Aggregation",
+      "source": "_vLIESN0YEe24pIyRZ_lLDw",
+      "target": "_vLIERN0YEe24pIyRZ_lLDw"
+    },
+    {
+      "id": "_vLIEct0YEe24pIyRZ_lLDw",
+      "name": "Influence",
+      "source": "_vLIEWt0YEe24pIyRZ_lLDw",
+      "target": "_vLIEWN0YEe24pIyRZ_lLDw"
+    },
+    {
+      "id": "_vLIEdN0YEe24pIyRZ_lLDw",
+      "name": "Influence",
+      "source": "_vLIEXt0YEe24pIyRZ_lLDw",
+      "target": "_vLIEWt0YEe24pIyRZ_lLDw"
+    },
+    {
+      "id": "_vLIEdt0YEe24pIyRZ_lLDw",
+      "name": "Influence",
+      "source": "_vLIEXN0YEe24pIyRZ_lLDw",
+      "target": "_vLIEWt0YEe24pIyRZ_lLDw"
+    },
+    {
+      "id": "_vLIEeN0YEe24pIyRZ_lLDw",
+      "name": "Influence",
+      "source": "_vLIEXt0YEe24pIyRZ_lLDw",
+      "target": "_vLIEYt0YEe24pIyRZ_lLDw"
+    },
+    {
+      "id": "_vLIEet0YEe24pIyRZ_lLDw",
+      "name": "Influence",
+      "source": "_vLIEZN0YEe24pIyRZ_lLDw",
+      "target": "_vLIEYt0YEe24pIyRZ_lLDw"
+    },
+    {
+      "id": "_vLIEfN0YEe24pIyRZ_lLDw",
+      "name": "Influence",
+      "source": "_vLIEYN0YEe24pIyRZ_lLDw",
+      "target": "_vLIEWt0YEe24pIyRZ_lLDw"
+    },
+    {
+      "id": "_vLIEft0YEe24pIyRZ_lLDw",
+      "name": "Influence",
+      "source": "_vLIEYt0YEe24pIyRZ_lLDw",
+      "target": "_vLIEZt0YEe24pIyRZ_lLDw"
+    },
+    {
+      "id": "_vLIEgt0YEe24pIyRZ_lLDw",
+      "name": "Influence",
+      "source": "_vLIEaN0YEe24pIyRZ_lLDw",
+      "target": "_vLIEYt0YEe24pIyRZ_lLDw"
+    },
+    {
+      "id": "_vLIEit0YEe24pIyRZ_lLDw",
+      "name": "Influence",
+      "source": "_vLIEXt0YEe24pIyRZ_lLDw",
+      "target": "_vLIEWt0YEe24pIyRZ_lLDw"
+    },
+    {
+      "id": "_rvyFkL9cEDuQOLR0rVlHrg",
+      "name": "Influence",
+      "source": "_qBILYL9cEDuQOLR0rVlHrg",
+      "target": "_vLIEYt0YEe24pIyRZ_lLDw"
+    },
+    {
+      "id": "__K9E0L9cEDuQOLR0rVlHrg",
+      "name": "Influence",
+      "source": "_-OxJYL9cEDuQOLR0rVlHrg",
+      "target": "_vLIEWt0YEe24pIyRZ_lLDw"
+    },
+    {
+      "id": "_2Y_PQMElEDunLemJuJGh9Q",
+      "name": "Realization",
+      "source": "_vLIEaN0YEe24pIyRZ_lLDw",
+      "target": "_vLIEYt0YEe24pIyRZ_lLDw"
+    },
+    {
+      "id": "_3Thk4MElEDunLemJuJGh9Q",
+      "name": "Realization",
+      "source": "_vLIEYN0YEe24pIyRZ_lLDw",
+      "target": "_vLIEWt0YEe24pIyRZ_lLDw"
+    },
+    {
+      "id": "_rThEwMEnEDunLemJuJGh9Q",
+      "name": "Realization",
+      "source": "_fNlNsMEnEDunLemJuJGh9Q",
+      "target": "_vLIEaN0YEe24pIyRZ_lLDw"
+    },
+    {
+      "id": "_9dNmUMEtEDuTtL1t7kLMdg",
+      "name": "Realization",
+      "source": "_268zMMEtEDuTtL1t7kLMdg",
+      "target": "_vLIEaN0YEe24pIyRZ_lLDw"
+    },
+    {
+      "id": "_-WuBMMEtEDuTtL1t7kLMdg",
+      "name": "Realization",
+      "source": "_268zMMEtEDuTtL1t7kLMdg",
+      "target": "_vLIEYN0YEe24pIyRZ_lLDw"
+    }
+  ],
+  "generalizations": []
+}

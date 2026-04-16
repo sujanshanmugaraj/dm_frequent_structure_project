@@ -1,0 +1,474 @@
+{
+  "model_id": "ea_e506a7d1",
+  "classes": [
+    {
+      "id": "68728466",
+      "name": "Professor"
+    },
+    {
+      "id": "97b895df",
+      "name": "Student"
+    },
+    {
+      "id": "fc6bf7fd",
+      "name": "Examination"
+    },
+    {
+      "id": "9c2009af",
+      "name": "Answeres"
+    },
+    {
+      "id": "5fe6b69a",
+      "name": "Problems/Questions"
+    },
+    {
+      "id": "2f338130",
+      "name": "Results"
+    },
+    {
+      "id": "26464b9f",
+      "name": "Uni administration"
+    },
+    {
+      "id": "16d07cdb",
+      "name": "Criteria"
+    },
+    {
+      "id": "d2868d6b",
+      "name": "Business Interaction"
+    },
+    {
+      "id": "02b32c70",
+      "name": "Apellation"
+    },
+    {
+      "id": "0c1dcdaa",
+      "name": "Grades Submission"
+    },
+    {
+      "id": "862bac64",
+      "name": "Reports "
+    },
+    {
+      "id": "d5893c71",
+      "name": "Planning"
+    },
+    {
+      "id": "1ba8e530",
+      "name": "LMS"
+    },
+    {
+      "id": "1daf585e",
+      "name": "LMS Application Service"
+    },
+    {
+      "id": "f5e0e82e",
+      "name": "Mail Service"
+    },
+    {
+      "id": "d6fb7007",
+      "name": "Mail Application"
+    },
+    {
+      "id": "addb65b7",
+      "name": "Set exam dates"
+    },
+    {
+      "id": "095555a0",
+      "name": "Exam Results Input"
+    },
+    {
+      "id": "4a1f59c2",
+      "name": "Reporting"
+    },
+    {
+      "id": "a938d77f",
+      "name": "Reporting"
+    },
+    {
+      "id": "1515c288",
+      "name": "Application Execution Service"
+    },
+    {
+      "id": "66e2b180",
+      "name": "Phone Service"
+    },
+    {
+      "id": "b1b50d1e",
+      "name": "Print Service"
+    },
+    {
+      "id": "204af59e",
+      "name": "PC"
+    },
+    {
+      "id": "3dba3ab7",
+      "name": "Phone/SIP"
+    },
+    {
+      "id": "b91c8190",
+      "name": "Printer"
+    },
+    {
+      "id": "d640e04e",
+      "name": "Storage System"
+    },
+    {
+      "id": "d8d01cd6",
+      "name": "Backup Server"
+    },
+    {
+      "id": "73199b04",
+      "name": "Infrastructure Service"
+    },
+    {
+      "id": "2446d3d5",
+      "name": "LAN"
+    },
+    {
+      "id": "32902710",
+      "name": "Router"
+    },
+    {
+      "id": "64a79f63",
+      "name": "Firewall"
+    },
+    {
+      "id": "7a29ffde",
+      "name": "Internet"
+    },
+    {
+      "id": "7f6310cc",
+      "name": "Device"
+    },
+    {
+      "id": "36a628c4",
+      "name": "Servers/VPS"
+    },
+    {
+      "id": "25bdd397",
+      "name": "Application Execution Service"
+    },
+    {
+      "id": "318968c2",
+      "name": "Directory Service"
+    },
+    {
+      "id": "90cebad6",
+      "name": "Network Service"
+    },
+    {
+      "id": "1fcbcf67",
+      "name": "Mail Service"
+    }
+  ],
+  "associations": [
+    {
+      "id": "97769ad4",
+      "name": "Association",
+      "source": "2446d3d5",
+      "target": "64a79f63"
+    },
+    {
+      "id": "96438cc5",
+      "name": "Association",
+      "source": "64a79f63",
+      "target": "32902710"
+    },
+    {
+      "id": "0140de37",
+      "name": "Association",
+      "source": "32902710",
+      "target": "7a29ffde"
+    },
+    {
+      "id": "ed0a822f",
+      "name": "Association",
+      "source": "2446d3d5",
+      "target": "d640e04e"
+    },
+    {
+      "id": "a6cfe171",
+      "name": "Association",
+      "source": "2446d3d5",
+      "target": "d8d01cd6"
+    },
+    {
+      "id": "3c70ab24",
+      "name": "Association",
+      "source": "204af59e",
+      "target": "2446d3d5"
+    },
+    {
+      "id": "92848926",
+      "name": "Association",
+      "source": "3dba3ab7",
+      "target": "2446d3d5"
+    },
+    {
+      "id": "7f9e45fd",
+      "name": "Association",
+      "source": "b91c8190",
+      "target": "2446d3d5"
+    },
+    {
+      "id": "57ad3bc8",
+      "name": "Realization",
+      "source": "204af59e",
+      "target": "1515c288"
+    },
+    {
+      "id": "f0ab15a6",
+      "name": "Realization",
+      "source": "3dba3ab7",
+      "target": "66e2b180"
+    },
+    {
+      "id": "f7f69efd",
+      "name": "Realization",
+      "source": "b91c8190",
+      "target": "b1b50d1e"
+    },
+    {
+      "id": "cd44147b",
+      "name": "Realization",
+      "source": "36a628c4",
+      "target": "25bdd397"
+    },
+    {
+      "id": "fa08fbda",
+      "name": "Realization",
+      "source": "36a628c4",
+      "target": "318968c2"
+    },
+    {
+      "id": "d7b3c8de",
+      "name": "Realization",
+      "source": "36a628c4",
+      "target": "90cebad6"
+    },
+    {
+      "id": "2087ded1",
+      "name": "Realization",
+      "source": "36a628c4",
+      "target": "1fcbcf67"
+    },
+    {
+      "id": "296d95b4",
+      "name": "Aggregation",
+      "source": "1515c288",
+      "target": "73199b04"
+    },
+    {
+      "id": "05fd0789",
+      "name": "Aggregation",
+      "source": "73199b04",
+      "target": "66e2b180"
+    },
+    {
+      "id": "e4bc006c",
+      "name": "Aggregation",
+      "source": "73199b04",
+      "target": "1515c288"
+    },
+    {
+      "id": "efd54531",
+      "name": "Aggregation",
+      "source": "73199b04",
+      "target": "b1b50d1e"
+    },
+    {
+      "id": "1d0cf7df",
+      "name": "Aggregation",
+      "source": "73199b04",
+      "target": "25bdd397"
+    },
+    {
+      "id": "8085e846",
+      "name": "Aggregation",
+      "source": "73199b04",
+      "target": "318968c2"
+    },
+    {
+      "id": "d4953a5f",
+      "name": "Aggregation",
+      "source": "73199b04",
+      "target": "90cebad6"
+    },
+    {
+      "id": "9a9cf133",
+      "name": "Aggregation",
+      "source": "73199b04",
+      "target": "1fcbcf67"
+    },
+    {
+      "id": "681a572d",
+      "name": "Realization",
+      "source": "1ba8e530",
+      "target": "1daf585e"
+    },
+    {
+      "id": "be454c90",
+      "name": "Realization",
+      "source": "d6fb7007",
+      "target": "f5e0e82e"
+    },
+    {
+      "id": "ed1d6208",
+      "name": "Serving",
+      "source": "73199b04",
+      "target": "1ba8e530"
+    },
+    {
+      "id": "e0b83c69",
+      "name": "Serving",
+      "source": "73199b04",
+      "target": "d6fb7007"
+    },
+    {
+      "id": "ab8d9c88",
+      "name": "Serving",
+      "source": "1ba8e530",
+      "target": "f5e0e82e"
+    },
+    {
+      "id": "fed0a74b",
+      "name": "Assignment",
+      "source": "1ba8e530",
+      "target": "addb65b7"
+    },
+    {
+      "id": "b4dcc08b",
+      "name": "Assignment",
+      "source": "1ba8e530",
+      "target": "095555a0"
+    },
+    {
+      "id": "b2260032",
+      "name": "Assignment",
+      "source": "1ba8e530",
+      "target": "4a1f59c2"
+    },
+    {
+      "id": "e57d519e",
+      "name": "Assignment",
+      "source": "d6fb7007",
+      "target": "a938d77f"
+    },
+    {
+      "id": "19c84d00",
+      "name": "Association",
+      "source": "862bac64",
+      "target": "26464b9f"
+    },
+    {
+      "id": "675b6e83",
+      "name": "Association",
+      "source": "97b895df",
+      "target": "9c2009af"
+    },
+    {
+      "id": "6d2a6abb",
+      "name": "Access",
+      "source": "97b895df",
+      "target": "5fe6b69a"
+    },
+    {
+      "id": "72df3343",
+      "name": "Access",
+      "source": "97b895df",
+      "target": "16d07cdb"
+    },
+    {
+      "id": "dc82d63d",
+      "name": "Association",
+      "source": "68728466",
+      "target": "2f338130"
+    },
+    {
+      "id": "4956b793",
+      "name": "Association",
+      "source": "68728466",
+      "target": "9c2009af"
+    },
+    {
+      "id": "546b4324",
+      "name": "Triggering",
+      "source": "fc6bf7fd",
+      "target": "d5893c71"
+    },
+    {
+      "id": "f058357c",
+      "name": "Triggering",
+      "source": "d5893c71",
+      "target": "fc6bf7fd"
+    },
+    {
+      "id": "f09c3c03",
+      "name": "Triggering",
+      "source": "fc6bf7fd",
+      "target": "02b32c70"
+    },
+    {
+      "id": "442c6989",
+      "name": "Triggering",
+      "source": "02b32c70",
+      "target": "0c1dcdaa"
+    },
+    {
+      "id": "a7565a45",
+      "name": "Association",
+      "source": "d5893c71",
+      "target": "1daf585e"
+    },
+    {
+      "id": "0c8d9aa5",
+      "name": "Association",
+      "source": "fc6bf7fd",
+      "target": "1daf585e"
+    },
+    {
+      "id": "5e9a7e27",
+      "name": "Association",
+      "source": "f5e0e82e",
+      "target": "02b32c70"
+    },
+    {
+      "id": "f3b962f8",
+      "name": "Association",
+      "source": "02b32c70",
+      "target": "1daf585e"
+    },
+    {
+      "id": "cbb0e5d8",
+      "name": "Association",
+      "source": "0c1dcdaa",
+      "target": "1daf585e"
+    },
+    {
+      "id": "93ad1b22",
+      "name": "Flow",
+      "source": "97b895df",
+      "target": "d2868d6b"
+    },
+    {
+      "id": "86486d7f",
+      "name": "Flow",
+      "source": "68728466",
+      "target": "d2868d6b"
+    },
+    {
+      "id": "1a05d7e0",
+      "name": "Access",
+      "source": "97b895df",
+      "target": "862bac64"
+    },
+    {
+      "id": "3a00b04c",
+      "name": "Association",
+      "source": "862bac64",
+      "target": "f5e0e82e"
+    }
+  ],
+  "generalizations": []
+}

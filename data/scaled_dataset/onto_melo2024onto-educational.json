@@ -1,0 +1,138 @@
+{
+  "model_id": "onto_melo2024onto-educational",
+  "classes": [
+    {
+      "id": "sdKrWh6GAqAAbxAq",
+      "name": "Unnamed"
+    },
+    {
+      "id": "5OIbWh6GAqAAbxDe",
+      "name": "Unnamed"
+    },
+    {
+      "id": "mnPbWh6GAqAAbxGn",
+      "name": "Unnamed"
+    },
+    {
+      "id": "RZnDkFGD.AAEAgzV",
+      "name": "Unnamed"
+    },
+    {
+      "id": "TEwjkFGD.AAEAgz6",
+      "name": "Unnamed"
+    },
+    {
+      "id": "01LzkFGD.AAEAg3D",
+      "name": "Unnamed"
+    },
+    {
+      "id": "TKlHkFGD.AAEAg9f",
+      "name": "Unnamed"
+    },
+    {
+      "id": "0d83kFGD.AAEAhD4",
+      "name": "Unnamed"
+    },
+    {
+      "id": "AejPkFGD.AAEAhGw",
+      "name": "Unnamed"
+    },
+    {
+      "id": "3yhXkFGD.AAEAhBv",
+      "name": "Unnamed"
+    },
+    {
+      "id": "5b.nkFGD.AAEAg.Y",
+      "name": "Unnamed"
+    },
+    {
+      "id": "Wid7kFGD.AAEAg7k",
+      "name": "Unnamed"
+    },
+    {
+      "id": "u0bbWh6GAqAAbxGT",
+      "name": "Unnamed"
+    },
+    {
+      "id": "AtHzkFGD.AAEAg3c",
+      "name": "Unnamed"
+    }
+  ],
+  "associations": [
+    {
+      "id": "2OQLkFGD.AAEAg3n",
+      "name": "ofertaCurso",
+      "source": "01LzkFGD.AAEAg3D",
+      "target": "sdKrWh6GAqAAbxAq"
+    },
+    {
+      "id": "RDfPkFGD.AAEAhHd",
+      "name": "obtemDesempenho",
+      "source": "u0bbWh6GAqAAbxGT",
+      "target": "AejPkFGD.AAEAhGw"
+    },
+    {
+      "id": "7zePkFGD.AAEAhF3",
+      "name": "recebeAuxilio",
+      "source": "3yhXkFGD.AAEAhBv",
+      "target": "0d83kFGD.AAEAhD4"
+    },
+    {
+      "id": "rI.LkFGD.AAEAg4c",
+      "name": "realizaMatricula",
+      "source": "sdKrWh6GAqAAbxAq",
+      "target": "AtHzkFGD.AAEAg3c"
+    },
+    {
+      "id": "SjRnkFGD.AAEAg.h",
+      "name": "ingressoPor",
+      "source": "AtHzkFGD.AAEAg3c",
+      "target": "5b.nkFGD.AAEAg.Y"
+    },
+    {
+      "id": "ZE_7kFGD.AAEAg8O",
+      "name": "pertenceArea",
+      "source": "sdKrWh6GAqAAbxAq",
+      "target": "Wid7kFGD.AAEAg7k"
+    },
+    {
+      "id": "5c9HkFGD.AAEAg92",
+      "name": "certificaGrau",
+      "source": "sdKrWh6GAqAAbxAq",
+      "target": "TKlHkFGD.AAEAg9f"
+    },
+    {
+      "id": "zTFmv1GD.AAEAiom",
+      "name": "solicitaMatricula",
+      "source": "u0bbWh6GAqAAbxGT",
+      "target": "AtHzkFGD.AAEAg3c"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "qpHbWh6GAqAAbxGY",
+      "parent": "5OIbWh6GAqAAbxDe",
+      "child": "u0bbWh6GAqAAbxGT"
+    },
+    {
+      "id": "Z0lx2h6GAqAAbwir",
+      "parent": "AtHzkFGD.AAEAg3c",
+      "child": "mnPbWh6GAqAAbxGn"
+    },
+    {
+      "id": "SggjkFGD.AAEAgzq",
+      "parent": "AtHzkFGD.AAEAg3c",
+      "child": "RZnDkFGD.AAEAgzV"
+    },
+    {
+      "id": "jVcjkFGD.AAEAg0I",
+      "parent": "AtHzkFGD.AAEAg3c",
+      "child": "TEwjkFGD.AAEAgz6"
+    },
+    {
+      "id": "nSVXkFGD.AAEAhB9",
+      "parent": "u0bbWh6GAqAAbxGT",
+      "child": "3yhXkFGD.AAEAhBv"
+    }
+  ]
+}

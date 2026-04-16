@@ -1,0 +1,526 @@
+{
+  "model_id": "ea_99f49934",
+  "classes": [
+    {
+      "id": "e6b47ec6",
+      "name": "(sub)domain"
+    },
+    {
+      "id": "7a3a97b3",
+      "name": "Accept format"
+    },
+    {
+      "id": "d91d1db5",
+      "name": "Canonical LD serialization"
+    },
+    {
+      "id": "106bcfe8",
+      "name": "Configuration"
+    },
+    {
+      "id": "77e00820",
+      "name": "Context (part of request body)"
+    },
+    {
+      "id": "5cbf2c19",
+      "name": "Data profile (actual data)"
+    },
+    {
+      "id": "00ed7bd1",
+      "name": "Derived context"
+    },
+    {
+      "id": "bdf1908b",
+      "name": "Reponse (any format)"
+    },
+    {
+      "id": "21492a93",
+      "name": "Request context"
+    },
+    {
+      "id": "89ea8dcb",
+      "name": "Theatre context"
+    },
+    {
+      "id": "f5d5c0b4",
+      "name": "URI-pattern (regex from subject-URI)"
+    },
+    {
+      "id": "08aeabd0",
+      "name": "URL-pattern (regex from URL)"
+    },
+    {
+      "id": "71c4550d",
+      "name": "[backstage]"
+    },
+    {
+      "id": "b929afef",
+      "name": "[document]"
+    },
+    {
+      "id": "cb43450b",
+      "name": "[print-graph] (svg2pdf and svg2png)"
+    },
+    {
+      "id": "a40023a1",
+      "name": "[query] (REST services)"
+    },
+    {
+      "id": "62516cf0",
+      "name": "[resource]"
+    },
+    {
+      "id": "4d3e4046",
+      "name": "[resourcex] plain LD"
+    },
+    {
+      "id": "4fd818a1",
+      "name": "[sparql] endpoint"
+    },
+    {
+      "id": "ba73fc65",
+      "name": "[textsearch]"
+    },
+    {
+      "id": "26f0bc07",
+      "name": "Authentication"
+    },
+    {
+      "id": "af61e724",
+      "name": "Basic LD providing"
+    },
+    {
+      "id": "9a91b342",
+      "name": "Container (uploads)"
+    },
+    {
+      "id": "39cc1a04",
+      "name": "Edit (upload data to git)"
+    },
+    {
+      "id": "83b41bf9",
+      "name": "Git (fetch data from git)"
+    },
+    {
+      "id": "d50a99bd",
+      "name": "GUI services"
+    },
+    {
+      "id": "f42cb27a",
+      "name": "http endpoint"
+    },
+    {
+      "id": "10cded48",
+      "name": "LD Creation"
+    },
+    {
+      "id": "ce283946",
+      "name": "LDT Management"
+    },
+    {
+      "id": "3ecee808",
+      "name": "LDT Specific"
+    },
+    {
+      "id": "3c517026",
+      "name": "Monitoring"
+    },
+    {
+      "id": "d7b7dce6",
+      "name": "Static content"
+    },
+    {
+      "id": "78ecefd2",
+      "name": "Update (LD production)"
+    },
+    {
+      "id": "5f2a359c",
+      "name": "URI dereferencing"
+    },
+    {
+      "id": "1475723e",
+      "name": "Url (federated sparql)"
+    },
+    {
+      "id": "64f50f16",
+      "name": "Combine & Filter"
+    },
+    {
+      "id": "2f155e4d",
+      "name": "GUI provider"
+    },
+    {
+      "id": "5078e649",
+      "name": "http listner & routing"
+    },
+    {
+      "id": "a4340b78",
+      "name": "Product factory"
+    },
+    {
+      "id": "ae1203fb",
+      "name": "REST API client"
+    },
+    {
+      "id": "409a456c",
+      "name": "SPARQL client"
+    },
+    {
+      "id": "8d049513",
+      "name": "Structured content client"
+    },
+    {
+      "id": "5fdd170d",
+      "name": "Transformation"
+    },
+    {
+      "id": "c774ed26",
+      "name": "Content negotiation"
+    },
+    {
+      "id": "1cf728df",
+      "name": "Input forms"
+    },
+    {
+      "id": "66eb0be2",
+      "name": "Output formatting"
+    },
+    {
+      "id": "b36a0320",
+      "name": "Triples provider"
+    },
+    {
+      "id": "c0a6195b",
+      "name": "HTML formatting"
+    },
+    {
+      "id": "5a7c104b",
+      "name": "JSON-LD formatting"
+    },
+    {
+      "id": "d2a5c376",
+      "name": "RDF/XML formatting"
+    },
+    {
+      "id": "145fe420",
+      "name": "Turtle formatting"
+    },
+    {
+      "id": "ec6229a2",
+      "name": "Excel formatting"
+    },
+    {
+      "id": "3d52aea8",
+      "name": "Graphml formatting"
+    },
+    {
+      "id": "507cfebf",
+      "name": "PDF formatting"
+    },
+    {
+      "id": "44d0a43a",
+      "name": "Word formatting"
+    }
+  ],
+  "associations": [
+    {
+      "id": "04eb1dab",
+      "name": "Realization",
+      "source": "5078e649",
+      "target": "f42cb27a"
+    },
+    {
+      "id": "d70e2988",
+      "name": "Composition",
+      "source": "77e00820",
+      "target": "89ea8dcb"
+    },
+    {
+      "id": "729b8083",
+      "name": "Composition",
+      "source": "77e00820",
+      "target": "21492a93"
+    },
+    {
+      "id": "b087f658",
+      "name": "Composition",
+      "source": "77e00820",
+      "target": "00ed7bd1"
+    },
+    {
+      "id": "0471f9f0",
+      "name": "Aggregation",
+      "source": "106bcfe8",
+      "target": "08aeabd0"
+    },
+    {
+      "id": "bb0b3b2e",
+      "name": "Aggregation",
+      "source": "106bcfe8",
+      "target": "f5d5c0b4"
+    },
+    {
+      "id": "3f8fe03d",
+      "name": "Aggregation",
+      "source": "106bcfe8",
+      "target": "5cbf2c19"
+    },
+    {
+      "id": "14040ee2",
+      "name": "Association",
+      "source": "106bcfe8",
+      "target": "7a3a97b3"
+    },
+    {
+      "id": "e60151b1",
+      "name": "Association",
+      "source": "106bcfe8",
+      "target": "e6b47ec6"
+    },
+    {
+      "id": "6beea3a7",
+      "name": "Access",
+      "source": "a4340b78",
+      "target": "106bcfe8"
+    },
+    {
+      "id": "94a4cb7b",
+      "name": "Aggregation",
+      "source": "409a456c",
+      "target": "b36a0320"
+    },
+    {
+      "id": "8043a180",
+      "name": "Aggregation",
+      "source": "ae1203fb",
+      "target": "b36a0320"
+    },
+    {
+      "id": "5a8d3764",
+      "name": "Aggregation",
+      "source": "8d049513",
+      "target": "b36a0320"
+    },
+    {
+      "id": "bd93b64d",
+      "name": "Aggregation",
+      "source": "64f50f16",
+      "target": "b36a0320"
+    },
+    {
+      "id": "2355c812",
+      "name": "Triggering",
+      "source": "64f50f16",
+      "target": "b36a0320"
+    },
+    {
+      "id": "0857c856",
+      "name": "Serving",
+      "source": "b36a0320",
+      "target": "a4340b78"
+    },
+    {
+      "id": "d5fecb64",
+      "name": "Access",
+      "source": "b36a0320",
+      "target": "d91d1db5"
+    },
+    {
+      "id": "72b39e74",
+      "name": "Access",
+      "source": "5fdd170d",
+      "target": "d91d1db5"
+    },
+    {
+      "id": "101d3074",
+      "name": "Access",
+      "source": "a4340b78",
+      "target": "77e00820"
+    },
+    {
+      "id": "30c6ff0d",
+      "name": "Access",
+      "source": "5078e649",
+      "target": "77e00820"
+    },
+    {
+      "id": "d8d52d76",
+      "name": "Access",
+      "source": "5fdd170d",
+      "target": "bdf1908b"
+    },
+    {
+      "id": "4f40c043",
+      "name": "Access",
+      "source": "5078e649",
+      "target": "bdf1908b"
+    },
+    {
+      "id": "dc4f0a53",
+      "name": "Composition",
+      "source": "a4340b78",
+      "target": "5fdd170d"
+    },
+    {
+      "id": "7a94ace3",
+      "name": "Composition",
+      "source": "a4340b78",
+      "target": "64f50f16"
+    },
+    {
+      "id": "8739cbf7",
+      "name": "Composition",
+      "source": "66eb0be2",
+      "target": "c0a6195b"
+    },
+    {
+      "id": "2e0ffe1c",
+      "name": "Composition",
+      "source": "66eb0be2",
+      "target": "5a7c104b"
+    },
+    {
+      "id": "f1257d9f",
+      "name": "Composition",
+      "source": "66eb0be2",
+      "target": "d2a5c376"
+    },
+    {
+      "id": "8cd44344",
+      "name": "Composition",
+      "source": "66eb0be2",
+      "target": "145fe420"
+    },
+    {
+      "id": "53655acc",
+      "name": "Composition",
+      "source": "66eb0be2",
+      "target": "ec6229a2"
+    },
+    {
+      "id": "b406eab2",
+      "name": "Composition",
+      "source": "66eb0be2",
+      "target": "3d52aea8"
+    },
+    {
+      "id": "dbe7abd5",
+      "name": "Composition",
+      "source": "66eb0be2",
+      "target": "507cfebf"
+    },
+    {
+      "id": "84248a90",
+      "name": "Composition",
+      "source": "66eb0be2",
+      "target": "44d0a43a"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "6c7e0225",
+      "child": "d7b7dce6",
+      "parent": "d50a99bd"
+    },
+    {
+      "id": "0fe58b16",
+      "child": "26f0bc07",
+      "parent": "d50a99bd"
+    },
+    {
+      "id": "d9786950",
+      "child": "d50a99bd",
+      "parent": "f42cb27a"
+    },
+    {
+      "id": "e00c3345",
+      "child": "af61e724",
+      "parent": "f42cb27a"
+    },
+    {
+      "id": "42d5662e",
+      "child": "62516cf0",
+      "parent": "af61e724"
+    },
+    {
+      "id": "664dc7bc",
+      "child": "4fd818a1",
+      "parent": "af61e724"
+    },
+    {
+      "id": "8910e7c8",
+      "child": "a40023a1",
+      "parent": "af61e724"
+    },
+    {
+      "id": "84c11a15",
+      "child": "5f2a359c",
+      "parent": "af61e724"
+    },
+    {
+      "id": "59778b10",
+      "child": "cb43450b",
+      "parent": "d50a99bd"
+    },
+    {
+      "id": "f6f20497",
+      "child": "10cded48",
+      "parent": "f42cb27a"
+    },
+    {
+      "id": "6f4d1abd",
+      "child": "78ecefd2",
+      "parent": "10cded48"
+    },
+    {
+      "id": "70c1cfe0",
+      "child": "9a91b342",
+      "parent": "10cded48"
+    },
+    {
+      "id": "4ebecffb",
+      "child": "71c4550d",
+      "parent": "ce283946"
+    },
+    {
+      "id": "e9d905ff",
+      "child": "3c517026",
+      "parent": "ce283946"
+    },
+    {
+      "id": "51b54caa",
+      "child": "1475723e",
+      "parent": "3ecee808"
+    },
+    {
+      "id": "c3d7a4dd",
+      "child": "4d3e4046",
+      "parent": "3ecee808"
+    },
+    {
+      "id": "f9b3e48f",
+      "child": "b929afef",
+      "parent": "3ecee808"
+    },
+    {
+      "id": "32aa94b4",
+      "child": "83b41bf9",
+      "parent": "3ecee808"
+    },
+    {
+      "id": "e24472d6",
+      "child": "39cc1a04",
+      "parent": "3ecee808"
+    },
+    {
+      "id": "a3f7c34c",
+      "child": "ce283946",
+      "parent": "f42cb27a"
+    },
+    {
+      "id": "98ffaa4f",
+      "child": "3ecee808",
+      "parent": "f42cb27a"
+    }
+  ]
+}

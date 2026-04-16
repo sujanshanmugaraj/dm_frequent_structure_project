@@ -1,0 +1,190 @@
+{
+  "model_id": "ea_7f68891f-b81e-45fc-9e3a-a13810623aa6",
+  "classes": [
+    {
+      "id": "_X5cUcE0pEDaWzt6pHD6QzA",
+      "name": "Application Core Module"
+    },
+    {
+      "id": "_xocpQU0pEDaWzt6pHD6QzA",
+      "name": "Async Services"
+    },
+    {
+      "id": "_KxqwcE0qEDaWzt6pHD6QzA",
+      "name": "State Management"
+    },
+    {
+      "id": "_XWx20E0qEDaWzt6pHD6QzA",
+      "name": "HTTP Communications"
+    },
+    {
+      "id": "_Y02XUE0qEDaWzt6pHD6QzA",
+      "name": "Data Access Components"
+    },
+    {
+      "id": "_aGwrIE0qEDaWzt6pHD6QzA",
+      "name": "TCP Listener & Orchestrator"
+    },
+    {
+      "id": "_FnSEUE0sEDaWzt6pHD6QzA",
+      "name": "HTTP Services"
+    },
+    {
+      "id": "_SLXP8E0sEDaWzt6pHD6QzA",
+      "name": "SQL Lite Services"
+    },
+    {
+      "id": "_fRQIIE0sEDaWzt6pHD6QzA",
+      "name": "Web Socket Services"
+    },
+    {
+      "id": "__05HkE0uEDalbbyEP3nOEg",
+      "name": "State Management"
+    },
+    {
+      "id": "_CWVJkE0vEDalbbyEP3nOEg",
+      "name": "Reducers"
+    },
+    {
+      "id": "_DM92oE0vEDalbbyEP3nOEg",
+      "name": "Store"
+    },
+    {
+      "id": "_D6-zME0vEDalbbyEP3nOEg",
+      "name": "Actions"
+    },
+    {
+      "id": "_FYyN8E0vEDalbbyEP3nOEg",
+      "name": "Effects"
+    },
+    {
+      "id": "_ZXXcQE0vEDalbbyEP3nOEg",
+      "name": "Core Application Facade (Common Logic)"
+    },
+    {
+      "id": "_DmKH0E0xEDalbbyEP3nOEg",
+      "name": "Sandbox Service 1..."
+    },
+    {
+      "id": "_I2ZSYE0xEDalbbyEP3nOEg",
+      "name": "Sandbox Service N"
+    },
+    {
+      "id": "_sBVWIU0xEDalbbyEP3nOEg",
+      "name": "Presentation Module 1"
+    },
+    {
+      "id": "_wM_eQE0xEDalbbyEP3nOEg",
+      "name": "Presentation Module 1"
+    },
+    {
+      "id": "_SCmGwU0yEDalbbyEP3nOEg",
+      "name": "Template 1"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_PBMr8E0qEDaWzt6pHD6QzA",
+      "name": "Association",
+      "source": "_KxqwcE0qEDaWzt6pHD6QzA",
+      "target": "_X5cUcE0pEDaWzt6pHD6QzA"
+    },
+    {
+      "id": "_HnPJ400sEDaWzt6pHD6QzA",
+      "name": "Realization",
+      "source": "_XWx20E0qEDaWzt6pHD6QzA",
+      "target": "_FnSEUE0sEDaWzt6pHD6QzA"
+    },
+    {
+      "id": "_Ut3B4E0sEDaWzt6pHD6QzA",
+      "name": "Realization",
+      "source": "_Y02XUE0qEDaWzt6pHD6QzA",
+      "target": "_SLXP8E0sEDaWzt6pHD6QzA"
+    },
+    {
+      "id": "_i4GTA00sEDaWzt6pHD6QzA",
+      "name": "Aggregation",
+      "source": "_FnSEUE0sEDaWzt6pHD6QzA",
+      "target": "_xocpQU0pEDaWzt6pHD6QzA"
+    },
+    {
+      "id": "_jc3M8E0sEDaWzt6pHD6QzA",
+      "name": "Aggregation",
+      "source": "_SLXP8E0sEDaWzt6pHD6QzA",
+      "target": "_xocpQU0pEDaWzt6pHD6QzA"
+    },
+    {
+      "id": "_kExhgU0sEDaWzt6pHD6QzA",
+      "name": "Aggregation",
+      "source": "_fRQIIE0sEDaWzt6pHD6QzA",
+      "target": "_xocpQU0pEDaWzt6pHD6QzA"
+    },
+    {
+      "id": "_HcKa8U0vEDalbbyEP3nOEg",
+      "name": "Realization",
+      "source": "_aGwrIE0qEDaWzt6pHD6QzA",
+      "target": "_fRQIIE0sEDaWzt6pHD6QzA"
+    },
+    {
+      "id": "_QMY6cU0vEDalbbyEP3nOEg",
+      "name": "Composition",
+      "source": "_DM92oE0vEDalbbyEP3nOEg",
+      "target": "_KxqwcE0qEDaWzt6pHD6QzA"
+    },
+    {
+      "id": "_QzOQ8E0vEDalbbyEP3nOEg",
+      "name": "Composition",
+      "source": "_CWVJkE0vEDalbbyEP3nOEg",
+      "target": "_KxqwcE0qEDaWzt6pHD6QzA"
+    },
+    {
+      "id": "_RY37sU0vEDalbbyEP3nOEg",
+      "name": "Composition",
+      "source": "_D6-zME0vEDalbbyEP3nOEg",
+      "target": "_KxqwcE0qEDaWzt6pHD6QzA"
+    },
+    {
+      "id": "_SB9U8k0vEDalbbyEP3nOEg",
+      "name": "Composition",
+      "source": "_FYyN8E0vEDalbbyEP3nOEg",
+      "target": "_KxqwcE0qEDaWzt6pHD6QzA"
+    },
+    {
+      "id": "_qsNBIE0vEDalbbyEP3nOEg",
+      "name": "Realization",
+      "source": "_X5cUcE0pEDaWzt6pHD6QzA",
+      "target": "_ZXXcQE0vEDalbbyEP3nOEg"
+    },
+    {
+      "id": "_s8wugk0vEDalbbyEP3nOEg",
+      "name": "Serving",
+      "source": "_xocpQU0pEDaWzt6pHD6QzA",
+      "target": "_X5cUcE0pEDaWzt6pHD6QzA"
+    },
+    {
+      "id": "_X7YUg00xEDalbbyEP3nOEg",
+      "name": "Realization",
+      "source": "_ZXXcQE0vEDalbbyEP3nOEg",
+      "target": "_DmKH0E0xEDalbbyEP3nOEg"
+    },
+    {
+      "id": "_Ygelo00xEDalbbyEP3nOEg",
+      "name": "Realization",
+      "source": "_ZXXcQE0vEDalbbyEP3nOEg",
+      "target": "_I2ZSYE0xEDalbbyEP3nOEg"
+    },
+    {
+      "id": "_Bu2yg00yEDalbbyEP3nOEg",
+      "name": "Serving",
+      "source": "_DmKH0E0xEDalbbyEP3nOEg",
+      "target": "_sBVWIU0xEDalbbyEP3nOEg"
+    },
+    {
+      "id": "_CcmpUU0yEDalbbyEP3nOEg",
+      "name": "Serving",
+      "source": "_I2ZSYE0xEDalbbyEP3nOEg",
+      "target": "_wM_eQE0xEDalbbyEP3nOEg"
+    }
+  ],
+  "generalizations": []
+}

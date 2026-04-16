@@ -1,0 +1,234 @@
+{
+  "model_id": "ea_id-750714ea836644778401a62d20cb8dfe",
+  "classes": [
+    {
+      "id": "id-e0c2d72eb10d442d83ce6c76a9a28644",
+      "name": "Vision Module"
+    },
+    {
+      "id": "id-b2f9230160924699be70daecdc03c230",
+      "name": "Vision Streaming Unit"
+    },
+    {
+      "id": "id-c800427900ba463ca848ef8bb7d2a4f6",
+      "name": "Vision Processing Unit"
+    },
+    {
+      "id": "id-ec9bb37b05cf404083f664c09ef9e0e3",
+      "name": "Raw video feed"
+    },
+    {
+      "id": "id-12a2ead0b0f94c878206d67ed88598d3",
+      "name": "Video encoding "
+    },
+    {
+      "id": "id-01bfbb4d5c7b481590a468e651dff4f7",
+      "name": "Obstacle avoidance"
+    },
+    {
+      "id": "id-a40637c9d28c4d6b8d0ed4c42782d52c",
+      "name": "Pedestrian detection"
+    },
+    {
+      "id": "id-620cb1e8b0b447b793dd8c6fd9885c2f",
+      "name": "Parking spot detection"
+    },
+    {
+      "id": "id-6569e5c79aa54721846aaf1fcc08868a",
+      "name": "Vehicle Controls"
+    },
+    {
+      "id": "id-0a824bb853924ebd889becccbca3deae",
+      "name": "Throttle / Reverse"
+    },
+    {
+      "id": "id-6e4c0e1d65314af288af75dc4c5f9a57",
+      "name": "Brake"
+    },
+    {
+      "id": "id-86c336ab713347258c0beb0c4c1df04d",
+      "name": "Steering "
+    },
+    {
+      "id": "id-fbd55d047a2943d69ed33b4ed59e5ec6",
+      "name": "Indicator Lights"
+    },
+    {
+      "id": "id-524bc48429e94c8fbb6501da50e0eb61",
+      "name": "Node"
+    },
+    {
+      "id": "id-e65653ea5b374651aba698a1cf120a02",
+      "name": "IMU + GPS"
+    },
+    {
+      "id": "id-3fb76c6d3b134c9b8d03a95b847040ea",
+      "name": "Video streaming"
+    },
+    {
+      "id": "id-35e05b611b324483a8ddd2a924c87e1d",
+      "name": "Camera_1"
+    },
+    {
+      "id": "id-69b26e6afeaf4703b753850d91ec4181",
+      "name": ""
+    },
+    {
+      "id": "id-0876f93386f34ca4aa048c4d1a981eed",
+      "name": ""
+    }
+  ],
+  "associations": [
+    {
+      "id": "id-29076e5579554dc18dd3d56ef3e011e8",
+      "name": "Composition",
+      "source": "id-e0c2d72eb10d442d83ce6c76a9a28644",
+      "target": "id-b2f9230160924699be70daecdc03c230"
+    },
+    {
+      "id": "id-b18d8bd029264c09b379b87e83ea15be",
+      "name": "Composition",
+      "source": "id-e0c2d72eb10d442d83ce6c76a9a28644",
+      "target": "id-c800427900ba463ca848ef8bb7d2a4f6"
+    },
+    {
+      "id": "id-abe9f098fd3b4d4db76f412cefb01cc2",
+      "name": "Association",
+      "source": "id-ec9bb37b05cf404083f664c09ef9e0e3",
+      "target": "id-b2f9230160924699be70daecdc03c230"
+    },
+    {
+      "id": "id-30b0db93e9284ed19ada266b67aa8194",
+      "name": "Association",
+      "source": "id-ec9bb37b05cf404083f664c09ef9e0e3",
+      "target": "id-12a2ead0b0f94c878206d67ed88598d3"
+    },
+    {
+      "id": "id-1c0d10a644814258b0dfa473b1fcb9d5",
+      "name": "Association",
+      "source": "id-c800427900ba463ca848ef8bb7d2a4f6",
+      "target": "id-01bfbb4d5c7b481590a468e651dff4f7"
+    },
+    {
+      "id": "id-842ab759c625477d992aa392cb99f915",
+      "name": "Association",
+      "source": "id-01bfbb4d5c7b481590a468e651dff4f7",
+      "target": "id-a40637c9d28c4d6b8d0ed4c42782d52c"
+    },
+    {
+      "id": "id-894816325f0043d292d887876e44b9b5",
+      "name": "Association",
+      "source": "id-a40637c9d28c4d6b8d0ed4c42782d52c",
+      "target": "id-620cb1e8b0b447b793dd8c6fd9885c2f"
+    },
+    {
+      "id": "id-d964a617c3814a10bd385635c05909c5",
+      "name": "Association",
+      "source": "id-6569e5c79aa54721846aaf1fcc08868a",
+      "target": "id-0a824bb853924ebd889becccbca3deae"
+    },
+    {
+      "id": "id-a39662e8069243ee8450ce697e191850",
+      "name": "Association",
+      "source": "id-0a824bb853924ebd889becccbca3deae",
+      "target": "id-6e4c0e1d65314af288af75dc4c5f9a57"
+    },
+    {
+      "id": "id-2a590574ee5b4cc18f5c5883eafb3487",
+      "name": "Association",
+      "source": "id-6e4c0e1d65314af288af75dc4c5f9a57",
+      "target": "id-86c336ab713347258c0beb0c4c1df04d"
+    },
+    {
+      "id": "id-04a241d86dd841328781f95d4eba3c35",
+      "name": "Association",
+      "source": "id-86c336ab713347258c0beb0c4c1df04d",
+      "target": "id-fbd55d047a2943d69ed33b4ed59e5ec6"
+    },
+    {
+      "id": "id-00a5df86c3e0414b935fedf0785b7a7e",
+      "name": "Flow",
+      "source": "id-e65653ea5b374651aba698a1cf120a02",
+      "target": "id-12a2ead0b0f94c878206d67ed88598d3"
+    },
+    {
+      "id": "id-1ceb753178174b2f9ea0ea3ded7c5692",
+      "name": "Association",
+      "source": "id-12a2ead0b0f94c878206d67ed88598d3",
+      "target": "id-3fb76c6d3b134c9b8d03a95b847040ea"
+    },
+    {
+      "id": "id-98a14020e78d41329b135886aae8448f",
+      "name": "Flow",
+      "source": "id-35e05b611b324483a8ddd2a924c87e1d",
+      "target": "id-ec9bb37b05cf404083f664c09ef9e0e3"
+    },
+    {
+      "id": "id-719708232fcb460cb793daaa32bdfc83",
+      "name": "Association",
+      "source": "id-ec9bb37b05cf404083f664c09ef9e0e3",
+      "target": "id-01bfbb4d5c7b481590a468e651dff4f7"
+    },
+    {
+      "id": "id-3023686f481b4586908b2f906e355d03",
+      "name": "Composition",
+      "source": "id-69b26e6afeaf4703b753850d91ec4181",
+      "target": "id-01bfbb4d5c7b481590a468e651dff4f7"
+    },
+    {
+      "id": "id-30ad5142c84943279ed435b94a588767",
+      "name": "Composition",
+      "source": "id-69b26e6afeaf4703b753850d91ec4181",
+      "target": "id-a40637c9d28c4d6b8d0ed4c42782d52c"
+    },
+    {
+      "id": "id-f017e4e519e34121b1c99aecf6a97e80",
+      "name": "Composition",
+      "source": "id-69b26e6afeaf4703b753850d91ec4181",
+      "target": "id-620cb1e8b0b447b793dd8c6fd9885c2f"
+    },
+    {
+      "id": "id-8e2df40200c8429fb2463570e398f241",
+      "name": "Flow",
+      "source": "id-35e05b611b324483a8ddd2a924c87e1d",
+      "target": "id-69b26e6afeaf4703b753850d91ec4181"
+    },
+    {
+      "id": "id-6d5a05c573f44c2f804169299f190e1d",
+      "name": "Association",
+      "source": "id-c800427900ba463ca848ef8bb7d2a4f6",
+      "target": "id-69b26e6afeaf4703b753850d91ec4181"
+    },
+    {
+      "id": "id-59677b0a58504d21a3fae49c357c8338",
+      "name": "Composition",
+      "source": "id-0876f93386f34ca4aa048c4d1a981eed",
+      "target": "id-0a824bb853924ebd889becccbca3deae"
+    },
+    {
+      "id": "id-ee3a33be6ad545e3b99f4598e4d4aeaa",
+      "name": "Composition",
+      "source": "id-0876f93386f34ca4aa048c4d1a981eed",
+      "target": "id-6e4c0e1d65314af288af75dc4c5f9a57"
+    },
+    {
+      "id": "id-98ac98ca4d6242db987f906dde740427",
+      "name": "Composition",
+      "source": "id-0876f93386f34ca4aa048c4d1a981eed",
+      "target": "id-86c336ab713347258c0beb0c4c1df04d"
+    },
+    {
+      "id": "id-af6b05234f7d473b8dcccbdeb9609574",
+      "name": "Composition",
+      "source": "id-0876f93386f34ca4aa048c4d1a981eed",
+      "target": "id-fbd55d047a2943d69ed33b4ed59e5ec6"
+    },
+    {
+      "id": "id-5cd02dbe756d4225b895f748b7bc1426",
+      "name": "Association",
+      "source": "id-6569e5c79aa54721846aaf1fcc08868a",
+      "target": "id-0876f93386f34ca4aa048c4d1a981eed"
+    }
+  ],
+  "generalizations": []
+}

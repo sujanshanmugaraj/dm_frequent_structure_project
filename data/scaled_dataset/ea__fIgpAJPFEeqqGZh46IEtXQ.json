@@ -1,0 +1,214 @@
+{
+  "model_id": "ea__fIgpAJPFEeqqGZh46IEtXQ",
+  "classes": [
+    {
+      "id": "_rylRIHXzEDigMZl-0W2hnw",
+      "name": "QDF"
+    },
+    {
+      "id": "_tIVjIHXzEDigMZl-0W2hnw",
+      "name": "0.Administration"
+    },
+    {
+      "id": "_vwAwAXXzEDigMZl-0W2hnw",
+      "name": "1.Cliente"
+    },
+    {
+      "id": "_zznIUXXzEDigMZl-0W2hnw",
+      "name": "4.Mart"
+    },
+    {
+      "id": "_NM99QXX0EDigMZl-0W2hnw",
+      "name": "3.Include"
+    },
+    {
+      "id": "_Yn03AXX0EDigMZl-0W2hnw",
+      "name": "6.Custom"
+    },
+    {
+      "id": "_aH_pQXX0EDigMZl-0W2hnw",
+      "name": "7.Module"
+    },
+    {
+      "id": "_qhJpAXX0EDigMZl-0W2hnw",
+      "name": "6.Script"
+    },
+    {
+      "id": "_3XebMHX0EDigMZl-0W2hnw",
+      "name": "DocumentAnalyzer Batch"
+    },
+    {
+      "id": "_I9108HX1EDigMZl-0W2hnw",
+      "name": "Core_DocumentAnalyzer"
+    },
+    {
+      "id": "_LG6aQXX1EDigMZl-0W2hnw",
+      "name": "DocumentAnalyzerV3.9"
+    },
+    {
+      "id": "_oNlOcHX1EDigMZl-0W2hnw",
+      "name": "1.Application"
+    },
+    {
+      "id": "_u-BngXX1EDigMZl-0W2hnw",
+      "name": "3.Include"
+    },
+    {
+      "id": "_yn8UgXX1EDigMZl-0W2hnw",
+      "name": "6.Custom"
+    },
+    {
+      "id": "_0TvH8XX1EDigMZl-0W2hnw",
+      "name": "7.Module"
+    },
+    {
+      "id": "_sT4gAHX2EDigMZl-0W2hnw",
+      "name": "7.Export"
+    },
+    {
+      "id": "_yYo3wXX2EDigMZl-0W2hnw",
+      "name": "QvwResultado"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_tI3HkHXzEDigMZl-0W2hnw",
+      "name": "Composition",
+      "source": "_rylRIHXzEDigMZl-0W2hnw",
+      "target": "_tIVjIHXzEDigMZl-0W2hnw"
+    },
+    {
+      "id": "_vwBXE3XzEDigMZl-0W2hnw",
+      "name": "Composition",
+      "source": "_rylRIHXzEDigMZl-0W2hnw",
+      "target": "_vwAwAXXzEDigMZl-0W2hnw"
+    },
+    {
+      "id": "_zznvZXXzEDigMZl-0W2hnw",
+      "name": "Composition",
+      "source": "_tIVjIHXzEDigMZl-0W2hnw",
+      "target": "_zznIUXXzEDigMZl-0W2hnw"
+    },
+    {
+      "id": "_NM_LY3X0EDigMZl-0W2hnw",
+      "name": "Composition",
+      "source": "_tIVjIHXzEDigMZl-0W2hnw",
+      "target": "_NM99QXX0EDigMZl-0W2hnw"
+    },
+    {
+      "id": "_Yn3TQHX0EDigMZl-0W2hnw",
+      "name": "Composition",
+      "source": "_NM99QXX0EDigMZl-0W2hnw",
+      "target": "_Yn03AXX0EDigMZl-0W2hnw"
+    },
+    {
+      "id": "_aIA3ZnX0EDigMZl-0W2hnw",
+      "name": "Composition",
+      "source": "_NM99QXX0EDigMZl-0W2hnw",
+      "target": "_aH_pQXX0EDigMZl-0W2hnw"
+    },
+    {
+      "id": "_lrs9AnX0EDigMZl-0W2hnw",
+      "name": "Composition",
+      "source": "_zznIUXXzEDigMZl-0W2hnw",
+      "target": "_NM99QXX0EDigMZl-0W2hnw"
+    },
+    {
+      "id": "_qhK3IXX0EDigMZl-0W2hnw",
+      "name": "Composition",
+      "source": "_tIVjIHXzEDigMZl-0W2hnw",
+      "target": "_qhJpAXX0EDigMZl-0W2hnw"
+    },
+    {
+      "id": "_3XfpUnX0EDigMZl-0W2hnw",
+      "name": "Composition",
+      "source": "_qhJpAXX0EDigMZl-0W2hnw",
+      "target": "_3XebMHX0EDigMZl-0W2hnw"
+    },
+    {
+      "id": "_I95fUHX1EDigMZl-0W2hnw",
+      "name": "Composition",
+      "source": "_zznIUXXzEDigMZl-0W2hnw",
+      "target": "_I9108HX1EDigMZl-0W2hnw"
+    },
+    {
+      "id": "_LG7oa3X1EDigMZl-0W2hnw",
+      "name": "Composition",
+      "source": "_zznIUXXzEDigMZl-0W2hnw",
+      "target": "_LG6aQXX1EDigMZl-0W2hnw"
+    },
+    {
+      "id": "_VwvfsXX1EDigMZl-0W2hnw",
+      "name": "Flow",
+      "source": "_I9108HX1EDigMZl-0W2hnw",
+      "target": "_3XebMHX0EDigMZl-0W2hnw"
+    },
+    {
+      "id": "_WOo8oXX1EDigMZl-0W2hnw",
+      "name": "Triggering",
+      "source": "_3XebMHX0EDigMZl-0W2hnw",
+      "target": "_LG6aQXX1EDigMZl-0W2hnw"
+    },
+    {
+      "id": "_oNo40HX1EDigMZl-0W2hnw",
+      "name": "Composition",
+      "source": "_vwAwAXXzEDigMZl-0W2hnw",
+      "target": "_oNlOcHX1EDigMZl-0W2hnw"
+    },
+    {
+      "id": "_u-EDxHX1EDigMZl-0W2hnw",
+      "name": "Composition",
+      "source": "_vwAwAXXzEDigMZl-0W2hnw",
+      "target": "_u-BngXX1EDigMZl-0W2hnw"
+    },
+    {
+      "id": "_yn-Js3X1EDigMZl-0W2hnw",
+      "name": "Composition",
+      "source": "_u-BngXX1EDigMZl-0W2hnw",
+      "target": "_yn8UgXX1EDigMZl-0W2hnw"
+    },
+    {
+      "id": "_0Tw9JXX1EDigMZl-0W2hnw",
+      "name": "Composition",
+      "source": "_u-BngXX1EDigMZl-0W2hnw",
+      "target": "_0TvH8XX1EDigMZl-0W2hnw"
+    },
+    {
+      "id": "__Xd7IHX1EDigMZl-0W2hnw",
+      "name": "Composition",
+      "source": "_oNlOcHX1EDigMZl-0W2hnw",
+      "target": "_u-BngXX1EDigMZl-0W2hnw"
+    },
+    {
+      "id": "_MXHoc3X2EDigMZl-0W2hnw",
+      "name": "Flow",
+      "source": "_LG6aQXX1EDigMZl-0W2hnw",
+      "target": "_oNlOcHX1EDigMZl-0W2hnw"
+    },
+    {
+      "id": "_egGnEHX2EDigMZl-0W2hnw",
+      "name": "Aggregation",
+      "source": "_LG6aQXX1EDigMZl-0W2hnw",
+      "target": "_0TvH8XX1EDigMZl-0W2hnw"
+    },
+    {
+      "id": "_sT68SHX2EDigMZl-0W2hnw",
+      "name": "Composition",
+      "source": "_tIVjIHXzEDigMZl-0W2hnw",
+      "target": "_sT4gAHX2EDigMZl-0W2hnw"
+    },
+    {
+      "id": "_yYrUAHX2EDigMZl-0W2hnw",
+      "name": "Composition",
+      "source": "_sT4gAHX2EDigMZl-0W2hnw",
+      "target": "_yYo3wXX2EDigMZl-0W2hnw"
+    },
+    {
+      "id": "_4_J4wnX2EDigMZl-0W2hnw",
+      "name": "Realization",
+      "source": "_LG6aQXX1EDigMZl-0W2hnw",
+      "target": "_yYo3wXX2EDigMZl-0W2hnw"
+    }
+  ],
+  "generalizations": []
+}

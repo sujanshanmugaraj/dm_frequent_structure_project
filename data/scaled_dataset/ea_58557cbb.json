@@ -1,0 +1,711 @@
+{
+  "model_id": "ea_58557cbb",
+  "classes": [
+    {
+      "id": "404ce690",
+      "name": "\u0420\u0430\u0441\u043f\u043e\u0440\u044f\u0434\u0435\u043d\u0438\u0435 \u043e \u0441\u0442\u043e\u0438\u043c\u043e\u0441\u0442\u0438 \u043e\u0431\u0443\u0447\u0435\u043d\u0438\u044f"
+    },
+    {
+      "id": "d82ac8e0",
+      "name": "\u0421\u043e\u0437\u0434\u0430\u043d\u0438\u0435 \u0446\u0435\u043d\u044b \u0434\u043b\u044f \u044d\u043b\u0435\u043c\u0435\u043d\u0442\u0430 \u0440\u0435\u0435\u0441\u0442\u0440\u0430"
+    },
+    {
+      "id": "a93de3a1",
+      "name": "\u0417\u0430\u043f\u043e\u043b\u043d\u0435\u043d\u0438\u0435 \u0432\u0430\u0440\u0438\u0430\u043d\u0442\u043e\u0432 \u0446\u0435\u043d\u044b \u0434\u043b\u044f \u044d\u043b\u0435\u043c\u0435\u043d\u0442\u0430 \u0440\u0435\u0435\u0441\u0442\u0440\u0430"
+    },
+    {
+      "id": "da44bbf8",
+      "name": "\u041f\u0443\u0431\u043b\u0438\u043a\u0430\u0446\u0438\u044f \u0446\u0435\u043d\u044b \u0434\u043b\u044f \u044d\u043b\u0435\u043c\u0435\u043d\u0442\u0430 \u0440\u0435\u0435\u0441\u0442\u0440\u0430"
+    },
+    {
+      "id": "8c044888",
+      "name": "\u0423\u043a\u0430\u0437\u0430\u043d\u0438\u0435 \u0446\u0435\u043d\u044b \u0434\u043b\u044f \u044d\u043b\u0435\u043c\u0435\u043d\u0442\u0430 \u0440\u0435\u0435\u0441\u0442\u0440\u0430"
+    },
+    {
+      "id": "46c463a6",
+      "name": "\u0423\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043d\u043d\u044b\u0435 \u0446\u0435\u043d\u044b \u0434\u043b\u044f \u0443\u0447\u0435\u0431\u043d\u044b\u0445 \u0435\u0434\u0438\u043d\u0438\u0446"
+    },
+    {
+      "id": "2df2c3ca",
+      "name": "\u0423\u043a\u0430\u0437\u0430\u043d\u0438\u0435 \u0446\u0435\u043d\u044b \u0434\u043b\u044f \u0423\u041f(\u0432)"
+    },
+    {
+      "id": "31de5b9f",
+      "name": "\u0421\u043e\u0437\u0434\u0430\u043d\u0438\u0435 \u0446\u0435\u043d\u044b \u0434\u043b\u044f \u0431\u043b\u043e\u043a\u0430 \u0423\u041f(\u0432)"
+    },
+    {
+      "id": "551d25a5",
+      "name": "\u0417\u0430\u043f\u043e\u043b\u043d\u0435\u043d\u0438\u0435 \u0432\u0430\u0440\u0438\u0430\u043d\u0442\u043e\u0432 \u0446\u0435\u043d\u044b \u0434\u043b\u044f \u0423\u041f(\u0432)"
+    },
+    {
+      "id": "004fe59d",
+      "name": "\u0420\u0430\u0441\u0441\u0447\u0435\u0442 \u0441\u0442\u043e\u0438\u043c\u043e\u0441\u0442\u0438 \u0431\u043b\u043e\u043a\u0430 \u0423\u041f(\u0432)"
+    },
+    {
+      "id": "24a5bb1e",
+      "name": "\u041f\u0443\u0431\u043b\u0438\u043a\u0430\u0446\u0438\u044f \u0446\u0435\u043d\u044b \u0434\u043b\u044f \u0431\u043b\u043e\u043a\u043e\u0432 \u0423\u041f(\u0432)"
+    },
+    {
+      "id": "789c3fb7",
+      "name": "\u0426\u0435\u043d\u0430 \u044d\u043b\u0435\u043c\u0435\u043d\u0442\u0430 \u0440\u0435\u0435\u0441\u0442\u0440\u0430"
+    },
+    {
+      "id": "9c9a8eec",
+      "name": "\u0420\u0430\u0441\u043f\u043e\u0440\u044f\u0436\u0435\u043d\u0438\u0435 \u043e \u0441\u0442\u043e\u0438\u043c\u043e\u0441\u0442\u0438"
+    },
+    {
+      "id": "5f87b5b1",
+      "name": "\u0426\u0435\u043d\u0430 \u0431\u043b\u043e\u043a\u0430 \u0423\u041f(\u0432)"
+    },
+    {
+      "id": "5c4a0c8b",
+      "name": "\u043d\u0430\u0441\u0442\u0440\u043e\u0439\u043a\u0430 \u043c\u043e\u0434\u0443\u043b\u044f"
+    },
+    {
+      "id": "b0005fe9",
+      "name": "\u041e\u0442\u0432\u0435\u0442\u0441\u0442\u0432\u0435\u043d\u043d\u044b\u0439 \u0437\u0430 \u0446\u0435\u043d\u044b"
+    },
+    {
+      "id": "69f48f2a",
+      "name": "\u0432\u043d\u0435\u0434\u0440\u0435\u043d\u0435\u0446"
+    },
+    {
+      "id": "abd4c93f",
+      "name": "\u0432\u0432\u043e\u0434 \u0446\u0435\u043d \u0432 \u0441\u0438\u0441\u0442\u0435\u043c\u0443"
+    },
+    {
+      "id": "65c3abc4",
+      "name": "\u0432\u0432\u043e\u0434 \u0446\u0435\u043d"
+    },
+    {
+      "id": "d8fbfc30",
+      "name": "\u043a\u0430\u0442\u0435\u0433\u043e\u0440\u0438\u044f \u0446\u0435\u043d\u044b"
+    },
+    {
+      "id": "1186c24e",
+      "name": "\u0441\u0435\u0442\u043a\u0430 \u043e\u043f\u043b\u0430\u0442"
+    },
+    {
+      "id": "53d89924",
+      "name": "\u0411\u043b\u043e\u043a \u0443\u0447\u0435\u0431\u043d\u043e\u0433\u043e \u043f\u043b\u0430\u043d\u0430"
+    },
+    {
+      "id": "532ab0ed",
+      "name": "\u042d\u043b\u0435\u043c\u0435\u043d\u0442 \u0440\u0435\u0435\u0441\u0442\u0440\u0430"
+    },
+    {
+      "id": "b513001c",
+      "name": "\u041f\u0435\u0440\u0438\u043e\u0434 \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u044f \u0446\u0435\u043d\u044b \u0434\u043b\u044f \u044d\u043b\u0435\u043c\u0435\u043d\u0442\u0430 \u0440\u0435\u0435\u0441\u0442\u0440\u0430"
+    },
+    {
+      "id": "cc34f57c",
+      "name": "\u0446\u0435\u043d\u0430"
+    },
+    {
+      "id": "56b398a2",
+      "name": "\u0426\u0435\u043d\u0430 \u043d\u0430 \u044d\u043b\u0435\u043c\u0435\u043d\u0442 \u0440\u0435\u0435\u0441\u0442\u0440\u0430"
+    },
+    {
+      "id": "3e76ec73",
+      "name": "\u041f\u0435\u0440\u0438\u043e\u0434 \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u044f \u0446\u0435\u043d\u044b \u0434\u043b\u044f \u0423\u041f(\u0432)"
+    },
+    {
+      "id": "592c5b19",
+      "name": "\u0426\u0435\u043d\u0430 \u0434\u043b\u044f \u0431\u043b\u043e\u043a\u0430 \u0423\u041f(\u0432) (\u043d\u0430 \u043a\u0430\u0442\u0435\u0433\u043e\u0440\u0438\u0438 \u0438 \u0441\u0435\u0442\u043a\u0438)"
+    },
+    {
+      "id": "a3962039",
+      "name": "\u043a\u0430\u0440\u0442\u043e\u0447\u043a\u0430 \u0446\u0435\u043d\u044b"
+    },
+    {
+      "id": "c4fa987d",
+      "name": "\u0417\u0430\u0434\u0430\u043d\u0438\u0435 \u0446\u0435\u043d\u0430 \u0434\u043b\u044f \u0423\u041f"
+    },
+    {
+      "id": "3669089a",
+      "name": "\u0423\u043a\u0430\u0437\u0430\u043d\u0438\u0435 \u0446\u0435\u043d\u044b \u0432 \u0423\u041f"
+    },
+    {
+      "id": "9ce6710e",
+      "name": "\u0420\u0430\u0441\u0447\u0435\u0442 \u0441\u0442\u043e\u0438\u043c\u043e\u0441\u0442\u0438 \u0431\u043b\u043e\u043a\u0430 \u0423\u041f"
+    },
+    {
+      "id": "85f99f1a",
+      "name": "\u041d\u0430\u0441\u0442\u0440\u043e\u0439\u043a\u0430 \u0441\u043f\u0440\u0430\u0432\u043e\u0447\u043d\u0438\u043a\u043e\u0432"
+    },
+    {
+      "id": "71cd5feb",
+      "name": "\u0412\u043a\u043b\u0430\u0434\u043a\u0430 \u00ab\u0446\u0435\u043d\u0430\u00bb \u0432 \u0423\u041f(\u0432)"
+    },
+    {
+      "id": "8aab040b",
+      "name": "Data Object"
+    },
+    {
+      "id": "3fe7b298",
+      "name": "Application Service"
+    },
+    {
+      "id": "e9132f09",
+      "name": "\u0441\u043f\u0438\u0441\u043e\u043a \u0446\u0435\u043d"
+    },
+    {
+      "id": "f5cf1dce",
+      "name": "\u0412\u043a\u043b\u0430\u0434\u043a\u0430 \u00ab\u0446\u0435\u043d\u0430\u00bb \u0432 \u044d\u043b\u0435\u043c\u0435\u043d\u0442\u0435 \u0440\u0435\u0435\u0441\u0442\u0440\u0430"
+    },
+    {
+      "id": "c920aab3",
+      "name": "\u0421\u043f\u0438\u0441\u043e\u043a \u043f\u0435\u0440\u0438\u043e\u0434\u043e\u0432"
+    },
+    {
+      "id": "9f644131",
+      "name": "Data Object"
+    },
+    {
+      "id": "3f325fe2",
+      "name": "\u041a\u0430\u0442\u043e\u0440\u0447\u043a\u0430 \u0446\u0435\u043d\u044b"
+    },
+    {
+      "id": "58e57eac",
+      "name": "\u0412\u0432\u043e\u0434 \u0446\u0435\u043d \u043f\u043e \u044d\u043b\u0435\u043c\u0435\u043d\u0442\u0430\u043c \u0440\u0435\u0435\u0441\u0442\u0440\u0430"
+    },
+    {
+      "id": "b91ee196",
+      "name": "\u0412\u0432\u043e\u0434 \u0446\u0435\u043d \u043f\u043e \u0423\u041f(\u0432)"
+    },
+    {
+      "id": "3210fd24",
+      "name": "\u042d\u043b\u0435\u043c\u0435\u043d\u0442, \u043e\u0431\u043b\u0430\u0434\u0430\u044e\u0449\u0438\u0439 \u0446\u0435\u043d\u043e\u0439"
+    },
+    {
+      "id": "b60e8ab6",
+      "name": "\u041f\u0435\u0440\u0438\u043e\u0434 \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u044f \u0446\u0435\u043d\u044b"
+    },
+    {
+      "id": "f6b18a11",
+      "name": "\u0412\u0430\u0440\u0438\u0430\u043d\u0442 \u0446\u0435\u043d\u044b"
+    },
+    {
+      "id": "0acb8d6e",
+      "name": "\u042d\u043b\u0435\u043c\u0435\u043d\u0442 \u0446\u0435\u043d\u044b"
+    },
+    {
+      "id": "374cd45f",
+      "name": "\u0426\u0435\u043d\u0430"
+    },
+    {
+      "id": "6252d638",
+      "name": "Application Interface"
+    },
+    {
+      "id": "860b14b7",
+      "name": "Data Object"
+    },
+    {
+      "id": "6a316aca",
+      "name": "\u041f\u0430\u0441\u0447\u0435\u0442 \u0441\u0442\u043e\u0438\u043c\u043e\u0441\u0442\u0438 \u0431\u043b\u043e\u043a\u0430 \u0423\u041f(\u0432)"
+    },
+    {
+      "id": "5177f853",
+      "name": "\u0426\u0435\u043d\u0430 \u0431\u043b\u043e\u043a\u0430 \u0423\u041f(\u0432)"
+    },
+    {
+      "id": "4158e3bb",
+      "name": "\u0426\u0435\u043d\u0430 \u044d\u043b\u0435\u043c\u0435\u043d\u0442\u0430 \u0440\u0435\u0435\u0441\u0442\u0440\u0430"
+    },
+    {
+      "id": "c545055c",
+      "name": "\u0411\u043b\u043e\u043a \u0423\u041f(\u0432)"
+    },
+    {
+      "id": "c4c39601",
+      "name": "\u043d\u0430\u0441\u0442\u0440\u043e\u0439\u043a\u0438 \u043c\u043e\u0434\u0443\u043b\u044f"
+    },
+    {
+      "id": "e3d08397",
+      "name": "\u043b\u043e\u0433\u0438\u043a\u0430 \u0440\u0430\u0431\u043e\u0442\u044b \u0441\u0435\u0442\u043e\u043a"
+    },
+    {
+      "id": "78b6f6f5",
+      "name": "\u0421\u043f\u0438\u0441\u043e\u043a \u0446\u0435\u043d \u044d\u043b\u0435\u043c\u0435\u043d\u0430, \u043e\u0431\u043b\u0430\u0434\u0430\u044e\u0449\u0435\u0433\u043e \u0446\u0435\u043d\u043e\u0439"
+    },
+    {
+      "id": "2507f24b",
+      "name": "\u0412\u043a\u043b\u0430\u0434\u043a\u0430 \u00ab\u0426\u0435\u043d\u0430\u00bb \u043d\u0430 \u044d\u043b\u0435\u043c\u0435\u043d\u0442\u0435 \u0440\u0435\u0435\u0441\u0442\u0440\u0430"
+    },
+    {
+      "id": "80621cab",
+      "name": "\u0421\u043f\u0438\u0441\u043e\u043a \u0443\u0447\u0435\u0431\u043d\u044b\u0445 \u0435\u0434\u0438\u043d\u0438\u0446 \u043d\u0430 \u0432\u043a\u043b\u0430\u0434\u043a\u0435 \u00ab\u0426\u0435\u043d\u0430\u00bb \u043d\u0430 \u0423\u041f(\u0432)"
+    },
+    {
+      "id": "dc81fe16",
+      "name": "Data Object"
+    },
+    {
+      "id": "96bc126e",
+      "name": "\u0421\u043f\u0438\u0441\u043e\u043a \u0446\u0435\u043d \u043d\u0430 \u0431\u043b\u043e\u043a \u0423\u041f(\u0432)"
+    },
+    {
+      "id": "97b23803",
+      "name": "\u043a\u0430\u0440\u0442\u043e\u0447\u043a\u0430 \u0446\u0435\u043d\u044b"
+    },
+    {
+      "id": "c29759ce",
+      "name": "\u0424\u043e\u0440\u043c\u0430 \u0434\u043e\u0431./\u0440\u0435\u0434. \u043f\u0435\u0440\u0438\u043e\u0434\u0430 \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u044f \u0446\u0435\u043d\u044b"
+    },
+    {
+      "id": "7068757d",
+      "name": "Data Object"
+    },
+    {
+      "id": "94bfaffe",
+      "name": "\u0424\u043e\u0440\u043c\u0430 \u0434\u043e\u0431./\u0440\u0435\u0434. \u0432\u0430\u0440\u0438\u0430\u043d\u0442\u0430 \u0446\u0435\u043d\u044b"
+    },
+    {
+      "id": "19140866",
+      "name": "\u041a\u0430\u0440\u0442\u043e\u0447\u043a\u0430 \u0432\u0430\u0440\u0438\u0430\u043d\u0442\u0430 \u0446\u0435\u043d\u044b"
+    },
+    {
+      "id": "11380b4e",
+      "name": "\u041a\u043d\u043e\u043f\u043a\u0430 \u00ab\u0440\u0430\u0441\u0441\u0447\u0438\u0442\u0430\u0442\u044c\u00bb \u0434\u043b\u044f \u0431\u043b\u043e\u043a\u0430 \u0423\u041f(\u0432) "
+    },
+    {
+      "id": "88bfc62f",
+      "name": "CRUD \u0446\u0435\u043d\u044b"
+    },
+    {
+      "id": "69395aaa",
+      "name": ""
+    },
+    {
+      "id": "e97f6977",
+      "name": "\u0421\u043f\u0440\u0430\u0432\u043e\u0447\u043d\u0438\u043a \u043a\u0430\u0442\u0435\u0433\u043e\u0440\u0438\u0439 \u0446\u0435\u043d"
+    }
+  ],
+  "associations": [
+    {
+      "id": "319241f9",
+      "name": "Composition",
+      "source": "8c044888",
+      "target": "a93de3a1"
+    },
+    {
+      "id": "4c398ebe",
+      "name": "Composition",
+      "source": "8c044888",
+      "target": "da44bbf8"
+    },
+    {
+      "id": "8b267a1d",
+      "name": "Composition",
+      "source": "8c044888",
+      "target": "d82ac8e0"
+    },
+    {
+      "id": "bfc1cf6c",
+      "name": "Association",
+      "source": "404ce690",
+      "target": "46c463a6"
+    },
+    {
+      "id": "5d356247",
+      "name": "Composition",
+      "source": "2df2c3ca",
+      "target": "31de5b9f"
+    },
+    {
+      "id": "29e9f5af",
+      "name": "Composition",
+      "source": "2df2c3ca",
+      "target": "551d25a5"
+    },
+    {
+      "id": "1c032e97",
+      "name": "Composition",
+      "source": "2df2c3ca",
+      "target": "004fe59d"
+    },
+    {
+      "id": "9432d609",
+      "name": "Composition",
+      "source": "2df2c3ca",
+      "target": "24a5bb1e"
+    },
+    {
+      "id": "46eedc1a",
+      "name": "Flow",
+      "source": "d82ac8e0",
+      "target": "a93de3a1"
+    },
+    {
+      "id": "19dd5d1f",
+      "name": "Flow",
+      "source": "a93de3a1",
+      "target": "da44bbf8"
+    },
+    {
+      "id": "29647b89",
+      "name": "Flow",
+      "source": "31de5b9f",
+      "target": "004fe59d"
+    },
+    {
+      "id": "9d253433",
+      "name": "Flow",
+      "source": "004fe59d",
+      "target": "551d25a5"
+    },
+    {
+      "id": "9524e2c6",
+      "name": "Flow",
+      "source": "551d25a5",
+      "target": "24a5bb1e"
+    },
+    {
+      "id": "cf5aa79c",
+      "name": "Serving",
+      "source": "58e57eac",
+      "target": "8c044888"
+    },
+    {
+      "id": "a84c5766",
+      "name": "Serving",
+      "source": "b91ee196",
+      "target": "2df2c3ca"
+    },
+    {
+      "id": "ad7e81df",
+      "name": "Composition",
+      "source": "f6b18a11",
+      "target": "0acb8d6e"
+    },
+    {
+      "id": "c6f78197",
+      "name": "Composition",
+      "source": "b60e8ab6",
+      "target": "f6b18a11"
+    },
+    {
+      "id": "af0746ba",
+      "name": "Association",
+      "source": "b60e8ab6",
+      "target": "3210fd24"
+    },
+    {
+      "id": "b3fc27de",
+      "name": "Composition",
+      "source": "374cd45f",
+      "target": "b60e8ab6"
+    },
+    {
+      "id": "49e353f1",
+      "name": "Composition",
+      "source": "374cd45f",
+      "target": "f6b18a11"
+    },
+    {
+      "id": "983adc25",
+      "name": "Realization",
+      "source": "4158e3bb",
+      "target": "789c3fb7"
+    },
+    {
+      "id": "71cf2478",
+      "name": "Access",
+      "source": "8c044888",
+      "target": "789c3fb7"
+    },
+    {
+      "id": "9e30c02b",
+      "name": "Access",
+      "source": "58e57eac",
+      "target": "4158e3bb"
+    },
+    {
+      "id": "11c6a40e",
+      "name": "Realization",
+      "source": "9c9a8eec",
+      "target": "46c463a6"
+    },
+    {
+      "id": "2d980c9c",
+      "name": "Access",
+      "source": "2df2c3ca",
+      "target": "5f87b5b1"
+    },
+    {
+      "id": "a589df64",
+      "name": "Realization",
+      "source": "5177f853",
+      "target": "5f87b5b1"
+    },
+    {
+      "id": "e93ceb4c",
+      "name": "Access",
+      "source": "b91ee196",
+      "target": "5177f853"
+    },
+    {
+      "id": "a7994594",
+      "name": "Serving",
+      "source": "6a316aca",
+      "target": "004fe59d"
+    },
+    {
+      "id": "c12a7a9a",
+      "name": "Access",
+      "source": "6a316aca",
+      "target": "4158e3bb"
+    },
+    {
+      "id": "a552f7fd",
+      "name": "Composition",
+      "source": "b91ee196",
+      "target": "6a316aca"
+    },
+    {
+      "id": "eb366a58",
+      "name": "Association",
+      "source": "4158e3bb",
+      "target": "532ab0ed"
+    },
+    {
+      "id": "aded1427",
+      "name": "Association",
+      "source": "5177f853",
+      "target": "c545055c"
+    },
+    {
+      "id": "246b7cdf",
+      "name": "Access",
+      "source": "c4c39601",
+      "target": "d8fbfc30"
+    },
+    {
+      "id": "b6e1f017",
+      "name": "Serving",
+      "source": "c4c39601",
+      "target": "5c4a0c8b"
+    },
+    {
+      "id": "c5b87441",
+      "name": "Access",
+      "source": "e3d08397",
+      "target": "1186c24e"
+    },
+    {
+      "id": "a8d22dde",
+      "name": "Association",
+      "source": "f6b18a11",
+      "target": "d8fbfc30"
+    },
+    {
+      "id": "90ffaab1",
+      "name": "Association",
+      "source": "f6b18a11",
+      "target": "1186c24e"
+    },
+    {
+      "id": "025b9e7f",
+      "name": "Assignment",
+      "source": "69f48f2a",
+      "target": "5c4a0c8b"
+    },
+    {
+      "id": "9c87e259",
+      "name": "Assignment",
+      "source": "b0005fe9",
+      "target": "abd4c93f"
+    },
+    {
+      "id": "cb235f11",
+      "name": "Composition",
+      "source": "abd4c93f",
+      "target": "2df2c3ca"
+    },
+    {
+      "id": "390724b4",
+      "name": "Composition",
+      "source": "abd4c93f",
+      "target": "8c044888"
+    },
+    {
+      "id": "9ed87e7f",
+      "name": "Flow",
+      "source": "5c4a0c8b",
+      "target": "abd4c93f"
+    },
+    {
+      "id": "ae184bdd",
+      "name": "Flow",
+      "source": "8c044888",
+      "target": "2df2c3ca"
+    },
+    {
+      "id": "78def75e",
+      "name": "Triggering",
+      "source": "404ce690",
+      "target": "abd4c93f"
+    },
+    {
+      "id": "bb22b35a",
+      "name": "Access",
+      "source": "abd4c93f",
+      "target": "46c463a6"
+    },
+    {
+      "id": "7cbd64cc",
+      "name": "Aggregation",
+      "source": "2507f24b",
+      "target": "78b6f6f5"
+    },
+    {
+      "id": "63742736",
+      "name": "Aggregation",
+      "source": "96bc126e",
+      "target": "78b6f6f5"
+    },
+    {
+      "id": "6dcf7033",
+      "name": "Serving",
+      "source": "2507f24b",
+      "target": "58e57eac"
+    },
+    {
+      "id": "8a075a90",
+      "name": "Serving",
+      "source": "96bc126e",
+      "target": "b91ee196"
+    },
+    {
+      "id": "ce8bd9a2",
+      "name": "Serving",
+      "source": "80621cab",
+      "target": "b91ee196"
+    },
+    {
+      "id": "a3024e8f",
+      "name": "Composition",
+      "source": "80621cab",
+      "target": "11380b4e"
+    },
+    {
+      "id": "28425938",
+      "name": "Serving",
+      "source": "11380b4e",
+      "target": "6a316aca"
+    },
+    {
+      "id": "fae6bc07",
+      "name": "Composition",
+      "source": "88bfc62f",
+      "target": "c29759ce"
+    },
+    {
+      "id": "992e2fee",
+      "name": "Composition",
+      "source": "88bfc62f",
+      "target": "94bfaffe"
+    },
+    {
+      "id": "ff341256",
+      "name": "Composition",
+      "source": "88bfc62f",
+      "target": "19140866"
+    },
+    {
+      "id": "12020a6c",
+      "name": "Serving",
+      "source": "88bfc62f",
+      "target": "b91ee196"
+    },
+    {
+      "id": "75719f4f",
+      "name": "Serving",
+      "source": "88bfc62f",
+      "target": "58e57eac"
+    },
+    {
+      "id": "3858e67a",
+      "name": "Access",
+      "source": "78b6f6f5",
+      "target": "b60e8ab6"
+    },
+    {
+      "id": "0113b9ad",
+      "name": "Access",
+      "source": "c29759ce",
+      "target": "b60e8ab6"
+    },
+    {
+      "id": "a0b8b204",
+      "name": "Aggregation",
+      "source": "78b6f6f5",
+      "target": "c29759ce"
+    },
+    {
+      "id": "f805b1f8",
+      "name": "Access",
+      "source": "94bfaffe",
+      "target": "f6b18a11"
+    },
+    {
+      "id": "ba3d05a1",
+      "name": "Access",
+      "source": "19140866",
+      "target": "f6b18a11"
+    },
+    {
+      "id": "1015e8ca",
+      "name": "Access",
+      "source": "19140866",
+      "target": "0acb8d6e"
+    },
+    {
+      "id": "143c7fdb",
+      "name": "Serving",
+      "source": "e97f6977",
+      "target": "c4c39601"
+    },
+    {
+      "id": "3a6d8fac",
+      "name": "Access",
+      "source": "e97f6977",
+      "target": "d8fbfc30"
+    },
+    {
+      "id": "8d44e768",
+      "name": "Aggregation",
+      "source": "78b6f6f5",
+      "target": "88bfc62f"
+    },
+    {
+      "id": "d674d676",
+      "name": "Aggregation",
+      "source": "80621cab",
+      "target": "96bc126e"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "122de5ca",
+      "child": "4158e3bb",
+      "parent": "374cd45f"
+    },
+    {
+      "id": "7216e44a",
+      "child": "5177f853",
+      "parent": "374cd45f"
+    },
+    {
+      "id": "0cb3616c",
+      "child": "c545055c",
+      "parent": "3210fd24"
+    },
+    {
+      "id": "ccd90ef6",
+      "child": "532ab0ed",
+      "parent": "3210fd24"
+    }
+  ]
+}

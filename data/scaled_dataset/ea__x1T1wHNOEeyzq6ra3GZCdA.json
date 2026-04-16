@@ -1,0 +1,90 @@
+{
+  "model_id": "ea__x1T1wHNOEeyzq6ra3GZCdA",
+  "classes": [
+    {
+      "id": "_BO8bcFV9EDq4aqAZACQ-vw",
+      "name": "Management"
+    },
+    {
+      "id": "_GWrKQFV9EDq4aqAZACQ-vw",
+      "name": "input data(vector<employee>, struct option)"
+    },
+    {
+      "id": "_H0ImwFV9EDq4aqAZACQ-vw",
+      "name": "addEmployee"
+    },
+    {
+      "id": "_IMVrYFV9EDq4aqAZACQ-vw",
+      "name": "searchEmployee"
+    },
+    {
+      "id": "_IlB4MFV9EDq4aqAZACQ-vw",
+      "name": "modifyEmployee"
+    },
+    {
+      "id": "_IlCfQVV9EDq4aqAZACQ-vw",
+      "name": "Product"
+    },
+    {
+      "id": "_I4QWMFV9EDq4aqAZACQ-vw",
+      "name": "deleteEmployee"
+    },
+    {
+      "id": "_I4QWMlV9EDq4aqAZACQ-vw",
+      "name": "Product"
+    },
+    {
+      "id": "_GU5MIFV-EDq4aqAZACQ-vw",
+      "name": "Vector<int> innerSearchEmployee(vector<employee>, struct option)"
+    },
+    {
+      "id": "_PnVn4FV-EDq4aqAZACQ-vw",
+      "name": "Virtual vector<employee>& operation (vector<employee> db, struct option)"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_ldTrEFV9EDq4aqAZACQ-vw",
+      "name": "Realization",
+      "source": "_GWrKQFV9EDq4aqAZACQ-vw",
+      "target": "_BO8bcFV9EDq4aqAZACQ-vw"
+    },
+    {
+      "id": "_QZKtcFV-EDq4aqAZACQ-vw",
+      "name": "Aggregation",
+      "source": "_BO8bcFV9EDq4aqAZACQ-vw",
+      "target": "_PnVn4FV-EDq4aqAZACQ-vw"
+    },
+    {
+      "id": "_TLKT8FV-EDq4aqAZACQ-vw",
+      "name": "Aggregation",
+      "source": "_BO8bcFV9EDq4aqAZACQ-vw",
+      "target": "_GU5MIFV-EDq4aqAZACQ-vw"
+    },
+    {
+      "id": "_Ve2N0FV-EDq4aqAZACQ-vw",
+      "name": "Flow",
+      "source": "_PnVn4FV-EDq4aqAZACQ-vw",
+      "target": "_H0ImwFV9EDq4aqAZACQ-vw"
+    },
+    {
+      "id": "_XgHiAFV-EDq4aqAZACQ-vw",
+      "name": "Flow",
+      "source": "_PnVn4FV-EDq4aqAZACQ-vw",
+      "target": "_IMVrYFV9EDq4aqAZACQ-vw"
+    },
+    {
+      "id": "_cO1T4FV-EDq4aqAZACQ-vw",
+      "name": "Flow",
+      "source": "_PnVn4FV-EDq4aqAZACQ-vw",
+      "target": "_IlB4MFV9EDq4aqAZACQ-vw"
+    },
+    {
+      "id": "_crJccFV-EDq4aqAZACQ-vw",
+      "name": "Flow",
+      "source": "_PnVn4FV-EDq4aqAZACQ-vw",
+      "target": "_I4QWMFV9EDq4aqAZACQ-vw"
+    }
+  ],
+  "generalizations": []
+}

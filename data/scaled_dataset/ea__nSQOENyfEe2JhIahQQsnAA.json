@@ -1,0 +1,166 @@
+{
+  "model_id": "ea__nSQOENyfEe2JhIahQQsnAA",
+  "classes": [
+    {
+      "id": "_nSUfjtyfEe2JhIahQQsnAA",
+      "name": "Management"
+    },
+    {
+      "id": "_nSUfkNyfEe2JhIahQQsnAA",
+      "name": "Productivity"
+    },
+    {
+      "id": "_nSUfktyfEe2JhIahQQsnAA",
+      "name": "COBOT not integrated"
+    },
+    {
+      "id": "_nSUflNyfEe2JhIahQQsnAA",
+      "name": "AGV not integrated"
+    },
+    {
+      "id": "_nSUfltyfEe2JhIahQQsnAA",
+      "name": "Reduce downtime"
+    },
+    {
+      "id": "_nSUfmNyfEe2JhIahQQsnAA",
+      "name": "Customer Satisfaction"
+    },
+    {
+      "id": "_nSUfmtyfEe2JhIahQQsnAA",
+      "name": "Work Units not fully integrated"
+    },
+    {
+      "id": "_nSUfnNyfEe2JhIahQQsnAA",
+      "name": "Junction"
+    },
+    {
+      "id": "_nSUfntyfEe2JhIahQQsnAA",
+      "name": "Customer"
+    },
+    {
+      "id": "_nSUfoNyfEe2JhIahQQsnAA",
+      "name": "High Lead Time"
+    },
+    {
+      "id": "_nSUfotyfEe2JhIahQQsnAA",
+      "name": "Increase Efficiency"
+    },
+    {
+      "id": "_nSUfpNyfEe2JhIahQQsnAA",
+      "name": "Incomplete Data Acquisition"
+    },
+    {
+      "id": "_nSUfptyfEe2JhIahQQsnAA",
+      "name": "High Downtime"
+    },
+    {
+      "id": "_nSUfqNyfEe2JhIahQQsnAA",
+      "name": "High number of quality claims"
+    },
+    {
+      "id": "_nSUfrtyfEe2JhIahQQsnAA",
+      "name": "AR Glasses"
+    },
+    {
+      "id": "_nSUfstyfEe2JhIahQQsnAA",
+      "name": "AGV"
+    },
+    {
+      "id": "_nSUfttyfEe2JhIahQQsnAA",
+      "name": "Reduce number of quality claims"
+    },
+    {
+      "id": "_nSUfxNyfEe2JhIahQQsnAA",
+      "name": "Increase number of orders delivered"
+    },
+    {
+      "id": "_nSUfytyfEe2JhIahQQsnAA",
+      "name": "Manual Worstation"
+    },
+    {
+      "id": "_tODnYL7NEDuhzePCP-D_Yg",
+      "name": "Value"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_nSUfzNyfEe2JhIahQQsnAA",
+      "name": "Association",
+      "source": "_nSUfkNyfEe2JhIahQQsnAA",
+      "target": "_nSUfktyfEe2JhIahQQsnAA"
+    },
+    {
+      "id": "_nSUfztyfEe2JhIahQQsnAA",
+      "name": "Association",
+      "source": "_nSUfjtyfEe2JhIahQQsnAA",
+      "target": "_nSUfkNyfEe2JhIahQQsnAA"
+    },
+    {
+      "id": "_nSUf0NyfEe2JhIahQQsnAA",
+      "name": "Association",
+      "source": "_nSUfjtyfEe2JhIahQQsnAA",
+      "target": "_nSUfmNyfEe2JhIahQQsnAA"
+    },
+    {
+      "id": "_nSUf0tyfEe2JhIahQQsnAA",
+      "name": "Aggregation",
+      "source": "_nSUfmtyfEe2JhIahQQsnAA",
+      "target": "_nSUfktyfEe2JhIahQQsnAA"
+    },
+    {
+      "id": "_nSUf1NyfEe2JhIahQQsnAA",
+      "name": "Aggregation",
+      "source": "_nSUfmtyfEe2JhIahQQsnAA",
+      "target": "_nSUflNyfEe2JhIahQQsnAA"
+    },
+    {
+      "id": "_nSUf1tyfEe2JhIahQQsnAA",
+      "name": "Influence",
+      "source": "_nSUfmtyfEe2JhIahQQsnAA",
+      "target": "_nSUfkNyfEe2JhIahQQsnAA"
+    },
+    {
+      "id": "_nSUf2NyfEe2JhIahQQsnAA",
+      "name": "Association",
+      "source": "_nSUfmtyfEe2JhIahQQsnAA",
+      "target": "_nSUfkNyfEe2JhIahQQsnAA"
+    },
+    {
+      "id": "_nSUf2tyfEe2JhIahQQsnAA",
+      "name": "Association",
+      "source": "_nSUfntyfEe2JhIahQQsnAA",
+      "target": "_nSUfmNyfEe2JhIahQQsnAA"
+    },
+    {
+      "id": "_nSUf4tyfEe2JhIahQQsnAA",
+      "name": "Association",
+      "source": "_nSUfttyfEe2JhIahQQsnAA",
+      "target": "_nSUfmNyfEe2JhIahQQsnAA"
+    },
+    {
+      "id": "_nSUf5NyfEe2JhIahQQsnAA",
+      "name": "Association",
+      "source": "_nSUfqNyfEe2JhIahQQsnAA",
+      "target": "_nSUfmNyfEe2JhIahQQsnAA"
+    },
+    {
+      "id": "_nSUf5tyfEe2JhIahQQsnAA",
+      "name": "Association",
+      "source": "_nSUfptyfEe2JhIahQQsnAA",
+      "target": "_nSUfkNyfEe2JhIahQQsnAA"
+    },
+    {
+      "id": "_nSUf7tyfEe2JhIahQQsnAA",
+      "name": "Association",
+      "source": "_nSUfxNyfEe2JhIahQQsnAA",
+      "target": "_nSUfkNyfEe2JhIahQQsnAA"
+    },
+    {
+      "id": "_nSUf9NyfEe2JhIahQQsnAA",
+      "name": "Association",
+      "source": "_nSUfmtyfEe2JhIahQQsnAA",
+      "target": "_nSUfkNyfEe2JhIahQQsnAA"
+    }
+  ],
+  "generalizations": []
+}

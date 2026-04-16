@@ -1,0 +1,230 @@
+{
+  "model_id": "ea__XLgI8LchEeqEM7mFKilpXw",
+  "classes": [
+    {
+      "id": "_sFvQcJlPEDiexb51t2p0mw",
+      "name": "Stadt/Gesellschaft"
+    },
+    {
+      "id": "_15vhIJlPEDiexb51t2p0mw",
+      "name": "Datenschutz,altere Infrastruktur"
+    },
+    {
+      "id": "_OqHDcJlQEDiexb51t2p0mw",
+      "name": "Informationen Erhebung,Verkehrs optimierung"
+    },
+    {
+      "id": "_1LcbQJlQEDiexb51t2p0mw",
+      "name": "weniger Unf\u00e4lle"
+    },
+    {
+      "id": "_gXufQJlREDiexb51t2p0mw",
+      "name": "besser Verkehrssicherheit"
+    },
+    {
+      "id": "_l86mIJlREDiexb51t2p0mw",
+      "name": "Logistikunternehmen"
+    },
+    {
+      "id": "_6hD_oZlREDiexb51t2p0mw",
+      "name": "Mehr Fahrzeugkosten,"
+    },
+    {
+      "id": "_J0l0EJlSEDiexb51t2p0mw",
+      "name": "wenige Fahrerkosten,effizienter und sicherer Transport"
+    },
+    {
+      "id": "_qcpEUZlSEDiexb51t2p0mw",
+      "name": "wenige gef\u00e4hrlichen Fahrverhalten von Lkw-Fahrenden"
+    },
+    {
+      "id": "_vtk9AJlTEDiexb51t2p0mw",
+      "name": "G\u00fctertransport  mit automatisierten Fahrzeugen"
+    },
+    {
+      "id": "_81nKQJlTEDiexb51t2p0mw",
+      "name": "Informations-portal"
+    },
+    {
+      "id": "_AcP5wZlUEDiexb51t2p0mw",
+      "name": "Mobilit\u00e4ts-monitor"
+    },
+    {
+      "id": "_FT3wAZlUEDiexb51t2p0mw",
+      "name": "Sendung tracking"
+    },
+    {
+      "id": "_Ms_5sZlUEDiexb51t2p0mw",
+      "name": "Datenintegrator"
+    },
+    {
+      "id": "_QHUEcZlUEDiexb51t2p0mw",
+      "name": "Intermodale Auskunft"
+    },
+    {
+      "id": "_VYC-QZlUEDiexb51t2p0mw",
+      "name": "Map"
+    },
+    {
+      "id": "_gr0_oJlUEDiexb51t2p0mw",
+      "name": "Upload Blockchain"
+    },
+    {
+      "id": "_u2dSUJlUEDiexb51t2p0mw",
+      "name": "Navigation/Ortung"
+    },
+    {
+      "id": "_zgjC4ZlUEDiexb51t2p0mw",
+      "name": "\u00dcberwachung des Fahrzeuges"
+    },
+    {
+      "id": "_0j6kYJlUEDiexb51t2p0mw",
+      "name": "Verbindung \u00fcberwachen"
+    },
+    {
+      "id": "_moIJgJlVEDiexb51t2p0mw",
+      "name": "Mobilit\u00e4tdienstleistende"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_5tYDcJlSEDiexb51t2p0mw",
+      "name": "Association",
+      "source": "_15vhIJlPEDiexb51t2p0mw",
+      "target": "_sFvQcJlPEDiexb51t2p0mw"
+    },
+    {
+      "id": "_61nd4JlSEDiexb51t2p0mw",
+      "name": "Association",
+      "source": "_OqHDcJlQEDiexb51t2p0mw",
+      "target": "_sFvQcJlPEDiexb51t2p0mw"
+    },
+    {
+      "id": "_8SymgJlSEDiexb51t2p0mw",
+      "name": "Influence",
+      "source": "_15vhIJlPEDiexb51t2p0mw",
+      "target": "_1LcbQJlQEDiexb51t2p0mw"
+    },
+    {
+      "id": "_9spVYplSEDiexb51t2p0mw",
+      "name": "Influence",
+      "source": "_OqHDcJlQEDiexb51t2p0mw",
+      "target": "_1LcbQJlQEDiexb51t2p0mw"
+    },
+    {
+      "id": "_-mYZwZlSEDiexb51t2p0mw",
+      "name": "Influence",
+      "source": "_6hD_oZlREDiexb51t2p0mw",
+      "target": "_qcpEUZlSEDiexb51t2p0mw"
+    },
+    {
+      "id": "__KEVoZlSEDiexb51t2p0mw",
+      "name": "Influence",
+      "source": "_J0l0EJlSEDiexb51t2p0mw",
+      "target": "_qcpEUZlSEDiexb51t2p0mw"
+    },
+    {
+      "id": "__w4eAJlSEDiexb51t2p0mw",
+      "name": "Association",
+      "source": "_1LcbQJlQEDiexb51t2p0mw",
+      "target": "_gXufQJlREDiexb51t2p0mw"
+    },
+    {
+      "id": "_AXAC0ZlTEDiexb51t2p0mw",
+      "name": "Association",
+      "source": "_gXufQJlREDiexb51t2p0mw",
+      "target": "_qcpEUZlSEDiexb51t2p0mw"
+    },
+    {
+      "id": "_BM0QgplTEDiexb51t2p0mw",
+      "name": "Association",
+      "source": "_6hD_oZlREDiexb51t2p0mw",
+      "target": "_l86mIJlREDiexb51t2p0mw"
+    },
+    {
+      "id": "_Bn97cplTEDiexb51t2p0mw",
+      "name": "Association",
+      "source": "_J0l0EJlSEDiexb51t2p0mw",
+      "target": "_l86mIJlREDiexb51t2p0mw"
+    },
+    {
+      "id": "_fNjOUplVEDiexb51t2p0mw",
+      "name": "Composition",
+      "source": "_vtk9AJlTEDiexb51t2p0mw",
+      "target": "_AcP5wZlUEDiexb51t2p0mw"
+    },
+    {
+      "id": "_f5LlQplVEDiexb51t2p0mw",
+      "name": "Composition",
+      "source": "_vtk9AJlTEDiexb51t2p0mw",
+      "target": "_FT3wAZlUEDiexb51t2p0mw"
+    },
+    {
+      "id": "_gYTxQZlVEDiexb51t2p0mw",
+      "name": "Composition",
+      "source": "_vtk9AJlTEDiexb51t2p0mw",
+      "target": "_Ms_5sZlUEDiexb51t2p0mw"
+    },
+    {
+      "id": "_g4qsUZlVEDiexb51t2p0mw",
+      "name": "Composition",
+      "source": "_vtk9AJlTEDiexb51t2p0mw",
+      "target": "_QHUEcZlUEDiexb51t2p0mw"
+    },
+    {
+      "id": "_hc1wYplVEDiexb51t2p0mw",
+      "name": "Composition",
+      "source": "_vtk9AJlTEDiexb51t2p0mw",
+      "target": "_VYC-QZlUEDiexb51t2p0mw"
+    },
+    {
+      "id": "_iKs78JlVEDiexb51t2p0mw",
+      "name": "Composition",
+      "source": "_vtk9AJlTEDiexb51t2p0mw",
+      "target": "_gr0_oJlUEDiexb51t2p0mw"
+    },
+    {
+      "id": "_i0KIo5lVEDiexb51t2p0mw",
+      "name": "Composition",
+      "source": "_vtk9AJlTEDiexb51t2p0mw",
+      "target": "_u2dSUJlUEDiexb51t2p0mw"
+    },
+    {
+      "id": "_jVBaA5lVEDiexb51t2p0mw",
+      "name": "Composition",
+      "source": "_vtk9AJlTEDiexb51t2p0mw",
+      "target": "_zgjC4ZlUEDiexb51t2p0mw"
+    },
+    {
+      "id": "_kLmcsJlVEDiexb51t2p0mw",
+      "name": "Composition",
+      "source": "_vtk9AJlTEDiexb51t2p0mw",
+      "target": "_0j6kYJlUEDiexb51t2p0mw"
+    },
+    {
+      "id": "_vjbQkJlVEDiexb51t2p0mw",
+      "name": "Triggering",
+      "source": "_moIJgJlVEDiexb51t2p0mw",
+      "target": "_VYC-QZlUEDiexb51t2p0mw"
+    },
+    {
+      "id": "_5znuAZlVEDiexb51t2p0mw",
+      "name": "Realization",
+      "source": "_vtk9AJlTEDiexb51t2p0mw",
+      "target": "_gXufQJlREDiexb51t2p0mw"
+    },
+    {
+      "id": "_DNFXwZlWEDiexb51t2p0mw",
+      "name": "Triggering",
+      "source": "_moIJgJlVEDiexb51t2p0mw",
+      "target": "_FT3wAZlUEDiexb51t2p0mw"
+    },
+    {
+      "id": "_FbESQplWEDiexb51t2p0mw",
+      "name": "Composition",
+      "source": "_vtk9AJlTEDiexb51t2p0mw",
+      "target": "_81nKQJlTEDiexb51t2p0mw"
+    }
+  ],
+  "generalizations": []
+}

@@ -1,0 +1,188 @@
+{
+  "model_id": "ea__d6PccKMvEeubWeXAMIQrFw",
+  "classes": [
+    {
+      "id": "_iWdSUIVdEDmYbvIRqprhWw",
+      "name": "PRINCIPAL"
+    },
+    {
+      "id": "_pTeHwIVdEDmYbvIRqprhWw",
+      "name": "FACULTY"
+    },
+    {
+      "id": "_spEKkIVdEDmYbvIRqprhWw",
+      "name": "ADMIN"
+    },
+    {
+      "id": "_PBM4YIVeEDmYbvIRqprhWw",
+      "name": "LOGIN"
+    },
+    {
+      "id": "_Rw9qQIVeEDmYbvIRqprhWw",
+      "name": "LOGIN"
+    },
+    {
+      "id": "_VwCH4IVeEDmYbvIRqprhWw",
+      "name": "LOGIN"
+    },
+    {
+      "id": "_mcWUMIVeEDmYbvIRqprhWw",
+      "name": "VIEW PROFILE"
+    },
+    {
+      "id": "_vlY8UIVeEDmYbvIRqprhWw",
+      "name": "VIEW LEAVE REQUEST"
+    },
+    {
+      "id": "_7GavgIVeEDmYbvIRqprhWw",
+      "name": "REJECT LEAVE REQUEST"
+    },
+    {
+      "id": "_L2TNMIVfEDmYbvIRqprhWw",
+      "name": "REQUEST FOR LEAVE"
+    },
+    {
+      "id": "_SamAoIVfEDmYbvIRqprhWw",
+      "name": "VIEW  LEAVE STATUS PAGE"
+    },
+    {
+      "id": "_aiUVsIVfEDmYbvIRqprhWw",
+      "name": "ADD USER "
+    },
+    {
+      "id": "_d8cTMIVfEDmYbvIRqprhWw",
+      "name": "REMOVE USER"
+    },
+    {
+      "id": "_teymwIVfEDmYbvIRqprhWw",
+      "name": "UPDATE TIMETABLE"
+    },
+    {
+      "id": "_z13dkIVfEDmYbvIRqprhWw",
+      "name": "VIEW SEMESTER TIMETSBLE"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_3_DggIVfEDmYbvIRqprhWw",
+      "name": "Triggering",
+      "source": "_iWdSUIVdEDmYbvIRqprhWw",
+      "target": "_PBM4YIVeEDmYbvIRqprhWw"
+    },
+    {
+      "id": "_4rdTgIVfEDmYbvIRqprhWw",
+      "name": "Triggering",
+      "source": "_pTeHwIVdEDmYbvIRqprhWw",
+      "target": "_Rw9qQIVeEDmYbvIRqprhWw"
+    },
+    {
+      "id": "_5ZAWAIVfEDmYbvIRqprhWw",
+      "name": "Triggering",
+      "source": "_spEKkIVdEDmYbvIRqprhWw",
+      "target": "_VwCH4IVeEDmYbvIRqprhWw"
+    },
+    {
+      "id": "_F08SQIVgEDmYbvIRqprhWw",
+      "name": "Association",
+      "source": "_PBM4YIVeEDmYbvIRqprhWw",
+      "target": "_mcWUMIVeEDmYbvIRqprhWw"
+    },
+    {
+      "id": "_GWx0AIVgEDmYbvIRqprhWw",
+      "name": "Association",
+      "source": "_PBM4YIVeEDmYbvIRqprhWw",
+      "target": "_vlY8UIVeEDmYbvIRqprhWw"
+    },
+    {
+      "id": "_G5k_EIVgEDmYbvIRqprhWw",
+      "name": "Association",
+      "source": "_PBM4YIVeEDmYbvIRqprhWw",
+      "target": "_7GavgIVeEDmYbvIRqprhWw"
+    },
+    {
+      "id": "_HbD7gIVgEDmYbvIRqprhWw",
+      "name": "Association",
+      "source": "_Rw9qQIVeEDmYbvIRqprhWw",
+      "target": "_L2TNMIVfEDmYbvIRqprhWw"
+    },
+    {
+      "id": "_H77z8IVgEDmYbvIRqprhWw",
+      "name": "Association",
+      "source": "_Rw9qQIVeEDmYbvIRqprhWw",
+      "target": "_SamAoIVfEDmYbvIRqprhWw"
+    },
+    {
+      "id": "_JcavQIVgEDmYbvIRqprhWw",
+      "name": "Association",
+      "source": "_VwCH4IVeEDmYbvIRqprhWw",
+      "target": "_aiUVsIVfEDmYbvIRqprhWw"
+    },
+    {
+      "id": "_J_0XQIVgEDmYbvIRqprhWw",
+      "name": "Association",
+      "source": "_VwCH4IVeEDmYbvIRqprhWw",
+      "target": "_d8cTMIVfEDmYbvIRqprhWw"
+    },
+    {
+      "id": "_rH-q8IVgEDmYbvIRqprhWw",
+      "name": "Association",
+      "source": "_iWdSUIVdEDmYbvIRqprhWw",
+      "target": "_z13dkIVfEDmYbvIRqprhWw"
+    },
+    {
+      "id": "_E-ZPUIVhEDmYbvIRqprhWw",
+      "name": "Association",
+      "source": "_pTeHwIVdEDmYbvIRqprhWw",
+      "target": "_z13dkIVfEDmYbvIRqprhWw"
+    },
+    {
+      "id": "_LzzA4IVhEDmYbvIRqprhWw",
+      "name": "Triggering",
+      "source": "_spEKkIVdEDmYbvIRqprhWw",
+      "target": "_teymwIVfEDmYbvIRqprhWw"
+    },
+    {
+      "id": "_kjiREIVhEDmYbvIRqprhWw",
+      "name": "Association",
+      "source": "_L2TNMIVfEDmYbvIRqprhWw",
+      "target": "_teymwIVfEDmYbvIRqprhWw"
+    },
+    {
+      "id": "_l5sLsIVhEDmYbvIRqprhWw",
+      "name": "Association",
+      "source": "_SamAoIVfEDmYbvIRqprhWw",
+      "target": "_teymwIVfEDmYbvIRqprhWw"
+    },
+    {
+      "id": "_oaacAIVhEDmYbvIRqprhWw",
+      "name": "Association",
+      "source": "_mcWUMIVeEDmYbvIRqprhWw",
+      "target": "_teymwIVfEDmYbvIRqprhWw"
+    },
+    {
+      "id": "_pXw1EIVhEDmYbvIRqprhWw",
+      "name": "Association",
+      "source": "_vlY8UIVeEDmYbvIRqprhWw",
+      "target": "_teymwIVfEDmYbvIRqprhWw"
+    },
+    {
+      "id": "_q6-UQIVhEDmYbvIRqprhWw",
+      "name": "Association",
+      "source": "_7GavgIVeEDmYbvIRqprhWw",
+      "target": "_teymwIVfEDmYbvIRqprhWw"
+    },
+    {
+      "id": "_149EwIVhEDmYbvIRqprhWw",
+      "name": "Triggering",
+      "source": "_VwCH4IVeEDmYbvIRqprhWw",
+      "target": "_teymwIVfEDmYbvIRqprhWw"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "_TEuGQIVgEDmYbvIRqprhWw",
+      "child": "_iWdSUIVdEDmYbvIRqprhWw",
+      "parent": "_iWdSUIVdEDmYbvIRqprhWw"
+    }
+  ]
+}

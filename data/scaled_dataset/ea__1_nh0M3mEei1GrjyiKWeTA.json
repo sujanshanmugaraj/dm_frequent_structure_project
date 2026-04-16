@@ -1,0 +1,295 @@
+{
+  "model_id": "ea__1_nh0M3mEei1GrjyiKWeTA",
+  "classes": [
+    {
+      "id": "_6F8x0LAVEDaSf7GDEvf44w",
+      "name": "Console Application"
+    },
+    {
+      "id": "_ei2acbAbEDaSf7GDEvf44w",
+      "name": "Review App"
+    },
+    {
+      "id": "_LhI8kHyiEDiGFMMbwLVRlQ",
+      "name": "ViewerProxy"
+    },
+    {
+      "id": "_kUHG8HyiEDiGFMMbwLVRlQ",
+      "name": "Report Repository"
+    },
+    {
+      "id": "_VC8NgHyjEDiGFMMbwLVRlQ",
+      "name": "ReviewerAdapter"
+    },
+    {
+      "id": "_NjOeMHykEDiGFMMbwLVRlQ",
+      "name": "ReviewFacade"
+    },
+    {
+      "id": "_i9v0IHymEDiGFMMbwLVRlQ",
+      "name": "ConsolePostProcess.Contract"
+    },
+    {
+      "id": "_jzzAdXyoEDiGFMMbwLVRlQ",
+      "name": "Owned by Post Process "
+    },
+    {
+      "id": "_3rGiEHyoEDiGFMMbwLVRlQ",
+      "name": "Owned by Console"
+    },
+    {
+      "id": "_8W0qUHyoEDiGFMMbwLVRlQ",
+      "name": "ChBasis"
+    },
+    {
+      "id": "_8W0qUnyoEDiGFMMbwLVRlQ",
+      "name": "ConsolePostProcess.Contract"
+    },
+    {
+      "id": "_8W0qVHyoEDiGFMMbwLVRlQ",
+      "name": "MIC"
+    },
+    {
+      "id": "_8W0qVnyoEDiGFMMbwLVRlQ",
+      "name": "ConsolePostProcess.AdapterForViewer"
+    },
+    {
+      "id": "_8W0qWHyoEDiGFMMbwLVRlQ",
+      "name": "Clinical Apps"
+    },
+    {
+      "id": "_owix0HypEDiGFMMbwLVRlQ",
+      "name": "Analysis App"
+    },
+    {
+      "id": "_owix0nypEDiGFMMbwLVRlQ",
+      "name": "AnalysisAdapter"
+    },
+    {
+      "id": "_owix1HypEDiGFMMbwLVRlQ",
+      "name": "Console Application"
+    },
+    {
+      "id": "_owix1nypEDiGFMMbwLVRlQ",
+      "name": "ConsolePostProcess.Contract"
+    },
+    {
+      "id": "_owjY4XypEDiGFMMbwLVRlQ",
+      "name": "AnalysisFacade"
+    },
+    {
+      "id": "_owjY5XypEDiGFMMbwLVRlQ",
+      "name": "ViewerProxy"
+    },
+    {
+      "id": "_H3NH0HyqEDiGFMMbwLVRlQ",
+      "name": "Film App"
+    },
+    {
+      "id": "_H3NH0nyqEDiGFMMbwLVRlQ",
+      "name": "Console Application"
+    },
+    {
+      "id": "_H3NH1HyqEDiGFMMbwLVRlQ",
+      "name": "ConsolePostProcess.Contract"
+    },
+    {
+      "id": "_H3NH1nyqEDiGFMMbwLVRlQ",
+      "name": "FilmFacade"
+    },
+    {
+      "id": "_H3NH2HyqEDiGFMMbwLVRlQ",
+      "name": "FilmProxy"
+    },
+    {
+      "id": "_H3Nu43yqEDiGFMMbwLVRlQ",
+      "name": "FilmAdapter"
+    },
+    {
+      "id": "_SsYhoHyqEDiGFMMbwLVRlQ",
+      "name": "Report App"
+    },
+    {
+      "id": "_SsYhonyqEDiGFMMbwLVRlQ",
+      "name": "Console Application"
+    },
+    {
+      "id": "_SsYhpHyqEDiGFMMbwLVRlQ",
+      "name": "ConsolePostProcess.Contract"
+    },
+    {
+      "id": "_SsYhpnyqEDiGFMMbwLVRlQ",
+      "name": "ReportFacade"
+    },
+    {
+      "id": "_SsZIsXyqEDiGFMMbwLVRlQ",
+      "name": "ReportProxy"
+    },
+    {
+      "id": "_SsZItXyqEDiGFMMbwLVRlQ",
+      "name": "ReportAdapter"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_WCCdk3ykEDiGFMMbwLVRlQ",
+      "name": "Serving",
+      "source": "_NjOeMHykEDiGFMMbwLVRlQ",
+      "target": "_VC8NgHyjEDiGFMMbwLVRlQ"
+    },
+    {
+      "id": "_tncBk3ykEDiGFMMbwLVRlQ",
+      "name": "Serving",
+      "source": "_VC8NgHyjEDiGFMMbwLVRlQ",
+      "target": "_LhI8kHyiEDiGFMMbwLVRlQ"
+    },
+    {
+      "id": "_uvensnykEDiGFMMbwLVRlQ",
+      "name": "Serving",
+      "source": "_LhI8kHyiEDiGFMMbwLVRlQ",
+      "target": "_ei2acbAbEDaSf7GDEvf44w"
+    },
+    {
+      "id": "_8W0qWnyoEDiGFMMbwLVRlQ",
+      "name": "Serving",
+      "source": "_8W0qUHyoEDiGFMMbwLVRlQ",
+      "target": "_8W0qUnyoEDiGFMMbwLVRlQ"
+    },
+    {
+      "id": "_8W0qXHyoEDiGFMMbwLVRlQ",
+      "name": "Flow",
+      "source": "_8W0qVnyoEDiGFMMbwLVRlQ",
+      "target": "_8W0qUnyoEDiGFMMbwLVRlQ"
+    },
+    {
+      "id": "_8W0qXnyoEDiGFMMbwLVRlQ",
+      "name": "Serving",
+      "source": "_8W0qVnyoEDiGFMMbwLVRlQ",
+      "target": "_8W0qVHyoEDiGFMMbwLVRlQ"
+    },
+    {
+      "id": "_8W1RYXyoEDiGFMMbwLVRlQ",
+      "name": "Serving",
+      "source": "_8W0qVHyoEDiGFMMbwLVRlQ",
+      "target": "_8W0qWHyoEDiGFMMbwLVRlQ"
+    },
+    {
+      "id": "_9iqyY3yoEDiGFMMbwLVRlQ",
+      "name": "Composition",
+      "source": "_3rGiEHyoEDiGFMMbwLVRlQ",
+      "target": "_8W0qVnyoEDiGFMMbwLVRlQ"
+    },
+    {
+      "id": "_9io9M3yoEDiGFMMbwLVRlQ",
+      "name": "Composition",
+      "source": "_3rGiEHyoEDiGFMMbwLVRlQ",
+      "target": "_8W0qUnyoEDiGFMMbwLVRlQ"
+    },
+    {
+      "id": "_9inIAXyoEDiGFMMbwLVRlQ",
+      "name": "Composition",
+      "source": "_3rGiEHyoEDiGFMMbwLVRlQ",
+      "target": "_8W0qUHyoEDiGFMMbwLVRlQ"
+    },
+    {
+      "id": "_-JIVc3yoEDiGFMMbwLVRlQ",
+      "name": "Composition",
+      "source": "_jzzAdXyoEDiGFMMbwLVRlQ",
+      "target": "_8W0qWHyoEDiGFMMbwLVRlQ"
+    },
+    {
+      "id": "_-JHHUnyoEDiGFMMbwLVRlQ",
+      "name": "Composition",
+      "source": "_jzzAdXyoEDiGFMMbwLVRlQ",
+      "target": "_8W0qVHyoEDiGFMMbwLVRlQ"
+    },
+    {
+      "id": "_owjY43ypEDiGFMMbwLVRlQ",
+      "name": "Serving",
+      "source": "_owjY4XypEDiGFMMbwLVRlQ",
+      "target": "_owix0nypEDiGFMMbwLVRlQ"
+    },
+    {
+      "id": "_owjY53ypEDiGFMMbwLVRlQ",
+      "name": "Serving",
+      "source": "_owix0nypEDiGFMMbwLVRlQ",
+      "target": "_owjY5XypEDiGFMMbwLVRlQ"
+    },
+    {
+      "id": "_owjY6XypEDiGFMMbwLVRlQ",
+      "name": "Serving",
+      "source": "_owjY5XypEDiGFMMbwLVRlQ",
+      "target": "_owix0HypEDiGFMMbwLVRlQ"
+    },
+    {
+      "id": "_H3Nu4XyqEDiGFMMbwLVRlQ",
+      "name": "Serving",
+      "source": "_H3NH2HyqEDiGFMMbwLVRlQ",
+      "target": "_H3NH0HyqEDiGFMMbwLVRlQ"
+    },
+    {
+      "id": "_H3Nu5XyqEDiGFMMbwLVRlQ",
+      "name": "Serving",
+      "source": "_H3NH1nyqEDiGFMMbwLVRlQ",
+      "target": "_H3Nu43yqEDiGFMMbwLVRlQ"
+    },
+    {
+      "id": "_H3Nu53yqEDiGFMMbwLVRlQ",
+      "name": "Serving",
+      "source": "_H3Nu43yqEDiGFMMbwLVRlQ",
+      "target": "_H3NH2HyqEDiGFMMbwLVRlQ"
+    },
+    {
+      "id": "_SsZIs3yqEDiGFMMbwLVRlQ",
+      "name": "Serving",
+      "source": "_SsZIsXyqEDiGFMMbwLVRlQ",
+      "target": "_SsYhoHyqEDiGFMMbwLVRlQ"
+    },
+    {
+      "id": "_SsZIt3yqEDiGFMMbwLVRlQ",
+      "name": "Serving",
+      "source": "_SsYhpnyqEDiGFMMbwLVRlQ",
+      "target": "_SsZItXyqEDiGFMMbwLVRlQ"
+    },
+    {
+      "id": "_SsZIuXyqEDiGFMMbwLVRlQ",
+      "name": "Serving",
+      "source": "_SsZItXyqEDiGFMMbwLVRlQ",
+      "target": "_SsZIsXyqEDiGFMMbwLVRlQ"
+    },
+    {
+      "id": "_curF8XyqEDiGFMMbwLVRlQ",
+      "name": "Access",
+      "source": "_SsZItXyqEDiGFMMbwLVRlQ",
+      "target": "_kUHG8HyiEDiGFMMbwLVRlQ"
+    },
+    {
+      "id": "_nA15UXyqEDiGFMMbwLVRlQ",
+      "name": "Access",
+      "source": "_SsYhoHyqEDiGFMMbwLVRlQ",
+      "target": "_kUHG8HyiEDiGFMMbwLVRlQ"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "_mGsiE3ymEDiGFMMbwLVRlQ",
+      "child": "_VC8NgHyjEDiGFMMbwLVRlQ",
+      "parent": "_i9v0IHymEDiGFMMbwLVRlQ"
+    },
+    {
+      "id": "_owix2HypEDiGFMMbwLVRlQ",
+      "child": "_owix0nypEDiGFMMbwLVRlQ",
+      "parent": "_owix1nypEDiGFMMbwLVRlQ"
+    },
+    {
+      "id": "_H3Nu6XyqEDiGFMMbwLVRlQ",
+      "child": "_H3Nu43yqEDiGFMMbwLVRlQ",
+      "parent": "_H3NH1HyqEDiGFMMbwLVRlQ"
+    },
+    {
+      "id": "_SsZIu3yqEDiGFMMbwLVRlQ",
+      "child": "_SsZItXyqEDiGFMMbwLVRlQ",
+      "parent": "_SsYhpHyqEDiGFMMbwLVRlQ"
+    }
+  ]
+}

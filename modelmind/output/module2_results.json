@@ -1,0 +1,8360 @@
+{
+  "association_rules": [
+    {
+      "antecedent": [
+        "cycle=no"
+      ],
+      "consequent": [
+        "assoc_rich=yes"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no"
+      ],
+      "consequent": [
+        "assoc_rich=yes"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "dense=no"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "assoc_rich=yes"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good"
+      ],
+      "consequent": [
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large"
+      ],
+      "consequent": [
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no"
+      ],
+      "consequent": [
+        "dense=no"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no"
+      ],
+      "consequent": [
+        "cycle=no"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "cycle=no"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no"
+      ],
+      "consequent": [
+        "gen_rich=no"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good"
+      ],
+      "consequent": [
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no"
+      ],
+      "consequent": [
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no"
+      ],
+      "consequent": [
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large"
+      ],
+      "consequent": [
+        "cycle=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "dense=no"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no"
+      ],
+      "consequent": [
+        "gen_rich=no"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good"
+      ],
+      "consequent": [
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no"
+      ],
+      "consequent": [
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no"
+      ],
+      "consequent": [
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large"
+      ],
+      "consequent": [
+        "dense=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good"
+      ],
+      "consequent": [
+        "gen_rich=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good"
+      ],
+      "consequent": [
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "assoc_rich=yes"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "dense=no"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no"
+      ],
+      "consequent": [
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no"
+      ],
+      "consequent": [
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "consequent": [
+        "assoc_rich=yes"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no"
+      ],
+      "consequent": [
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good"
+      ],
+      "consequent": [
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "size=large"
+      ],
+      "consequent": [
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no"
+      ],
+      "consequent": [
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large"
+      ],
+      "consequent": [
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no",
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "assoc_rich=yes"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "dense=no"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "dense=no"
+      ],
+      "consequent": [
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good"
+      ],
+      "consequent": [
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "dense=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no"
+      ],
+      "consequent": [
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large"
+      ],
+      "consequent": [
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "size=large"
+      ],
+      "consequent": [
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "size=large"
+      ],
+      "consequent": [
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good"
+      ],
+      "consequent": [
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "consequent": [
+        "dense=no"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "cycle=no"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "gen_rich=no"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no"
+      ],
+      "consequent": [
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "dense=no"
+      ],
+      "consequent": [
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "size=large"
+      ],
+      "consequent": [
+        "dense=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "cycle=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no"
+      ],
+      "consequent": [
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no"
+      ],
+      "consequent": [
+        "cycle=no",
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no"
+      ],
+      "consequent": [
+        "gen_rich=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "consequent": [
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "consequent": [
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "size=large"
+      ],
+      "consequent": [
+        "cycle=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "cycle=no",
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no"
+      ],
+      "consequent": [
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "size=large"
+      ],
+      "consequent": [
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good"
+      ],
+      "consequent": [
+        "cycle=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "cycle=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "dense=no"
+      ],
+      "consequent": [
+        "gen_rich=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "size=large"
+      ],
+      "consequent": [
+        "dense=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "dense=no"
+      ],
+      "consequent": [
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "size=large"
+      ],
+      "consequent": [
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good"
+      ],
+      "consequent": [
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "dense=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "assoc_rich=yes"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "dense=no"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "consequent": [
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no",
+        "dense=no"
+      ],
+      "support": 1.0,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no"
+      ],
+      "consequent": [
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "dense=no"
+      ],
+      "consequent": [
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "dense=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "size=large"
+      ],
+      "consequent": [
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no",
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no"
+      ],
+      "consequent": [
+        "dense=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no"
+      ],
+      "consequent": [
+        "cycle=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "consequent": [
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no",
+        "size=large"
+      ],
+      "consequent": [
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "consequent": [
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "size=large"
+      ],
+      "consequent": [
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no",
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "cycle=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no",
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no",
+        "size=large"
+      ],
+      "consequent": [
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no"
+      ],
+      "consequent": [
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "size=large"
+      ],
+      "consequent": [
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good"
+      ],
+      "consequent": [
+        "cycle=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "cycle=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "dense=no"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "dense=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "size=large"
+      ],
+      "consequent": [
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "dense=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "dense=no"
+      ],
+      "consequent": [
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "size=large"
+      ],
+      "consequent": [
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good"
+      ],
+      "consequent": [
+        "dense=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "dense=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "size=large"
+      ],
+      "consequent": [
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "consequent": [
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "gen_rich=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "dense=no"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no",
+        "size=large"
+      ],
+      "consequent": [
+        "dense=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "cycle=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "consequent": [
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "cycle=no",
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "size=large"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no",
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no",
+        "dense=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no",
+        "size=large"
+      ],
+      "consequent": [
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no"
+      ],
+      "consequent": [
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "dense=no"
+      ],
+      "consequent": [
+        "cycle=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "size=large"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "cycle=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "consequent": [
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "size=large"
+      ],
+      "consequent": [
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no",
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "cycle=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "size=large"
+      ],
+      "consequent": [
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "dense=no"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "cycle=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "consequent": [
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "dense=no"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "cycle=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no",
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "dense=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "dense=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no",
+        "size=large"
+      ],
+      "consequent": [
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no",
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "consequent": [
+        "dense=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no",
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "cycle=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no",
+        "dense=no"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "size=large"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "dense=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no",
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 0.9,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.9,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no",
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "dense=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no",
+        "size=large"
+      ],
+      "consequent": [
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no"
+      ],
+      "consequent": [
+        "dense=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "dense=no"
+      ],
+      "consequent": [
+        "cycle=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "size=large"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "dense=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no",
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "cycle=no",
+        "size=large"
+      ],
+      "consequent": [
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "consequent": [
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no",
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "size=large"
+      ],
+      "consequent": [
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "cycle=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "cycle=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "dense=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "dense=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "size=large"
+      ],
+      "consequent": [
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "dense=no"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "dense=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "dense=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "dense=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no",
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "cycle=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no",
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "cycle=no",
+        "size=large"
+      ],
+      "consequent": [
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "consequent": [
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no",
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "cycle=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "size=large"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "dense=no"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "cycle=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no",
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "cycle=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no",
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no",
+        "assoc_rich=yes",
+        "gen_rich=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no",
+        "assoc_rich=yes",
+        "gen_rich=no",
+        "quality=good"
+      ],
+      "consequent": [
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no",
+        "assoc_rich=yes",
+        "size=large",
+        "quality=good"
+      ],
+      "consequent": [
+        "gen_rich=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no",
+        "gen_rich=no",
+        "size=large",
+        "quality=good"
+      ],
+      "consequent": [
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "assoc_rich=yes",
+        "gen_rich=no",
+        "size=large",
+        "quality=good"
+      ],
+      "consequent": [
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "assoc_rich=yes",
+        "gen_rich=no",
+        "size=large",
+        "quality=good"
+      ],
+      "consequent": [
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no",
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "cycle=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no",
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "cycle=no",
+        "size=large"
+      ],
+      "consequent": [
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "dense=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "dense=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "consequent": [
+        "dense=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no",
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "cycle=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no",
+        "size=large"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "cycle=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "dense=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "cycle=no"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "dense=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "cycle=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "dense=no"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "cycle=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "dense=no"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no",
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "quality=good",
+        "gen_rich=no",
+        "cycle=no",
+        "dense=no"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no",
+        "dense=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "gen_rich=no",
+        "size=large"
+      ],
+      "consequent": [
+        "quality=good",
+        "cycle=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no",
+        "size=large",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good",
+        "size=large"
+      ],
+      "consequent": [
+        "gen_rich=no",
+        "cycle=no",
+        "dense=no",
+        "assoc_rich=yes"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "cycle=no"
+      ],
+      "consequent": [
+        "dense=no",
+        "assoc_rich=yes",
+        "gen_rich=no",
+        "size=large",
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "dense=no"
+      ],
+      "consequent": [
+        "cycle=no",
+        "assoc_rich=yes",
+        "gen_rich=no",
+        "size=large",
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "assoc_rich=yes"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no",
+        "gen_rich=no",
+        "size=large",
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "gen_rich=no"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no",
+        "assoc_rich=yes",
+        "size=large",
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.8,
+      "lift": 1.0
+    },
+    {
+      "antecedent": [
+        "size=large"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no",
+        "assoc_rich=yes",
+        "gen_rich=no",
+        "quality=good"
+      ],
+      "support": 0.8,
+      "confidence": 0.889,
+      "lift": 1.111
+    },
+    {
+      "antecedent": [
+        "quality=good"
+      ],
+      "consequent": [
+        "cycle=no",
+        "dense=no",
+        "assoc_rich=yes",
+        "gen_rich=no",
+        "size=large"
+      ],
+      "support": 0.8,
+      "confidence": 1.0,
+      "lift": 1.111
+    }
+  ],
+  "anomaly_results": [
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.479,
+      "is_anomaly": false
+    },
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.5,
+      "is_anomaly": false
+    },
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.334,
+      "is_anomaly": false
+    },
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.462,
+      "is_anomaly": false
+    },
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.423,
+      "is_anomaly": false
+    },
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.443,
+      "is_anomaly": false
+    },
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.334,
+      "is_anomaly": false
+    },
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.5,
+      "is_anomaly": false
+    },
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.334,
+      "is_anomaly": false
+    },
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.479,
+      "is_anomaly": false
+    },
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.334,
+      "is_anomaly": false
+    },
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.5,
+      "is_anomaly": false
+    },
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.462,
+      "is_anomaly": false
+    },
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.334,
+      "is_anomaly": false
+    },
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.334,
+      "is_anomaly": false
+    },
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.334,
+      "is_anomaly": false
+    },
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.479,
+      "is_anomaly": false
+    },
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.334,
+      "is_anomaly": false
+    },
+    {
+      "anomaly_if": true,
+      "anomaly_lof": true,
+      "anomaly_score": 0.533,
+      "is_anomaly": true
+    },
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.443,
+      "is_anomaly": false
+    },
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.423,
+      "is_anomaly": false
+    },
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.334,
+      "is_anomaly": false
+    },
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.462,
+      "is_anomaly": false
+    },
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.462,
+      "is_anomaly": false
+    },
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.334,
+      "is_anomaly": false
+    },
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.334,
+      "is_anomaly": false
+    },
+    {
+      "anomaly_if": true,
+      "anomaly_lof": true,
+      "anomaly_score": 0.533,
+      "is_anomaly": true
+    },
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.479,
+      "is_anomaly": false
+    },
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.443,
+      "is_anomaly": false
+    },
+    {
+      "anomaly_if": true,
+      "anomaly_lof": true,
+      "anomaly_score": 0.533,
+      "is_anomaly": true
+    },
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.334,
+      "is_anomaly": false
+    },
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.423,
+      "is_anomaly": false
+    },
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.423,
+      "is_anomaly": false
+    },
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.334,
+      "is_anomaly": false
+    },
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.334,
+      "is_anomaly": false
+    },
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.5,
+      "is_anomaly": false
+    },
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.334,
+      "is_anomaly": false
+    },
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.443,
+      "is_anomaly": false
+    },
+    {
+      "anomaly_if": true,
+      "anomaly_lof": true,
+      "anomaly_score": 0.533,
+      "is_anomaly": true
+    },
+    {
+      "anomaly_if": false,
+      "anomaly_lof": false,
+      "anomaly_score": 0.334,
+      "is_anomaly": false
+    }
+  ],
+  "quality_scores": [
+    {
+      "score": 80.0,
+      "grade": "B"
+    },
+    {
+      "score": 80.0,
+      "grade": "B"
+    },
+    {
+      "score": 74.0,
+      "grade": "B"
+    },
+    {
+      "score": 78.5,
+      "grade": "B"
+    },
+    {
+      "score": 80.0,
+      "grade": "B"
+    },
+    {
+      "score": 80.0,
+      "grade": "B"
+    },
+    {
+      "score": 74.0,
+      "grade": "B"
+    },
+    {
+      "score": 80.0,
+      "grade": "B"
+    },
+    {
+      "score": 74.0,
+      "grade": "B"
+    },
+    {
+      "score": 80.0,
+      "grade": "B"
+    },
+    {
+      "score": 74.0,
+      "grade": "B"
+    },
+    {
+      "score": 80.0,
+      "grade": "B"
+    },
+    {
+      "score": 78.5,
+      "grade": "B"
+    },
+    {
+      "score": 74.0,
+      "grade": "B"
+    },
+    {
+      "score": 74.0,
+      "grade": "B"
+    },
+    {
+      "score": 74.0,
+      "grade": "B"
+    },
+    {
+      "score": 80.0,
+      "grade": "B"
+    },
+    {
+      "score": 74.0,
+      "grade": "B"
+    },
+    {
+      "score": 67.5,
+      "grade": "C"
+    },
+    {
+      "score": 80.0,
+      "grade": "B"
+    },
+    {
+      "score": 80.0,
+      "grade": "B"
+    },
+    {
+      "score": 74.0,
+      "grade": "B"
+    },
+    {
+      "score": 78.5,
+      "grade": "B"
+    },
+    {
+      "score": 78.5,
+      "grade": "B"
+    },
+    {
+      "score": 74.0,
+      "grade": "B"
+    },
+    {
+      "score": 74.0,
+      "grade": "B"
+    },
+    {
+      "score": 67.5,
+      "grade": "C"
+    },
+    {
+      "score": 80.0,
+      "grade": "B"
+    },
+    {
+      "score": 80.0,
+      "grade": "B"
+    },
+    {
+      "score": 67.5,
+      "grade": "C"
+    },
+    {
+      "score": 74.0,
+      "grade": "B"
+    },
+    {
+      "score": 80.0,
+      "grade": "B"
+    },
+    {
+      "score": 80.0,
+      "grade": "B"
+    },
+    {
+      "score": 74.0,
+      "grade": "B"
+    },
+    {
+      "score": 74.0,
+      "grade": "B"
+    },
+    {
+      "score": 80.0,
+      "grade": "B"
+    },
+    {
+      "score": 74.0,
+      "grade": "B"
+    },
+    {
+      "score": 80.0,
+      "grade": "B"
+    },
+    {
+      "score": 67.5,
+      "grade": "C"
+    },
+    {
+      "score": 74.0,
+      "grade": "B"
+    }
+  ],
+  "avg_quality_score": 76.2,
+  "n_anomalies": 4
+}

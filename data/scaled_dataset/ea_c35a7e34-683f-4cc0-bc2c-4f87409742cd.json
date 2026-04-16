@@ -1,0 +1,196 @@
+{
+  "model_id": "ea_c35a7e34-683f-4cc0-bc2c-4f87409742cd",
+  "classes": [
+    {
+      "id": "id-9098e88e-7acb-420a-bbde-1fc5283b5d42",
+      "name": "CloudFront"
+    },
+    {
+      "id": "b5505b87-2f1b-484b-85ee-7a002eed4050",
+      "name": "API-Gateway"
+    },
+    {
+      "id": "cc8b47c4-b71a-4c6e-ac56-1795db0704c6",
+      "name": "Cognito"
+    },
+    {
+      "id": "fb3ad833-9bc1-4c12-9077-3c997752bff4",
+      "name": "Feide"
+    },
+    {
+      "id": "id-50206a1a-9975-4947-bae1-8b0ddf264a6d",
+      "name": "GUI-Backend-Users"
+    },
+    {
+      "id": "id-45dc98b1-718e-40de-a0b3-d331a6443b8b",
+      "name": "GUI-Backend-Login"
+    },
+    {
+      "id": "id-13773d8c-ff35-4fa2-bab8-d23e1f3ebbb9",
+      "name": "Auth-token-service"
+    },
+    {
+      "id": "bf097672-83f9-40dd-b626-dabb5b0b4421",
+      "name": "User-service"
+    },
+    {
+      "id": "id-3f05051a-5684-44fd-a6e8-e9b3d62347a0",
+      "name": "DynamoDB"
+    },
+    {
+      "id": "id-261c42a2-df89-47da-905a-6a86d2e8fecd",
+      "name": "SNS"
+    },
+    {
+      "id": "b64a529e-b4a5-463f-8a0f-c636bb3884cb",
+      "name": "authorize-user-institution-service"
+    },
+    {
+      "id": "e4975e3b-e58b-475a-81e5-e3ef7f0ace5b",
+      "name": "user-authorization-service"
+    },
+    {
+      "id": "id-8422753d-c31a-4603-90e0-7a63df8c67c8",
+      "name": "SNS"
+    },
+    {
+      "id": "id-91b31f50-8ee3-4d81-a126-d779607ca3c5",
+      "name": "user-roles-service"
+    },
+    {
+      "id": "b7ec960e-8fc3-43c7-b03e-7687a5f34b6c",
+      "name": "FEIDE-IAM policy mapping for extended permissions"
+    },
+    {
+      "id": "id-1e515fbe-eb30-417e-97b8-4b608bca11b1",
+      "name": "IAM roles"
+    },
+    {
+      "id": "id-34e39416-272d-4f90-90a2-33e3cb682d14",
+      "name": "IAM policies"
+    }
+  ],
+  "associations": [
+    {
+      "id": "ad3bfd48-d69b-4fb5-abe1-1ea526929112",
+      "name": "Serving",
+      "source": "id-9098e88e-7acb-420a-bbde-1fc5283b5d42",
+      "target": "b5505b87-2f1b-484b-85ee-7a002eed4050"
+    },
+    {
+      "id": "id-7457232c-16b5-4e0a-a798-bd5cead98ed6",
+      "name": "Triggering",
+      "source": "b5505b87-2f1b-484b-85ee-7a002eed4050",
+      "target": "id-50206a1a-9975-4947-bae1-8b0ddf264a6d"
+    },
+    {
+      "id": "id-3540cd6f-f0a5-4437-ad63-89a0aacee17c",
+      "name": "Triggering",
+      "source": "b5505b87-2f1b-484b-85ee-7a002eed4050",
+      "target": "id-45dc98b1-718e-40de-a0b3-d331a6443b8b"
+    },
+    {
+      "id": "id-0a7de898-257c-4b7b-908f-411bf795874a",
+      "name": "Triggering",
+      "source": "b5505b87-2f1b-484b-85ee-7a002eed4050",
+      "target": "cc8b47c4-b71a-4c6e-ac56-1795db0704c6"
+    },
+    {
+      "id": "id-0f3e8370-9a78-4f18-adf6-26ee45903a81",
+      "name": "Triggering",
+      "source": "cc8b47c4-b71a-4c6e-ac56-1795db0704c6",
+      "target": "fb3ad833-9bc1-4c12-9077-3c997752bff4"
+    },
+    {
+      "id": "id-7df47249-f2ba-42cd-a13e-fc45ca8606d4",
+      "name": "Triggering",
+      "source": "id-45dc98b1-718e-40de-a0b3-d331a6443b8b",
+      "target": "id-13773d8c-ff35-4fa2-bab8-d23e1f3ebbb9"
+    },
+    {
+      "id": "d91e6f93-901e-469d-a85d-754df73612c1",
+      "name": "Triggering",
+      "source": "id-45dc98b1-718e-40de-a0b3-d331a6443b8b",
+      "target": "bf097672-83f9-40dd-b626-dabb5b0b4421"
+    },
+    {
+      "id": "id-3b71e7c5-ca09-4d7b-aff6-6c1fb666e6dc",
+      "name": "Triggering",
+      "source": "id-50206a1a-9975-4947-bae1-8b0ddf264a6d",
+      "target": "bf097672-83f9-40dd-b626-dabb5b0b4421"
+    },
+    {
+      "id": "d1619b81-be4e-4c89-aa45-f2a14178ac68",
+      "name": "Triggering",
+      "source": "bf097672-83f9-40dd-b626-dabb5b0b4421",
+      "target": "id-3f05051a-5684-44fd-a6e8-e9b3d62347a0"
+    },
+    {
+      "id": "c2913dff-c374-47f8-bfe2-e2de60afa337",
+      "name": "Triggering",
+      "source": "id-3f05051a-5684-44fd-a6e8-e9b3d62347a0",
+      "target": "bf097672-83f9-40dd-b626-dabb5b0b4421"
+    },
+    {
+      "id": "fff045b2-0fc3-46d2-9d35-98e26c77208c",
+      "name": "Triggering",
+      "source": "b64a529e-b4a5-463f-8a0f-c636bb3884cb",
+      "target": "bf097672-83f9-40dd-b626-dabb5b0b4421"
+    },
+    {
+      "id": "id-8fcfdaf3-df15-4768-87aa-eb60e9b19f54",
+      "name": "Triggering",
+      "source": "b64a529e-b4a5-463f-8a0f-c636bb3884cb",
+      "target": "e4975e3b-e58b-475a-81e5-e3ef7f0ace5b"
+    },
+    {
+      "id": "dbdf7d9b-7e31-4c0a-8894-a42ee8829e2d",
+      "name": "Triggering",
+      "source": "id-45dc98b1-718e-40de-a0b3-d331a6443b8b",
+      "target": "id-8422753d-c31a-4603-90e0-7a63df8c67c8"
+    },
+    {
+      "id": "id-39262447-a3e6-4bbc-aa4e-652f3312bbfc",
+      "name": "Triggering",
+      "source": "id-8422753d-c31a-4603-90e0-7a63df8c67c8",
+      "target": "b64a529e-b4a5-463f-8a0f-c636bb3884cb"
+    },
+    {
+      "id": "id-8a59ffd5-d24a-4764-96f2-0c7d50945e92",
+      "name": "Triggering",
+      "source": "id-8422753d-c31a-4603-90e0-7a63df8c67c8",
+      "target": "b64a529e-b4a5-463f-8a0f-c636bb3884cb"
+    },
+    {
+      "id": "id-9b367db5-8fd7-4e11-b03f-a63f21c089f4",
+      "name": "Triggering",
+      "source": "e4975e3b-e58b-475a-81e5-e3ef7f0ace5b",
+      "target": "id-91b31f50-8ee3-4d81-a126-d779607ca3c5"
+    },
+    {
+      "id": "id-9461e2bc-11fe-4ba4-8a44-0484797be292",
+      "name": "Triggering",
+      "source": "id-91b31f50-8ee3-4d81-a126-d779607ca3c5",
+      "target": "id-3f05051a-5684-44fd-a6e8-e9b3d62347a0"
+    },
+    {
+      "id": "id-1ef9ce02-c0c9-4ab7-89ea-673490d33e03",
+      "name": "Triggering",
+      "source": "cc8b47c4-b71a-4c6e-ac56-1795db0704c6",
+      "target": "id-8422753d-c31a-4603-90e0-7a63df8c67c8"
+    },
+    {
+      "id": "id-203428b0-070f-497d-ac63-002afadae3f0",
+      "name": "Triggering",
+      "source": "id-8422753d-c31a-4603-90e0-7a63df8c67c8",
+      "target": "bf097672-83f9-40dd-b626-dabb5b0b4421"
+    },
+    {
+      "id": "c9bf9d94-62d6-4cb8-bb0b-c1181a446175",
+      "name": "Triggering",
+      "source": "cc8b47c4-b71a-4c6e-ac56-1795db0704c6",
+      "target": "id-3f05051a-5684-44fd-a6e8-e9b3d62347a0"
+    }
+  ],
+  "generalizations": []
+}

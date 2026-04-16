@@ -1,0 +1,276 @@
+{
+  "model_id": "ea__IsPq4LIPEeqEM7mFKilpXw",
+  "classes": [
+    {
+      "id": "_IsSvKbIPEeqEM7mFKilpXw",
+      "name": "Intelligente Parkleitsystem"
+    },
+    {
+      "id": "_IsSvK7IPEeqEM7mFKilpXw",
+      "name": "Service wird im Quartier angeboten "
+    },
+    {
+      "id": "_IsSvL7IPEeqEM7mFKilpXw",
+      "name": "Informationsportal Angebot"
+    },
+    {
+      "id": "_IsSvMbIPEeqEM7mFKilpXw",
+      "name": "Kunden- und Vertragsverwaltung"
+    },
+    {
+      "id": "_IsSvM7IPEeqEM7mFKilpXw",
+      "name": "Buchungsmanager"
+    },
+    {
+      "id": "_IsTVnrIPEeqEM7mFKilpXw",
+      "name": "Parkh\u00e4user verwaltet von der Stadt"
+    },
+    {
+      "id": "_IsTVpLIPEeqEM7mFKilpXw",
+      "name": "Kundenvertragspartner"
+    },
+    {
+      "id": "_IsTVprIPEeqEM7mFKilpXw",
+      "name": "Zahlungsdienstleister"
+    },
+    {
+      "id": "_IsTVqLIPEeqEM7mFKilpXw",
+      "name": "Zahlungssystem"
+    },
+    {
+      "id": "_IsTVqrIPEeqEM7mFKilpXw",
+      "name": "Stadt Potsdam"
+    },
+    {
+      "id": "_IsTVsLIPEeqEM7mFKilpXw",
+      "name": "Initiale Buchung"
+    },
+    {
+      "id": "_IsTVsrIPEeqEM7mFKilpXw",
+      "name": "Umbuchen"
+    },
+    {
+      "id": "_IsTVtLIPEeqEM7mFKilpXw",
+      "name": "Integration von Daten"
+    },
+    {
+      "id": "_IsTVtrIPEeqEM7mFKilpXw",
+      "name": "Geokodierung von Adressen oder POI"
+    },
+    {
+      "id": "_IsTVuLIPEeqEM7mFKilpXw",
+      "name": "Auskunft \u00d6PNV"
+    },
+    {
+      "id": "_IsTVurIPEeqEM7mFKilpXw",
+      "name": "Auskunft IV"
+    },
+    {
+      "id": "_IsTVvLIPEeqEM7mFKilpXw",
+      "name": "Darstellung Karte / Map"
+    },
+    {
+      "id": "_IsTVvrIPEeqEM7mFKilpXw",
+      "name": "Stra\u00dfennetz"
+    },
+    {
+      "id": "_IsTVwLIPEeqEM7mFKilpXw",
+      "name": "Adressdaten"
+    },
+    {
+      "id": "_IsTVwrIPEeqEM7mFKilpXw",
+      "name": "Soll- und Ist-Fahrplan"
+    },
+    {
+      "id": "_IsTVxLIPEeqEM7mFKilpXw",
+      "name": "Aktuelle Verkehrslage"
+    },
+    {
+      "id": "_IsTVxrIPEeqEM7mFKilpXw",
+      "name": "Auskunftsdatenverantwortlichen"
+    },
+    {
+      "id": "_IsTVyLIPEeqEM7mFKilpXw",
+      "name": "Nutzer*in"
+    },
+    {
+      "id": "_IsTVyrIPEeqEM7mFKilpXw",
+      "name": "Reisende"
+    },
+    {
+      "id": "_IsTVzLIPEeqEM7mFKilpXw",
+      "name": "Buchende"
+    },
+    {
+      "id": "_IsTVzrIPEeqEM7mFKilpXw",
+      "name": "Zahlende"
+    },
+    {
+      "id": "_XvcNAJefEDimtpe8yIAiCw",
+      "name": "aktuelle Preise"
+    },
+    {
+      "id": "__SbPEJefEDimtpe8yIAiCw",
+      "name": "Technikfirma"
+    },
+    {
+      "id": "_VdSHsJegEDimtpe8yIAiCw",
+      "name": "Sensortechnik"
+    },
+    {
+      "id": "_wTpmsJkgEDimtpe8yIAiCw",
+      "name": "Umwelt"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_IsTV1LIPEeqEM7mFKilpXw",
+      "name": "Composition",
+      "source": "_IsSvKbIPEeqEM7mFKilpXw",
+      "target": "_IsSvK7IPEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_IsTV2LIPEeqEM7mFKilpXw",
+      "name": "Composition",
+      "source": "_IsSvKbIPEeqEM7mFKilpXw",
+      "target": "_IsSvL7IPEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_IsTV2rIPEeqEM7mFKilpXw",
+      "name": "Composition",
+      "source": "_IsSvKbIPEeqEM7mFKilpXw",
+      "target": "_IsSvMbIPEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_IsTV3LIPEeqEM7mFKilpXw",
+      "name": "Composition",
+      "source": "_IsSvKbIPEeqEM7mFKilpXw",
+      "target": "_IsSvM7IPEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_IsTV6LIPEeqEM7mFKilpXw",
+      "name": "Assignment",
+      "source": "_IsTVpLIPEeqEM7mFKilpXw",
+      "target": "_IsSvMbIPEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_IsTV6rIPEeqEM7mFKilpXw",
+      "name": "Assignment",
+      "source": "_IsTVprIPEeqEM7mFKilpXw",
+      "target": "_IsTVqLIPEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_IsTV7LIPEeqEM7mFKilpXw",
+      "name": "Assignment",
+      "source": "_IsTVqrIPEeqEM7mFKilpXw",
+      "target": "_IsTVpLIPEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_IsTV7rIPEeqEM7mFKilpXw",
+      "name": "Assignment",
+      "source": "_IsTVqrIPEeqEM7mFKilpXw",
+      "target": "_IsTVnrIPEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_IsTV9rIPEeqEM7mFKilpXw",
+      "name": "Realization",
+      "source": "_IsTVsLIPEeqEM7mFKilpXw",
+      "target": "_IsSvM7IPEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_IsTV-rIPEeqEM7mFKilpXw",
+      "name": "Realization",
+      "source": "_IsTVsrIPEeqEM7mFKilpXw",
+      "target": "_IsSvM7IPEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_IsTWBrIPEeqEM7mFKilpXw",
+      "name": "Association",
+      "source": "_IsTVvrIPEeqEM7mFKilpXw",
+      "target": "_IsTVtLIPEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_IsTWCLIPEeqEM7mFKilpXw",
+      "name": "Association",
+      "source": "_IsTVwLIPEeqEM7mFKilpXw",
+      "target": "_IsTVtLIPEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_IsTWCrIPEeqEM7mFKilpXw",
+      "name": "Association",
+      "source": "_IsTVwrIPEeqEM7mFKilpXw",
+      "target": "_IsTVtLIPEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_IsTWDLIPEeqEM7mFKilpXw",
+      "name": "Association",
+      "source": "_IsTVxLIPEeqEM7mFKilpXw",
+      "target": "_IsTVtLIPEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_IsTWDrIPEeqEM7mFKilpXw",
+      "name": "Assignment",
+      "source": "_IsTVxrIPEeqEM7mFKilpXw",
+      "target": "_IsTVtLIPEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_IsTWELIPEeqEM7mFKilpXw",
+      "name": "Association",
+      "source": "_IsTVyLIPEeqEM7mFKilpXw",
+      "target": "_IsSvKbIPEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_bZdAoZefEDimtpe8yIAiCw",
+      "name": "Assignment",
+      "source": "_XvcNAJefEDimtpe8yIAiCw",
+      "target": "_IsSvL7IPEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_UHgAg5egEDimtpe8yIAiCw",
+      "name": "Composition",
+      "source": "_IsSvKbIPEeqEM7mFKilpXw",
+      "target": "_IsTVqLIPEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_Xpv_QpegEDimtpe8yIAiCw",
+      "name": "Triggering",
+      "source": "__SbPEJefEDimtpe8yIAiCw",
+      "target": "_VdSHsJegEDimtpe8yIAiCw"
+    },
+    {
+      "id": "_aVPVI5egEDimtpe8yIAiCw",
+      "name": "Composition",
+      "source": "_IsSvKbIPEeqEM7mFKilpXw",
+      "target": "_VdSHsJegEDimtpe8yIAiCw"
+    },
+    {
+      "id": "_kawGEZkgEDimtpe8yIAiCw",
+      "name": "Association",
+      "source": "_IsTVnrIPEeqEM7mFKilpXw",
+      "target": "__SbPEJefEDimtpe8yIAiCw"
+    },
+    {
+      "id": "_yX-O4ZkgEDimtpe8yIAiCw",
+      "name": "Association",
+      "source": "_wTpmsJkgEDimtpe8yIAiCw",
+      "target": "_IsSvKbIPEeqEM7mFKilpXw"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "_IsTWErIPEeqEM7mFKilpXw",
+      "child": "_IsTVyLIPEeqEM7mFKilpXw",
+      "parent": "_IsTVyrIPEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_IsTWFLIPEeqEM7mFKilpXw",
+      "child": "_IsTVyLIPEeqEM7mFKilpXw",
+      "parent": "_IsTVzLIPEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_IsTWFrIPEeqEM7mFKilpXw",
+      "child": "_IsTVyLIPEeqEM7mFKilpXw",
+      "parent": "_IsTVzrIPEeqEM7mFKilpXw"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "model_id": "ea_id-7e40760ea5634367b5260273e2b2e7c0",
+  "classes": [
+    {
+      "id": "id-6dcb9170e6f8496598a0107ea4da208a",
+      "name": "Convert EA to RDF"
+    },
+    {
+      "id": "id-271afe0114414cb89fd84ca628d66e0f",
+      "name": "native EA model"
+    },
+    {
+      "id": "id-ed5f3e0bb72b4de5ba5d3a3ebf668ecd",
+      "name": "EA model in RDF syntax"
+    },
+    {
+      "id": "id-1ac9c649f7204856bf51061b308e8ef2",
+      "name": "Convert EA model in RDF to MIM model in RDF"
+    },
+    {
+      "id": "id-72efaad9f3b3415ebf1afe557dff0e6f",
+      "name": "MIM model in RDF syntax"
+    },
+    {
+      "id": "id-b017b16d89954538b8b8955a55fd28ce",
+      "name": "Convert MIM model in RDF to ontology in RDF"
+    },
+    {
+      "id": "id-b80eefaf1f3b41368fee7b01a3126495",
+      "name": "Configuration"
+    },
+    {
+      "id": "id-b2ab15056ce24faab344ddef708753f6",
+      "name": "zvg.eap"
+    },
+    {
+      "id": "id-3212f353555a406798ae7b6fa463d4a7",
+      "name": "zvg-ea.ttl"
+    },
+    {
+      "id": "id-fb4c0350c50c4d499783ad31fbb270a7",
+      "name": "ea2rdf.jar"
+    },
+    {
+      "id": "id-026ffe1327df487297df67b719040cd3",
+      "name": "rdf2rdf.jar"
+    },
+    {
+      "id": "id-ef3048586548482a9fb59fee4700d0c9",
+      "name": "ea2mim.yaml"
+    },
+    {
+      "id": "id-404aa6ea726e4812b72b0af6982daae7",
+      "name": "zvg-mim.ttl"
+    },
+    {
+      "id": "id-5af67a27cdfb46c4bef9481f845785cf",
+      "name": "rdf2rdf.jar (copy)"
+    },
+    {
+      "id": "id-9a0e88e39dca427a91bcdcdb4fbac3ee",
+      "name": "mim2onto.yaml"
+    }
+  ],
+  "associations": [
+    {
+      "id": "id-511a2f02a00d447da1fc94ebdeafd146",
+      "name": "Realization",
+      "source": "id-b2ab15056ce24faab344ddef708753f6",
+      "target": "id-271afe0114414cb89fd84ca628d66e0f"
+    },
+    {
+      "id": "id-64f46261626341a38eb56fde334b487a",
+      "name": "Access",
+      "source": "id-6dcb9170e6f8496598a0107ea4da208a",
+      "target": "id-271afe0114414cb89fd84ca628d66e0f"
+    },
+    {
+      "id": "id-c660aef3274d4063a77d506bcae1ab3b",
+      "name": "Realization",
+      "source": "id-3212f353555a406798ae7b6fa463d4a7",
+      "target": "id-ed5f3e0bb72b4de5ba5d3a3ebf668ecd"
+    },
+    {
+      "id": "id-a2b39c33b53742eaadfca7682d30d37d",
+      "name": "Access",
+      "source": "id-6dcb9170e6f8496598a0107ea4da208a",
+      "target": "id-ed5f3e0bb72b4de5ba5d3a3ebf668ecd"
+    },
+    {
+      "id": "id-448d14bcf4a54d6fbaccf12b27447a9e",
+      "name": "Realization",
+      "source": "id-fb4c0350c50c4d499783ad31fbb270a7",
+      "target": "id-6dcb9170e6f8496598a0107ea4da208a"
+    },
+    {
+      "id": "id-b4ce34a523f046d6870cfdab843589f8",
+      "name": "Access",
+      "source": "id-1ac9c649f7204856bf51061b308e8ef2",
+      "target": "id-ed5f3e0bb72b4de5ba5d3a3ebf668ecd"
+    },
+    {
+      "id": "id-51bf4925e7064fc095c6485db277b02f",
+      "name": "Realization",
+      "source": "id-026ffe1327df487297df67b719040cd3",
+      "target": "id-1ac9c649f7204856bf51061b308e8ef2"
+    },
+    {
+      "id": "id-5fd81fe8db064c1c83bb706d073edd66",
+      "name": "Access",
+      "source": "id-1ac9c649f7204856bf51061b308e8ef2",
+      "target": "id-ef3048586548482a9fb59fee4700d0c9"
+    },
+    {
+      "id": "id-aa45d105522a414dbe934c2dff267f5c",
+      "name": "Access",
+      "source": "id-1ac9c649f7204856bf51061b308e8ef2",
+      "target": "id-72efaad9f3b3415ebf1afe557dff0e6f"
+    },
+    {
+      "id": "id-c62262aeec17498098f33225a617cfb9",
+      "name": "Realization",
+      "source": "id-404aa6ea726e4812b72b0af6982daae7",
+      "target": "id-72efaad9f3b3415ebf1afe557dff0e6f"
+    },
+    {
+      "id": "id-16801194fd0f4683b4456d840a5547dd",
+      "name": "Access",
+      "source": "id-b017b16d89954538b8b8955a55fd28ce",
+      "target": "id-72efaad9f3b3415ebf1afe557dff0e6f"
+    },
+    {
+      "id": "id-05948530eb31429e82f5e0bc88d63934",
+      "name": "Realization",
+      "source": "id-026ffe1327df487297df67b719040cd3",
+      "target": "id-b017b16d89954538b8b8955a55fd28ce"
+    },
+    {
+      "id": "id-7ea147d47ff1429785310ac48bb502af",
+      "name": "Access",
+      "source": "id-b017b16d89954538b8b8955a55fd28ce",
+      "target": "id-9a0e88e39dca427a91bcdcdb4fbac3ee"
+    },
+    {
+      "id": "id-48f880cff2bd48bf8013f08050bd9d01",
+      "name": "Realization",
+      "source": "id-ef3048586548482a9fb59fee4700d0c9",
+      "target": "id-b80eefaf1f3b41368fee7b01a3126495"
+    },
+    {
+      "id": "id-1a879fda5b1c4461b87b791e6e57d213",
+      "name": "Realization",
+      "source": "id-9a0e88e39dca427a91bcdcdb4fbac3ee",
+      "target": "id-b80eefaf1f3b41368fee7b01a3126495"
+    }
+  ],
+  "generalizations": []
+}

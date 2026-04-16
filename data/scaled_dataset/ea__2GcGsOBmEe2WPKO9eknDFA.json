@@ -1,0 +1,138 @@
+{
+  "model_id": "ea__2GcGsOBmEe2WPKO9eknDFA",
+  "classes": [
+    {
+      "id": "_JQwgAMKmEDuoUp5IDyhIaw",
+      "name": "Input"
+    },
+    {
+      "id": "_SgOgQMKmEDuoUp5IDyhIaw",
+      "name": "Preprocessing Stage"
+    },
+    {
+      "id": "_V7JvAMKmEDuoUp5IDyhIaw",
+      "name": "Face DetectionTracking"
+    },
+    {
+      "id": "_n_7jEMKmEDuoUp5IDyhIaw",
+      "name": "Face Alignment"
+    },
+    {
+      "id": "_woFEoMKmEDuoUp5IDyhIaw",
+      "name": "Process"
+    },
+    {
+      "id": "_5EIq8MKmEDuoUp5IDyhIaw",
+      "name": "Input"
+    },
+    {
+      "id": "_99MEkMKmEDuoUp5IDyhIaw",
+      "name": "Recognition Stage"
+    },
+    {
+      "id": "_G2fAgMKnEDuoUp5IDyhIaw",
+      "name": "Service"
+    },
+    {
+      "id": "_HyJ-kMKnEDuoUp5IDyhIaw",
+      "name": "Feature Extraction"
+    },
+    {
+      "id": "_Yk478MKnEDuoUp5IDyhIaw",
+      "name": "Feature Matching"
+    },
+    {
+      "id": "_gq_gYMKnEDuoUp5IDyhIaw",
+      "name": "Service"
+    },
+    {
+      "id": "_qAlWwMKnEDuoUp5IDyhIaw",
+      "name": "Existing Database System"
+    },
+    {
+      "id": "_0K2LUMKnEDuoUp5IDyhIaw",
+      "name": "Process"
+    },
+    {
+      "id": "_33GaoMKnEDuoUp5IDyhIaw",
+      "name": "Face DetectionTracking"
+    },
+    {
+      "id": "_-Q_78MKnEDuoUp5IDyhIaw",
+      "name": "Face Alignment"
+    },
+    {
+      "id": "_FNNgIMKoEDuoUp5IDyhIaw",
+      "name": "Event"
+    },
+    {
+      "id": "_HSLBgMKoEDuoUp5IDyhIaw",
+      "name": "Feature Extraction"
+    },
+    {
+      "id": "_LOr6YMKoEDuoUp5IDyhIaw",
+      "name": "Feature Matching"
+    },
+    {
+      "id": "_NVTooMKoEDuoUp5IDyhIaw",
+      "name": "Monitoring Device"
+    },
+    {
+      "id": "_atyssMKoEDuoUp5IDyhIaw",
+      "name": "output"
+    },
+    {
+      "id": "_4TKPEMKoEDuoUp5IDyhIaw",
+      "name": "Facility"
+    },
+    {
+      "id": "_7U_oYMKoEDuoUp5IDyhIaw",
+      "name": "Face Database"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_k7-C0MKmEDuoUp5IDyhIaw",
+      "name": "Triggering",
+      "source": "_V7JvAMKmEDuoUp5IDyhIaw",
+      "target": "_SgOgQMKmEDuoUp5IDyhIaw"
+    },
+    {
+      "id": "_fvTewMKoEDuoUp5IDyhIaw",
+      "name": "Flow",
+      "source": "_SgOgQMKmEDuoUp5IDyhIaw",
+      "target": "_99MEkMKmEDuoUp5IDyhIaw"
+    },
+    {
+      "id": "_hp3uAMKoEDuoUp5IDyhIaw",
+      "name": "Flow",
+      "source": "_99MEkMKmEDuoUp5IDyhIaw",
+      "target": "_atyssMKoEDuoUp5IDyhIaw"
+    },
+    {
+      "id": "_GqA_4MKpEDuoUp5IDyhIaw",
+      "name": "Flow",
+      "source": "_4TKPEMKoEDuoUp5IDyhIaw",
+      "target": "_NVTooMKoEDuoUp5IDyhIaw"
+    },
+    {
+      "id": "_IsbjkMKpEDuoUp5IDyhIaw",
+      "name": "Flow",
+      "source": "_99MEkMKmEDuoUp5IDyhIaw",
+      "target": "_NVTooMKoEDuoUp5IDyhIaw"
+    },
+    {
+      "id": "_MEENwMKpEDuoUp5IDyhIaw",
+      "name": "Flow",
+      "source": "_99MEkMKmEDuoUp5IDyhIaw",
+      "target": "_99MEkMKmEDuoUp5IDyhIaw"
+    },
+    {
+      "id": "_QpW94MKpEDuoUp5IDyhIaw",
+      "name": "Flow",
+      "source": "_NVTooMKoEDuoUp5IDyhIaw",
+      "target": "_99MEkMKmEDuoUp5IDyhIaw"
+    }
+  ],
+  "generalizations": []
+}

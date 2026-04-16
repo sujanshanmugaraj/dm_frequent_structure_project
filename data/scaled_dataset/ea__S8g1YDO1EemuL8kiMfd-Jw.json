@@ -1,0 +1,188 @@
+{
+  "model_id": "ea__S8g1YDO1EemuL8kiMfd-Jw",
+  "classes": [
+    {
+      "id": "_cJRCERXjEDe-J62KFxEeNw",
+      "name": "Fintech (PSP)"
+    },
+    {
+      "id": "_PjTxsBXkEDeunYeN-WSx9g",
+      "name": "COELSA"
+    },
+    {
+      "id": "_cZRXgRXkEDeunYeN-WSx9g",
+      "name": "API Gateway"
+    },
+    {
+      "id": "_gNB9ARXkEDeunYeN-WSx9g",
+      "name": "BackOffice-APILink"
+    },
+    {
+      "id": "_jt3mgRXkEDeunYeN-WSx9g",
+      "name": "CVUServices"
+    },
+    {
+      "id": "_mop8oBXkEDeunYeN-WSx9g",
+      "name": "API Portal"
+    },
+    {
+      "id": "_gNyVgRXlEDeunYeN-WSx9g",
+      "name": "BillingServices"
+    },
+    {
+      "id": "_u7VIARXlEDeunYeN-WSx9g",
+      "name": "Delivery Manager"
+    },
+    {
+      "id": "__NCb8BXlEDeunYeN-WSx9g",
+      "name": "Fintech (PSP)"
+    },
+    {
+      "id": "__NDDARXlEDeunYeN-WSx9g",
+      "name": "API Gateway"
+    },
+    {
+      "id": "__NDDAxXlEDeunYeN-WSx9g",
+      "name": "API Portal"
+    },
+    {
+      "id": "__NDDBRXlEDeunYeN-WSx9g",
+      "name": "BackOffice-APILink"
+    },
+    {
+      "id": "__NDDBxXlEDeunYeN-WSx9g",
+      "name": "ESB/IIB"
+    },
+    {
+      "id": "__NDqERXlEDeunYeN-WSx9g",
+      "name": "BillingServices"
+    },
+    {
+      "id": "__NDqExXlEDeunYeN-WSx9g",
+      "name": "Delivery Manager"
+    },
+    {
+      "id": "__NERIBXlEDeunYeN-WSx9g",
+      "name": "COELSA"
+    },
+    {
+      "id": "_O9gEARXmEDeunYeN-WSx9g",
+      "name": "Banco"
+    },
+    {
+      "id": "_ejUiUBXmEDeunYeN-WSx9g",
+      "name": "Banco"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_JX_pgxXlEDeunYeN-WSx9g",
+      "name": "Flow",
+      "source": "_cJRCERXjEDe-J62KFxEeNw",
+      "target": "_mop8oBXkEDeunYeN-WSx9g"
+    },
+    {
+      "id": "_J9sXkBXlEDeunYeN-WSx9g",
+      "name": "Flow",
+      "source": "_cJRCERXjEDe-J62KFxEeNw",
+      "target": "_cZRXgRXkEDeunYeN-WSx9g"
+    },
+    {
+      "id": "_Kb0eAxXlEDeunYeN-WSx9g",
+      "name": "Flow",
+      "source": "_cZRXgRXkEDeunYeN-WSx9g",
+      "target": "_gNB9ARXkEDeunYeN-WSx9g"
+    },
+    {
+      "id": "_K2_XEBXlEDeunYeN-WSx9g",
+      "name": "Flow",
+      "source": "_cZRXgRXkEDeunYeN-WSx9g",
+      "target": "_jt3mgRXkEDeunYeN-WSx9g"
+    },
+    {
+      "id": "_LV9LAxXlEDeunYeN-WSx9g",
+      "name": "Flow",
+      "source": "_jt3mgRXkEDeunYeN-WSx9g",
+      "target": "_PjTxsBXkEDeunYeN-WSx9g"
+    },
+    {
+      "id": "_iCB6URXlEDeunYeN-WSx9g",
+      "name": "Flow",
+      "source": "_jt3mgRXkEDeunYeN-WSx9g",
+      "target": "_gNyVgRXlEDeunYeN-WSx9g"
+    },
+    {
+      "id": "_0llVERXlEDeunYeN-WSx9g",
+      "name": "Flow",
+      "source": "_u7VIARXlEDeunYeN-WSx9g",
+      "target": "_gNB9ARXkEDeunYeN-WSx9g"
+    },
+    {
+      "id": "__NERIhXlEDeunYeN-WSx9g",
+      "name": "Flow",
+      "source": "__NCb8BXlEDeunYeN-WSx9g",
+      "target": "__NDDAxXlEDeunYeN-WSx9g"
+    },
+    {
+      "id": "__NERJBXlEDeunYeN-WSx9g",
+      "name": "Flow",
+      "source": "__NCb8BXlEDeunYeN-WSx9g",
+      "target": "__NDDARXlEDeunYeN-WSx9g"
+    },
+    {
+      "id": "__NERJhXlEDeunYeN-WSx9g",
+      "name": "Flow",
+      "source": "__NDDARXlEDeunYeN-WSx9g",
+      "target": "__NDDBRXlEDeunYeN-WSx9g"
+    },
+    {
+      "id": "__NE4MBXlEDeunYeN-WSx9g",
+      "name": "Flow",
+      "source": "__NDDARXlEDeunYeN-WSx9g",
+      "target": "__NDDBxXlEDeunYeN-WSx9g"
+    },
+    {
+      "id": "__NE4MhXlEDeunYeN-WSx9g",
+      "name": "Flow",
+      "source": "__NDqExXlEDeunYeN-WSx9g",
+      "target": "__NDDBRXlEDeunYeN-WSx9g"
+    },
+    {
+      "id": "__NE4NBXlEDeunYeN-WSx9g",
+      "name": "Flow",
+      "source": "__NDDBxXlEDeunYeN-WSx9g",
+      "target": "__NERIBXlEDeunYeN-WSx9g"
+    },
+    {
+      "id": "__NE4NhXlEDeunYeN-WSx9g",
+      "name": "Flow",
+      "source": "__NDDBxXlEDeunYeN-WSx9g",
+      "target": "__NDqERXlEDeunYeN-WSx9g"
+    },
+    {
+      "id": "_RbXNkRXmEDeunYeN-WSx9g",
+      "name": "Flow",
+      "source": "_O9gEARXmEDeunYeN-WSx9g",
+      "target": "_jt3mgRXkEDeunYeN-WSx9g"
+    },
+    {
+      "id": "_gXsqAxXmEDeunYeN-WSx9g",
+      "name": "Flow",
+      "source": "_ejUiUBXmEDeunYeN-WSx9g",
+      "target": "__NDDBxXlEDeunYeN-WSx9g"
+    },
+    {
+      "id": "_xqCUgxXmEDeunYeN-WSx9g",
+      "name": "Flow",
+      "source": "__NDqExXlEDeunYeN-WSx9g",
+      "target": "__NDDARXlEDeunYeN-WSx9g"
+    },
+    {
+      "id": "_2-YjAxXmEDeunYeN-WSx9g",
+      "name": "Flow",
+      "source": "_u7VIARXlEDeunYeN-WSx9g",
+      "target": "_cZRXgRXkEDeunYeN-WSx9g"
+    }
+  ],
+  "generalizations": []
+}

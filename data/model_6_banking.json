@@ -1,15 +1,35 @@
 {
-  "model_id": "model_6_banking",
+  "model_id": "complex_banking_finance",
   "classes": [
-    {"id": "C1", "name": "Customer"},
-    {"id": "C2", "name": "Account"},
-    {"id": "C3", "name": "Transaction"},
-    {"id": "C4", "name": "Manager"}
+    {"id": "C1", "name": "Person"},
+    {"id": "C2", "name": "Customer"},
+    {"id": "C3", "name": "Manager"},
+    {"id": "C4", "name": "Account"},
+    {"id": "C5", "name": "SavingsAccount"},
+    {"id": "C6", "name": "Loan"},
+    {"id": "C7", "name": "Transaction"},
+    {"id": "C8", "name": "Branch"},
+    {"id": "C9", "name": "Card"},
+    {"id": "C10", "name": "ATM"},
+    {"id": "C11", "name": "InsurancePolicy"},
+    {"id": "C12", "name": "Nominee"}
   ],
   "associations": [
-    {"id": "A1", "name": "owns", "source": "C1", "target": "C2"},
-    {"id": "A2", "name": "records", "source": "C2", "target": "C3"},
-    {"id": "A3", "name": "manages", "source": "C4", "target": "C2"}
+    {"id": "A1", "name": "owns", "source": "C2", "target": "C4"},
+    {"id": "A2", "name": "records", "source": "C4", "target": "C7"},
+    {"id": "A3", "name": "manages", "source": "C3", "target": "C8"},
+    {"id": "A4", "name": "belongs_to", "source": "C4", "target": "C8"},
+    {"id": "A5", "name": "issues", "source": "C8", "target": "C9"},
+    {"id": "A6", "name": "withdraws_from", "source": "C2", "target": "C10"},
+    {"id": "A7", "name": "processes", "source": "C10", "target": "C7"},
+    {"id": "A8", "name": "applies_for", "source": "C2", "target": "C6"},
+    {"id": "A9", "name": "covered_by", "source": "C2", "target": "C11"},
+    {"id": "A10", "name": "assigns", "source": "C2", "target": "C12"},
+    {"id": "A11", "name": "linked_to", "source": "C9", "target": "C4"}
   ],
-  "generalizations": []
+  "generalizations": [
+    {"id": "G1", "parent": "C1", "child": "C2"},
+    {"id": "G2", "parent": "C1", "child": "C3"},
+    {"id": "G3", "parent": "C4", "child": "C5"}
+  ]
 }

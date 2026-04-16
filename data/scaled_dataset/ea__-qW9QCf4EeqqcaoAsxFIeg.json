@@ -1,0 +1,174 @@
+{
+  "model_id": "ea__-qW9QCf4EeqqcaoAsxFIeg",
+  "classes": [
+    {
+      "id": "_ddomcAonEDixk4dR_pUUEw",
+      "name": "MiConsulado Backend"
+    },
+    {
+      "id": "_wHFN0AonEDixk4dR_pUUEw",
+      "name": "MDS"
+    },
+    {
+      "id": "_9uVRMAooEDixk4dR_pUUEw",
+      "name": "Java SE"
+    },
+    {
+      "id": "_-X2IQAooEDixk4dR_pUUEw",
+      "name": "SQL Server"
+    },
+    {
+      "id": "_xqGN0QopEDixk4dR_pUUEw",
+      "name": "Sharepoint API"
+    },
+    {
+      "id": "_h_0Q0AoqEDixk4dR_pUUEw",
+      "name": "GetMesh API"
+    },
+    {
+      "id": "_ofmXsAoqEDixk4dR_pUUEw",
+      "name": "GetMesh-UI"
+    },
+    {
+      "id": "_0kY_QAoqEDixk4dR_pUUEw",
+      "name": "GetMesh js client"
+    },
+    {
+      "id": "_Cyv7YAorEDixk4dR_pUUEw",
+      "name": "Web explorer"
+    },
+    {
+      "id": "_ucvPEAorEDixk4dR_pUUEw",
+      "name": "Jenkins"
+    },
+    {
+      "id": "_xIrQ4QorEDixk4dR_pUUEw",
+      "name": "Docker registry"
+    },
+    {
+      "id": "_-xJ4wQorEDixk4dR_pUUEw",
+      "name": "Notificaciones API"
+    },
+    {
+      "id": "_SSGI0QosEDixk4dR_pUUEw",
+      "name": "Node js"
+    },
+    {
+      "id": "_HRd3gQotEDixk4dR_pUUEw",
+      "name": "MiConsulado APP"
+    },
+    {
+      "id": "_OkgAQQotEDixk4dR_pUUEw",
+      "name": "IOS/Android"
+    },
+    {
+      "id": "_Em9RsAowEDixk4dR_pUUEw",
+      "name": "Docker"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_FivBoAopEDixk4dR_pUUEw",
+      "name": "Association",
+      "source": "_-X2IQAooEDixk4dR_pUUEw",
+      "target": "_wHFN0AonEDixk4dR_pUUEw"
+    },
+    {
+      "id": "_deRNsAopEDixk4dR_pUUEw",
+      "name": "Association",
+      "source": "_ddomcAonEDixk4dR_pUUEw",
+      "target": "_9uVRMAooEDixk4dR_pUUEw"
+    },
+    {
+      "id": "_9b2vMQoqEDixk4dR_pUUEw",
+      "name": "Association",
+      "source": "_0kY_QAoqEDixk4dR_pUUEw",
+      "target": "_h_0Q0AoqEDixk4dR_pUUEw"
+    },
+    {
+      "id": "_-WGJ4woqEDixk4dR_pUUEw",
+      "name": "Association",
+      "source": "_0kY_QAoqEDixk4dR_pUUEw",
+      "target": "_ofmXsAoqEDixk4dR_pUUEw"
+    },
+    {
+      "id": "_G-FTYQorEDixk4dR_pUUEw",
+      "name": "Association",
+      "source": "_Cyv7YAorEDixk4dR_pUUEw",
+      "target": "_0kY_QAoqEDixk4dR_pUUEw"
+    },
+    {
+      "id": "_KogWsworEDixk4dR_pUUEw",
+      "name": "Serving",
+      "source": "_h_0Q0AoqEDixk4dR_pUUEw",
+      "target": "_ddomcAonEDixk4dR_pUUEw"
+    },
+    {
+      "id": "_SeJdQAorEDixk4dR_pUUEw",
+      "name": "Access",
+      "source": "_ddomcAonEDixk4dR_pUUEw",
+      "target": "_wHFN0AonEDixk4dR_pUUEw"
+    },
+    {
+      "id": "_WL5hYgorEDixk4dR_pUUEw",
+      "name": "Serving",
+      "source": "_xqGN0QopEDixk4dR_pUUEw",
+      "target": "_ddomcAonEDixk4dR_pUUEw"
+    },
+    {
+      "id": "_wd1kIQorEDixk4dR_pUUEw",
+      "name": "Association",
+      "source": "_ucvPEAorEDixk4dR_pUUEw",
+      "target": "_ddomcAonEDixk4dR_pUUEw"
+    },
+    {
+      "id": "_19ylsAorEDixk4dR_pUUEw",
+      "name": "Association",
+      "source": "_ddomcAonEDixk4dR_pUUEw",
+      "target": "_xIrQ4QorEDixk4dR_pUUEw"
+    },
+    {
+      "id": "_Fk6EgAosEDixk4dR_pUUEw",
+      "name": "Serving",
+      "source": "_-xJ4wQorEDixk4dR_pUUEw",
+      "target": "_ddomcAonEDixk4dR_pUUEw"
+    },
+    {
+      "id": "_VgHkAQosEDixk4dR_pUUEw",
+      "name": "Association",
+      "source": "_-xJ4wQorEDixk4dR_pUUEw",
+      "target": "_SSGI0QosEDixk4dR_pUUEw"
+    },
+    {
+      "id": "_Yk9YkQotEDixk4dR_pUUEw",
+      "name": "Association",
+      "source": "_HRd3gQotEDixk4dR_pUUEw",
+      "target": "_OkgAQQotEDixk4dR_pUUEw"
+    },
+    {
+      "id": "_TPav4QowEDixk4dR_pUUEw",
+      "name": "Association",
+      "source": "_ddomcAonEDixk4dR_pUUEw",
+      "target": "_Em9RsAowEDixk4dR_pUUEw"
+    },
+    {
+      "id": "_bbOTsQowEDixk4dR_pUUEw",
+      "name": "Association",
+      "source": "_h_0Q0AoqEDixk4dR_pUUEw",
+      "target": "_Em9RsAowEDixk4dR_pUUEw"
+    },
+    {
+      "id": "_cSO0MwowEDixk4dR_pUUEw",
+      "name": "Association",
+      "source": "_ofmXsAoqEDixk4dR_pUUEw",
+      "target": "_Em9RsAowEDixk4dR_pUUEw"
+    },
+    {
+      "id": "_gj6r0QowEDixk4dR_pUUEw",
+      "name": "Association",
+      "source": "_-xJ4wQorEDixk4dR_pUUEw",
+      "target": "_Em9RsAowEDixk4dR_pUUEw"
+    }
+  ],
+  "generalizations": []
+}

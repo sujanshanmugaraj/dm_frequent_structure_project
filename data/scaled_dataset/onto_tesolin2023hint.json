@@ -1,0 +1,504 @@
+{
+  "model_id": "onto_tesolin2023hint",
+  "classes": [
+    {
+      "id": "bFMUsZGD.AAAARhP",
+      "name": "Unnamed"
+    },
+    {
+      "id": "PbSUsZGD.AAAARhy",
+      "name": "Unnamed"
+    },
+    {
+      "id": "fR6UsZGD.AAAARiZ",
+      "name": "Unnamed"
+    },
+    {
+      "id": "Fm.UsZGD.AAAARii",
+      "name": "Unnamed"
+    },
+    {
+      "id": "LdBUsZGD.AAAARir",
+      "name": "Unnamed"
+    },
+    {
+      "id": "h6zUsZGD.AAAARk1",
+      "name": "Unnamed"
+    },
+    {
+      "id": "qyHUsZGD.AAAARlE",
+      "name": "Unnamed"
+    },
+    {
+      "id": "6H6OcZGD.AAAAXSf",
+      "name": "Unnamed"
+    },
+    {
+      "id": "nNS_iZGASsFWZQpN",
+      "name": "Unnamed"
+    },
+    {
+      "id": "uJ6_iZGASsFWZQpW",
+      "name": "Unnamed"
+    },
+    {
+      "id": "oOliSZGASsFWZQ_N",
+      "name": "Unnamed"
+    },
+    {
+      "id": "BlWKSZGASsFWZRFU",
+      "name": "Unnamed"
+    },
+    {
+      "id": "4FVOSZGASsFWZRSK",
+      "name": "Unnamed"
+    },
+    {
+      "id": "_OdOSZGASsFWZRSV",
+      "name": "Unnamed"
+    },
+    {
+      "id": "ClgJSZGASsFWZRlo",
+      "name": "Unnamed"
+    },
+    {
+      "id": "rI95SZGASsFWZRxD",
+      "name": "Unnamed"
+    },
+    {
+      "id": "zFL5SZGASsFWZRxX",
+      "name": "Unnamed"
+    },
+    {
+      "id": "9K6fSZGASsFWZSov",
+      "name": "Unnamed"
+    },
+    {
+      "id": "6WWfSZGASsFWZSpA",
+      "name": "Unnamed"
+    },
+    {
+      "id": "Uy7iGZGASsFWZQs2",
+      "name": "Unnamed"
+    },
+    {
+      "id": "O0V9t9GGAqBwARbp",
+      "name": "Unnamed"
+    },
+    {
+      "id": "P0V9t9GGAqBwARbw",
+      "name": "Unnamed"
+    },
+    {
+      "id": "lMV9t9GGAqBwARb8",
+      "name": "Unnamed"
+    },
+    {
+      "id": "gsV9t9GGAqBwARcC",
+      "name": "Unnamed"
+    },
+    {
+      "id": "RsV9t9GGAqBwARcK",
+      "name": "Unnamed"
+    },
+    {
+      "id": "PsV9t9GGAqBwARcR",
+      "name": "Unnamed"
+    },
+    {
+      "id": "mcV9t9GGAqBwARca",
+      "name": "Unnamed"
+    },
+    {
+      "id": "g8V9t9GGAqBwARck",
+      "name": "Unnamed"
+    },
+    {
+      "id": "u8V9t9GGAqBwARcq",
+      "name": "Unnamed"
+    },
+    {
+      "id": "yCV9t9GGAqBwARc1",
+      "name": "Unnamed"
+    },
+    {
+      "id": "DCV9t9GGAqBwARc8",
+      "name": "Unnamed"
+    },
+    {
+      "id": "ZiV9t9GGAqBwARdJ",
+      "name": "Unnamed"
+    },
+    {
+      "id": "PiV9t9GGAqBwARdP",
+      "name": "Unnamed"
+    },
+    {
+      "id": "lSV9t9GGAqBwARdb",
+      "name": "Unnamed"
+    },
+    {
+      "id": "syV9t9GGAqBwARdm",
+      "name": "Unnamed"
+    },
+    {
+      "id": "pyV9t9GGAqBwARdv",
+      "name": "Unnamed"
+    },
+    {
+      "id": "_yV9t9GGAqBwARd3",
+      "name": "Unnamed"
+    },
+    {
+      "id": "oqV9t9GGAqBwAReH",
+      "name": "Unnamed"
+    }
+  ],
+  "associations": [
+    {
+      "id": "5ChOcZGD.AAAAXS1",
+      "name": null,
+      "source": "6H6OcZGD.AAAAXSf",
+      "target": "Fm.UsZGD.AAAARii"
+    },
+    {
+      "id": "mBxOcZGD.AAAAXTQ",
+      "name": null,
+      "source": "6H6OcZGD.AAAAXSf",
+      "target": "PbSUsZGD.AAAARhy"
+    },
+    {
+      "id": "iIqucZGD.AAAAXVV",
+      "name": "generates",
+      "source": "LdBUsZGD.AAAARir",
+      "target": "PbSUsZGD.AAAARhy"
+    },
+    {
+      "id": "Iya4SZGASsFWZQvb",
+      "name": null,
+      "source": "Fm.UsZGD.AAAARii",
+      "target": "LdBUsZGD.AAAARir"
+    },
+    {
+      "id": "wYSCSZGASsFWZQ7p",
+      "name": "decodesSignal",
+      "source": "Fm.UsZGD.AAAARii",
+      "target": "nNS_iZGASsFWZQpN"
+    },
+    {
+      "id": "MMRSSZGASsFWZRBI",
+      "name": "decodes",
+      "source": "Fm.UsZGD.AAAARii",
+      "target": "oOliSZGASsFWZQ_N"
+    },
+    {
+      "id": "s.RKSZGASsFWZRFn",
+      "name": null,
+      "source": "BlWKSZGASsFWZRFU",
+      "target": "nNS_iZGASsFWZQpN"
+    },
+    {
+      "id": "hSCxSZGASsFWZRjX",
+      "name": null,
+      "source": "6H6OcZGD.AAAAXSf",
+      "target": "qyHUsZGD.AAAARlE"
+    },
+    {
+      "id": "2WiJSZGASsFWZRnC",
+      "name": null,
+      "source": "ClgJSZGASsFWZRlo",
+      "target": "nNS_iZGASsFWZQpN"
+    },
+    {
+      "id": "Q8i5SZGASsFWZRv8",
+      "name": "monitors",
+      "source": "Fm.UsZGD.AAAARii",
+      "target": "_OdOSZGASsFWZRSV"
+    },
+    {
+      "id": "_DW5SZGASsFWZRwe",
+      "name": "isServedBy",
+      "source": "Fm.UsZGD.AAAARii",
+      "target": "4FVOSZGASsFWZRSK"
+    },
+    {
+      "id": "9nziGZGASsFWZQsi",
+      "name": "handShakes",
+      "source": "9K6fSZGASsFWZSov",
+      "target": "6WWfSZGASsFWZSpA"
+    },
+    {
+      "id": "90XiGZGASsFWZQtK",
+      "name": null,
+      "source": "Uy7iGZGASsFWZQs2",
+      "target": "6WWfSZGASsFWZSpA"
+    },
+    {
+      "id": "GIfiGZGASsFWZQtw",
+      "name": null,
+      "source": "9K6fSZGASsFWZSov",
+      "target": "Uy7iGZGASsFWZQs2"
+    },
+    {
+      "id": "ZpaSGZGASsFWZQwW",
+      "name": null,
+      "source": "zFL5SZGASsFWZRxX",
+      "target": "Fm.UsZGD.AAAARii"
+    },
+    {
+      "id": "nKGSGZGASsFWZQwt",
+      "name": null,
+      "source": "zFL5SZGASsFWZRxX",
+      "target": "4FVOSZGASsFWZRSK"
+    },
+    {
+      "id": "Yz1SGZGASsFWZQzl",
+      "name": null,
+      "source": "Uy7iGZGASsFWZQs2",
+      "target": "zFL5SZGASsFWZRxX"
+    },
+    {
+      "id": "yaV9t9GGAqBwAReb",
+      "name": "standsIn",
+      "source": "O0V9t9GGAqBwARbp",
+      "target": "P0V9t9GGAqBwARbw"
+    },
+    {
+      "id": "VaV9t9GGAqBwAReq",
+      "name": null,
+      "source": "P0V9t9GGAqBwARbw",
+      "target": "lMV9t9GGAqBwARb8"
+    },
+    {
+      "id": "u6V9t9GGAqBwARe_",
+      "name": null,
+      "source": "lMV9t9GGAqBwARb8",
+      "target": "gsV9t9GGAqBwARcC"
+    },
+    {
+      "id": "P6V9t9GGAqBwARfR",
+      "name": null,
+      "source": "lMV9t9GGAqBwARb8",
+      "target": "RsV9t9GGAqBwARcK"
+    },
+    {
+      "id": "6GV9t9GGAqBwARfj",
+      "name": null,
+      "source": "gsV9t9GGAqBwARcC",
+      "target": "RsV9t9GGAqBwARcK"
+    },
+    {
+      "id": "7GV9t9GGAqBwARf1",
+      "name": null,
+      "source": "RsV9t9GGAqBwARcK",
+      "target": "PsV9t9GGAqBwARcR"
+    },
+    {
+      "id": "6mV9t9GGAqBwARgH",
+      "name": "standsIn",
+      "source": "O0V9t9GGAqBwARbp",
+      "target": "PsV9t9GGAqBwARcR"
+    },
+    {
+      "id": "pmV9t9GGAqBwARgW",
+      "name": "standsIn",
+      "source": "mcV9t9GGAqBwARca",
+      "target": "PsV9t9GGAqBwARcR"
+    },
+    {
+      "id": "7mV9t9GGAqBwARgl",
+      "name": null,
+      "source": "mcV9t9GGAqBwARca",
+      "target": "RsV9t9GGAqBwARcK"
+    },
+    {
+      "id": "yWV9t9GGAqBwARg3",
+      "name": null,
+      "source": "g8V9t9GGAqBwARck",
+      "target": "yCV9t9GGAqBwARc1"
+    },
+    {
+      "id": "jWV9t9GGAqBwARhJ",
+      "name": null,
+      "source": "yCV9t9GGAqBwARc1",
+      "target": "DCV9t9GGAqBwARc8"
+    },
+    {
+      "id": "c2V9t9GGAqBwARhb",
+      "name": "standsIn",
+      "source": "u8V9t9GGAqBwARcq",
+      "target": "DCV9t9GGAqBwARc8"
+    },
+    {
+      "id": "e2V9t9GGAqBwARhq",
+      "name": null,
+      "source": "DCV9t9GGAqBwARc8",
+      "target": "mcV9t9GGAqBwARca"
+    },
+    {
+      "id": "v2V9t9GGAqBwARh6",
+      "name": "activates",
+      "source": "DCV9t9GGAqBwARc8",
+      "target": "ZiV9t9GGAqBwARdJ"
+    },
+    {
+      "id": "yOV9t9GGAqBwARiJ",
+      "name": null,
+      "source": "PiV9t9GGAqBwARdP",
+      "target": "ZiV9t9GGAqBwARdJ"
+    },
+    {
+      "id": "kuV9t9GGAqBwARig",
+      "name": null,
+      "source": "ZiV9t9GGAqBwARdJ",
+      "target": "lSV9t9GGAqBwARdb"
+    },
+    {
+      "id": "DuV9t9GGAqBwARiy",
+      "name": null,
+      "source": "lSV9t9GGAqBwARdb",
+      "target": "PiV9t9GGAqBwARdP"
+    },
+    {
+      "id": "Q.V9t9GGAqBwARjJ",
+      "name": null,
+      "source": "lSV9t9GGAqBwARdb",
+      "target": "syV9t9GGAqBwARdm"
+    },
+    {
+      "id": "T.V9t9GGAqBwARjb",
+      "name": null,
+      "source": "mcV9t9GGAqBwARca",
+      "target": "syV9t9GGAqBwARdm"
+    },
+    {
+      "id": "FBV9t9GGAqBwARjr",
+      "name": "standsIn",
+      "source": "O0V9t9GGAqBwARbp",
+      "target": "syV9t9GGAqBwARdm"
+    },
+    {
+      "id": "3BV9t9GGAqBwARj6",
+      "name": "generates",
+      "source": "gsV9t9GGAqBwARcC",
+      "target": "pyV9t9GGAqBwARdv"
+    },
+    {
+      "id": "ThV9t9GGAqBwARkQ",
+      "name": null,
+      "source": "g8V9t9GGAqBwARck",
+      "target": "_yV9t9GGAqBwARd3"
+    },
+    {
+      "id": "FRV9t9GGAqBwARkn",
+      "name": null,
+      "source": "_yV9t9GGAqBwARd3",
+      "target": "yCV9t9GGAqBwARc1"
+    },
+    {
+      "id": "exV9t9GGAqBwARk9",
+      "name": "propagates",
+      "source": "_yV9t9GGAqBwARd3",
+      "target": "pyV9t9GGAqBwARdv"
+    },
+    {
+      "id": "LxV9t9GGAqBwARlM",
+      "name": null,
+      "source": "pyV9t9GGAqBwARdv",
+      "target": "yCV9t9GGAqBwARc1"
+    },
+    {
+      "id": "LJV9t9GGAqBwARli",
+      "name": "activates",
+      "source": "PsV9t9GGAqBwARcR",
+      "target": "g8V9t9GGAqBwARck"
+    },
+    {
+      "id": "EpV9t9GGAqBwARlx",
+      "name": "standsIn",
+      "source": "O0V9t9GGAqBwARbp",
+      "target": "oqV9t9GGAqBwAReH"
+    },
+    {
+      "id": "upV9t9GGAqBwARmA",
+      "name": "activates",
+      "source": "oqV9t9GGAqBwAReH",
+      "target": "ZiV9t9GGAqBwARdJ"
+    },
+    {
+      "id": "_pV9t9GGAqBwARmT",
+      "name": "detectsSignal",
+      "source": "PiV9t9GGAqBwARdP",
+      "target": "pyV9t9GGAqBwARdv"
+    },
+    {
+      "id": "SZV9t9GGAqBwARmi",
+      "name": null,
+      "source": "pyV9t9GGAqBwARdv",
+      "target": "lSV9t9GGAqBwARdb"
+    },
+    {
+      "id": "I5V9t9GGAqBwARm0",
+      "name": null,
+      "source": "_yV9t9GGAqBwARd3",
+      "target": "lSV9t9GGAqBwARdb"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "n7qUsZGD.AAAARiH",
+      "parent": "bFMUsZGD.AAAARhP",
+      "child": "PbSUsZGD.AAAARhy"
+    },
+    {
+      "id": "qeXUsZGD.AAAARlZ",
+      "parent": "h6zUsZGD.AAAARk1",
+      "child": "qyHUsZGD.AAAARlE"
+    },
+    {
+      "id": "eOliSZGASsFWZQ_S",
+      "parent": "LdBUsZGD.AAAARir",
+      "child": "oOliSZGASsFWZQ_N"
+    },
+    {
+      "id": "hC8SSZGASsFWZRAb",
+      "parent": "LdBUsZGD.AAAARir",
+      "child": "oOliSZGASsFWZQ_N"
+    },
+    {
+      "id": "3bWJSZGASsFWZRnk",
+      "parent": "6H6OcZGD.AAAAXSf",
+      "child": "ClgJSZGASsFWZRlo"
+    },
+    {
+      "id": "tzn5SZGASsFWZRx3",
+      "parent": "ClgJSZGASsFWZRlo",
+      "child": "rI95SZGASsFWZRxD"
+    },
+    {
+      "id": "pLP5SZGASsFWZRyI",
+      "parent": "ClgJSZGASsFWZRlo",
+      "child": "zFL5SZGASsFWZRxX"
+    },
+    {
+      "id": "E6V9t9GGAqBwARe6",
+      "parent": "O0V9t9GGAqBwARbp",
+      "child": "gsV9t9GGAqBwARcC"
+    },
+    {
+      "id": "XOV9t9GGAqBwARib",
+      "parent": "O0V9t9GGAqBwARbp",
+      "child": "PiV9t9GGAqBwARdP"
+    },
+    {
+      "id": "JhV9t9GGAqBwARkL",
+      "parent": "mcV9t9GGAqBwARca",
+      "child": "pyV9t9GGAqBwARdv"
+    },
+    {
+      "id": "WRV9t9GGAqBwARki",
+      "parent": "u8V9t9GGAqBwARcq",
+      "child": "_yV9t9GGAqBwARd3"
+    }
+  ]
+}

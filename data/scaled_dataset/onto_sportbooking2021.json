@@ -1,0 +1,418 @@
+{
+  "model_id": "onto_sportbooking2021",
+  "classes": [
+    {
+      "id": "bUOu.b6AUB0wdgyG",
+      "name": "Unnamed"
+    },
+    {
+      "id": ".lRe.b6AUB0wdg0S",
+      "name": "Unnamed"
+    },
+    {
+      "id": "WVaBnb6AUB0wdgrJ",
+      "name": "Unnamed"
+    },
+    {
+      "id": "AfbBnb6AUB0wdgs.",
+      "name": "Unnamed"
+    },
+    {
+      "id": "6PiFnb6AUB0wdgzD",
+      "name": "Unnamed"
+    },
+    {
+      "id": "rCBdnb6AUB0wdg1U",
+      "name": "Unnamed"
+    },
+    {
+      "id": "C_hJE76AUB0wdg.w",
+      "name": "Unnamed"
+    },
+    {
+      "id": "CkpJE76AUB0wdg.6",
+      "name": "Unnamed"
+    },
+    {
+      "id": "DOqmdL6GAqA0AQXp",
+      "name": "Unnamed"
+    },
+    {
+      "id": "GWymdL6GAqA0AQXj",
+      "name": "Unnamed"
+    },
+    {
+      "id": "_w.ew76AUB0wdhOf",
+      "name": "Unnamed"
+    },
+    {
+      "id": "wMfZw76AUB0wdhZa",
+      "name": "Unnamed"
+    },
+    {
+      "id": "5yYuE76AUB0wdgv8",
+      "name": "Unnamed"
+    },
+    {
+      "id": "v9TZE76AUB0wdhFq",
+      "name": "Unnamed"
+    },
+    {
+      "id": "BFsFE76AUB0wdhII",
+      "name": "Unnamed"
+    },
+    {
+      "id": "9KkNE76AUB0wdhVL",
+      "name": "Unnamed"
+    },
+    {
+      "id": "LTsNE76AUB0wdhVV",
+      "name": "Unnamed"
+    },
+    {
+      "id": "OlvGdL6GAqA0AQWv",
+      "name": "Unnamed"
+    },
+    {
+      "id": "WydBdL6GAqA0AQg6",
+      "name": "Unnamed"
+    },
+    {
+      "id": "P2ro.b6FYHQ6eQrz",
+      "name": "Unnamed"
+    },
+    {
+      "id": "wrkJjr6GAqACMgtI",
+      "name": "Unnamed"
+    },
+    {
+      "id": "UVf.dL6GAqA0AQfj",
+      "name": "Unnamed"
+    },
+    {
+      "id": "miJ.jr6GAqACMgju",
+      "name": "Booking history"
+    },
+    {
+      "id": "OR9.dL6GAqA0AQfS",
+      "name": "Unnamed"
+    },
+    {
+      "id": "em8mdL6GAqA0AQXX",
+      "name": "Unnamed"
+    },
+    {
+      "id": "G038.b6FYHQ6eQxu",
+      "name": "Unnamed"
+    },
+    {
+      "id": "BQ_4dL6GAqA0AQBV",
+      "name": "int"
+    },
+    {
+      "id": "pgAudL6GAqA0AQZt",
+      "name": "Unnamed"
+    },
+    {
+      "id": "loSudL6GAqA0AQaC",
+      "name": "Unnamed"
+    },
+    {
+      "id": "BQ_4dL6GAqA0AQBZ",
+      "name": "string"
+    },
+    {
+      "id": "BQ_4dL6GAqA0AQBU",
+      "name": "float"
+    },
+    {
+      "id": "Zp1I.b6FYHQ6eQm9",
+      "name": "Unnamed"
+    },
+    {
+      "id": "DvoXnb6AUB0wdg0l",
+      "name": "Unnamed"
+    },
+    {
+      "id": "l1vXnb6AUB0wdg87",
+      "name": "Unnamed"
+    },
+    {
+      "id": "LAkfnb6AUB0wdhDJ",
+      "name": "Unnamed"
+    },
+    {
+      "id": "A9fTnb6AUB0wdg_z",
+      "name": "Unnamed"
+    },
+    {
+      "id": "iEvTnb6AUB0wdg_p",
+      "name": "Unnamed"
+    }
+  ],
+  "associations": [
+    {
+      "id": "ADxu.b6AUB0wdgyl",
+      "name": "involves employee",
+      "source": "bUOu.b6AUB0wdgyG",
+      "target": "DOqmdL6GAqA0AQXp"
+    },
+    {
+      "id": "Gr1u.b6AUB0wdgy8",
+      "name": "involves employer",
+      "source": "bUOu.b6AUB0wdgyG",
+      "target": "AfbBnb6AUB0wdgs."
+    },
+    {
+      "id": "gP1e.b6AUB0wdg1B",
+      "name": "involves property",
+      "source": ".lRe.b6AUB0wdg0S",
+      "target": "WVaBnb6AUB0wdgrJ"
+    },
+    {
+      "id": "mSg..b6AUB0wdg1e",
+      "name": "involves owner",
+      "source": ".lRe.b6AUB0wdg0S",
+      "target": "GWymdL6GAqA0AQXj"
+    },
+    {
+      "id": "eL4lnb6AUB0wdgz6",
+      "name": "involves company",
+      "source": "rCBdnb6AUB0wdg1U",
+      "target": "C_hJE76AUB0wdg.w"
+    },
+    {
+      "id": "Pal9nb6AUB0wdg2I",
+      "name": "involves building",
+      "source": "rCBdnb6AUB0wdg1U",
+      "target": "6PiFnb6AUB0wdgzD"
+    },
+    {
+      "id": "Cmpew76AUB0wdhO4",
+      "name": null,
+      "source": "_w.ew76AUB0wdhOf",
+      "target": "OlvGdL6GAqA0AQWv"
+    },
+    {
+      "id": "CpzRw76AUB0wdhPx",
+      "name": "for purchase",
+      "source": "_w.ew76AUB0wdhOf",
+      "target": "WydBdL6GAqA0AQg6"
+    },
+    {
+      "id": "nWqxw76AUB0wdhQv",
+      "name": null,
+      "source": "_w.ew76AUB0wdhOf",
+      "target": "P2ro.b6FYHQ6eQrz"
+    },
+    {
+      "id": "FIzxw76AUB0wdhR5",
+      "name": null,
+      "source": "_w.ew76AUB0wdhOf",
+      "target": "wrkJjr6GAqACMgtI"
+    },
+    {
+      "id": "ELN5w76AUB0wdhZ7",
+      "name": "involves facility booking",
+      "source": "wMfZw76AUB0wdhZa",
+      "target": "UVf.dL6GAqA0AQfj"
+    },
+    {
+      "id": "APt5w76AUB0wdhaQ",
+      "name": "involves booking history",
+      "source": "wMfZw76AUB0wdhZa",
+      "target": "miJ.jr6GAqACMgju"
+    },
+    {
+      "id": "lrPuE76AUB0wdgzF",
+      "name": "played by",
+      "source": "5yYuE76AUB0wdgv8",
+      "target": "OlvGdL6GAqA0AQWv"
+    },
+    {
+      "id": "kxvuE76AUB0wdgzY",
+      "name": "played at",
+      "source": "5yYuE76AUB0wdgv8",
+      "target": "OR9.dL6GAqA0AQfS"
+    },
+    {
+      "id": "HM3ZE76AUB0wdhGL",
+      "name": "confirmed by",
+      "source": "v9TZE76AUB0wdhFq",
+      "target": "CkpJE76AUB0wdg.6"
+    },
+    {
+      "id": "4P3ZE76AUB0wdhGe",
+      "name": "of",
+      "source": "v9TZE76AUB0wdhFq",
+      "target": "UVf.dL6GAqA0AQfj"
+    },
+    {
+      "id": "YZflE76AUB0wdhQu",
+      "name": "confirmed by",
+      "source": "BFsFE76AUB0wdhII",
+      "target": "em8mdL6GAqA0AQXX"
+    },
+    {
+      "id": "_W.NE76AUB0wdhXg",
+      "name": "received by",
+      "source": "BFsFE76AUB0wdhII",
+      "target": "G038.b6FYHQ6eQxu"
+    },
+    {
+      "id": "gKq05X6FYHQ6eQ8e",
+      "name": "DependsOn",
+      "source": "5yYuE76AUB0wdgv8",
+      "target": "_w.ew76AUB0wdhOf"
+    },
+    {
+      "id": "Q_ae5X6FYHQ6eRB4",
+      "name": "DependsOn",
+      "source": "wMfZw76AUB0wdhZa",
+      "target": "v9TZE76AUB0wdhFq"
+    },
+    {
+      "id": "52bhdL6GAqA0AQip",
+      "name": "Receives",
+      "source": "OR9.dL6GAqA0AQfS",
+      "target": "UVf.dL6GAqA0AQfj"
+    },
+    {
+      "id": "85fxdL6GAqA0AQku",
+      "name": "Works at",
+      "source": "DOqmdL6GAqA0AQXp",
+      "target": "OR9.dL6GAqA0AQfS"
+    },
+    {
+      "id": "us8pdL6GAqA0AQla",
+      "name": "Plays at",
+      "source": "OlvGdL6GAqA0AQWv",
+      "target": "OR9.dL6GAqA0AQfS"
+    },
+    {
+      "id": "46Hujr6GAqACMgh3",
+      "name": "Makes payment",
+      "source": "OlvGdL6GAqA0AQWv",
+      "target": "WydBdL6GAqA0AQg6"
+    },
+    {
+      "id": "apCVTr6GAqACMgsT",
+      "name": "Get payment",
+      "source": "UVf.dL6GAqA0AQfj",
+      "target": "WydBdL6GAqA0AQg6"
+    },
+    {
+      "id": "zHAo.b6FYHQ6eQof",
+      "name": "owns",
+      "source": "GWymdL6GAqA0AQXj",
+      "target": "Zp1I.b6FYHQ6eQm9"
+    },
+    {
+      "id": "SSKY.b6FYHQ6eQuM",
+      "name": "Books",
+      "source": "OlvGdL6GAqA0AQWv",
+      "target": "wrkJjr6GAqACMgtI"
+    },
+    {
+      "id": "1CqY.b6FYHQ6eQuh",
+      "name": "Books",
+      "source": "OlvGdL6GAqA0AQWv",
+      "target": "P2ro.b6FYHQ6eQrz"
+    },
+    {
+      "id": "JegC.b6FYHQ6eQyF",
+      "name": "Recieves",
+      "source": "em8mdL6GAqA0AQXX",
+      "target": "G038.b6FYHQ6eQxu"
+    },
+    {
+      "id": "N_DC.b6FYHQ6eQzc",
+      "name": "Hired",
+      "source": "DOqmdL6GAqA0AQXp",
+      "target": "Zp1I.b6FYHQ6eQm9"
+    },
+    {
+      "id": "ZnRFnb6AUB0wdgzO",
+      "name": "",
+      "source": "6PiFnb6AUB0wdgzD",
+      "target": "OR9.dL6GAqA0AQfS"
+    },
+    {
+      "id": "XUsXnb6AUB0wdg1c",
+      "name": "includes user",
+      "source": "DvoXnb6AUB0wdg0l",
+      "target": "LAkfnb6AUB0wdhDJ"
+    },
+    {
+      "id": "W6g3nb6AUB0wdg9U",
+      "name": "includes person",
+      "source": "DvoXnb6AUB0wdg0l",
+      "target": "loSudL6GAqA0AQaC"
+    },
+    {
+      "id": "Xnf3nb6AUB0wdg_w",
+      "name": "creating",
+      "source": "loSudL6GAqA0AQaC",
+      "target": "LAkfnb6AUB0wdhDJ"
+    },
+    {
+      "id": "bvvS1X6FYHQ6eQ2L",
+      "name": null,
+      "source": "em8mdL6GAqA0AQXX",
+      "target": "AfbBnb6AUB0wdgs."
+    },
+    {
+      "id": "Y5Hy1X6FYHQ6eQ3T",
+      "name": null,
+      "source": "DOqmdL6GAqA0AQXp",
+      "target": "AfbBnb6AUB0wdgs."
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "Ea.Rnb6AUB0wdguo",
+      "parent": "Zp1I.b6FYHQ6eQm9",
+      "child": "AfbBnb6AUB0wdgs."
+    },
+    {
+      "id": "Cj8hnb6AUB0wdgtf",
+      "parent": "Zp1I.b6FYHQ6eQm9",
+      "child": "WVaBnb6AUB0wdgrJ"
+    },
+    {
+      "id": "Gz7JE76AUB0wdhAN",
+      "parent": "Zp1I.b6FYHQ6eQm9",
+      "child": "CkpJE76AUB0wdg.6"
+    },
+    {
+      "id": "BDdJE76AUB0wdg_s",
+      "parent": "Zp1I.b6FYHQ6eQm9",
+      "child": "C_hJE76AUB0wdg.w"
+    },
+    {
+      "id": "qf3_nb6AUB0wdhHk",
+      "parent": "LAkfnb6AUB0wdhDJ",
+      "child": "OlvGdL6GAqA0AQWv"
+    },
+    {
+      "id": "R5f_nb6AUB0wdhH9",
+      "parent": "LAkfnb6AUB0wdhDJ",
+      "child": "pgAudL6GAqA0AQZt"
+    },
+    {
+      "id": "w5xI.b6FYHQ6eQmd",
+      "parent": "DOqmdL6GAqA0AQXp",
+      "child": "em8mdL6GAqA0AQXX"
+    },
+    {
+      "id": "KKIC.b6FYHQ6eQyv",
+      "parent": "UVf.dL6GAqA0AQfj",
+      "child": "G038.b6FYHQ6eQxu"
+    },
+    {
+      "id": "jGsAXb6AUB0wdhI6",
+      "parent": "l1vXnb6AUB0wdg87",
+      "child": "loSudL6GAqA0AQaC"
+    }
+  ]
+}

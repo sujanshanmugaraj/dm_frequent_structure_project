@@ -1,0 +1,242 @@
+{
+  "model_id": "ea__l_ihMJZPEe2djP2Tlx6cfA",
+  "classes": [
+    {
+      "id": "_tFag8Hh9EDubXtqJgO0l1A",
+      "name": "Maquette logiciel US10"
+    },
+    {
+      "id": "_x5abcHh9EDubXtqJgO0l1A",
+      "name": "E11-1 Choix pr\u00e9paiement"
+    },
+    {
+      "id": "_DgbVcHh-EDubXtqJgO0l1A",
+      "name": "E11-4 (1) Pr\u00e9senter carte"
+    },
+    {
+      "id": "_LXf_YHh-EDubXtqJgO0l1A",
+      "name": "E11-4 (2) Lecture carte"
+    },
+    {
+      "id": "_PgZHYHh-EDubXtqJgO0l1A",
+      "name": "E11-4 (3) Entrer code"
+    },
+    {
+      "id": "_V9wzcHh-EDubXtqJgO0l1A",
+      "name": "E11-4 (5) Erreur carte"
+    },
+    {
+      "id": "_Z93y4Hh-EDubXtqJgO0l1A",
+      "name": "redirection"
+    },
+    {
+      "id": "_h0ph4Hh-EDubXtqJgO0l1A",
+      "name": "E11-4 (6) Retirez carte"
+    },
+    {
+      "id": "_mY7lYHh-EDubXtqJgO0l1A",
+      "name": "E11-6 Re\u00e7u"
+    },
+    {
+      "id": "_p5jMcHh-EDubXtqJgO0l1A",
+      "name": "E11-3 (2) Paiement valid\u00e9"
+    },
+    {
+      "id": "_weEpYHh-EDubXtqJgO0l1A",
+      "name": "E11-3 (2) Ouvrir caisse"
+    },
+    {
+      "id": "_832CcHh-EDubXtqJgO0l1A",
+      "name": "E11-7 Voici votre re\u00e7u"
+    },
+    {
+      "id": "_E75YcHh_EDubXtqJgO0l1A",
+      "name": "E11-5 (1) Lecture carte membre"
+    },
+    {
+      "id": "_FHouYHh_EDubXtqJgO0l1A",
+      "name": "E11-5 (2) Info carte membre"
+    },
+    {
+      "id": "_FSFq4Hh_EDubXtqJgO0l1A",
+      "name": "Redirection"
+    },
+    {
+      "id": "_d2l7cHh_EDubXtqJgO0l1A",
+      "name": "E11-2 (1) Pr\u00e9senter carte"
+    },
+    {
+      "id": "_lPxIcHh_EDubXtqJgO0l1A",
+      "name": "E11-2 (2) Lecture carte"
+    },
+    {
+      "id": "_mXe-cHh_EDubXtqJgO0l1A",
+      "name": "E11-2 (3) Entrer code"
+    },
+    {
+      "id": "_zu5rgHh_EDubXtqJgO0l1A",
+      "name": "E11-2 (4) Retirez carte"
+    },
+    {
+      "id": "_-OIDcHh_EDubXtqJgO0l1A",
+      "name": "E11-2 (5) Erreur carte"
+    },
+    {
+      "id": "_C2TIcHiAEDubXtqJgO0l1A",
+      "name": "redirection"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_DAAI8Hh-EDubXtqJgO0l1A",
+      "name": "Association",
+      "source": "_tFag8Hh9EDubXtqJgO0l1A",
+      "target": "_x5abcHh9EDubXtqJgO0l1A"
+    },
+    {
+      "id": "_fQ_5YHh-EDubXtqJgO0l1A",
+      "name": "Association",
+      "source": "_PgZHYHh-EDubXtqJgO0l1A",
+      "target": "_V9wzcHh-EDubXtqJgO0l1A"
+    },
+    {
+      "id": "_ftck0Hh-EDubXtqJgO0l1A",
+      "name": "Association",
+      "source": "_Z93y4Hh-EDubXtqJgO0l1A",
+      "target": "_V9wzcHh-EDubXtqJgO0l1A"
+    },
+    {
+      "id": "_gJ1l4Hh-EDubXtqJgO0l1A",
+      "name": "Association",
+      "source": "_PgZHYHh-EDubXtqJgO0l1A",
+      "target": "_Z93y4Hh-EDubXtqJgO0l1A"
+    },
+    {
+      "id": "_gi3J4Hh-EDubXtqJgO0l1A",
+      "name": "Association",
+      "source": "_LXf_YHh-EDubXtqJgO0l1A",
+      "target": "_PgZHYHh-EDubXtqJgO0l1A"
+    },
+    {
+      "id": "_g6IaYHh-EDubXtqJgO0l1A",
+      "name": "Association",
+      "source": "_DgbVcHh-EDubXtqJgO0l1A",
+      "target": "_LXf_YHh-EDubXtqJgO0l1A"
+    },
+    {
+      "id": "_hOp44Hh-EDubXtqJgO0l1A",
+      "name": "Association",
+      "source": "_x5abcHh9EDubXtqJgO0l1A",
+      "target": "_DgbVcHh-EDubXtqJgO0l1A"
+    },
+    {
+      "id": "_3e6O4Hh-EDubXtqJgO0l1A",
+      "name": "Association",
+      "source": "_weEpYHh-EDubXtqJgO0l1A",
+      "target": "_x5abcHh9EDubXtqJgO0l1A"
+    },
+    {
+      "id": "_7wR9cHh-EDubXtqJgO0l1A",
+      "name": "Association",
+      "source": "_weEpYHh-EDubXtqJgO0l1A",
+      "target": "_p5jMcHh-EDubXtqJgO0l1A"
+    },
+    {
+      "id": "_8IJD0Hh-EDubXtqJgO0l1A",
+      "name": "Association",
+      "source": "_p5jMcHh-EDubXtqJgO0l1A",
+      "target": "_mY7lYHh-EDubXtqJgO0l1A"
+    },
+    {
+      "id": "_BX67YHh_EDubXtqJgO0l1A",
+      "name": "Association",
+      "source": "_mY7lYHh-EDubXtqJgO0l1A",
+      "target": "_832CcHh-EDubXtqJgO0l1A"
+    },
+    {
+      "id": "_CwkwYHh_EDubXtqJgO0l1A",
+      "name": "Association",
+      "source": "_mY7lYHh-EDubXtqJgO0l1A",
+      "target": "_h0ph4Hh-EDubXtqJgO0l1A"
+    },
+    {
+      "id": "_X2RXwHh_EDubXtqJgO0l1A",
+      "name": "Association",
+      "source": "_FSFq4Hh_EDubXtqJgO0l1A",
+      "target": "_x5abcHh9EDubXtqJgO0l1A"
+    },
+    {
+      "id": "_ZnDY4Hh_EDubXtqJgO0l1A",
+      "name": "Association",
+      "source": "_E75YcHh_EDubXtqJgO0l1A",
+      "target": "_x5abcHh9EDubXtqJgO0l1A"
+    },
+    {
+      "id": "_aaK34Hh_EDubXtqJgO0l1A",
+      "name": "Association",
+      "source": "_FHouYHh_EDubXtqJgO0l1A",
+      "target": "_FSFq4Hh_EDubXtqJgO0l1A"
+    },
+    {
+      "id": "_azG8UHh_EDubXtqJgO0l1A",
+      "name": "Association",
+      "source": "_FHouYHh_EDubXtqJgO0l1A",
+      "target": "_E75YcHh_EDubXtqJgO0l1A"
+    },
+    {
+      "id": "_yHJDgHh_EDubXtqJgO0l1A",
+      "name": "Association",
+      "source": "_x5abcHh9EDubXtqJgO0l1A",
+      "target": "_d2l7cHh_EDubXtqJgO0l1A"
+    },
+    {
+      "id": "_ylCgcHh_EDubXtqJgO0l1A",
+      "name": "Association",
+      "source": "_d2l7cHh_EDubXtqJgO0l1A",
+      "target": "_lPxIcHh_EDubXtqJgO0l1A"
+    },
+    {
+      "id": "_zNQXAHh_EDubXtqJgO0l1A",
+      "name": "Association",
+      "source": "_lPxIcHh_EDubXtqJgO0l1A",
+      "target": "_mXe-cHh_EDubXtqJgO0l1A"
+    },
+    {
+      "id": "_3velAHh_EDubXtqJgO0l1A",
+      "name": "Association",
+      "source": "_h0ph4Hh-EDubXtqJgO0l1A",
+      "target": "_PgZHYHh-EDubXtqJgO0l1A"
+    },
+    {
+      "id": "_46nicHh_EDubXtqJgO0l1A",
+      "name": "Association",
+      "source": "_zu5rgHh_EDubXtqJgO0l1A",
+      "target": "_mXe-cHh_EDubXtqJgO0l1A"
+    },
+    {
+      "id": "_8NzKcHh_EDubXtqJgO0l1A",
+      "name": "Association",
+      "source": "_zu5rgHh_EDubXtqJgO0l1A",
+      "target": "_mY7lYHh-EDubXtqJgO0l1A"
+    },
+    {
+      "id": "_EDla8HiAEDubXtqJgO0l1A",
+      "name": "Association",
+      "source": "_mXe-cHh_EDubXtqJgO0l1A",
+      "target": "_-OIDcHh_EDubXtqJgO0l1A"
+    },
+    {
+      "id": "_EbPtAHiAEDubXtqJgO0l1A",
+      "name": "Association",
+      "source": "_mXe-cHh_EDubXtqJgO0l1A",
+      "target": "_C2TIcHiAEDubXtqJgO0l1A"
+    },
+    {
+      "id": "_FDhN8HiAEDubXtqJgO0l1A",
+      "name": "Association",
+      "source": "_C2TIcHiAEDubXtqJgO0l1A",
+      "target": "_-OIDcHh_EDubXtqJgO0l1A"
+    }
+  ],
+  "generalizations": []
+}

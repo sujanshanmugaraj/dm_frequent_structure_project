@@ -1,0 +1,140 @@
+{
+  "model_id": "onto_guarino2018rea",
+  "classes": [
+    {
+      "id": "NEhdG06GAqACHRW2",
+      "name": "Unnamed"
+    },
+    {
+      "id": "YGZdG06GAqACHRXG",
+      "name": "Unnamed"
+    },
+    {
+      "id": "FhFdG06GAqACHRXS",
+      "name": "Unnamed"
+    },
+    {
+      "id": "y5VdG06GAqACHRXi",
+      "name": "Unnamed"
+    },
+    {
+      "id": "lT9dG06GAqACHRX4",
+      "name": "Unnamed"
+    },
+    {
+      "id": "tVLdG06GAqACHRYE",
+      "name": "Unnamed"
+    },
+    {
+      "id": "P1HdG06GAqACHRYQ",
+      "name": "Unnamed"
+    },
+    {
+      "id": "T6M9G06GAqACHRZM",
+      "name": "Unnamed"
+    },
+    {
+      "id": "YBK9G06GAqACHRZY",
+      "name": "Unnamed"
+    },
+    {
+      "id": "g9e9G06GAqACHRZu",
+      "name": "Unnamed"
+    },
+    {
+      "id": "IfB9G06GAqACHRZ6",
+      "name": "Unnamed"
+    }
+  ],
+  "associations": [
+    {
+      "id": "Mzz9G06GAqACHRbI",
+      "name": null,
+      "source": "T6M9G06GAqACHRZM",
+      "target": "g9e9G06GAqACHRZu"
+    },
+    {
+      "id": "x279G06GAqACHRbb",
+      "name": null,
+      "source": "T6M9G06GAqACHRZM",
+      "target": "IfB9G06GAqACHRZ6"
+    },
+    {
+      "id": ".w7DG06GAqACHRc2",
+      "name": "reciprocity (mutual existential dependence)",
+      "source": "tVLdG06GAqACHRYE",
+      "target": "P1HdG06GAqACHRYQ"
+    },
+    {
+      "id": "LU4jG06GAqACHRdN",
+      "name": "fulfills",
+      "source": "g9e9G06GAqACHRZu",
+      "target": "tVLdG06GAqACHRYE"
+    },
+    {
+      "id": "pl0jG06GAqACHRdm",
+      "name": "fulfills",
+      "source": "IfB9G06GAqACHRZ6",
+      "target": "P1HdG06GAqACHRYQ"
+    },
+    {
+      "id": "KZ8jG06GAqACHRd1",
+      "name": "inheres in",
+      "source": "tVLdG06GAqACHRYE",
+      "target": "FhFdG06GAqACHRXS"
+    },
+    {
+      "id": "5QOjG06GAqACHReM",
+      "name": "inheres in",
+      "source": "P1HdG06GAqACHRYQ",
+      "target": "y5VdG06GAqACHRXi"
+    },
+    {
+      "id": "lLejG06GAqACHReb",
+      "name": "involves",
+      "source": "lT9dG06GAqACHRX4",
+      "target": "FhFdG06GAqACHRXS"
+    },
+    {
+      "id": "LVhjG06GAqACHRe0",
+      "name": "involves",
+      "source": "lT9dG06GAqACHRX4",
+      "target": "y5VdG06GAqACHRXi"
+    },
+    {
+      "id": "RWZTG06GAqACHRht",
+      "name": null,
+      "source": "tVLdG06GAqACHRYE",
+      "target": "lT9dG06GAqACHRX4"
+    },
+    {
+      "id": "VEFTG06GAqACHRiC",
+      "name": null,
+      "source": "P1HdG06GAqACHRYQ",
+      "target": "lT9dG06GAqACHRX4"
+    },
+    {
+      "id": "Z6UI._6AUB1CSgo2",
+      "name": "duality (derived relation)",
+      "source": "g9e9G06GAqACHRZu",
+      "target": "IfB9G06GAqACHRZ6"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "oWJjG06GAqACHRfJ",
+      "parent": "NEhdG06GAqACHRW2",
+      "child": "YGZdG06GAqACHRXG"
+    },
+    {
+      "id": "9E9jG06GAqACHRfk",
+      "parent": "YGZdG06GAqACHRXG",
+      "child": "FhFdG06GAqACHRXS"
+    },
+    {
+      "id": "v7DjG06GAqACHRfz",
+      "parent": "YGZdG06GAqACHRXG",
+      "child": "y5VdG06GAqACHRXi"
+    }
+  ]
+}

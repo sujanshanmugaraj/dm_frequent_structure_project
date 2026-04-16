@@ -1,0 +1,950 @@
+{
+  "model_id": "ea__0AVyEPp7EemPd5ZtCQMxVQ",
+  "classes": [
+    {
+      "id": "_6hX_YNypEDe2lK-LLc_BbA",
+      "name": "RequestTemplates"
+    },
+    {
+      "id": "_Sk6Q4NyqEDe2lK-LLc_BbA",
+      "name": "User interface"
+    },
+    {
+      "id": "_UQheINyqEDe2lK-LLc_BbA",
+      "name": "Processor"
+    },
+    {
+      "id": "_CuXjAN17EDe2nN6fFXhSrA",
+      "name": "NormalAuth"
+    },
+    {
+      "id": "_YBIWAN17EDe2nN6fFXhSrA",
+      "name": "ClassicAuthMethod"
+    },
+    {
+      "id": "_bq3c0N17EDe2nN6fFXhSrA",
+      "name": "BiometricAuthMethod"
+    },
+    {
+      "id": "_gtgQQN17EDe2nN6fFXhSrA",
+      "name": "SecondFactorAuthMethod"
+    },
+    {
+      "id": "_oLjWMN17EDe2nN6fFXhSrA",
+      "name": "Registration"
+    },
+    {
+      "id": "_qENg8N17EDe2nN6fFXhSrA",
+      "name": "CredentialsRecovery"
+    },
+    {
+      "id": "_xPteUN17EDe2nN6fFXhSrA",
+      "name": "Authorizator"
+    },
+    {
+      "id": "_2SD94N17EDe2nN6fFXhSrA",
+      "name": "SafeStorage"
+    },
+    {
+      "id": "_5ZfB0N17EDe2nN6fFXhSrA",
+      "name": "Notifications"
+    },
+    {
+      "id": "_8BnhsN17EDe2nN6fFXhSrA",
+      "name": "UserData"
+    },
+    {
+      "id": "_-5VVsd17EDe2nN6fFXhSrA",
+      "name": "Utilities"
+    },
+    {
+      "id": "_O5HzMN18EDe2nN6fFXhSrA",
+      "name": "MainScreen"
+    },
+    {
+      "id": "_XvORMN18EDe2nN6fFXhSrA",
+      "name": "SettingsScreen"
+    },
+    {
+      "id": "_aAFgkN18EDe2nN6fFXhSrA",
+      "name": "DocumentsScreen"
+    },
+    {
+      "id": "_cXeOsd18EDe2nN6fFXhSrA",
+      "name": "HistoryScreen"
+    },
+    {
+      "id": "_ebcRkd18EDe2nN6fFXhSrA",
+      "name": "WebScreen"
+    },
+    {
+      "id": "_f5AbwN18EDe2nN6fFXhSrA",
+      "name": "MapScreen"
+    },
+    {
+      "id": "_WSMnoN1-EDe2nN6fFXhSrA",
+      "name": "LoginScreen"
+    },
+    {
+      "id": "_8_SVId3OEDeKGOsZRpfMnQ",
+      "name": "Authentication providers"
+    },
+    {
+      "id": "_EtNNod3QEDeKGOsZRpfMnQ",
+      "name": "Scenario processors"
+    },
+    {
+      "id": "_6GS6Ef4gEDeCP7ZrmMp_Dw",
+      "name": "Backend"
+    },
+    {
+      "id": "_vDXisf4hEDeCP7ZrmMp_Dw",
+      "name": "RequestManager"
+    },
+    {
+      "id": "_2kkDQf4hEDeCP7ZrmMp_Dw",
+      "name": "Encoders"
+    },
+    {
+      "id": "_7fyAEP4hEDeCP7ZrmMp_Dw",
+      "name": "Decoders"
+    },
+    {
+      "id": "_8hhw8P4hEDeCP7ZrmMp_Dw",
+      "name": "Interactors"
+    },
+    {
+      "id": "_c0MnEf4iEDeCP7ZrmMp_Dw",
+      "name": "RequestTemplate"
+    },
+    {
+      "id": "_iDf9gP4iEDeCP7ZrmMp_Dw",
+      "name": "Encoder"
+    },
+    {
+      "id": "_mhQiQf4iEDeCP7ZrmMp_Dw",
+      "name": "Decoder"
+    },
+    {
+      "id": "_onTBsf4iEDeCP7ZrmMp_Dw",
+      "name": "Interactor"
+    },
+    {
+      "id": "_TBujQP4pEDeCP7ZrmMp_Dw",
+      "name": "JSON"
+    },
+    {
+      "id": "_U1FXQf4pEDeCP7ZrmMp_Dw",
+      "name": "HTTP"
+    },
+    {
+      "id": "_W9o_Mf4pEDeCP7ZrmMp_Dw",
+      "name": "Binary"
+    },
+    {
+      "id": "_gyFUwf4pEDeCP7ZrmMp_Dw",
+      "name": "Text"
+    },
+    {
+      "id": "_rj1nIP4pEDeCP7ZrmMp_Dw",
+      "name": "HTTPS"
+    },
+    {
+      "id": "_uyGS4f4pEDeCP7ZrmMp_Dw",
+      "name": "BinaryTCP"
+    },
+    {
+      "id": "_wqmFkf4pEDeCP7ZrmMp_Dw",
+      "name": "BinaryUDP"
+    },
+    {
+      "id": "_yvyQcf4pEDeCP7ZrmMp_Dw",
+      "name": "HTTPClient"
+    },
+    {
+      "id": "_ISdHsv4qEDeCP7ZrmMp_Dw",
+      "name": "Encoder"
+    },
+    {
+      "id": "_ISduwP4qEDeCP7ZrmMp_Dw",
+      "name": "HTTPEncoder"
+    },
+    {
+      "id": "_ISduwv4qEDeCP7ZrmMp_Dw",
+      "name": "BinaryEncoder"
+    },
+    {
+      "id": "_ISduxP4qEDeCP7ZrmMp_Dw",
+      "name": "TextEncoder"
+    },
+    {
+      "id": "_ISduxv4qEDeCP7ZrmMp_Dw",
+      "name": "NoneEncoder"
+    },
+    {
+      "id": "_UW2GoP4qEDeCP7ZrmMp_Dw",
+      "name": "JSON"
+    },
+    {
+      "id": "_UW2Gov4qEDeCP7ZrmMp_Dw",
+      "name": "HTTP"
+    },
+    {
+      "id": "_UW2GpP4qEDeCP7ZrmMp_Dw",
+      "name": "Binary"
+    },
+    {
+      "id": "_UW2Gpv4qEDeCP7ZrmMp_Dw",
+      "name": "Text"
+    },
+    {
+      "id": "_ndtCwf4qEDeCP7ZrmMp_Dw",
+      "name": "Bank backend"
+    },
+    {
+      "id": "_HJAhcf4sEDeCP7ZrmMp_Dw",
+      "name": "Request"
+    },
+    {
+      "id": "_yPyk8P4tEDeCP7ZrmMp_Dw",
+      "name": "Queue"
+    },
+    {
+      "id": "_I17rYf4uEDeCP7ZrmMp_Dw",
+      "name": "RequestFormer"
+    },
+    {
+      "id": "_koJjMf4wEDeCP7ZrmMp_Dw",
+      "name": "Objects"
+    },
+    {
+      "id": "_3Iza8f4wEDeCP7ZrmMp_Dw",
+      "name": "Provisions"
+    },
+    {
+      "id": "_xkLQkP43EDeCP7ZrmMp_Dw",
+      "name": "Handlers"
+    },
+    {
+      "id": "_ECwEsf44EDeCP7ZrmMp_Dw",
+      "name": "SubscriptionService"
+    },
+    {
+      "id": "_H-COgf44EDeCP7ZrmMp_Dw",
+      "name": "Queues"
+    },
+    {
+      "id": "_QJLD8f44EDeCP7ZrmMp_Dw",
+      "name": "ActionProcessors"
+    },
+    {
+      "id": "_SvvdkP44EDeCP7ZrmMp_Dw",
+      "name": "SubscriptionService"
+    },
+    {
+      "id": "_tMGnof44EDeCP7ZrmMp_Dw",
+      "name": "ActionRouter"
+    },
+    {
+      "id": "_5kjLAf44EDeCP7ZrmMp_Dw",
+      "name": "Displayers"
+    },
+    {
+      "id": "_PEL8Yf45EDeCP7ZrmMp_Dw",
+      "name": "Request"
+    },
+    {
+      "id": "_jielgf45EDeCP7ZrmMp_Dw",
+      "name": "State"
+    },
+    {
+      "id": "_l1Ikof45EDeCP7ZrmMp_Dw",
+      "name": "StateAccessor"
+    },
+    {
+      "id": "_imwK0f4-EDeCP7ZrmMp_Dw",
+      "name": "Input capabilities"
+    },
+    {
+      "id": "_mSqb4f4-EDeCP7ZrmMp_Dw",
+      "name": "Output capabilities"
+    },
+    {
+      "id": "_0B-rkf4-EDeCP7ZrmMp_Dw",
+      "name": "Action"
+    },
+    {
+      "id": "_LY75AP5BEDeCP7ZrmMp_Dw",
+      "name": "ActionGenerator"
+    },
+    {
+      "id": "_xtCQof5CEDeCP7ZrmMp_Dw",
+      "name": "DataSequence"
+    },
+    {
+      "id": "_8kdtMf5CEDeCP7ZrmMp_Dw",
+      "name": "DataSequence storage"
+    },
+    {
+      "id": "_UVVr8f5EEDeCP7ZrmMp_Dw",
+      "name": "ActionManager"
+    },
+    {
+      "id": "_mkKz4f5EEDeCP7ZrmMp_Dw",
+      "name": "ScenarioProcessors"
+    },
+    {
+      "id": "_cS-sYf5OEDeCP7ZrmMp_Dw",
+      "name": "StatisticsCollectors"
+    },
+    {
+      "id": "_2q6CYf5OEDeCP7ZrmMp_Dw",
+      "name": "ErrorProcessors"
+    },
+    {
+      "id": "_-5hpof5OEDeCP7ZrmMp_Dw",
+      "name": "ErrorProcessorsManager"
+    },
+    {
+      "id": "_13wRsf5PEDeCP7ZrmMp_Dw",
+      "name": "ErrorReporter"
+    },
+    {
+      "id": "_B8i5QP5QEDeCP7ZrmMp_Dw",
+      "name": "State"
+    },
+    {
+      "id": "_q2nDAP5QEDeCP7ZrmMp_Dw",
+      "name": "ScenarioManager"
+    },
+    {
+      "id": "_iUYt0f5REDeCP7ZrmMp_Dw",
+      "name": "OSInteractors"
+    },
+    {
+      "id": "_45nOQP5REDeCP7ZrmMp_Dw",
+      "name": "Queue"
+    },
+    {
+      "id": "_Zb3YgP5SEDeCP7ZrmMp_Dw",
+      "name": "Queue"
+    },
+    {
+      "id": "_f5hGgf5UEDeCP7ZrmMp_Dw",
+      "name": "Device capabilities"
+    },
+    {
+      "id": "_Ai2MUf5ZEDeCP7ZrmMp_Dw",
+      "name": "Security provider"
+    },
+    {
+      "id": "_Uxxjwf5ZEDeCP7ZrmMp_Dw",
+      "name": "Authorizer"
+    },
+    {
+      "id": "_XWQ5wf5ZEDeCP7ZrmMp_Dw",
+      "name": "Authenticator"
+    },
+    {
+      "id": "_ZGKKEf5ZEDeCP7ZrmMp_Dw",
+      "name": "TransactionManager"
+    },
+    {
+      "id": "_pkRiUf5ZEDeCP7ZrmMp_Dw",
+      "name": "Authentication providers"
+    },
+    {
+      "id": "_tqOEAf5ZEDeCP7ZrmMp_Dw",
+      "name": "Biometric"
+    },
+    {
+      "id": "_xO8vAf5ZEDeCP7ZrmMp_Dw",
+      "name": "Password"
+    },
+    {
+      "id": "_zkTc0P5ZEDeCP7ZrmMp_Dw",
+      "name": "SecondFactor"
+    },
+    {
+      "id": "_2V9FEf5ZEDeCP7ZrmMp_Dw",
+      "name": "Registration"
+    },
+    {
+      "id": "_DdimYf5aEDeCP7ZrmMp_Dw",
+      "name": "BankAuthorized"
+    },
+    {
+      "id": "_MPOecP5aEDeCP7ZrmMp_Dw",
+      "name": "AuthenticationProviderInterface"
+    },
+    {
+      "id": "_cHn6gf5aEDeCP7ZrmMp_Dw",
+      "name": "AuthenticationScenarios"
+    },
+    {
+      "id": "_jRAYAf5aEDeCP7ZrmMp_Dw",
+      "name": "Recovery"
+    },
+    {
+      "id": "_lvMRsf5aEDeCP7ZrmMp_Dw",
+      "name": "Usual"
+    },
+    {
+      "id": "_KNNt8P5bEDeCP7ZrmMp_Dw",
+      "name": "CryptoProvider"
+    },
+    {
+      "id": "_O37JkP5bEDeCP7ZrmMp_Dw",
+      "name": "SecureConnectionManager"
+    },
+    {
+      "id": "_rgLjcP5bEDeCP7ZrmMp_Dw",
+      "name": "Secure storage"
+    },
+    {
+      "id": "_tMnQEf5bEDeCP7ZrmMp_Dw",
+      "name": "Device storage"
+    },
+    {
+      "id": "_vvzlkP5bEDeCP7ZrmMp_Dw",
+      "name": "Device cryptography"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_-ZuWA93SEDeKGOsZRpfMnQ",
+      "name": "Serving",
+      "source": "_EtNNod3QEDeKGOsZRpfMnQ",
+      "target": "_xPteUN17EDe2nN6fFXhSrA"
+    },
+    {
+      "id": "_G8F_s93TEDeKGOsZRpfMnQ",
+      "name": "Triggering",
+      "source": "_WSMnoN1-EDe2nN6fFXhSrA",
+      "target": "_xPteUN17EDe2nN6fFXhSrA"
+    },
+    {
+      "id": "_JO4hs93TEDeKGOsZRpfMnQ",
+      "name": "Flow",
+      "source": "_xPteUN17EDe2nN6fFXhSrA",
+      "target": "_WSMnoN1-EDe2nN6fFXhSrA"
+    },
+    {
+      "id": "_UUsYgd3TEDeKGOsZRpfMnQ",
+      "name": "Triggering",
+      "source": "_EtNNod3QEDeKGOsZRpfMnQ",
+      "target": "_2SD94N17EDe2nN6fFXhSrA"
+    },
+    {
+      "id": "_ZyVs8d3TEDeKGOsZRpfMnQ",
+      "name": "Flow",
+      "source": "_2SD94N17EDe2nN6fFXhSrA",
+      "target": "_EtNNod3QEDeKGOsZRpfMnQ"
+    },
+    {
+      "id": "_f_dWg93TEDeKGOsZRpfMnQ",
+      "name": "Triggering",
+      "source": "_EtNNod3QEDeKGOsZRpfMnQ",
+      "target": "_8_SVId3OEDeKGOsZRpfMnQ"
+    },
+    {
+      "id": "_g6D9k93TEDeKGOsZRpfMnQ",
+      "name": "Flow",
+      "source": "_8_SVId3OEDeKGOsZRpfMnQ",
+      "target": "_EtNNod3QEDeKGOsZRpfMnQ"
+    },
+    {
+      "id": "_mjzNQ93TEDeKGOsZRpfMnQ",
+      "name": "Triggering",
+      "source": "_WSMnoN1-EDe2nN6fFXhSrA",
+      "target": "_EtNNod3QEDeKGOsZRpfMnQ"
+    },
+    {
+      "id": "_qmkfIt3TEDeKGOsZRpfMnQ",
+      "name": "Flow",
+      "source": "_EtNNod3QEDeKGOsZRpfMnQ",
+      "target": "_WSMnoN1-EDe2nN6fFXhSrA"
+    },
+    {
+      "id": "_9Mt6493TEDeKGOsZRpfMnQ",
+      "name": "Triggering",
+      "source": "_xPteUN17EDe2nN6fFXhSrA",
+      "target": "_2SD94N17EDe2nN6fFXhSrA"
+    },
+    {
+      "id": "__8abUt3TEDeKGOsZRpfMnQ",
+      "name": "Flow",
+      "source": "_2SD94N17EDe2nN6fFXhSrA",
+      "target": "_xPteUN17EDe2nN6fFXhSrA"
+    },
+    {
+      "id": "_9Mmjsf4gEDeCP7ZrmMp_Dw",
+      "name": "Composition",
+      "source": "_6GS6Ef4gEDeCP7ZrmMp_Dw",
+      "target": "_6hX_YNypEDe2lK-LLc_BbA"
+    },
+    {
+      "id": "_2kqw8P4hEDeCP7ZrmMp_Dw",
+      "name": "Composition",
+      "source": "_6GS6Ef4gEDeCP7ZrmMp_Dw",
+      "target": "_2kkDQf4hEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_77Jtcv4hEDeCP7ZrmMp_Dw",
+      "name": "Composition",
+      "source": "_6GS6Ef4gEDeCP7ZrmMp_Dw",
+      "target": "_7fyAEP4hEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_y6UUMv4jEDeCP7ZrmMp_Dw",
+      "name": "Serving",
+      "source": "_iDf9gP4iEDeCP7ZrmMp_Dw",
+      "target": "_vDXisf4hEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_2LJy0v4jEDeCP7ZrmMp_Dw",
+      "name": "Serving",
+      "source": "_onTBsf4iEDeCP7ZrmMp_Dw",
+      "target": "_vDXisf4hEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_2wNAoP4jEDeCP7ZrmMp_Dw",
+      "name": "Serving",
+      "source": "_mhQiQf4iEDeCP7ZrmMp_Dw",
+      "target": "_vDXisf4hEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_7KxfwP4pEDeCP7ZrmMp_Dw",
+      "name": "Composition",
+      "source": "_6GS6Ef4gEDeCP7ZrmMp_Dw",
+      "target": "_8hhw8P4hEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_qHjZ4f4qEDeCP7ZrmMp_Dw",
+      "name": "Flow",
+      "source": "_ndtCwf4qEDeCP7ZrmMp_Dw",
+      "target": "_8hhw8P4hEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_r7SoYP4qEDeCP7ZrmMp_Dw",
+      "name": "Flow",
+      "source": "_8hhw8P4hEDeCP7ZrmMp_Dw",
+      "target": "_ndtCwf4qEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_1ZDb8P4tEDeCP7ZrmMp_Dw",
+      "name": "Flow",
+      "source": "_yPyk8P4tEDeCP7ZrmMp_Dw",
+      "target": "_vDXisf4hEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_S5urkf4uEDeCP7ZrmMp_Dw",
+      "name": "Serving",
+      "source": "_c0MnEf4iEDeCP7ZrmMp_Dw",
+      "target": "_I17rYf4uEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_UNDUof4uEDeCP7ZrmMp_Dw",
+      "name": "Flow",
+      "source": "_I17rYf4uEDeCP7ZrmMp_Dw",
+      "target": "_yPyk8P4tEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_koMmjf4wEDeCP7ZrmMp_Dw",
+      "name": "Composition",
+      "source": "_Sk6Q4NyqEDe2lK-LLc_BbA",
+      "target": "_koJjMf4wEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_3I4Tdv4wEDeCP7ZrmMp_Dw",
+      "name": "Composition",
+      "source": "_Sk6Q4NyqEDe2lK-LLc_BbA",
+      "target": "_3Iza8f4wEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_xkO68P43EDeCP7ZrmMp_Dw",
+      "name": "Composition",
+      "source": "_Sk6Q4NyqEDe2lK-LLc_BbA",
+      "target": "_xkLQkP43EDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_QJVcAP44EDeCP7ZrmMp_Dw",
+      "name": "Composition",
+      "source": "_Sk6Q4NyqEDe2lK-LLc_BbA",
+      "target": "_QJLD8f44EDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_5kp4sP44EDeCP7ZrmMp_Dw",
+      "name": "Composition",
+      "source": "_Sk6Q4NyqEDe2lK-LLc_BbA",
+      "target": "_5kjLAf44EDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_DNsn0f4_EDeCP7ZrmMp_Dw",
+      "name": "Flow",
+      "source": "_5kjLAf44EDeCP7ZrmMp_Dw",
+      "target": "_mSqb4f4-EDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_EwwWAf4_EDeCP7ZrmMp_Dw",
+      "name": "Flow",
+      "source": "_imwK0f4-EDeCP7ZrmMp_Dw",
+      "target": "_xkLQkP43EDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_U7cmgP5AEDeCP7ZrmMp_Dw",
+      "name": "Flow",
+      "source": "_tMGnof44EDeCP7ZrmMp_Dw",
+      "target": "_ECwEsf44EDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_cn_bcf5AEDeCP7ZrmMp_Dw",
+      "name": "Serving",
+      "source": "_QJLD8f44EDeCP7ZrmMp_Dw",
+      "target": "_tMGnof44EDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_WQn0Qf5BEDeCP7ZrmMp_Dw",
+      "name": "Triggering",
+      "source": "_xkLQkP43EDeCP7ZrmMp_Dw",
+      "target": "_tMGnof44EDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_aZcDwf5BEDeCP7ZrmMp_Dw",
+      "name": "Triggering",
+      "source": "_LY75AP5BEDeCP7ZrmMp_Dw",
+      "target": "_tMGnof44EDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_mkTWwP5EEDeCP7ZrmMp_Dw",
+      "name": "Composition",
+      "source": "_UQheINyqEDe2lK-LLc_BbA",
+      "target": "_mkKz4f5EEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_cTEL_v5OEDeCP7ZrmMp_Dw",
+      "name": "Composition",
+      "source": "_UQheINyqEDe2lK-LLc_BbA",
+      "target": "_cS-sYf5OEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_2rBXIP5OEDeCP7ZrmMp_Dw",
+      "name": "Composition",
+      "source": "_UQheINyqEDe2lK-LLc_BbA",
+      "target": "_2q6CYf5OEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_MZc9Af5QEDeCP7ZrmMp_Dw",
+      "name": "Association",
+      "source": "_3Iza8f4wEDeCP7ZrmMp_Dw",
+      "target": "_B8i5QP5QEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_M-0T4P5QEDeCP7ZrmMp_Dw",
+      "name": "Association",
+      "source": "_koJjMf4wEDeCP7ZrmMp_Dw",
+      "target": "_B8i5QP5QEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_NpwuUf5QEDeCP7ZrmMp_Dw",
+      "name": "Access",
+      "source": "_l1Ikof45EDeCP7ZrmMp_Dw",
+      "target": "_B8i5QP5QEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_QGzYgv5QEDeCP7ZrmMp_Dw",
+      "name": "Access",
+      "source": "_5kjLAf44EDeCP7ZrmMp_Dw",
+      "target": "_B8i5QP5QEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_SrVKwv5QEDeCP7ZrmMp_Dw",
+      "name": "Access",
+      "source": "_QJLD8f44EDeCP7ZrmMp_Dw",
+      "target": "_B8i5QP5QEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_iUfbgP5REDeCP7ZrmMp_Dw",
+      "name": "Composition",
+      "source": "_UQheINyqEDe2lK-LLc_BbA",
+      "target": "_iUYt0f5REDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_JBG2Qf5SEDeCP7ZrmMp_Dw",
+      "name": "Serving",
+      "source": "_13wRsf5PEDeCP7ZrmMp_Dw",
+      "target": "_mkKz4f5EEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_Nh0oYf5SEDeCP7ZrmMp_Dw",
+      "name": "Serving",
+      "source": "_13wRsf5PEDeCP7ZrmMp_Dw",
+      "target": "_2q6CYf5OEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_PZAzgf5SEDeCP7ZrmMp_Dw",
+      "name": "Flow",
+      "source": "_45nOQP5REDeCP7ZrmMp_Dw",
+      "target": "_-5hpof5OEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_QaI5Uf5SEDeCP7ZrmMp_Dw",
+      "name": "Flow",
+      "source": "_mkKz4f5EEDeCP7ZrmMp_Dw",
+      "target": "_45nOQP5REDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_RyQi0v5SEDeCP7ZrmMp_Dw",
+      "name": "Triggering",
+      "source": "_q2nDAP5QEDeCP7ZrmMp_Dw",
+      "target": "_mkKz4f5EEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_fEAFsv5SEDeCP7ZrmMp_Dw",
+      "name": "Flow",
+      "source": "_UVVr8f5EEDeCP7ZrmMp_Dw",
+      "target": "_Zb3YgP5SEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_fifYgf5SEDeCP7ZrmMp_Dw",
+      "name": "Flow",
+      "source": "_Zb3YgP5SEDeCP7ZrmMp_Dw",
+      "target": "_q2nDAP5QEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_j1bNUf5SEDeCP7ZrmMp_Dw",
+      "name": "Access",
+      "source": "_cS-sYf5OEDeCP7ZrmMp_Dw",
+      "target": "_xtCQof5CEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_pg7-o_5SEDeCP7ZrmMp_Dw",
+      "name": "Access",
+      "source": "_mkKz4f5EEDeCP7ZrmMp_Dw",
+      "target": "_xtCQof5CEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_tH43Mf5SEDeCP7ZrmMp_Dw",
+      "name": "Serving",
+      "source": "_iUYt0f5REDeCP7ZrmMp_Dw",
+      "target": "_mkKz4f5EEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_wVgpwv5SEDeCP7ZrmMp_Dw",
+      "name": "Triggering",
+      "source": "_mkKz4f5EEDeCP7ZrmMp_Dw",
+      "target": "_8kdtMf5CEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_yC1HMv5SEDeCP7ZrmMp_Dw",
+      "name": "Triggering",
+      "source": "_2q6CYf5OEDeCP7ZrmMp_Dw",
+      "target": "_8kdtMf5CEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_4ARWAP5SEDeCP7ZrmMp_Dw",
+      "name": "Access",
+      "source": "_2q6CYf5OEDeCP7ZrmMp_Dw",
+      "target": "_xtCQof5CEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_75zMUf5SEDeCP7ZrmMp_Dw",
+      "name": "Triggering",
+      "source": "_q2nDAP5QEDeCP7ZrmMp_Dw",
+      "target": "_8kdtMf5CEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "__hV6wf5SEDeCP7ZrmMp_Dw",
+      "name": "Access",
+      "source": "_UVVr8f5EEDeCP7ZrmMp_Dw",
+      "target": "_xtCQof5CEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_OVTeUf5TEDeCP7ZrmMp_Dw",
+      "name": "Flow",
+      "source": "_ECwEsf44EDeCP7ZrmMp_Dw",
+      "target": "_UVVr8f5EEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_W9e1Ev5TEDeCP7ZrmMp_Dw",
+      "name": "Triggering",
+      "source": "_UVVr8f5EEDeCP7ZrmMp_Dw",
+      "target": "_ECwEsf44EDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_cOh38f5TEDeCP7ZrmMp_Dw",
+      "name": "Triggering",
+      "source": "_mkKz4f5EEDeCP7ZrmMp_Dw",
+      "target": "_LY75AP5BEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_gjiwYv5TEDeCP7ZrmMp_Dw",
+      "name": "Triggering",
+      "source": "_mkKz4f5EEDeCP7ZrmMp_Dw",
+      "target": "_jielgf45EDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_lqusoP5TEDeCP7ZrmMp_Dw",
+      "name": "Triggering",
+      "source": "_2q6CYf5OEDeCP7ZrmMp_Dw",
+      "target": "_jielgf45EDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_qcMQg_5TEDeCP7ZrmMp_Dw",
+      "name": "Triggering",
+      "source": "_2q6CYf5OEDeCP7ZrmMp_Dw",
+      "target": "_LY75AP5BEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_5TKr0P5TEDeCP7ZrmMp_Dw",
+      "name": "Flow",
+      "source": "_ECwEsf44EDeCP7ZrmMp_Dw",
+      "target": "_2q6CYf5OEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_LP5XI_5UEDeCP7ZrmMp_Dw",
+      "name": "Triggering",
+      "source": "_13wRsf5PEDeCP7ZrmMp_Dw",
+      "target": "_I17rYf4uEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_OV-XQP5UEDeCP7ZrmMp_Dw",
+      "name": "Triggering",
+      "source": "_mkKz4f5EEDeCP7ZrmMp_Dw",
+      "target": "_I17rYf4uEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_lvv6E_5UEDeCP7ZrmMp_Dw",
+      "name": "Flow",
+      "source": "_f5hGgf5UEDeCP7ZrmMp_Dw",
+      "target": "_iUYt0f5REDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_mrM1sf5UEDeCP7ZrmMp_Dw",
+      "name": "Flow",
+      "source": "_iUYt0f5REDeCP7ZrmMp_Dw",
+      "target": "_f5hGgf5UEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_q50LM_5UEDeCP7ZrmMp_Dw",
+      "name": "Triggering",
+      "source": "_2q6CYf5OEDeCP7ZrmMp_Dw",
+      "target": "_I17rYf4uEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_pkeWoP5ZEDeCP7ZrmMp_Dw",
+      "name": "Composition",
+      "source": "_Ai2MUf5ZEDeCP7ZrmMp_Dw",
+      "target": "_pkRiUf5ZEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_cH0u0P5aEDeCP7ZrmMp_Dw",
+      "name": "Composition",
+      "source": "_Ai2MUf5ZEDeCP7ZrmMp_Dw",
+      "target": "_cHn6gf5aEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_lih5Qf5bEDeCP7ZrmMp_Dw",
+      "name": "Triggering",
+      "source": "_mkKz4f5EEDeCP7ZrmMp_Dw",
+      "target": "_XWQ5wf5ZEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_mykk0_5bEDeCP7ZrmMp_Dw",
+      "name": "Triggering",
+      "source": "_mkKz4f5EEDeCP7ZrmMp_Dw",
+      "target": "_Uxxjwf5ZEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_oMK1Af5bEDeCP7ZrmMp_Dw",
+      "name": "Triggering",
+      "source": "_mkKz4f5EEDeCP7ZrmMp_Dw",
+      "target": "_ZGKKEf5ZEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_fbJ_cf5oEDeCP7ZrmMp_Dw",
+      "name": "Access",
+      "source": "_cHn6gf5aEDeCP7ZrmMp_Dw",
+      "target": "_rgLjcP5bEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_itO0M_5oEDeCP7ZrmMp_Dw",
+      "name": "Access",
+      "source": "_pkRiUf5ZEDeCP7ZrmMp_Dw",
+      "target": "_rgLjcP5bEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_0DkN4f5oEDeCP7ZrmMp_Dw",
+      "name": "Triggering",
+      "source": "_XWQ5wf5ZEDeCP7ZrmMp_Dw",
+      "target": "_MPOecP5aEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_2jEWMf5oEDeCP7ZrmMp_Dw",
+      "name": "Triggering",
+      "source": "_Uxxjwf5ZEDeCP7ZrmMp_Dw",
+      "target": "_MPOecP5aEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_5QgM0P5oEDeCP7ZrmMp_Dw",
+      "name": "Access",
+      "source": "_Uxxjwf5ZEDeCP7ZrmMp_Dw",
+      "target": "_rgLjcP5bEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_8YLIYP5oEDeCP7ZrmMp_Dw",
+      "name": "Association",
+      "source": "_rgLjcP5bEDeCP7ZrmMp_Dw",
+      "target": "_tMnQEf5bEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_-JFFU_5oEDeCP7ZrmMp_Dw",
+      "name": "Association",
+      "source": "_KNNt8P5bEDeCP7ZrmMp_Dw",
+      "target": "_vvzlkP5bEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_ACsSUf5pEDeCP7ZrmMp_Dw",
+      "name": "Association",
+      "source": "_rgLjcP5bEDeCP7ZrmMp_Dw",
+      "target": "_KNNt8P5bEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_FbkbgP5pEDeCP7ZrmMp_Dw",
+      "name": "Triggering",
+      "source": "_pkRiUf5ZEDeCP7ZrmMp_Dw",
+      "target": "_O37JkP5bEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_HWw84P5pEDeCP7ZrmMp_Dw",
+      "name": "Triggering",
+      "source": "_O37JkP5bEDeCP7ZrmMp_Dw",
+      "target": "_I17rYf4uEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_YHxb8P5pEDeCP7ZrmMp_Dw",
+      "name": "Triggering",
+      "source": "_2q6CYf5OEDeCP7ZrmMp_Dw",
+      "target": "_ZGKKEf5ZEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_ljmH4f5pEDeCP7ZrmMp_Dw",
+      "name": "Triggering",
+      "source": "_ZGKKEf5ZEDeCP7ZrmMp_Dw",
+      "target": "_Uxxjwf5ZEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_mySIk_5pEDeCP7ZrmMp_Dw",
+      "name": "Triggering",
+      "source": "_ZGKKEf5ZEDeCP7ZrmMp_Dw",
+      "target": "_O37JkP5bEDeCP7ZrmMp_Dw"
+    },
+    {
+      "id": "_ImXHE_5qEDeCP7ZrmMp_Dw",
+      "name": "Composition",
+      "source": "_ebcRkd18EDe2nN6fFXhSrA",
+      "target": "_f5AbwN18EDe2nN6fFXhSrA"
+    }
+  ],
+  "generalizations": []
+}

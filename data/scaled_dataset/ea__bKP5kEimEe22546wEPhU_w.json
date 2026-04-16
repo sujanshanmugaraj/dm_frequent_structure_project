@@ -1,0 +1,205 @@
+{
+  "model_id": "ea__bKP5kEimEe22546wEPhU_w",
+  "classes": [
+    {
+      "id": "_m-RqgCrUEDuaJplOEUSGVw",
+      "name": "Splash"
+    },
+    {
+      "id": "__3PvMCrUEDuaJplOEUSGVw",
+      "name": "Sport selector"
+    },
+    {
+      "id": "_Cq7XwCrVEDuaJplOEUSGVw",
+      "name": "Football"
+    },
+    {
+      "id": "_ElV2ACrVEDuaJplOEUSGVw",
+      "name": "Tennis"
+    },
+    {
+      "id": "_Fsr4kCrVEDuaJplOEUSGVw",
+      "name": "Basketball"
+    },
+    {
+      "id": "_fmV-MCrVEDuaJplOEUSGVw",
+      "name": "All games"
+    },
+    {
+      "id": "_hHJpoCrVEDuaJplOEUSGVw",
+      "name": "Live games"
+    },
+    {
+      "id": "_ifk1ICrVEDuaJplOEUSGVw",
+      "name": "Favourites "
+    },
+    {
+      "id": "_kzBecCrVEDuaJplOEUSGVw",
+      "name": "Standings"
+    },
+    {
+      "id": "_-ksFsCrVEDuaJplOEUSGVw",
+      "name": "Selected sport"
+    },
+    {
+      "id": "_SHxDwCrWEDuaJplOEUSGVw",
+      "name": "Match details"
+    },
+    {
+      "id": "_bsPqsCrWEDuaJplOEUSGVw",
+      "name": "Settings"
+    },
+    {
+      "id": "_frYZwCrWEDuaJplOEUSGVw",
+      "name": "Notifications"
+    },
+    {
+      "id": "_f9WTgCrWEDuaJplOEUSGVw",
+      "name": "Odds"
+    },
+    {
+      "id": "_gAu-sCrWEDuaJplOEUSGVw",
+      "name": "Others"
+    },
+    {
+      "id": "_9NzV0CrWEDuaJplOEUSGVw",
+      "name": "Main menu"
+    },
+    {
+      "id": "_FdIuwCrXEDuaJplOEUSGVw",
+      "name": "Component"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_Mw5iMCrVEDuaJplOEUSGVw",
+      "name": "Association",
+      "source": "_Cq7XwCrVEDuaJplOEUSGVw",
+      "target": "_ElV2ACrVEDuaJplOEUSGVw"
+    },
+    {
+      "id": "_NCrOsCrVEDuaJplOEUSGVw",
+      "name": "Association",
+      "source": "_ElV2ACrVEDuaJplOEUSGVw",
+      "target": "_Fsr4kCrVEDuaJplOEUSGVw"
+    },
+    {
+      "id": "_PGIUMCrVEDuaJplOEUSGVw",
+      "name": "Serving",
+      "source": "__3PvMCrUEDuaJplOEUSGVw",
+      "target": "_Cq7XwCrVEDuaJplOEUSGVw"
+    },
+    {
+      "id": "_QXJQICrVEDuaJplOEUSGVw",
+      "name": "Serving",
+      "source": "__3PvMCrUEDuaJplOEUSGVw",
+      "target": "_ElV2ACrVEDuaJplOEUSGVw"
+    },
+    {
+      "id": "_S2dLMCrVEDuaJplOEUSGVw",
+      "name": "Serving",
+      "source": "__3PvMCrUEDuaJplOEUSGVw",
+      "target": "_Fsr4kCrVEDuaJplOEUSGVw"
+    },
+    {
+      "id": "_JM72wCrWEDuaJplOEUSGVw",
+      "name": "Triggering",
+      "source": "_Cq7XwCrVEDuaJplOEUSGVw",
+      "target": "_-ksFsCrVEDuaJplOEUSGVw"
+    },
+    {
+      "id": "_UXV5sCrWEDuaJplOEUSGVw",
+      "name": "Triggering",
+      "source": "_fmV-MCrVEDuaJplOEUSGVw",
+      "target": "_SHxDwCrWEDuaJplOEUSGVw"
+    },
+    {
+      "id": "_U1ZusCrWEDuaJplOEUSGVw",
+      "name": "Triggering",
+      "source": "_hHJpoCrVEDuaJplOEUSGVw",
+      "target": "_SHxDwCrWEDuaJplOEUSGVw"
+    },
+    {
+      "id": "_VTdjsCrWEDuaJplOEUSGVw",
+      "name": "Triggering",
+      "source": "_ifk1ICrVEDuaJplOEUSGVw",
+      "target": "_SHxDwCrWEDuaJplOEUSGVw"
+    },
+    {
+      "id": "_VqbSMCrWEDuaJplOEUSGVw",
+      "name": "Triggering",
+      "source": "_kzBecCrVEDuaJplOEUSGVw",
+      "target": "_SHxDwCrWEDuaJplOEUSGVw"
+    },
+    {
+      "id": "_XE2BwCrWEDuaJplOEUSGVw",
+      "name": "Triggering",
+      "source": "_ElV2ACrVEDuaJplOEUSGVw",
+      "target": "_-ksFsCrVEDuaJplOEUSGVw"
+    },
+    {
+      "id": "_XdUzMCrWEDuaJplOEUSGVw",
+      "name": "Triggering",
+      "source": "_Fsr4kCrVEDuaJplOEUSGVw",
+      "target": "_-ksFsCrVEDuaJplOEUSGVw"
+    },
+    {
+      "id": "_q6FG0CrWEDuaJplOEUSGVw",
+      "name": "Triggering",
+      "source": "_bsPqsCrWEDuaJplOEUSGVw",
+      "target": "_frYZwCrWEDuaJplOEUSGVw"
+    },
+    {
+      "id": "_rQpzwCrWEDuaJplOEUSGVw",
+      "name": "Triggering",
+      "source": "_bsPqsCrWEDuaJplOEUSGVw",
+      "target": "_f9WTgCrWEDuaJplOEUSGVw"
+    },
+    {
+      "id": "_rqXUQCrWEDuaJplOEUSGVw",
+      "name": "Triggering",
+      "source": "_bsPqsCrWEDuaJplOEUSGVw",
+      "target": "_gAu-sCrWEDuaJplOEUSGVw"
+    },
+    {
+      "id": "__cJcsCrWEDuaJplOEUSGVw",
+      "name": "Triggering",
+      "source": "_m-RqgCrUEDuaJplOEUSGVw",
+      "target": "_9NzV0CrWEDuaJplOEUSGVw"
+    },
+    {
+      "id": "_Gv6lQCrXEDuaJplOEUSGVw",
+      "name": "Triggering",
+      "source": "_9NzV0CrWEDuaJplOEUSGVw",
+      "target": "__3PvMCrUEDuaJplOEUSGVw"
+    },
+    {
+      "id": "_HMS_QCrXEDuaJplOEUSGVw",
+      "name": "Triggering",
+      "source": "_9NzV0CrWEDuaJplOEUSGVw",
+      "target": "_bsPqsCrWEDuaJplOEUSGVw"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "_BX-ssCrWEDuaJplOEUSGVw",
+      "child": "_-ksFsCrVEDuaJplOEUSGVw",
+      "parent": "_fmV-MCrVEDuaJplOEUSGVw"
+    },
+    {
+      "id": "_CBMBwCrWEDuaJplOEUSGVw",
+      "child": "_-ksFsCrVEDuaJplOEUSGVw",
+      "parent": "_hHJpoCrVEDuaJplOEUSGVw"
+    },
+    {
+      "id": "_CeGnQCrWEDuaJplOEUSGVw",
+      "child": "_-ksFsCrVEDuaJplOEUSGVw",
+      "parent": "_ifk1ICrVEDuaJplOEUSGVw"
+    },
+    {
+      "id": "_C5aqQCrWEDuaJplOEUSGVw",
+      "child": "_-ksFsCrVEDuaJplOEUSGVw",
+      "parent": "_kzBecCrVEDuaJplOEUSGVw"
+    }
+  ]
+}

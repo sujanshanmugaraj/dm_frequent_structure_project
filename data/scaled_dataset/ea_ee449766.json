@@ -1,0 +1,1684 @@
+{
+  "model_id": "ea_ee449766",
+  "classes": [
+    {
+      "id": "7be41853",
+      "name": "Book Selection"
+    },
+    {
+      "id": "6f4be437",
+      "name": "Call for Books"
+    },
+    {
+      "id": "4dc5a017",
+      "name": "Application Request"
+    },
+    {
+      "id": "206b868a",
+      "name": "Review Books"
+    },
+    {
+      "id": "704c42dc",
+      "name": "Select Book"
+    },
+    {
+      "id": "b1607912",
+      "name": "Sign Contract"
+    },
+    {
+      "id": "28f7ea78",
+      "name": "Reviewer"
+    },
+    {
+      "id": "6935ef4c",
+      "name": "Author"
+    },
+    {
+      "id": "fa7b48ab",
+      "name": "Negotiation"
+    },
+    {
+      "id": "c58d44c6",
+      "name": "Contracting"
+    },
+    {
+      "id": "af5ab08b",
+      "name": "Publications and Productions Advisor"
+    },
+    {
+      "id": "692df578",
+      "name": "Book Design"
+    },
+    {
+      "id": "fd42266d",
+      "name": "Design Request"
+    },
+    {
+      "id": "7e79e796",
+      "name": "Determine Features"
+    },
+    {
+      "id": "2a18437d",
+      "name": "Designer"
+    },
+    {
+      "id": "b60dcc42",
+      "name": "Make Design Proposal"
+    },
+    {
+      "id": "b3fdcceb",
+      "name": "Design Agreement"
+    },
+    {
+      "id": "cd86eda0",
+      "name": "Create Design"
+    },
+    {
+      "id": "4e3fd1d5",
+      "name": "Book Typesetting"
+    },
+    {
+      "id": "fdf32e4a",
+      "name": "Book Correction Request"
+    },
+    {
+      "id": "48305f3c",
+      "name": "Make Corrections"
+    },
+    {
+      "id": "d881a9a0",
+      "name": "Editor"
+    },
+    {
+      "id": "9b5c3469",
+      "name": "Correction Agreement"
+    },
+    {
+      "id": "ec558d1b",
+      "name": "Generate Final Version"
+    },
+    {
+      "id": "081e23f2",
+      "name": "Print Book"
+    },
+    {
+      "id": "617efb75",
+      "name": "Printing Services Company"
+    },
+    {
+      "id": "a3982252",
+      "name": "Distribute Book"
+    },
+    {
+      "id": "1f69b0e4",
+      "name": "Book Store Distributor"
+    },
+    {
+      "id": "ff2e5a0e",
+      "name": "IBIS Editorial GmbH"
+    },
+    {
+      "id": "aca98aaf",
+      "name": "CEO"
+    },
+    {
+      "id": "8b1183b0",
+      "name": "Publications and Productions Department"
+    },
+    {
+      "id": "7d6cab66",
+      "name": "Finance and Accounting Department"
+    },
+    {
+      "id": "0e12e2f8",
+      "name": "Human Resources Department"
+    },
+    {
+      "id": "facdbecd",
+      "name": "CIO"
+    },
+    {
+      "id": "1dfc2e20",
+      "name": "Head of Publications"
+    },
+    {
+      "id": "bb2cb51c",
+      "name": "Management Board"
+    },
+    {
+      "id": "1d62b7e3",
+      "name": "IT Department"
+    },
+    {
+      "id": "66ea6d2c",
+      "name": "Procurement and Distribution Department"
+    },
+    {
+      "id": "e1a14523",
+      "name": "Finance and Accounting Clerk"
+    },
+    {
+      "id": "b82107ee",
+      "name": "Human Resources Manager"
+    },
+    {
+      "id": "158d3987",
+      "name": "Procurement and Distribution Advisor"
+    },
+    {
+      "id": "a7866217",
+      "name": "Procurement and Distribution Clerk"
+    },
+    {
+      "id": "0698d8a8",
+      "name": "IT Lead Analyst"
+    },
+    {
+      "id": "c69bb656",
+      "name": "Programmer"
+    },
+    {
+      "id": "cd4d6845",
+      "name": "IT Infrastructure Administrator"
+    },
+    {
+      "id": "42b17da3",
+      "name": "Hire New Employee"
+    },
+    {
+      "id": "8a4a771e",
+      "name": "Perform Wage Accounting"
+    },
+    {
+      "id": "02ee7829",
+      "name": "Procurement"
+    },
+    {
+      "id": "37d85974",
+      "name": "Accounting"
+    },
+    {
+      "id": "e85f5dfe",
+      "name": "Prepare Annual Financial Statement"
+    },
+    {
+      "id": "5e1f79ca",
+      "name": "Server Facilities (Head Office)"
+    },
+    {
+      "id": "db52965e",
+      "name": "Server Facilities (Branch Office)"
+    },
+    {
+      "id": "30d16e93",
+      "name": "Server Facilities (Branch Office)"
+    },
+    {
+      "id": "fdf0b6a9",
+      "name": "Offices (Head Office)"
+    },
+    {
+      "id": "04eb5138",
+      "name": "Make trend projections"
+    },
+    {
+      "id": "becd46f1",
+      "name": "Trend insights service"
+    },
+    {
+      "id": "66974ca9",
+      "name": "Business Event"
+    },
+    {
+      "id": "28241e7b",
+      "name": "Business Function"
+    },
+    {
+      "id": "aabb7897",
+      "name": "Business Actor"
+    },
+    {
+      "id": "6afe4862",
+      "name": "Tester"
+    },
+    {
+      "id": "edebcaae",
+      "name": "Designer"
+    },
+    {
+      "id": "3901783f",
+      "name": "Tester"
+    },
+    {
+      "id": "1f5f767e",
+      "name": "Designer"
+    },
+    {
+      "id": "210b20d5",
+      "name": "IT Administrator"
+    },
+    {
+      "id": "65b3c631",
+      "name": "IT Lead Analyst "
+    },
+    {
+      "id": "17881b00",
+      "name": ""
+    },
+    {
+      "id": "086bc6c1",
+      "name": "IT Risk Management"
+    },
+    {
+      "id": "9a447256",
+      "name": "Business Function"
+    },
+    {
+      "id": "a8ca3ed7",
+      "name": "Perform Periodic review"
+    },
+    {
+      "id": "250c122d",
+      "name": "Care for mission critical applications"
+    },
+    {
+      "id": "b89d4329",
+      "name": "Edited book"
+    },
+    {
+      "id": "da661644",
+      "name": "Content Management System"
+    },
+    {
+      "id": "2d07e007",
+      "name": "ERP Standard System E3"
+    },
+    {
+      "id": "4976e70e",
+      "name": "Accounting Component EA3"
+    },
+    {
+      "id": "5e6eab7c",
+      "name": "Document Management System (DMS)"
+    },
+    {
+      "id": "e6878bc1",
+      "name": "BI Suite"
+    },
+    {
+      "id": "a3a7c265",
+      "name": "Human Resources Component HR3"
+    },
+    {
+      "id": "624839a8",
+      "name": "Workflow Management System"
+    },
+    {
+      "id": "e4dec456",
+      "name": "Workflow Collaboration"
+    },
+    {
+      "id": "042836c4",
+      "name": "Support Review and Publication Process"
+    },
+    {
+      "id": "c4c3ab11",
+      "name": "Manuscript"
+    },
+    {
+      "id": "c9bf8a21",
+      "name": "Author"
+    },
+    {
+      "id": "8d3922c6",
+      "name": "Invoice"
+    },
+    {
+      "id": "a97b4923",
+      "name": "Employee"
+    },
+    {
+      "id": "fb66054f",
+      "name": "Book"
+    },
+    {
+      "id": "7cd9f7a0",
+      "name": "Manuscript Review"
+    },
+    {
+      "id": "3780b382",
+      "name": "Purchaser"
+    },
+    {
+      "id": "4c0a125d",
+      "name": "Reviewer"
+    },
+    {
+      "id": "961ced83",
+      "name": "Book Typesetting Software BT1"
+    },
+    {
+      "id": "2008a63e",
+      "name": "Server B1 (Linux Suse)"
+    },
+    {
+      "id": "49025eec",
+      "name": "Server H1 (Linux Red Hat)"
+    },
+    {
+      "id": "f5dca77e",
+      "name": "Server H2 (Windows)"
+    },
+    {
+      "id": "7440525d",
+      "name": "JBoss Application Server"
+    },
+    {
+      "id": "c1eeb11f",
+      "name": "IIS"
+    },
+    {
+      "id": "d8a8f3d0",
+      "name": "Apache Application Server"
+    },
+    {
+      "id": "02444d7b",
+      "name": "Desktop PC (Windows)"
+    },
+    {
+      "id": "0f462236",
+      "name": "DBMS D1 (Posgres)"
+    },
+    {
+      "id": "0e84d43c",
+      "name": "Data Warehouse DW1 (Red Hat)"
+    },
+    {
+      "id": "8d5481bd",
+      "name": "DBMS D2 (MySQL)"
+    },
+    {
+      "id": "c34ad32d",
+      "name": "DBMS D3 (SQL Server)"
+    },
+    {
+      "id": "326f8215",
+      "name": "Server AS2"
+    },
+    {
+      "id": "ea16c9a5",
+      "name": "Server AS1"
+    },
+    {
+      "id": "9710fdc8",
+      "name": "LAN"
+    },
+    {
+      "id": "5375cefe",
+      "name": "VPN"
+    },
+    {
+      "id": "1801ceaa",
+      "name": "Server WS1"
+    },
+    {
+      "id": "38f5f1a0",
+      "name": "Client Software"
+    },
+    {
+      "id": "a4d9d98b",
+      "name": "Device"
+    },
+    {
+      "id": "4cbc526b",
+      "name": "System Software"
+    },
+    {
+      "id": "11db38b1",
+      "name": "Increase Revenues"
+    },
+    {
+      "id": "09b6f94f",
+      "name": "Minimize Production Cost"
+    },
+    {
+      "id": "780a76c1",
+      "name": "Improve Production Efficiency"
+    },
+    {
+      "id": "bdcda37e",
+      "name": "Expand Market"
+    },
+    {
+      "id": "1c901b64",
+      "name": "Market Trends"
+    },
+    {
+      "id": "57f57515",
+      "name": "Ensure High Level of Quality"
+    },
+    {
+      "id": "a6f8a64d",
+      "name": "Maximize Overall Profits"
+    },
+    {
+      "id": "99d8d898",
+      "name": "Business Continuity"
+    },
+    {
+      "id": "38a431c4",
+      "name": "Redundancy of critical IT infrastructure "
+    },
+    {
+      "id": "a0941975",
+      "name": "Manage risks of business interuption"
+    },
+    {
+      "id": "276c25cf",
+      "name": "Redunancy of critical IT infrastructure "
+    },
+    {
+      "id": "fe619014",
+      "name": "common use of applications"
+    },
+    {
+      "id": "de518899",
+      "name": "Avoid duplication of application functionality"
+    },
+    {
+      "id": "c7f17d2a",
+      "name": "...."
+    },
+    {
+      "id": "bf6f4bc9",
+      "name": "Avoid duplication of application functionality (copy)"
+    },
+    {
+      "id": "ed7418b7",
+      "name": "Assessment of application criticality "
+    },
+    {
+      "id": "d0c5c886",
+      "name": ""
+    },
+    {
+      "id": "584f1007",
+      "name": "Common use of Applications"
+    },
+    {
+      "id": "677d6579",
+      "name": "Manage data redundancy"
+    },
+    {
+      "id": "38cd68fc",
+      "name": "Ensure database integration"
+    }
+  ],
+  "associations": [
+    {
+      "id": "a206bc53",
+      "name": "Composition",
+      "source": "7be41853",
+      "target": "4dc5a017"
+    },
+    {
+      "id": "f7862644",
+      "name": "Composition",
+      "source": "7be41853",
+      "target": "206b868a"
+    },
+    {
+      "id": "b45187cc",
+      "name": "Composition",
+      "source": "7be41853",
+      "target": "704c42dc"
+    },
+    {
+      "id": "29746f91",
+      "name": "Triggering",
+      "source": "4dc5a017",
+      "target": "206b868a"
+    },
+    {
+      "id": "dbf51b56",
+      "name": "Triggering",
+      "source": "206b868a",
+      "target": "704c42dc"
+    },
+    {
+      "id": "2090a3e2",
+      "name": "Triggering",
+      "source": "6f4be437",
+      "target": "4dc5a017"
+    },
+    {
+      "id": "4f4e0a40",
+      "name": "Composition",
+      "source": "7be41853",
+      "target": "b1607912"
+    },
+    {
+      "id": "2445322d",
+      "name": "Triggering",
+      "source": "704c42dc",
+      "target": "b1607912"
+    },
+    {
+      "id": "c2fdc192",
+      "name": "Assignment",
+      "source": "28f7ea78",
+      "target": "206b868a"
+    },
+    {
+      "id": "eeb3cc4c",
+      "name": "Assignment",
+      "source": "6935ef4c",
+      "target": "4dc5a017"
+    },
+    {
+      "id": "97b733e0",
+      "name": "Aggregation",
+      "source": "fa7b48ab",
+      "target": "28f7ea78"
+    },
+    {
+      "id": "ccb9a251",
+      "name": "Aggregation",
+      "source": "fa7b48ab",
+      "target": "6935ef4c"
+    },
+    {
+      "id": "cdc884b1",
+      "name": "Assignment",
+      "source": "fa7b48ab",
+      "target": "704c42dc"
+    },
+    {
+      "id": "0b54bc3f",
+      "name": "Aggregation",
+      "source": "c58d44c6",
+      "target": "af5ab08b"
+    },
+    {
+      "id": "41196ac3",
+      "name": "Assignment",
+      "source": "c58d44c6",
+      "target": "b1607912"
+    },
+    {
+      "id": "f92fdf52",
+      "name": "Aggregation",
+      "source": "c58d44c6",
+      "target": "6935ef4c"
+    },
+    {
+      "id": "8fbff267",
+      "name": "Composition",
+      "source": "692df578",
+      "target": "7e79e796"
+    },
+    {
+      "id": "44dec830",
+      "name": "Assignment",
+      "source": "2a18437d",
+      "target": "7e79e796"
+    },
+    {
+      "id": "906a8283",
+      "name": "Assignment",
+      "source": "6935ef4c",
+      "target": "7e79e796"
+    },
+    {
+      "id": "f75bd90d",
+      "name": "Composition",
+      "source": "692df578",
+      "target": "b60dcc42"
+    },
+    {
+      "id": "bff3407b",
+      "name": "Assignment",
+      "source": "2a18437d",
+      "target": "b60dcc42"
+    },
+    {
+      "id": "ce5688a6",
+      "name": "Triggering",
+      "source": "7e79e796",
+      "target": "b60dcc42"
+    },
+    {
+      "id": "fdb71593",
+      "name": "Triggering",
+      "source": "fd42266d",
+      "target": "7e79e796"
+    },
+    {
+      "id": "e873df47",
+      "name": "Triggering",
+      "source": "b1607912",
+      "target": "fd42266d"
+    },
+    {
+      "id": "22d285d9",
+      "name": "Aggregation",
+      "source": "b3fdcceb",
+      "target": "2a18437d"
+    },
+    {
+      "id": "6dff69e6",
+      "name": "Aggregation",
+      "source": "b3fdcceb",
+      "target": "6935ef4c"
+    },
+    {
+      "id": "422f6cdb",
+      "name": "Composition",
+      "source": "692df578",
+      "target": "cd86eda0"
+    },
+    {
+      "id": "99b6284c",
+      "name": "Assignment",
+      "source": "b3fdcceb",
+      "target": "cd86eda0"
+    },
+    {
+      "id": "5b13d395",
+      "name": "Triggering",
+      "source": "b60dcc42",
+      "target": "cd86eda0"
+    },
+    {
+      "id": "13754118",
+      "name": "Triggering",
+      "source": "b1607912",
+      "target": "fdf32e4a"
+    },
+    {
+      "id": "f772253e",
+      "name": "Composition",
+      "source": "4e3fd1d5",
+      "target": "48305f3c"
+    },
+    {
+      "id": "cfe4e856",
+      "name": "Triggering",
+      "source": "fdf32e4a",
+      "target": "48305f3c"
+    },
+    {
+      "id": "af0a7fa7",
+      "name": "Assignment",
+      "source": "d881a9a0",
+      "target": "48305f3c"
+    },
+    {
+      "id": "2a8c7cf6",
+      "name": "Composition",
+      "source": "4e3fd1d5",
+      "target": "ec558d1b"
+    },
+    {
+      "id": "b2a2508f",
+      "name": "Triggering",
+      "source": "48305f3c",
+      "target": "ec558d1b"
+    },
+    {
+      "id": "1b489755",
+      "name": "Assignment",
+      "source": "9b5c3469",
+      "target": "ec558d1b"
+    },
+    {
+      "id": "f00ae5dd",
+      "name": "Aggregation",
+      "source": "9b5c3469",
+      "target": "d881a9a0"
+    },
+    {
+      "id": "d48985d8",
+      "name": "Aggregation",
+      "source": "9b5c3469",
+      "target": "6935ef4c"
+    },
+    {
+      "id": "6798c22a",
+      "name": "Triggering",
+      "source": "ec558d1b",
+      "target": "081e23f2"
+    },
+    {
+      "id": "9afcb52a",
+      "name": "Assignment",
+      "source": "617efb75",
+      "target": "081e23f2"
+    },
+    {
+      "id": "ad4cd056",
+      "name": "Association",
+      "source": "4976e70e",
+      "target": "2d07e007"
+    },
+    {
+      "id": "da9bbec6",
+      "name": "Serving",
+      "source": "c1eeb11f",
+      "target": "da661644"
+    },
+    {
+      "id": "ad3b0be4",
+      "name": "Serving",
+      "source": "7440525d",
+      "target": "2d07e007"
+    },
+    {
+      "id": "9e8ba39a",
+      "name": "Serving",
+      "source": "5e6eab7c",
+      "target": "7be41853"
+    },
+    {
+      "id": "3d709603",
+      "name": "Serving",
+      "source": "961ced83",
+      "target": "692df578"
+    },
+    {
+      "id": "68d2ad19",
+      "name": "Serving",
+      "source": "5e6eab7c",
+      "target": "4e3fd1d5"
+    },
+    {
+      "id": "96726af3",
+      "name": "Serving",
+      "source": "2d07e007",
+      "target": "7be41853"
+    },
+    {
+      "id": "76186191",
+      "name": "Assignment",
+      "source": "1f69b0e4",
+      "target": "a3982252"
+    },
+    {
+      "id": "7828e0c5",
+      "name": "Triggering",
+      "source": "081e23f2",
+      "target": "a3982252"
+    },
+    {
+      "id": "11377693",
+      "name": "Serving",
+      "source": "da661644",
+      "target": "a3982252"
+    },
+    {
+      "id": "3c1c1ced",
+      "name": "Influence",
+      "source": "1c901b64",
+      "target": "bdcda37e"
+    },
+    {
+      "id": "a3a6da5d",
+      "name": "Association",
+      "source": "a3a7c265",
+      "target": "2d07e007"
+    },
+    {
+      "id": "6f4d9121",
+      "name": "Serving",
+      "source": "7440525d",
+      "target": "e6878bc1"
+    },
+    {
+      "id": "b8ab47de",
+      "name": "Serving",
+      "source": "c1eeb11f",
+      "target": "624839a8"
+    },
+    {
+      "id": "2fc9efd7",
+      "name": "Serving",
+      "source": "d8a8f3d0",
+      "target": "5e6eab7c"
+    },
+    {
+      "id": "44d51a3c",
+      "name": "Aggregation",
+      "source": "a6f8a64d",
+      "target": "57f57515"
+    },
+    {
+      "id": "b9a07f34",
+      "name": "Aggregation",
+      "source": "a6f8a64d",
+      "target": "11db38b1"
+    },
+    {
+      "id": "5bc3632b",
+      "name": "Aggregation",
+      "source": "11db38b1",
+      "target": "09b6f94f"
+    },
+    {
+      "id": "78d5c5a0",
+      "name": "Aggregation",
+      "source": "11db38b1",
+      "target": "bdcda37e"
+    },
+    {
+      "id": "1ab08d70",
+      "name": "Aggregation",
+      "source": "09b6f94f",
+      "target": "780a76c1"
+    },
+    {
+      "id": "43065cd3",
+      "name": "Serving",
+      "source": "a3a7c265",
+      "target": "2d07e007"
+    },
+    {
+      "id": "4beca297",
+      "name": "Serving",
+      "source": "4976e70e",
+      "target": "2d07e007"
+    },
+    {
+      "id": "a5a7c831",
+      "name": "Aggregation",
+      "source": "ff2e5a0e",
+      "target": "8b1183b0"
+    },
+    {
+      "id": "66d4f9fb",
+      "name": "Aggregation",
+      "source": "8b1183b0",
+      "target": "af5ab08b"
+    },
+    {
+      "id": "6c399254",
+      "name": "Aggregation",
+      "source": "8b1183b0",
+      "target": "2a18437d"
+    },
+    {
+      "id": "2514e1b4",
+      "name": "Assignment",
+      "source": "8b1183b0",
+      "target": "d881a9a0"
+    },
+    {
+      "id": "372b0105",
+      "name": "Aggregation",
+      "source": "ff2e5a0e",
+      "target": "7d6cab66"
+    },
+    {
+      "id": "d5da81c5",
+      "name": "Aggregation",
+      "source": "ff2e5a0e",
+      "target": "0e12e2f8"
+    },
+    {
+      "id": "d7f592d2",
+      "name": "Aggregation",
+      "source": "ff2e5a0e",
+      "target": "bb2cb51c"
+    },
+    {
+      "id": "e948b252",
+      "name": "Aggregation",
+      "source": "bb2cb51c",
+      "target": "aca98aaf"
+    },
+    {
+      "id": "7488fe33",
+      "name": "Aggregation",
+      "source": "bb2cb51c",
+      "target": "1dfc2e20"
+    },
+    {
+      "id": "7dc9d838",
+      "name": "Aggregation",
+      "source": "bb2cb51c",
+      "target": "facdbecd"
+    },
+    {
+      "id": "77d619e5",
+      "name": "Association",
+      "source": "1dfc2e20",
+      "target": "8b1183b0"
+    },
+    {
+      "id": "130cefab",
+      "name": "Aggregation",
+      "source": "ff2e5a0e",
+      "target": "1d62b7e3"
+    },
+    {
+      "id": "bf400291",
+      "name": "Aggregation",
+      "source": "ff2e5a0e",
+      "target": "66ea6d2c"
+    },
+    {
+      "id": "4d1e0ae1",
+      "name": "Association",
+      "source": "facdbecd",
+      "target": "1d62b7e3"
+    },
+    {
+      "id": "31156a2d",
+      "name": "Serving",
+      "source": "e6878bc1",
+      "target": "04eb5138"
+    },
+    {
+      "id": "d6c988b4",
+      "name": "Aggregation",
+      "source": "7d6cab66",
+      "target": "e1a14523"
+    },
+    {
+      "id": "702634a3",
+      "name": "Aggregation",
+      "source": "0e12e2f8",
+      "target": "b82107ee"
+    },
+    {
+      "id": "891385f0",
+      "name": "Aggregation",
+      "source": "66ea6d2c",
+      "target": "158d3987"
+    },
+    {
+      "id": "180e6b54",
+      "name": "Aggregation",
+      "source": "66ea6d2c",
+      "target": "a7866217"
+    },
+    {
+      "id": "caeb3b77",
+      "name": "Aggregation",
+      "source": "1d62b7e3",
+      "target": "0698d8a8"
+    },
+    {
+      "id": "4a864da6",
+      "name": "Aggregation",
+      "source": "1d62b7e3",
+      "target": "c69bb656"
+    },
+    {
+      "id": "7c11eaac",
+      "name": "Aggregation",
+      "source": "1d62b7e3",
+      "target": "cd4d6845"
+    },
+    {
+      "id": "63d8bd38",
+      "name": "Assignment",
+      "source": "b82107ee",
+      "target": "42b17da3"
+    },
+    {
+      "id": "e4e435db",
+      "name": "Serving",
+      "source": "a3a7c265",
+      "target": "42b17da3"
+    },
+    {
+      "id": "9410200a",
+      "name": "Assignment",
+      "source": "b82107ee",
+      "target": "8a4a771e"
+    },
+    {
+      "id": "66000e18",
+      "name": "Serving",
+      "source": "a3a7c265",
+      "target": "8a4a771e"
+    },
+    {
+      "id": "a64d872b",
+      "name": "Assignment",
+      "source": "158d3987",
+      "target": "a3982252"
+    },
+    {
+      "id": "89af0829",
+      "name": "Assignment",
+      "source": "a7866217",
+      "target": "02ee7829"
+    },
+    {
+      "id": "49e917c9",
+      "name": "Assignment",
+      "source": "158d3987",
+      "target": "02ee7829"
+    },
+    {
+      "id": "b85fef61",
+      "name": "Assignment",
+      "source": "e1a14523",
+      "target": "37d85974"
+    },
+    {
+      "id": "ec197336",
+      "name": "Assignment",
+      "source": "e1a14523",
+      "target": "e85f5dfe"
+    },
+    {
+      "id": "3845bd85",
+      "name": "Serving",
+      "source": "4976e70e",
+      "target": "37d85974"
+    },
+    {
+      "id": "f9290402",
+      "name": "Serving",
+      "source": "2d07e007",
+      "target": "02ee7829"
+    },
+    {
+      "id": "3d234436",
+      "name": "Serving",
+      "source": "4976e70e",
+      "target": "e85f5dfe"
+    },
+    {
+      "id": "9ccda541",
+      "name": "Serving",
+      "source": "5e6eab7c",
+      "target": "6935ef4c"
+    },
+    {
+      "id": "f3343474",
+      "name": "Serving",
+      "source": "e6878bc1",
+      "target": "1dfc2e20"
+    },
+    {
+      "id": "4667d1ec",
+      "name": "Assignment",
+      "source": "5e1f79ca",
+      "target": "4976e70e"
+    },
+    {
+      "id": "5de2321b",
+      "name": "Assignment",
+      "source": "5e1f79ca",
+      "target": "a3a7c265"
+    },
+    {
+      "id": "c6163877",
+      "name": "Assignment",
+      "source": "5e1f79ca",
+      "target": "624839a8"
+    },
+    {
+      "id": "409a26cd",
+      "name": "Assignment",
+      "source": "5e1f79ca",
+      "target": "da661644"
+    },
+    {
+      "id": "92217340",
+      "name": "Assignment",
+      "source": "5e1f79ca",
+      "target": "2d07e007"
+    },
+    {
+      "id": "ec48e681",
+      "name": "Assignment",
+      "source": "db52965e",
+      "target": "5e6eab7c"
+    },
+    {
+      "id": "6222a87d",
+      "name": "Assignment",
+      "source": "5e1f79ca",
+      "target": "e4dec456"
+    },
+    {
+      "id": "c8f20f08",
+      "name": "Aggregation",
+      "source": "e4dec456",
+      "target": "2d07e007"
+    },
+    {
+      "id": "17ee97f8",
+      "name": "Aggregation",
+      "source": "e4dec456",
+      "target": "da661644"
+    },
+    {
+      "id": "1a72b2de",
+      "name": "Aggregation",
+      "source": "e4dec456",
+      "target": "624839a8"
+    },
+    {
+      "id": "a9f377f3",
+      "name": "Assignment",
+      "source": "5e1f79ca",
+      "target": "042836c4"
+    },
+    {
+      "id": "d5365686",
+      "name": "Assignment",
+      "source": "e4dec456",
+      "target": "042836c4"
+    },
+    {
+      "id": "1f11151d",
+      "name": "Access",
+      "source": "5e6eab7c",
+      "target": "c4c3ab11"
+    },
+    {
+      "id": "cea6fcbe",
+      "name": "Assignment",
+      "source": "5e1f79ca",
+      "target": "e6878bc1"
+    },
+    {
+      "id": "38a3a491",
+      "name": "Access",
+      "source": "da661644",
+      "target": "c9bf8a21"
+    },
+    {
+      "id": "3e18e508",
+      "name": "Access",
+      "source": "4976e70e",
+      "target": "8d3922c6"
+    },
+    {
+      "id": "0698f915",
+      "name": "Access",
+      "source": "a3a7c265",
+      "target": "a97b4923"
+    },
+    {
+      "id": "49cff5bc",
+      "name": "Access",
+      "source": "2d07e007",
+      "target": "fb66054f"
+    },
+    {
+      "id": "b0eb318e",
+      "name": "Access",
+      "source": "5e6eab7c",
+      "target": "7cd9f7a0"
+    },
+    {
+      "id": "ea1ce69c",
+      "name": "Access",
+      "source": "5e6eab7c",
+      "target": "c9bf8a21"
+    },
+    {
+      "id": "435e2986",
+      "name": "Access",
+      "source": "2d07e007",
+      "target": "3780b382"
+    },
+    {
+      "id": "d399d778",
+      "name": "Access",
+      "source": "2d07e007",
+      "target": "c9bf8a21"
+    },
+    {
+      "id": "410c363b",
+      "name": "Access",
+      "source": "da661644",
+      "target": "fb66054f"
+    },
+    {
+      "id": "f580a369",
+      "name": "Access",
+      "source": "5e6eab7c",
+      "target": "4c0a125d"
+    },
+    {
+      "id": "3a96eb2c",
+      "name": "Access",
+      "source": "4976e70e",
+      "target": "c9bf8a21"
+    },
+    {
+      "id": "6efc59c3",
+      "name": "Realization",
+      "source": "02444d7b",
+      "target": "961ced83"
+    },
+    {
+      "id": "fe61f0fe",
+      "name": "Assignment",
+      "source": "2008a63e",
+      "target": "d8a8f3d0"
+    },
+    {
+      "id": "9490fe04",
+      "name": "Assignment",
+      "source": "49025eec",
+      "target": "7440525d"
+    },
+    {
+      "id": "826cf309",
+      "name": "Assignment",
+      "source": "f5dca77e",
+      "target": "c1eeb11f"
+    },
+    {
+      "id": "e42aab7a",
+      "name": "Serving",
+      "source": "0f462236",
+      "target": "5e6eab7c"
+    },
+    {
+      "id": "d12941e8",
+      "name": "Assignment",
+      "source": "2008a63e",
+      "target": "0f462236"
+    },
+    {
+      "id": "989f158a",
+      "name": "Assignment",
+      "source": "49025eec",
+      "target": "0e84d43c"
+    },
+    {
+      "id": "9e408cda",
+      "name": "Serving",
+      "source": "0e84d43c",
+      "target": "e6878bc1"
+    },
+    {
+      "id": "9ed59f8b",
+      "name": "Assignment",
+      "source": "49025eec",
+      "target": "8d5481bd"
+    },
+    {
+      "id": "eb8f8ee9",
+      "name": "Serving",
+      "source": "8d5481bd",
+      "target": "2d07e007"
+    },
+    {
+      "id": "8e5a205d",
+      "name": "Assignment",
+      "source": "f5dca77e",
+      "target": "c34ad32d"
+    },
+    {
+      "id": "ecabbb21",
+      "name": "Serving",
+      "source": "c34ad32d",
+      "target": "da661644"
+    },
+    {
+      "id": "22fae301",
+      "name": "Serving",
+      "source": "c34ad32d",
+      "target": "624839a8"
+    },
+    {
+      "id": "dc99a03f",
+      "name": "Assignment",
+      "source": "fdf0b6a9",
+      "target": "02444d7b"
+    },
+    {
+      "id": "e7a12e80",
+      "name": "Assignment",
+      "source": "30d16e93",
+      "target": "326f8215"
+    },
+    {
+      "id": "1a127cf7",
+      "name": "Composition",
+      "source": "326f8215",
+      "target": "d8a8f3d0"
+    },
+    {
+      "id": "4596c796",
+      "name": "Composition",
+      "source": "326f8215",
+      "target": "0f462236"
+    },
+    {
+      "id": "653651b8",
+      "name": "Composition",
+      "source": "326f8215",
+      "target": "2008a63e"
+    },
+    {
+      "id": "5d575c19",
+      "name": "Assignment",
+      "source": "5e1f79ca",
+      "target": "f5dca77e"
+    },
+    {
+      "id": "e12d7e8d",
+      "name": "Assignment",
+      "source": "5e1f79ca",
+      "target": "c1eeb11f"
+    },
+    {
+      "id": "47a33474",
+      "name": "Assignment",
+      "source": "5e1f79ca",
+      "target": "c34ad32d"
+    },
+    {
+      "id": "32256fb2",
+      "name": "Assignment",
+      "source": "5e1f79ca",
+      "target": "ea16c9a5"
+    },
+    {
+      "id": "892730a8",
+      "name": "Composition",
+      "source": "ea16c9a5",
+      "target": "49025eec"
+    },
+    {
+      "id": "5fde0f1f",
+      "name": "Composition",
+      "source": "ea16c9a5",
+      "target": "7440525d"
+    },
+    {
+      "id": "aa7791e1",
+      "name": "Composition",
+      "source": "ea16c9a5",
+      "target": "0e84d43c"
+    },
+    {
+      "id": "ff4511d8",
+      "name": "Composition",
+      "source": "ea16c9a5",
+      "target": "8d5481bd"
+    },
+    {
+      "id": "ca7b7968",
+      "name": "Assignment",
+      "source": "5e1f79ca",
+      "target": "1801ceaa"
+    },
+    {
+      "id": "1ce16788",
+      "name": "Association",
+      "source": "9710fdc8",
+      "target": "1801ceaa"
+    },
+    {
+      "id": "9901aab8",
+      "name": "Association",
+      "source": "9710fdc8",
+      "target": "ea16c9a5"
+    },
+    {
+      "id": "f3c52f34",
+      "name": "Association",
+      "source": "9710fdc8",
+      "target": "02444d7b"
+    },
+    {
+      "id": "bc6d643b",
+      "name": "Association",
+      "source": "326f8215",
+      "target": "5375cefe"
+    },
+    {
+      "id": "8e1177f1",
+      "name": "Association",
+      "source": "5375cefe",
+      "target": "02444d7b"
+    },
+    {
+      "id": "d8ac4afa",
+      "name": "Triggering",
+      "source": "cd86eda0",
+      "target": "ec558d1b"
+    },
+    {
+      "id": "82536401",
+      "name": "Serving",
+      "source": "02444d7b",
+      "target": "961ced83"
+    },
+    {
+      "id": "225809e3",
+      "name": "Composition",
+      "source": "1801ceaa",
+      "target": "c1eeb11f"
+    },
+    {
+      "id": "f015abe3",
+      "name": "Composition",
+      "source": "1801ceaa",
+      "target": "c34ad32d"
+    },
+    {
+      "id": "94a03edf",
+      "name": "Assignment",
+      "source": "fdf0b6a9",
+      "target": "38f5f1a0"
+    },
+    {
+      "id": "3c2dede6",
+      "name": "Assignment",
+      "source": "02444d7b",
+      "target": "38f5f1a0"
+    },
+    {
+      "id": "9db77803",
+      "name": "Access",
+      "source": "da661644",
+      "target": "c4c3ab11"
+    },
+    {
+      "id": "9d5bafe9",
+      "name": "Serving",
+      "source": "8d5481bd",
+      "target": "0e84d43c"
+    },
+    {
+      "id": "5465046c",
+      "name": "Serving",
+      "source": "c34ad32d",
+      "target": "0e84d43c"
+    },
+    {
+      "id": "402ad65f",
+      "name": "Access",
+      "source": "624839a8",
+      "target": "c4c3ab11"
+    },
+    {
+      "id": "aee86e7d",
+      "name": "Access",
+      "source": "624839a8",
+      "target": "c9bf8a21"
+    },
+    {
+      "id": "7e9e48ba",
+      "name": "Access",
+      "source": "624839a8",
+      "target": "8d3922c6"
+    },
+    {
+      "id": "a7fb59bf",
+      "name": "Access",
+      "source": "624839a8",
+      "target": "a97b4923"
+    },
+    {
+      "id": "7b3c53c5",
+      "name": "Access",
+      "source": "624839a8",
+      "target": "3780b382"
+    },
+    {
+      "id": "82b5365f",
+      "name": "Realization",
+      "source": "38a431c4",
+      "target": "99d8d898"
+    },
+    {
+      "id": "a7453302",
+      "name": "Influence",
+      "source": "38a431c4",
+      "target": "99d8d898"
+    },
+    {
+      "id": "bb411242",
+      "name": "Influence",
+      "source": "38a431c4",
+      "target": "99d8d898"
+    },
+    {
+      "id": "dee0a3e3",
+      "name": "Influence",
+      "source": "a0941975",
+      "target": "99d8d898"
+    },
+    {
+      "id": "e6ac9c38",
+      "name": "Serving",
+      "source": "04eb5138",
+      "target": "becd46f1"
+    },
+    {
+      "id": "b89836dd",
+      "name": "Serving",
+      "source": "becd46f1",
+      "target": "aca98aaf"
+    },
+    {
+      "id": "aa8748d5",
+      "name": "Association",
+      "source": "af5ab08b",
+      "target": "04eb5138"
+    },
+    {
+      "id": "5dac378b",
+      "name": "Realization",
+      "source": "de518899",
+      "target": "fe619014"
+    },
+    {
+      "id": "5e65ec27",
+      "name": "Influence",
+      "source": "de518899",
+      "target": "fe619014"
+    },
+    {
+      "id": "e903deca",
+      "name": "Influence",
+      "source": "c7f17d2a",
+      "target": "fe619014"
+    },
+    {
+      "id": "a616551e",
+      "name": "Influence",
+      "source": "ed7418b7",
+      "target": "99d8d898"
+    },
+    {
+      "id": "0f9a7375",
+      "name": "Assignment",
+      "source": "1d62b7e3",
+      "target": "6afe4862"
+    },
+    {
+      "id": "6ee9745f",
+      "name": "Assignment",
+      "source": "1d62b7e3",
+      "target": "edebcaae"
+    },
+    {
+      "id": "c3be3eaa",
+      "name": "Composition",
+      "source": "086bc6c1",
+      "target": "9a447256"
+    },
+    {
+      "id": "6349b563",
+      "name": "Composition",
+      "source": "086bc6c1",
+      "target": "a8ca3ed7"
+    },
+    {
+      "id": "afed0750",
+      "name": "Composition",
+      "source": "086bc6c1",
+      "target": "250c122d"
+    },
+    {
+      "id": "e3527e66",
+      "name": "Association",
+      "source": "a3982252",
+      "target": "b89d4329"
+    },
+    {
+      "id": "572a3f24",
+      "name": "Influence",
+      "source": "d0c5c886",
+      "target": "584f1007"
+    },
+    {
+      "id": "059efcf0",
+      "name": "Influence",
+      "source": "c7f17d2a",
+      "target": "584f1007"
+    },
+    {
+      "id": "3a193867",
+      "name": "Association",
+      "source": "4cbc526b",
+      "target": "a4d9d98b"
+    },
+    {
+      "id": "6ac7b8ab",
+      "name": "Assignment",
+      "source": "a4d9d98b",
+      "target": "4cbc526b"
+    },
+    {
+      "id": "c66f0006",
+      "name": "Serving",
+      "source": "a4d9d98b",
+      "target": "4cbc526b"
+    },
+    {
+      "id": "b780e953",
+      "name": "Influence",
+      "source": "d0c5c886",
+      "target": "677d6579"
+    },
+    {
+      "id": "2091a0a7",
+      "name": "Influence",
+      "source": "c7f17d2a",
+      "target": "677d6579"
+    },
+    {
+      "id": "97d8a036",
+      "name": "Influence",
+      "source": "38cd68fc",
+      "target": "677d6579"
+    }
+  ],
+  "generalizations": []
+}

@@ -1,0 +1,256 @@
+{
+  "model_id": "ea__27C5AJ5aEey6N7ehWr0kcg",
+  "classes": [
+    {
+      "id": "_0bJRUoCIEDqMCJLz883z2w",
+      "name": "Idv3Server (Windows Authentication)"
+    },
+    {
+      "id": "_0bJ4Z4CIEDqMCJLz883z2w",
+      "name": "HTTPS"
+    },
+    {
+      "id": "_0bJ4aYCIEDqMCJLz883z2w",
+      "name": "TRI*M Web App"
+    },
+    {
+      "id": "_0bJ4cYCIEDqMCJLz883z2w",
+      "name": "SignalR"
+    },
+    {
+      "id": "_0bKfcoCIEDqMCJLz883z2w",
+      "name": "Azure SQL"
+    },
+    {
+      "id": "_ZNrTEICLEDqMCJLz883z2w",
+      "name": "Trim Microservices"
+    },
+    {
+      "id": "_0bJ4Y4CIEDqMCJLz883z2w",
+      "name": "JOBS Service"
+    },
+    {
+      "id": "_0bJ4YYCIEDqMCJLz883z2w",
+      "name": "Hangfire"
+    },
+    {
+      "id": "_0bJRVICIEDqMCJLz883z2w",
+      "name": "Azure storage"
+    },
+    {
+      "id": "_0bJRUICIEDqMCJLz883z2w",
+      "name": "HTTPS"
+    },
+    {
+      "id": "_0bJ4a4CIEDqMCJLz883z2w",
+      "name": "BACKEND Service"
+    },
+    {
+      "id": "_0bKfdICIEDqMCJLz883z2w",
+      "name": "HTTPS"
+    },
+    {
+      "id": "_0bJ4ZYCIEDqMCJLz883z2w",
+      "name": "Redis Cache"
+    },
+    {
+      "id": "_0bJ4bYCIEDqMCJLz883z2w",
+      "name": "TCP"
+    },
+    {
+      "id": "_HCd08ICNEDqMCJLz883z2w",
+      "name": "GATEWAY API"
+    },
+    {
+      "id": "_LMBrUICNEDqMCJLz883z2w",
+      "name": "QUALTRICS Service"
+    },
+    {
+      "id": "_0bKfcICIEDqMCJLz883z2w",
+      "name": "Odata Client"
+    },
+    {
+      "id": "_GnR4UICOEDqMCJLz883z2w",
+      "name": "HTTPS"
+    },
+    {
+      "id": "_0bKfdoCIEDqMCJLz883z2w",
+      "name": "EVEREST Service"
+    },
+    {
+      "id": "_0bJ4b4CIEDqMCJLz883z2w",
+      "name": "TCP"
+    },
+    {
+      "id": "_jJ_OYICPEDqMCJLz883z2w",
+      "name": "HTTPS"
+    },
+    {
+      "id": "_j0fj8ICPEDqMCJLz883z2w",
+      "name": "HTTPS"
+    },
+    {
+      "id": "_kcXcQICPEDqMCJLz883z2w",
+      "name": "HTTPS"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_pYnT0ICPEDqMCJLz883z2w",
+      "name": "Association",
+      "source": "_HCd08ICNEDqMCJLz883z2w",
+      "target": "_j0fj8ICPEDqMCJLz883z2w"
+    },
+    {
+      "id": "_qIl_QICPEDqMCJLz883z2w",
+      "name": "Association",
+      "source": "_j0fj8ICPEDqMCJLz883z2w",
+      "target": "_0bJ4a4CIEDqMCJLz883z2w"
+    },
+    {
+      "id": "_q05EkICPEDqMCJLz883z2w",
+      "name": "Association",
+      "source": "_HCd08ICNEDqMCJLz883z2w",
+      "target": "_jJ_OYICPEDqMCJLz883z2w"
+    },
+    {
+      "id": "_zCvPwICPEDqMCJLz883z2w",
+      "name": "Association",
+      "source": "_jJ_OYICPEDqMCJLz883z2w",
+      "target": "_0bJ4Y4CIEDqMCJLz883z2w"
+    },
+    {
+      "id": "_1es74ICPEDqMCJLz883z2w",
+      "name": "Association",
+      "source": "_HCd08ICNEDqMCJLz883z2w",
+      "target": "_kcXcQICPEDqMCJLz883z2w"
+    },
+    {
+      "id": "_4yx7wICPEDqMCJLz883z2w",
+      "name": "Association",
+      "source": "_HCd08ICNEDqMCJLz883z2w",
+      "target": "_GnR4UICOEDqMCJLz883z2w"
+    },
+    {
+      "id": "_7CPc8ICPEDqMCJLz883z2w",
+      "name": "Association",
+      "source": "_GnR4UICOEDqMCJLz883z2w",
+      "target": "_LMBrUICNEDqMCJLz883z2w"
+    },
+    {
+      "id": "_9jU5oICPEDqMCJLz883z2w",
+      "name": "Association",
+      "source": "_kcXcQICPEDqMCJLz883z2w",
+      "target": "_0bKfdoCIEDqMCJLz883z2w"
+    },
+    {
+      "id": "_0bKfeICIEDqMCJLz883z2w",
+      "name": "Association",
+      "source": "_0bJ4a4CIEDqMCJLz883z2w",
+      "target": "_0bJRUICIEDqMCJLz883z2w"
+    },
+    {
+      "id": "_0bKfeoCIEDqMCJLz883z2w",
+      "name": "Association",
+      "source": "_0bJRUICIEDqMCJLz883z2w",
+      "target": "_0bJ4Y4CIEDqMCJLz883z2w"
+    },
+    {
+      "id": "_0bKffICIEDqMCJLz883z2w",
+      "name": "Aggregation",
+      "source": "_0bJ4aYCIEDqMCJLz883z2w",
+      "target": "_0bJRUoCIEDqMCJLz883z2w"
+    },
+    {
+      "id": "_0bKffoCIEDqMCJLz883z2w",
+      "name": "Aggregation",
+      "source": "_0bJ4a4CIEDqMCJLz883z2w",
+      "target": "_0bJRVICIEDqMCJLz883z2w"
+    },
+    {
+      "id": "_0bKfgICIEDqMCJLz883z2w",
+      "name": "Aggregation",
+      "source": "_0bJ4Y4CIEDqMCJLz883z2w",
+      "target": "_0bJRVICIEDqMCJLz883z2w"
+    },
+    {
+      "id": "_0bKfgoCIEDqMCJLz883z2w",
+      "name": "Composition",
+      "source": "_0bJ4Y4CIEDqMCJLz883z2w",
+      "target": "_0bJ4YYCIEDqMCJLz883z2w"
+    },
+    {
+      "id": "_0bKfhICIEDqMCJLz883z2w",
+      "name": "Aggregation",
+      "source": "_0bJ4Y4CIEDqMCJLz883z2w",
+      "target": "_0bJ4ZYCIEDqMCJLz883z2w"
+    },
+    {
+      "id": "_0bLGgYCIEDqMCJLz883z2w",
+      "name": "Association",
+      "source": "_0bJ4Y4CIEDqMCJLz883z2w",
+      "target": "_0bJ4b4CIEDqMCJLz883z2w"
+    },
+    {
+      "id": "_0bLGg4CIEDqMCJLz883z2w",
+      "name": "Aggregation",
+      "source": "_0bJ4a4CIEDqMCJLz883z2w",
+      "target": "_0bJ4ZYCIEDqMCJLz883z2w"
+    },
+    {
+      "id": "_0bLGhYCIEDqMCJLz883z2w",
+      "name": "Association",
+      "source": "_0bJ4aYCIEDqMCJLz883z2w",
+      "target": "_0bJ4Z4CIEDqMCJLz883z2w"
+    },
+    {
+      "id": "_0bLGiYCIEDqMCJLz883z2w",
+      "name": "Aggregation",
+      "source": "_0bJ4aYCIEDqMCJLz883z2w",
+      "target": "_0bJ4cYCIEDqMCJLz883z2w"
+    },
+    {
+      "id": "_0bLGi4CIEDqMCJLz883z2w",
+      "name": "Association",
+      "source": "_0bJ4a4CIEDqMCJLz883z2w",
+      "target": "_0bKfdICIEDqMCJLz883z2w"
+    },
+    {
+      "id": "_0bLGjYCIEDqMCJLz883z2w",
+      "name": "Aggregation",
+      "source": "_0bJ4a4CIEDqMCJLz883z2w",
+      "target": "_0bKfcICIEDqMCJLz883z2w"
+    },
+    {
+      "id": "_0bLGj4CIEDqMCJLz883z2w",
+      "name": "Association",
+      "source": "_0bJ4a4CIEDqMCJLz883z2w",
+      "target": "_0bJ4bYCIEDqMCJLz883z2w"
+    },
+    {
+      "id": "_0bLGkYCIEDqMCJLz883z2w",
+      "name": "Association",
+      "source": "_0bJ4bYCIEDqMCJLz883z2w",
+      "target": "_0bKfcoCIEDqMCJLz883z2w"
+    },
+    {
+      "id": "_0bLGk4CIEDqMCJLz883z2w",
+      "name": "Association",
+      "source": "_0bJ4b4CIEDqMCJLz883z2w",
+      "target": "_0bKfcoCIEDqMCJLz883z2w"
+    },
+    {
+      "id": "_0bLGlYCIEDqMCJLz883z2w",
+      "name": "Association",
+      "source": "_0bKfdICIEDqMCJLz883z2w",
+      "target": "_0bKfdoCIEDqMCJLz883z2w"
+    },
+    {
+      "id": "_nsDEUICPEDqMCJLz883z2w",
+      "name": "Association",
+      "source": "_0bJ4Z4CIEDqMCJLz883z2w",
+      "target": "_HCd08ICNEDqMCJLz883z2w"
+    }
+  ],
+  "generalizations": []
+}

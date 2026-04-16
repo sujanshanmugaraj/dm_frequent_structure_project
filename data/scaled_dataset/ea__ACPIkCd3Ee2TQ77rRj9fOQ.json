@@ -1,0 +1,338 @@
+{
+  "model_id": "ea__ACPIkCd3Ee2TQ77rRj9fOQ",
+  "classes": [
+    {
+      "id": "_ACSM7Cd3Ee2TQ77rRj9fOQ",
+      "name": "Client"
+    },
+    {
+      "id": "_ACSM7id3Ee2TQ77rRj9fOQ",
+      "name": "Insurance"
+    },
+    {
+      "id": "_ACSM8Cd3Ee2TQ77rRj9fOQ",
+      "name": "Claim registration service"
+    },
+    {
+      "id": "_ACSM8id3Ee2TQ77rRj9fOQ",
+      "name": "Customer information service"
+    },
+    {
+      "id": "_ACSM9Cd3Ee2TQ77rRj9fOQ",
+      "name": "claims payment service"
+    },
+    {
+      "id": "_ACSM9id3Ee2TQ77rRj9fOQ",
+      "name": "Insurant"
+    },
+    {
+      "id": "_ACSM-Cd3Ee2TQ77rRj9fOQ",
+      "name": "Handle claim business process"
+    },
+    {
+      "id": "_ACSM-id3Ee2TQ77rRj9fOQ",
+      "name": "Register"
+    },
+    {
+      "id": "_ACSM_Cd3Ee2TQ77rRj9fOQ",
+      "name": "Accept and valuate"
+    },
+    {
+      "id": "_ACSM_id3Ee2TQ77rRj9fOQ",
+      "name": "Pay"
+    },
+    {
+      "id": "_ACSNCid3Ee2TQ77rRj9fOQ",
+      "name": "Insurer"
+    },
+    {
+      "id": "_ACSNDCd3Ee2TQ77rRj9fOQ",
+      "name": "ArchiSurance"
+    },
+    {
+      "id": "_ACSNDid3Ee2TQ77rRj9fOQ",
+      "name": "Customer administration service"
+    },
+    {
+      "id": "_ACSNECd3Ee2TQ77rRj9fOQ",
+      "name": "Claims administration service"
+    },
+    {
+      "id": "_ACSNEid3Ee2TQ77rRj9fOQ",
+      "name": "Payment service"
+    },
+    {
+      "id": "_ACSNFCd3Ee2TQ77rRj9fOQ",
+      "name": "Service"
+    },
+    {
+      "id": "_ACSNFid3Ee2TQ77rRj9fOQ",
+      "name": "Customer administration service"
+    },
+    {
+      "id": "_ACSNGCd3Ee2TQ77rRj9fOQ",
+      "name": "Claims administration service"
+    },
+    {
+      "id": "_ACSNGid3Ee2TQ77rRj9fOQ",
+      "name": "Payment service"
+    },
+    {
+      "id": "_ACSNHCd3Ee2TQ77rRj9fOQ",
+      "name": "CRM system"
+    },
+    {
+      "id": "_ACSNHid3Ee2TQ77rRj9fOQ",
+      "name": "Customer information service"
+    },
+    {
+      "id": "_ACSNICd3Ee2TQ77rRj9fOQ",
+      "name": "Policy administration"
+    },
+    {
+      "id": "_ACSNIid3Ee2TQ77rRj9fOQ",
+      "name": "Claim information service"
+    },
+    {
+      "id": "_ACSNJCd3Ee2TQ77rRj9fOQ",
+      "name": "Financial application"
+    },
+    {
+      "id": "_ACSNJid3Ee2TQ77rRj9fOQ",
+      "name": "Claim files services"
+    },
+    {
+      "id": "_ACSNKCd3Ee2TQ77rRj9fOQ",
+      "name": "Customer files service"
+    },
+    {
+      "id": "_ACSNKid3Ee2TQ77rRj9fOQ",
+      "name": "zSeries mainframe"
+    },
+    {
+      "id": "_ACSNLCd3Ee2TQ77rRj9fOQ",
+      "name": "DB2 database"
+    },
+    {
+      "id": "_ACSNLid3Ee2TQ77rRj9fOQ",
+      "name": "DB2 database"
+    },
+    {
+      "id": "_ACSNMCd3Ee2TQ77rRj9fOQ",
+      "name": "Financial application EJBs"
+    },
+    {
+      "id": "_ACSNMid3Ee2TQ77rRj9fOQ",
+      "name": "Sun Blade"
+    },
+    {
+      "id": "_ACSNNCd3Ee2TQ77rRj9fOQ",
+      "name": "Sun Blade"
+    },
+    {
+      "id": "_ACSNNid3Ee2TQ77rRj9fOQ",
+      "name": "iPlanet app server"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_ACSNACd3Ee2TQ77rRj9fOQ",
+      "name": "Serving",
+      "source": "_ACSM-id3Ee2TQ77rRj9fOQ",
+      "target": "_ACSM_Cd3Ee2TQ77rRj9fOQ"
+    },
+    {
+      "id": "_ACSNAid3Ee2TQ77rRj9fOQ",
+      "name": "Serving",
+      "source": "_ACSM_Cd3Ee2TQ77rRj9fOQ",
+      "target": "_ACSM_id3Ee2TQ77rRj9fOQ"
+    },
+    {
+      "id": "_ACSNBCd3Ee2TQ77rRj9fOQ",
+      "name": "Realization",
+      "source": "_ACSM-id3Ee2TQ77rRj9fOQ",
+      "target": "_ACSM8Cd3Ee2TQ77rRj9fOQ"
+    },
+    {
+      "id": "_ACSNBid3Ee2TQ77rRj9fOQ",
+      "name": "Realization",
+      "source": "_ACSM_Cd3Ee2TQ77rRj9fOQ",
+      "target": "_ACSM8id3Ee2TQ77rRj9fOQ"
+    },
+    {
+      "id": "_ACSNCCd3Ee2TQ77rRj9fOQ",
+      "name": "Realization",
+      "source": "_ACSM_id3Ee2TQ77rRj9fOQ",
+      "target": "_ACSM9Cd3Ee2TQ77rRj9fOQ"
+    },
+    {
+      "id": "_ACSNOCd3Ee2TQ77rRj9fOQ",
+      "name": "Association",
+      "source": "_ACSM7Cd3Ee2TQ77rRj9fOQ",
+      "target": "_ACSM7id3Ee2TQ77rRj9fOQ"
+    },
+    {
+      "id": "_ACSNOid3Ee2TQ77rRj9fOQ",
+      "name": "Serving",
+      "source": "_ACSM8Cd3Ee2TQ77rRj9fOQ",
+      "target": "_ACSM9id3Ee2TQ77rRj9fOQ"
+    },
+    {
+      "id": "_ACSy8Sd3Ee2TQ77rRj9fOQ",
+      "name": "Association",
+      "source": "_ACSM9id3Ee2TQ77rRj9fOQ",
+      "target": "_ACSM7Cd3Ee2TQ77rRj9fOQ"
+    },
+    {
+      "id": "_ACSy8yd3Ee2TQ77rRj9fOQ",
+      "name": "Serving",
+      "source": "_ACSM8id3Ee2TQ77rRj9fOQ",
+      "target": "_ACSM9id3Ee2TQ77rRj9fOQ"
+    },
+    {
+      "id": "_ACSy9Sd3Ee2TQ77rRj9fOQ",
+      "name": "Serving",
+      "source": "_ACSM9Cd3Ee2TQ77rRj9fOQ",
+      "target": "_ACSM9id3Ee2TQ77rRj9fOQ"
+    },
+    {
+      "id": "_ACSy9yd3Ee2TQ77rRj9fOQ",
+      "name": "Association",
+      "source": "_ACSM-Cd3Ee2TQ77rRj9fOQ",
+      "target": "_ACSNCid3Ee2TQ77rRj9fOQ"
+    },
+    {
+      "id": "_ACSy-Sd3Ee2TQ77rRj9fOQ",
+      "name": "Association",
+      "source": "_ACSNCid3Ee2TQ77rRj9fOQ",
+      "target": "_ACSNDCd3Ee2TQ77rRj9fOQ"
+    },
+    {
+      "id": "_ACSy-yd3Ee2TQ77rRj9fOQ",
+      "name": "Serving",
+      "source": "_ACSNDid3Ee2TQ77rRj9fOQ",
+      "target": "_ACSM-id3Ee2TQ77rRj9fOQ"
+    },
+    {
+      "id": "_ACSy_Sd3Ee2TQ77rRj9fOQ",
+      "name": "Serving",
+      "source": "_ACSNECd3Ee2TQ77rRj9fOQ",
+      "target": "_ACSM-id3Ee2TQ77rRj9fOQ"
+    },
+    {
+      "id": "_ACSy_yd3Ee2TQ77rRj9fOQ",
+      "name": "Serving",
+      "source": "_ACSNEid3Ee2TQ77rRj9fOQ",
+      "target": "_ACSM_id3Ee2TQ77rRj9fOQ"
+    },
+    {
+      "id": "_ACSzASd3Ee2TQ77rRj9fOQ",
+      "name": "Serving",
+      "source": "_ACSNFid3Ee2TQ77rRj9fOQ",
+      "target": "_ACSM-id3Ee2TQ77rRj9fOQ"
+    },
+    {
+      "id": "_ACSzAyd3Ee2TQ77rRj9fOQ",
+      "name": "Serving",
+      "source": "_ACSNGCd3Ee2TQ77rRj9fOQ",
+      "target": "_ACSM-id3Ee2TQ77rRj9fOQ"
+    },
+    {
+      "id": "_ACSzBSd3Ee2TQ77rRj9fOQ",
+      "name": "Serving",
+      "source": "_ACSNGid3Ee2TQ77rRj9fOQ",
+      "target": "_ACSM_id3Ee2TQ77rRj9fOQ"
+    },
+    {
+      "id": "_ACSzByd3Ee2TQ77rRj9fOQ",
+      "name": "Realization",
+      "source": "_ACSNJCd3Ee2TQ77rRj9fOQ",
+      "target": "_ACSNGid3Ee2TQ77rRj9fOQ"
+    },
+    {
+      "id": "_ACSzCSd3Ee2TQ77rRj9fOQ",
+      "name": "Realization",
+      "source": "_ACSNHCd3Ee2TQ77rRj9fOQ",
+      "target": "_ACSNHid3Ee2TQ77rRj9fOQ"
+    },
+    {
+      "id": "_ACSzCyd3Ee2TQ77rRj9fOQ",
+      "name": "Serving",
+      "source": "_ACSNHid3Ee2TQ77rRj9fOQ",
+      "target": "_ACSNICd3Ee2TQ77rRj9fOQ"
+    },
+    {
+      "id": "_ACSzDSd3Ee2TQ77rRj9fOQ",
+      "name": "Realization",
+      "source": "_ACSNICd3Ee2TQ77rRj9fOQ",
+      "target": "_ACSNIid3Ee2TQ77rRj9fOQ"
+    },
+    {
+      "id": "_ACSzDyd3Ee2TQ77rRj9fOQ",
+      "name": "Serving",
+      "source": "_ACSNIid3Ee2TQ77rRj9fOQ",
+      "target": "_ACSNJCd3Ee2TQ77rRj9fOQ"
+    },
+    {
+      "id": "_ACSzESd3Ee2TQ77rRj9fOQ",
+      "name": "Realization",
+      "source": "_ACSNICd3Ee2TQ77rRj9fOQ",
+      "target": "_ACSNGCd3Ee2TQ77rRj9fOQ"
+    },
+    {
+      "id": "_ACSzEyd3Ee2TQ77rRj9fOQ",
+      "name": "Realization",
+      "source": "_ACSNHCd3Ee2TQ77rRj9fOQ",
+      "target": "_ACSNFid3Ee2TQ77rRj9fOQ"
+    },
+    {
+      "id": "_ACSzFSd3Ee2TQ77rRj9fOQ",
+      "name": "Serving",
+      "source": "_ACSNJid3Ee2TQ77rRj9fOQ",
+      "target": "_ACSNHCd3Ee2TQ77rRj9fOQ"
+    },
+    {
+      "id": "_ACSzFyd3Ee2TQ77rRj9fOQ",
+      "name": "Serving",
+      "source": "_ACSNKCd3Ee2TQ77rRj9fOQ",
+      "target": "_ACSNICd3Ee2TQ77rRj9fOQ"
+    },
+    {
+      "id": "_ACSzGSd3Ee2TQ77rRj9fOQ",
+      "name": "Serving",
+      "source": "_ACSNKid3Ee2TQ77rRj9fOQ",
+      "target": "_ACSNNCd3Ee2TQ77rRj9fOQ"
+    },
+    {
+      "id": "_ACSzGyd3Ee2TQ77rRj9fOQ",
+      "name": "Serving",
+      "source": "_ACSNNCd3Ee2TQ77rRj9fOQ",
+      "target": "_ACSNKid3Ee2TQ77rRj9fOQ"
+    },
+    {
+      "id": "_ACSzHSd3Ee2TQ77rRj9fOQ",
+      "name": "Association",
+      "source": "_ACSNNCd3Ee2TQ77rRj9fOQ",
+      "target": "_ACSNMCd3Ee2TQ77rRj9fOQ"
+    },
+    {
+      "id": "_ACSzHyd3Ee2TQ77rRj9fOQ",
+      "name": "Realization",
+      "source": "_ACSNMCd3Ee2TQ77rRj9fOQ",
+      "target": "_ACSNKCd3Ee2TQ77rRj9fOQ"
+    },
+    {
+      "id": "_ACSzISd3Ee2TQ77rRj9fOQ",
+      "name": "Realization",
+      "source": "_ACSNKid3Ee2TQ77rRj9fOQ",
+      "target": "_ACSNJid3Ee2TQ77rRj9fOQ"
+    },
+    {
+      "id": "_ACSzIyd3Ee2TQ77rRj9fOQ",
+      "name": "Realization",
+      "source": "_ACSNKid3Ee2TQ77rRj9fOQ",
+      "target": "_ACSNKCd3Ee2TQ77rRj9fOQ"
+    }
+  ],
+  "generalizations": []
+}

@@ -1,0 +1,204 @@
+{
+  "model_id": "ea_f613457c-e177-4e1c-bdc4-5f864ab643e9",
+  "classes": [
+    {
+      "id": "208556ac-04b3-45c0-9f17-95b6ae498294",
+      "name": "ESDC Users"
+    },
+    {
+      "id": "75c2b0f3-3f0b-4861-baeb-2a599a11eb00",
+      "name": "ESDC User"
+    },
+    {
+      "id": "4f5ae878-ec89-4226-86e1-c9222c9b1007",
+      "name": "ESDC instance"
+    },
+    {
+      "id": "ffba81b4-8a9e-4b9d-bafd-f960801f0c59",
+      "name": "ESDC applications"
+    },
+    {
+      "id": "e1b0a962-7257-4a7c-9280-36e8a8ebef59",
+      "name": "ESDC Data Layer"
+    },
+    {
+      "id": "e7cbf287-964b-4fd2-b43b-2ede4a7aabda",
+      "name": "ESDC Data"
+    },
+    {
+      "id": "3533a1b8-219b-4916-ac16-ed344b5bf770",
+      "name": "Application Instance"
+    },
+    {
+      "id": "a850ec69-1a6d-44d4-965f-1994a396e787",
+      "name": "API"
+    },
+    {
+      "id": "ffb02174-fb73-4128-8cde-e5b03c504a7a",
+      "name": "Cassandra Datastore"
+    },
+    {
+      "id": "91c7f239-9446-4f3b-b4f8-ef22dad8a074",
+      "name": "API Gateway Agent - Cloud Install"
+    },
+    {
+      "id": "8669b170-9295-4d46-8eda-ef1a78c6354b",
+      "name": "Kubernetes"
+    },
+    {
+      "id": "ed755fb6-4981-4494-bb46-4853759c7172",
+      "name": "Message Processor"
+    },
+    {
+      "id": "843c6577-a263-4504-8052-14d8701f214b",
+      "name": "Synchronizer"
+    },
+    {
+      "id": "b856c831-0f47-4236-806b-e69f908f1bd7",
+      "name": "Universal Data Collection Agent (UDCA)"
+    },
+    {
+      "id": "2de932c1-d5f8-486c-acea-77d122777c82",
+      "name": "Management API for Runtime Data (MART)"
+    },
+    {
+      "id": "baccac80-4905-401d-8486-fbec49c62847",
+      "name": "Cloud Service Provider"
+    }
+  ],
+  "associations": [
+    {
+      "id": "21138b77-e528-4b5d-9ccb-16ad9d8a635f",
+      "name": "Composition",
+      "source": "8669b170-9295-4d46-8eda-ef1a78c6354b",
+      "target": "843c6577-a263-4504-8052-14d8701f214b"
+    },
+    {
+      "id": "45e855cd-dd8a-4457-96d6-a47109ca5367",
+      "name": "Access",
+      "source": "8669b170-9295-4d46-8eda-ef1a78c6354b",
+      "target": "ffb02174-fb73-4128-8cde-e5b03c504a7a"
+    },
+    {
+      "id": "26114fb0-3a26-4eeb-9ba9-feb5fca0eb8d",
+      "name": "Serving",
+      "source": "ed755fb6-4981-4494-bb46-4853759c7172",
+      "target": "843c6577-a263-4504-8052-14d8701f214b"
+    },
+    {
+      "id": "bd336454-7308-444d-80c0-e4dc51bec79a",
+      "name": "Realization",
+      "source": "4f5ae878-ec89-4226-86e1-c9222c9b1007",
+      "target": "e1b0a962-7257-4a7c-9280-36e8a8ebef59"
+    },
+    {
+      "id": "1414b1a7-8f0a-4bdf-b6d2-46ed1bca5ca9",
+      "name": "Access",
+      "source": "e1b0a962-7257-4a7c-9280-36e8a8ebef59",
+      "target": "e7cbf287-964b-4fd2-b43b-2ede4a7aabda"
+    },
+    {
+      "id": "c4ce1be2-2541-4891-bb95-24949d2fd7a4",
+      "name": "Aggregation",
+      "source": "baccac80-4905-401d-8486-fbec49c62847",
+      "target": "208556ac-04b3-45c0-9f17-95b6ae498294"
+    },
+    {
+      "id": "7190f7d4-66a5-42b8-a378-5644af6b190e",
+      "name": "Composition",
+      "source": "91c7f239-9446-4f3b-b4f8-ef22dad8a074",
+      "target": "8669b170-9295-4d46-8eda-ef1a78c6354b"
+    },
+    {
+      "id": "883985dd-5195-46ff-bc97-41cc7c5761ba",
+      "name": "Aggregation",
+      "source": "baccac80-4905-401d-8486-fbec49c62847",
+      "target": "3533a1b8-219b-4916-ac16-ed344b5bf770"
+    },
+    {
+      "id": "4b64e0bc-466a-4772-b7ec-922e56a724f4",
+      "name": "Realization",
+      "source": "3533a1b8-219b-4916-ac16-ed344b5bf770",
+      "target": "a850ec69-1a6d-44d4-965f-1994a396e787"
+    },
+    {
+      "id": "24c988fe-0f73-4f65-bd21-e2bf601cdb66",
+      "name": "Aggregation",
+      "source": "baccac80-4905-401d-8486-fbec49c62847",
+      "target": "4f5ae878-ec89-4226-86e1-c9222c9b1007"
+    },
+    {
+      "id": "4119299c-4463-4671-9799-bb4411612811",
+      "name": "Composition",
+      "source": "8669b170-9295-4d46-8eda-ef1a78c6354b",
+      "target": "b856c831-0f47-4236-806b-e69f908f1bd7"
+    },
+    {
+      "id": "6f11eb53-7938-4005-90a1-679dd5594dc4",
+      "name": "Composition",
+      "source": "8669b170-9295-4d46-8eda-ef1a78c6354b",
+      "target": "2de932c1-d5f8-486c-acea-77d122777c82"
+    },
+    {
+      "id": "614dcc88-5123-40ff-90e2-8b99fc821e48",
+      "name": "Assignment",
+      "source": "75c2b0f3-3f0b-4861-baeb-2a599a11eb00",
+      "target": "208556ac-04b3-45c0-9f17-95b6ae498294"
+    },
+    {
+      "id": "000ecd0f-21a9-4e54-9229-480bcb7b6db0",
+      "name": "Association",
+      "source": "ffb02174-fb73-4128-8cde-e5b03c504a7a",
+      "target": "2de932c1-d5f8-486c-acea-77d122777c82"
+    },
+    {
+      "id": "4e764774-e6f4-4e4a-abbc-09ac761a63a7",
+      "name": "Aggregation",
+      "source": "4f5ae878-ec89-4226-86e1-c9222c9b1007",
+      "target": "ffba81b4-8a9e-4b9d-bafd-f960801f0c59"
+    },
+    {
+      "id": "312cfce5-f432-4b6a-9bed-fd3dc119db65",
+      "name": "Association",
+      "source": "ed755fb6-4981-4494-bb46-4853759c7172",
+      "target": "ffb02174-fb73-4128-8cde-e5b03c504a7a"
+    },
+    {
+      "id": "0107c020-3073-418c-815c-9c843209fa38",
+      "name": "Serving",
+      "source": "ed755fb6-4981-4494-bb46-4853759c7172",
+      "target": "b856c831-0f47-4236-806b-e69f908f1bd7"
+    },
+    {
+      "id": "a270edb9-424c-4d7b-9d91-78443942ee4c",
+      "name": "Composition",
+      "source": "8669b170-9295-4d46-8eda-ef1a78c6354b",
+      "target": "ed755fb6-4981-4494-bb46-4853759c7172"
+    },
+    {
+      "id": "3343c4f1-aa89-473e-af5b-9bc76023884f",
+      "name": "Serving",
+      "source": "208556ac-04b3-45c0-9f17-95b6ae498294",
+      "target": "ffba81b4-8a9e-4b9d-bafd-f960801f0c59"
+    },
+    {
+      "id": "24f16b8a-f1be-4daa-980f-1b2353bbf4f3",
+      "name": "Association",
+      "source": "a850ec69-1a6d-44d4-965f-1994a396e787",
+      "target": "91c7f239-9446-4f3b-b4f8-ef22dad8a074"
+    },
+    {
+      "id": "47f5ad0c-c482-4033-bd51-483852025c39",
+      "name": "Aggregation",
+      "source": "baccac80-4905-401d-8486-fbec49c62847",
+      "target": "91c7f239-9446-4f3b-b4f8-ef22dad8a074"
+    },
+    {
+      "id": "015f7bf7-65a0-4526-8b87-cb0edd0ea26f",
+      "name": "Composition",
+      "source": "ffba81b4-8a9e-4b9d-bafd-f960801f0c59",
+      "target": "a850ec69-1a6d-44d4-965f-1994a396e787"
+    }
+  ],
+  "generalizations": []
+}

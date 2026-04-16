@@ -1,0 +1,200 @@
+{
+  "model_id": "onto_moreira2018saref4health",
+  "classes": [
+    {
+      "id": "CUML6f6FYGkAAQWv",
+      "name": "Unnamed"
+    },
+    {
+      "id": "IEcL6f6FYGkAAQW6",
+      "name": "Unnamed"
+    },
+    {
+      "id": "Wz4L6f6FYGkAAQBU",
+      "name": "float"
+    },
+    {
+      "id": "ZgCL6f6FYGkAAQXF",
+      "name": "Unnamed"
+    },
+    {
+      "id": "8aiL6f6FYGkAAQXQ",
+      "name": "Unnamed"
+    },
+    {
+      "id": "U_yL6f6FYGkAAQXb",
+      "name": "Unnamed"
+    },
+    {
+      "id": "4gGL6f6FYGkAAQXs",
+      "name": "Unnamed"
+    },
+    {
+      "id": "qM8P6f6FYGkAAQkU",
+      "name": "Unnamed"
+    },
+    {
+      "id": "9MGP6f6FYGkAAQkh",
+      "name": "Unnamed"
+    },
+    {
+      "id": "XxYP6f6FYGkAAQj.",
+      "name": "ElectricPotential"
+    },
+    {
+      "id": "8DWP6f6FYGkAAQks",
+      "name": "Unnamed"
+    },
+    {
+      "id": "ASdAGf6FYGkAAQoR",
+      "name": "HeartElectricalActivity"
+    },
+    {
+      "id": "pmUP6f6FYGkAAQkJ",
+      "name": "Unnamed"
+    },
+    {
+      "id": "BTuP6f6FYGkAAQk3",
+      "name": "Unnamed"
+    },
+    {
+      "id": "3gZAGf6FYGkAAQnw",
+      "name": "Unnamed"
+    },
+    {
+      "id": "3ZlAGf6FYGkAAQn7",
+      "name": "Unnamed"
+    },
+    {
+      "id": "74NAGf6FYGkAAQoG",
+      "name": "Unnamed"
+    },
+    {
+      "id": "f_QP6f6FYGkAAQjz",
+      "name": "Unnamed"
+    },
+    {
+      "id": "RyOCLf6AUB0C9Er5",
+      "name": "Unnamed"
+    }
+  ],
+  "associations": [
+    {
+      "id": "NyXL6f6FYGkAAQbg",
+      "name": "saref:consistOf",
+      "source": "CUML6f6FYGkAAQWv",
+      "target": "CUML6f6FYGkAAQWv"
+    },
+    {
+      "id": "FKwr6f6FYGkAAQcG",
+      "name": "saref:makesMeasurement",
+      "source": "CUML6f6FYGkAAQWv",
+      "target": "IEcL6f6FYGkAAQW6"
+    },
+    {
+      "id": "aAsr6f6FYGkAAQc_",
+      "name": "saref:isMeasuredIn",
+      "source": "IEcL6f6FYGkAAQW6",
+      "target": "8aiL6f6FYGkAAQXQ"
+    },
+    {
+      "id": "RPGr6f6FYGkAAQdp",
+      "name": "saref:relatesToProperty",
+      "source": "IEcL6f6FYGkAAQW6",
+      "target": "U_yL6f6FYGkAAQXb"
+    },
+    {
+      "id": "kBmr6f6FYGkAAQdz",
+      "name": "saref:measuresProperty",
+      "source": "CUML6f6FYGkAAQWv",
+      "target": "U_yL6f6FYGkAAQXb"
+    },
+    {
+      "id": "Ics76f6FYGkAAQej",
+      "name": "saref:accomplishes",
+      "source": "CUML6f6FYGkAAQWv",
+      "target": "4gGL6f6FYGkAAQXs"
+    },
+    {
+      "id": "8lnwGf6FYGkAAQvu",
+      "name": "saref:makesMeasurement",
+      "source": "8DWP6f6FYGkAAQks",
+      "target": "3ZlAGf6FYGkAAQn7"
+    },
+    {
+      "id": "FJIIGf6FYGkAAQwl",
+      "name": null,
+      "source": "8DWP6f6FYGkAAQks",
+      "target": "9MGP6f6FYGkAAQkh"
+    },
+    {
+      "id": "1FkIGf6FYGkAAQxQ",
+      "name": "hasParticipant",
+      "source": "qM8P6f6FYGkAAQkU",
+      "target": "9MGP6f6FYGkAAQkh"
+    },
+    {
+      "id": "K3CIGf6FYGkAAQxw",
+      "name": "hasParticipant",
+      "source": "qM8P6f6FYGkAAQkU",
+      "target": "pmUP6f6FYGkAAQkJ"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "feNL6f6FYGkAAQaK",
+      "parent": "CUML6f6FYGkAAQWv",
+      "child": "ZgCL6f6FYGkAAQXF"
+    },
+    {
+      "id": ".SzwGf6FYGkAAQva",
+      "parent": "4gGL6f6FYGkAAQXs",
+      "child": "qM8P6f6FYGkAAQkU"
+    },
+    {
+      "id": "blEIGf6FYGkAAQxK",
+      "parent": "CUML6f6FYGkAAQWv",
+      "child": "9MGP6f6FYGkAAQkh"
+    },
+    {
+      "id": "lqlCLf6AUB0C9Esp",
+      "parent": "8aiL6f6FYGkAAQXQ",
+      "child": "XxYP6f6FYGkAAQj."
+    },
+    {
+      "id": "PLgSLf6AUB0C9Eum",
+      "parent": "ZgCL6f6FYGkAAQXF",
+      "child": "8DWP6f6FYGkAAQks"
+    },
+    {
+      "id": "QoOqLf6AUB0C9Ewe",
+      "parent": "U_yL6f6FYGkAAQXb",
+      "child": "ASdAGf6FYGkAAQoR"
+    },
+    {
+      "id": "mwDwGf6FYGkAAQu8",
+      "parent": "8DWP6f6FYGkAAQks",
+      "child": "BTuP6f6FYGkAAQk3"
+    },
+    {
+      "id": "u6DwGf6FYGkAAQvC",
+      "parent": "8DWP6f6FYGkAAQks",
+      "child": "3gZAGf6FYGkAAQnw"
+    },
+    {
+      "id": "k4rwGf6FYGkAAQvm",
+      "parent": "3ZlAGf6FYGkAAQn7",
+      "child": "74NAGf6FYGkAAQoG"
+    },
+    {
+      "id": "RbzwGf6FYGkAAQvg",
+      "parent": "f_QP6f6FYGkAAQjz",
+      "child": "pmUP6f6FYGkAAQkJ"
+    },
+    {
+      "id": "wIxCLf6AUB0C9EsN",
+      "parent": "RyOCLf6AUB0C9Er5",
+      "child": "f_QP6f6FYGkAAQjz"
+    }
+  ]
+}

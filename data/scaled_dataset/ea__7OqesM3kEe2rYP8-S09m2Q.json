@@ -1,0 +1,138 @@
+{
+  "model_id": "ea__7OqesM3kEe2rYP8-S09m2Q",
+  "classes": [
+    {
+      "id": "_H77kwLATEDuR1_yrOx8ivg",
+      "name": "Usuario"
+    },
+    {
+      "id": "_yVJ-sLAUEDuR1_yrOx8ivg",
+      "name": "Escoger planta"
+    },
+    {
+      "id": "_0xZXoLAUEDuR1_yrOx8ivg",
+      "name": "Decidir cuando se riega la planta"
+    },
+    {
+      "id": "_4GaLoLAUEDuR1_yrOx8ivg",
+      "name": "Ver el estado de la planta (temperatura, humedad, tiempo entre riegos y luminosidad)"
+    },
+    {
+      "id": "_laH2MLAVEDuR1_yrOx8ivg",
+      "name": "Sistema"
+    },
+    {
+      "id": "_pBIZILAVEDuR1_yrOx8ivg",
+      "name": "Procesamiento de la informacion"
+    },
+    {
+      "id": "_pNpLILAVEDuR1_yrOx8ivg",
+      "name": "Realiza c\u00e1lculos frente a la necesidad de la planta"
+    },
+    {
+      "id": "_pbwfoLAVEDuR1_yrOx8ivg",
+      "name": "Recoleccion de informacion del estado de la planta(luminosidad, temperatura y humedad)"
+    },
+    {
+      "id": "_uicQILAWEDuR1_yrOx8ivg",
+      "name": "Envio y ordenamiento de informacion hacia la aplicacion,"
+    },
+    {
+      "id": "__JmPoLAWEDuR1_yrOx8ivg",
+      "name": "Organizar y actualizar la temperatura, hora de riegos, humedad y temperatura en la aplicacion"
+    },
+    {
+      "id": "_gfTQELAXEDuR1_yrOx8ivg",
+      "name": "Accionar los riegos preestablecidos por el usuario a lo largo del dia"
+    },
+    {
+      "id": "_g1oIkLAbEDuR1_yrOx8ivg",
+      "name": "Envio automatico de notificaciones"
+    },
+    {
+      "id": "_m3vcALAbEDuR1_yrOx8ivg",
+      "name": "Ver notificaciones"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_byWDoLAVEDuR1_yrOx8ivg",
+      "name": "Association",
+      "source": "_H77kwLATEDuR1_yrOx8ivg",
+      "target": "_4GaLoLAUEDuR1_yrOx8ivg"
+    },
+    {
+      "id": "_cv_XoLAVEDuR1_yrOx8ivg",
+      "name": "Association",
+      "source": "_H77kwLATEDuR1_yrOx8ivg",
+      "target": "_0xZXoLAUEDuR1_yrOx8ivg"
+    },
+    {
+      "id": "_dGMRILAVEDuR1_yrOx8ivg",
+      "name": "Association",
+      "source": "_H77kwLATEDuR1_yrOx8ivg",
+      "target": "_yVJ-sLAUEDuR1_yrOx8ivg"
+    },
+    {
+      "id": "_aS-GILAWEDuR1_yrOx8ivg",
+      "name": "Association",
+      "source": "_pbwfoLAVEDuR1_yrOx8ivg",
+      "target": "_laH2MLAVEDuR1_yrOx8ivg"
+    },
+    {
+      "id": "_badSoLAWEDuR1_yrOx8ivg",
+      "name": "Association",
+      "source": "_pBIZILAVEDuR1_yrOx8ivg",
+      "target": "_laH2MLAVEDuR1_yrOx8ivg"
+    },
+    {
+      "id": "_dp93ILAWEDuR1_yrOx8ivg",
+      "name": "Association",
+      "source": "_pNpLILAVEDuR1_yrOx8ivg",
+      "target": "_laH2MLAVEDuR1_yrOx8ivg"
+    },
+    {
+      "id": "_4iagQLAWEDuR1_yrOx8ivg",
+      "name": "Association",
+      "source": "_uicQILAWEDuR1_yrOx8ivg",
+      "target": "_pbwfoLAVEDuR1_yrOx8ivg"
+    },
+    {
+      "id": "_TNdmkLAXEDuR1_yrOx8ivg",
+      "name": "Association",
+      "source": "_pBIZILAVEDuR1_yrOx8ivg",
+      "target": "_pbwfoLAVEDuR1_yrOx8ivg"
+    },
+    {
+      "id": "_Tp65ELAXEDuR1_yrOx8ivg",
+      "name": "Association",
+      "source": "_pNpLILAVEDuR1_yrOx8ivg",
+      "target": "_pbwfoLAVEDuR1_yrOx8ivg"
+    },
+    {
+      "id": "_fSeQkLAXEDuR1_yrOx8ivg",
+      "name": "Association",
+      "source": "__JmPoLAWEDuR1_yrOx8ivg",
+      "target": "_uicQILAWEDuR1_yrOx8ivg"
+    },
+    {
+      "id": "_lxvaELAXEDuR1_yrOx8ivg",
+      "name": "Association",
+      "source": "_gfTQELAXEDuR1_yrOx8ivg",
+      "target": "__JmPoLAWEDuR1_yrOx8ivg"
+    },
+    {
+      "id": "_jjakgLAbEDuR1_yrOx8ivg",
+      "name": "Association",
+      "source": "_g1oIkLAbEDuR1_yrOx8ivg",
+      "target": "__JmPoLAWEDuR1_yrOx8ivg"
+    },
+    {
+      "id": "_pTYYALAbEDuR1_yrOx8ivg",
+      "name": "Association",
+      "source": "_H77kwLATEDuR1_yrOx8ivg",
+      "target": "_m3vcALAbEDuR1_yrOx8ivg"
+    }
+  ],
+  "generalizations": []
+}

@@ -1,0 +1,216 @@
+{
+  "model_id": "onto_project-assets2013",
+  "classes": [
+    {
+      "id": "S_rv3OGFS_j2pDed",
+      "name": "Unnamed"
+    },
+    {
+      "id": "S_rv3OGFS_j2pDeg",
+      "name": "Unnamed"
+    },
+    {
+      "id": "R_rv3OGFS_j2pDei",
+      "name": "Unnamed"
+    },
+    {
+      "id": "R_rv3OGFS_j2pDep",
+      "name": "Unnamed"
+    },
+    {
+      "id": "j_rv3OGFS_j2pDer",
+      "name": "Unnamed"
+    },
+    {
+      "id": "j_rv3OGFS_j2pDet",
+      "name": "Unnamed"
+    },
+    {
+      "id": "j_rv3OGFS_j2pDeu",
+      "name": "Unnamed"
+    },
+    {
+      "id": "gAbv3OGFS_j2pDew",
+      "name": "Unnamed"
+    },
+    {
+      "id": "gAbv3OGFS_j2pDex",
+      "name": "Unnamed"
+    },
+    {
+      "id": "gAbv3OGFS_j2pDey",
+      "name": "Unnamed"
+    },
+    {
+      "id": "iAbv3OGFS_j2pDe1",
+      "name": "Unnamed"
+    },
+    {
+      "id": "iAbv3OGFS_j2pDe8",
+      "name": "Unnamed"
+    },
+    {
+      "id": "BAbv3OGFS_j2pDe9",
+      "name": "Unnamed"
+    },
+    {
+      "id": "TAbv3OGFS_j2pDfA",
+      "name": "Unnamed"
+    },
+    {
+      "id": "_Abv3OGFS_j2pDfC",
+      "name": "Unnamed"
+    },
+    {
+      "id": "ggbv3OGFS_j2pDfD",
+      "name": "Unnamed"
+    },
+    {
+      "id": "wgbv3OGFS_j2pDfF",
+      "name": "Unnamed"
+    },
+    {
+      "id": "ogbv3OGFS_j2pDfH",
+      "name": "Unnamed"
+    },
+    {
+      "id": "ogbv3OGFS_j2pDfI",
+      "name": "Unnamed"
+    }
+  ],
+  "associations": [
+    {
+      "id": "zgbv3OGFS_j2pDfN",
+      "name": "solicita inclus\ufffdo de ativo",
+      "source": "j_rv3OGFS_j2pDer",
+      "target": "gAbv3OGFS_j2pDey"
+    },
+    {
+      "id": "zgbv3OGFS_j2pDfT",
+      "name": "cria solicita\ufffd\ufffdo",
+      "source": "j_rv3OGFS_j2pDer",
+      "target": "ogbv3OGFS_j2pDfI"
+    },
+    {
+      "id": "wQbv3OGFS_j2pDfZ",
+      "name": "temAtivo",
+      "source": "ogbv3OGFS_j2pDfI",
+      "target": "gAbv3OGFS_j2pDey"
+    },
+    {
+      "id": "wQbv3OGFS_j2pDfe",
+      "name": "encaminha solicita\ufffd\ufffdo",
+      "source": "ogbv3OGFS_j2pDfI",
+      "target": "j_rv3OGFS_j2pDeu"
+    },
+    {
+      "id": "wQbv3OGFS_j2pDfj",
+      "name": "\ufffdMembroDe",
+      "source": "R_rv3OGFS_j2pDei",
+      "target": "S_rv3OGFS_j2pDed"
+    },
+    {
+      "id": "wQbv3OGFS_j2pDfs",
+      "name": "\ufffd respons\ufffdvel por manter",
+      "source": "j_rv3OGFS_j2pDeu",
+      "target": "R_rv3OGFS_j2pDei"
+    },
+    {
+      "id": "yQbv3OGFS_j2pDf8",
+      "name": "executa aprova\ufffd\ufffdo",
+      "source": "iAbv3OGFS_j2pDe8",
+      "target": "j_rv3OGFS_j2pDeu"
+    },
+    {
+      "id": "yQbv3OGFS_j2pDgB",
+      "name": "aprova ativo",
+      "source": "iAbv3OGFS_j2pDe8",
+      "target": "S_rv3OGFS_j2pDed"
+    },
+    {
+      "id": "yQbv3OGFS_j2pDgI",
+      "name": "executa reprova\ufffd\ufffdo",
+      "source": "j_rv3OGFS_j2pDeu",
+      "target": "TAbv3OGFS_j2pDfA"
+    },
+    {
+      "id": "yQbv3OGFS_j2pDgN",
+      "name": "reprova ativo",
+      "source": "TAbv3OGFS_j2pDfA",
+      "target": "BAbv3OGFS_j2pDe9"
+    },
+    {
+      "id": "RQbv3OGFS_j2pDgS",
+      "name": "avalia",
+      "source": "j_rv3OGFS_j2pDeu",
+      "target": "S_rv3OGFS_j2pDed"
+    },
+    {
+      "id": "RQbv3OGFS_j2pDgX",
+      "name": "avalia",
+      "source": "j_rv3OGFS_j2pDeu",
+      "target": "BAbv3OGFS_j2pDe9"
+    },
+    {
+      "id": "RQbv3OGFS_j2pDgc",
+      "name": "realiza cr\ufffdticas",
+      "source": "j_rv3OGFS_j2pDet",
+      "target": "_Abv3OGFS_j2pDfC"
+    },
+    {
+      "id": "RQbv3OGFS_j2pDgh",
+      "name": "critica ativo",
+      "source": "_Abv3OGFS_j2pDfC",
+      "target": "S_rv3OGFS_j2pDed"
+    },
+    {
+      "id": "RQbv3OGFS_j2pDgm",
+      "name": "critica",
+      "source": "j_rv3OGFS_j2pDet",
+      "target": "S_rv3OGFS_j2pDed"
+    },
+    {
+      "id": "RQbv3OGFS_j2pDgr",
+      "name": "usa",
+      "source": "j_rv3OGFS_j2pDet",
+      "target": "R_rv3OGFS_j2pDei"
+    },
+    {
+      "id": "RQbv3OGFS_j2pDgw",
+      "name": "solicita",
+      "source": "j_rv3OGFS_j2pDet",
+      "target": "ggbv3OGFS_j2pDfD"
+    },
+    {
+      "id": "_Qbv3OGFS_j2pDg1",
+      "name": "permite o uso",
+      "source": "ggbv3OGFS_j2pDfD",
+      "target": "R_rv3OGFS_j2pDei"
+    },
+    {
+      "id": "wwbv3OGFS_j2pDg6",
+      "name": "autoriza uso",
+      "source": "ggbv3OGFS_j2pDfD",
+      "target": "j_rv3OGFS_j2pDeu"
+    },
+    {
+      "id": "owbv3OGFS_j2pDg_",
+      "name": "\ufffd alocado em",
+      "source": "R_rv3OGFS_j2pDep",
+      "target": "wgbv3OGFS_j2pDfF"
+    },
+    {
+      "id": "4wbv3OGFS_j2pDhE",
+      "name": "seleciona",
+      "source": "ogbv3OGFS_j2pDfH",
+      "target": "R_rv3OGFS_j2pDep"
+    },
+    {
+      "id": "kwbv3OGFS_j2pDhJ",
+      "name": "aloca em",
+      "source": "ogbv3OGFS_j2pDfH",
+      "target": "wgbv3OGFS_j2pDfF"
+    }
+  ],
+  "generalizations": []
+}

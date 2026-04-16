@@ -1,0 +1,98 @@
+{
+  "model_id": "ea__LXEmAOwzEeyT2eHQCkc07g",
+  "classes": [
+    {
+      "id": "_wMh0EM5hEDqlULVw46facw",
+      "name": "Administraci\u00f3n principal"
+    },
+    {
+      "id": "_FnAYoM5iEDqlULVw46facw",
+      "name": "Base de datos administracion principal"
+    },
+    {
+      "id": "_XjArMM5iEDqlULVw46facw",
+      "name": "Sistema A"
+    },
+    {
+      "id": "_Y1zv0M5iEDqlULVw46facw",
+      "name": "Sistema B"
+    },
+    {
+      "id": "_ZqYnYM5iEDqlULVw46facw",
+      "name": "Sistema C"
+    },
+    {
+      "id": "_cWSM8M5iEDqlULVw46facw",
+      "name": "BD"
+    },
+    {
+      "id": "_cxoFIM5iEDqlULVw46facw",
+      "name": "Base de datos administracion principal"
+    },
+    {
+      "id": "_dP4HYM5iEDqlULVw46facw",
+      "name": "BD"
+    },
+    {
+      "id": "_dP4HYs5iEDqlULVw46facw",
+      "name": "Base de datos administracion principal"
+    },
+    {
+      "id": "_dnFGcM5iEDqlULVw46facw",
+      "name": "BD"
+    },
+    {
+      "id": "_dnFGcs5iEDqlULVw46facw",
+      "name": "Base de datos administracion principal"
+    },
+    {
+      "id": "_GLSfgM5kEDqlULVw46facw",
+      "name": "Base"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_KyzIEM5iEDqlULVw46facw",
+      "name": "Association",
+      "source": "_FnAYoM5iEDqlULVw46facw",
+      "target": "_wMh0EM5hEDqlULVw46facw"
+    },
+    {
+      "id": "_rP8v4M5iEDqlULVw46facw",
+      "name": "Serving",
+      "source": "_wMh0EM5hEDqlULVw46facw",
+      "target": "_Y1zv0M5iEDqlULVw46facw"
+    },
+    {
+      "id": "_r6VwsM5iEDqlULVw46facw",
+      "name": "Serving",
+      "source": "_wMh0EM5hEDqlULVw46facw",
+      "target": "_ZqYnYM5iEDqlULVw46facw"
+    },
+    {
+      "id": "_tVoC8M5iEDqlULVw46facw",
+      "name": "Serving",
+      "source": "_wMh0EM5hEDqlULVw46facw",
+      "target": "_XjArMM5iEDqlULVw46facw"
+    },
+    {
+      "id": "_ysPiUM5iEDqlULVw46facw",
+      "name": "Association",
+      "source": "_XjArMM5iEDqlULVw46facw",
+      "target": "_cWSM8M5iEDqlULVw46facw"
+    },
+    {
+      "id": "_zO7YoM5iEDqlULVw46facw",
+      "name": "Association",
+      "source": "_Y1zv0M5iEDqlULVw46facw",
+      "target": "_dP4HYM5iEDqlULVw46facw"
+    },
+    {
+      "id": "_zyRWQM5iEDqlULVw46facw",
+      "name": "Association",
+      "source": "_ZqYnYM5iEDqlULVw46facw",
+      "target": "_dnFGcM5iEDqlULVw46facw"
+    }
+  ],
+  "generalizations": []
+}

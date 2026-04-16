@@ -1,0 +1,260 @@
+{
+  "model_id": "ea_4cc127d7-6937-42e8-99fb-19f0f6f4991a",
+  "classes": [
+    {
+      "id": "982a7238-4352-4251-bad9-ff109a41299c",
+      "name": "Produce Media"
+    },
+    {
+      "id": "8b2302d7-aa41-4128-bd98-bab6508f1f3d",
+      "name": "Production de vid\u00e9os de marque et commerciales"
+    },
+    {
+      "id": "e15d17d0-b31d-484c-8587-8f1a8d9f756a",
+      "name": "Animation Video Production"
+    },
+    {
+      "id": "686a63e1-5363-411b-a656-ab95c79a374c",
+      "name": "Productions de documentaires et vid\u00e9os de storytelling"
+    },
+    {
+      "id": "e973f325-e85d-46a1-a256-80d8e3febb21",
+      "name": "Production de m\u00e9dias"
+    },
+    {
+      "id": "21137705-60c3-4d16-9172-ac06ca98d810",
+      "name": "Entreprise de production de m\u00e9dias"
+    },
+    {
+      "id": "eeb527b9-5530-486d-885b-d4c542fa96e2",
+      "name": "Production d'animations"
+    },
+    {
+      "id": "f9f8f2bb-3ece-4341-8daa-98f783cd59d9",
+      "name": "2-D Application Suite"
+    },
+    {
+      "id": "9115ade9-15d3-405c-8fab-67d6e8a2b941",
+      "name": "3-D Application Suite"
+    },
+    {
+      "id": "71c1ecf1-e2d4-4287-8327-d842a4db7d39",
+      "name": "OpenToons"
+    },
+    {
+      "id": "43d4ceb8-3f80-4487-b1e5-e5cd3489014f",
+      "name": "3-D Character Creation"
+    },
+    {
+      "id": "5a2084d1-512a-4e6d-833b-72b561dca086",
+      "name": "Adobe"
+    },
+    {
+      "id": "70fad4c2-0d47-463a-9f40-93f35113abeb",
+      "name": "Mixing, Editing and Effects Suite"
+    },
+    {
+      "id": "5b230dc0-db2d-4b47-b660-d3e77b9fc42d",
+      "name": "Audio and Video Recording Suite"
+    },
+    {
+      "id": "51cb9c80-fa5a-498a-a44b-d790a931074e",
+      "name": "Suite d'applications pour l'animation 2D"
+    },
+    {
+      "id": "13c6da38-b5c6-4f7a-b90c-95765959c9a3",
+      "name": "Suite d'applications pour l'animation 3D"
+    },
+    {
+      "id": "52d04619-e5d8-4291-9b09-d3eb09064ad5",
+      "name": "Suite d'enregistrements audio et vid\u00e9o"
+    },
+    {
+      "id": "bca8ea95-a1c6-4025-b99e-5ea027567c55",
+      "name": "Suite de mixage, de montage, et d'effets"
+    },
+    {
+      "id": "c5f28003-74c8-4d84-b512-219b130a537e",
+      "name": "Animations Studio"
+    },
+    {
+      "id": "83acb2b8-0d78-4cff-9d98-92501cdd6e01",
+      "name": "Audio Video Recording and Editing Back Office"
+    },
+    {
+      "id": "86afaf4c-e0c7-4028-9fe8-074d36509865",
+      "name": "Studio d'animation "
+    },
+    {
+      "id": "0f45086f-7be4-4e3d-a078-f0ced75e74ea",
+      "name": "Back office de l'entregistrement et du montage audio-vid\u00e9o"
+    }
+  ],
+  "associations": [
+    {
+      "id": "f1eb4590-34df-4bec-adaa-5cb7a17a5080",
+      "name": "Realization",
+      "source": "e973f325-e85d-46a1-a256-80d8e3febb21",
+      "target": "21137705-60c3-4d16-9172-ac06ca98d810"
+    },
+    {
+      "id": "a1a926c5-67fb-44a2-850a-9fa21814ccf1",
+      "name": "Composition",
+      "source": "c5f28003-74c8-4d84-b512-219b130a537e",
+      "target": "f9f8f2bb-3ece-4341-8daa-98f783cd59d9"
+    },
+    {
+      "id": "48747e4b-37a7-4475-b11a-f4754794bf05",
+      "name": "Composition",
+      "source": "c5f28003-74c8-4d84-b512-219b130a537e",
+      "target": "9115ade9-15d3-405c-8fab-67d6e8a2b941"
+    },
+    {
+      "id": "3f760f6b-2f43-4336-95e5-1575d90b8d89",
+      "name": "Composition",
+      "source": "c5f28003-74c8-4d84-b512-219b130a537e",
+      "target": "71c1ecf1-e2d4-4287-8327-d842a4db7d39"
+    },
+    {
+      "id": "46a38659-3120-41cb-9647-5dd685b335ea",
+      "name": "Composition",
+      "source": "c5f28003-74c8-4d84-b512-219b130a537e",
+      "target": "5a2084d1-512a-4e6d-833b-72b561dca086"
+    },
+    {
+      "id": "27e22393-3654-4b71-bde7-9fdba8404c25",
+      "name": "Serving",
+      "source": "c5f28003-74c8-4d84-b512-219b130a537e",
+      "target": "e15d17d0-b31d-484c-8587-8f1a8d9f756a"
+    },
+    {
+      "id": "f818a7bd-244b-4f60-8652-d806d34a8ac9",
+      "name": "Serving",
+      "source": "83acb2b8-0d78-4cff-9d98-92501cdd6e01",
+      "target": "8b2302d7-aa41-4128-bd98-bab6508f1f3d"
+    },
+    {
+      "id": "14bcdbb8-7d75-488f-a9b9-008635119b55",
+      "name": "Serving",
+      "source": "83acb2b8-0d78-4cff-9d98-92501cdd6e01",
+      "target": "e15d17d0-b31d-484c-8587-8f1a8d9f756a"
+    },
+    {
+      "id": "d8dfad15-1071-4912-8b19-94af21247750",
+      "name": "Serving",
+      "source": "83acb2b8-0d78-4cff-9d98-92501cdd6e01",
+      "target": "686a63e1-5363-411b-a656-ab95c79a374c"
+    },
+    {
+      "id": "341b0529-b3c1-4518-9467-12a20586b187",
+      "name": "Composition",
+      "source": "83acb2b8-0d78-4cff-9d98-92501cdd6e01",
+      "target": "70fad4c2-0d47-463a-9f40-93f35113abeb"
+    },
+    {
+      "id": "867dedd6-bf94-4d5f-88ab-7176818814fd",
+      "name": "Composition",
+      "source": "83acb2b8-0d78-4cff-9d98-92501cdd6e01",
+      "target": "5b230dc0-db2d-4b47-b660-d3e77b9fc42d"
+    },
+    {
+      "id": "aa1fd95c-f709-4807-bf3a-692bb8f70043",
+      "name": "Realization",
+      "source": "86afaf4c-e0c7-4028-9fe8-074d36509865",
+      "target": "13c6da38-b5c6-4f7a-b90c-95765959c9a3"
+    },
+    {
+      "id": "deda12e7-87a3-4558-85a8-4152da0b0303",
+      "name": "Realization",
+      "source": "86afaf4c-e0c7-4028-9fe8-074d36509865",
+      "target": "51cb9c80-fa5a-498a-a44b-d790a931074e"
+    },
+    {
+      "id": "d35c9f9b-8f19-47e1-a8be-10e736980d8a",
+      "name": "Realization",
+      "source": "0f45086f-7be4-4e3d-a078-f0ced75e74ea",
+      "target": "52d04619-e5d8-4291-9b09-d3eb09064ad5"
+    },
+    {
+      "id": "40299cf7-6926-4f27-80c7-885f294e1e1d",
+      "name": "Realization",
+      "source": "0f45086f-7be4-4e3d-a078-f0ced75e74ea",
+      "target": "bca8ea95-a1c6-4025-b99e-5ea027567c55"
+    },
+    {
+      "id": "7298834d-ad62-417a-959f-cf3da030554c",
+      "name": "Serving",
+      "source": "51cb9c80-fa5a-498a-a44b-d790a931074e",
+      "target": "eeb527b9-5530-486d-885b-d4c542fa96e2"
+    },
+    {
+      "id": "e6bf90c3-81fc-47e5-bd71-36a19ace6d9b",
+      "name": "Serving",
+      "source": "13c6da38-b5c6-4f7a-b90c-95765959c9a3",
+      "target": "eeb527b9-5530-486d-885b-d4c542fa96e2"
+    },
+    {
+      "id": "dbdfdae3-2684-4bd0-90bc-1b57a1dba726",
+      "name": "Serving",
+      "source": "52d04619-e5d8-4291-9b09-d3eb09064ad5",
+      "target": "eeb527b9-5530-486d-885b-d4c542fa96e2"
+    },
+    {
+      "id": "dc5a6d3f-5257-4f82-99ad-dc8bff74655f",
+      "name": "Serving",
+      "source": "bca8ea95-a1c6-4025-b99e-5ea027567c55",
+      "target": "eeb527b9-5530-486d-885b-d4c542fa96e2"
+    },
+    {
+      "id": "3383cdde-fa88-42d6-b4fb-74e5d0173f47",
+      "name": "Serving",
+      "source": "bca8ea95-a1c6-4025-b99e-5ea027567c55",
+      "target": "8b2302d7-aa41-4128-bd98-bab6508f1f3d"
+    },
+    {
+      "id": "0c54f3ca-23a6-4b3a-8648-b15ad105937d",
+      "name": "Serving",
+      "source": "52d04619-e5d8-4291-9b09-d3eb09064ad5",
+      "target": "8b2302d7-aa41-4128-bd98-bab6508f1f3d"
+    },
+    {
+      "id": "9e287565-cbde-4b0b-b515-8b575c7761e7",
+      "name": "Serving",
+      "source": "52d04619-e5d8-4291-9b09-d3eb09064ad5",
+      "target": "686a63e1-5363-411b-a656-ab95c79a374c"
+    },
+    {
+      "id": "9180d722-388e-446f-bb5d-fe335a27e413",
+      "name": "Serving",
+      "source": "bca8ea95-a1c6-4025-b99e-5ea027567c55",
+      "target": "686a63e1-5363-411b-a656-ab95c79a374c"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "69e9f1f8-1a25-4d95-98fd-503929a99488",
+      "child": "686a63e1-5363-411b-a656-ab95c79a374c",
+      "parent": "e973f325-e85d-46a1-a256-80d8e3febb21"
+    },
+    {
+      "id": "e6ae34c6-5e42-4dd7-b272-dbe38a903f0f",
+      "child": "e973f325-e85d-46a1-a256-80d8e3febb21",
+      "parent": "e15d17d0-b31d-484c-8587-8f1a8d9f756a"
+    },
+    {
+      "id": "7e3eed90-70ce-4bc2-9487-348cfea051e4",
+      "child": "e15d17d0-b31d-484c-8587-8f1a8d9f756a",
+      "parent": "e973f325-e85d-46a1-a256-80d8e3febb21"
+    },
+    {
+      "id": "474b04a0-da0e-4137-9c6f-f2693e700bd2",
+      "child": "8b2302d7-aa41-4128-bd98-bab6508f1f3d",
+      "parent": "e973f325-e85d-46a1-a256-80d8e3febb21"
+    },
+    {
+      "id": "b5d145a4-8eec-42b0-8d50-296a92fe963b",
+      "child": "eeb527b9-5530-486d-885b-d4c542fa96e2",
+      "parent": "e973f325-e85d-46a1-a256-80d8e3febb21"
+    }
+  ]
+}

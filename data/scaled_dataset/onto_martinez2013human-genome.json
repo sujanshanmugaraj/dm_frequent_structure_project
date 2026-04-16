@@ -1,0 +1,132 @@
+{
+  "model_id": "onto_martinez2013human-genome",
+  "classes": [
+    {
+      "id": "5iRyfy6GAqACHQnO",
+      "name": "Unnamed"
+    },
+    {
+      "id": "FiRyfy6GAqACHQnP",
+      "name": "Unnamed"
+    },
+    {
+      "id": "liRyfy6GAqACHQnQ",
+      "name": "Unnamed"
+    },
+    {
+      "id": "1iRyfy6GAqACHQnR",
+      "name": "Unnamed"
+    },
+    {
+      "id": "TiRyfy6GAqACHQnT",
+      "name": "Unnamed"
+    },
+    {
+      "id": "4SRyfy6GAqACHQnU",
+      "name": "Unnamed"
+    },
+    {
+      "id": "ESRyfy6GAqACHQnV",
+      "name": "Unnamed"
+    },
+    {
+      "id": "sSRyfy6GAqACHQnX",
+      "name": "Unnamed"
+    },
+    {
+      "id": "sSRyfy6GAqACHQnY",
+      "name": "Unnamed"
+    },
+    {
+      "id": "UyRyfy6GAqACHQnf",
+      "name": "Unnamed"
+    }
+  ],
+  "associations": [
+    {
+      "id": "QE1yfy6GAqACHRxf",
+      "name": null,
+      "source": "FiRyfy6GAqACHQnP",
+      "target": "5iRyfy6GAqACHQnO"
+    },
+    {
+      "id": "IE1yfy6GAqACHRxk",
+      "name": null,
+      "source": "liRyfy6GAqACHQnQ",
+      "target": "FiRyfy6GAqACHQnP"
+    },
+    {
+      "id": "EE1yfy6GAqACHRxp",
+      "name": "",
+      "source": "1iRyfy6GAqACHQnR",
+      "target": "liRyfy6GAqACHQnQ"
+    },
+    {
+      "id": "mE1yfy6GAqACHRxy",
+      "name": "precedes",
+      "source": "1iRyfy6GAqACHQnR",
+      "target": "1iRyfy6GAqACHQnR"
+    },
+    {
+      "id": "fE1yfy6GAqACHRyG",
+      "name": null,
+      "source": "sSRyfy6GAqACHQnY",
+      "target": "4SRyfy6GAqACHQnU"
+    },
+    {
+      "id": "5k1yfy6GAqACHRyL",
+      "name": null,
+      "source": "sSRyfy6GAqACHQnY",
+      "target": "sSRyfy6GAqACHQnX"
+    },
+    {
+      "id": "AU1yfy6GAqACHRyW",
+      "name": null,
+      "source": "UyRyfy6GAqACHQnf",
+      "target": "4SRyfy6GAqACHQnU"
+    },
+    {
+      "id": "IU1yfy6GAqACHRyb",
+      "name": null,
+      "source": "UyRyfy6GAqACHQnf",
+      "target": "ESRyfy6GAqACHQnV"
+    },
+    {
+      "id": "KC9yfy6GAqACHTIc",
+      "name": null,
+      "source": "TiRyfy6GAqACHQnT",
+      "target": "ESRyfy6GAqACHQnV"
+    },
+    {
+      "id": "JC9yfy6GAqACHTIh",
+      "name": null,
+      "source": "4SRyfy6GAqACHQnU",
+      "target": "ESRyfy6GAqACHQnV"
+    },
+    {
+      "id": "VC9yfy6GAqACHTIm",
+      "name": "constitution",
+      "source": "UyRyfy6GAqACHQnf",
+      "target": "TiRyfy6GAqACHQnT"
+    },
+    {
+      "id": "QEjYWf6GAqACCw7S",
+      "name": "overlap",
+      "source": "4SRyfy6GAqACHQnU",
+      "target": "ESRyfy6GAqACHQnV"
+    },
+    {
+      "id": "IdL4Wf6GAqACCxBL",
+      "name": null,
+      "source": "sSRyfy6GAqACHQnX",
+      "target": "4SRyfy6GAqACHQnU"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "CE1yfy6GAqACHRxv",
+      "parent": "1iRyfy6GAqACHQnR",
+      "child": "TiRyfy6GAqACHQnT"
+    }
+  ]
+}

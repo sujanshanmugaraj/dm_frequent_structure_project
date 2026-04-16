@@ -1,0 +1,109 @@
+{
+  "id": "model_24_university",
+  "domain": "university",
+  "quality": "good",
+  "classes": [
+    {
+      "id": "c1",
+      "name": "Person",
+      "stereotype": "Class"
+    },
+    {
+      "id": "c2",
+      "name": "Student",
+      "stereotype": "Class"
+    },
+    {
+      "id": "c3",
+      "name": "Faculty",
+      "stereotype": "Class"
+    },
+    {
+      "id": "c4",
+      "name": "Course",
+      "stereotype": "Class"
+    },
+    {
+      "id": "c5",
+      "name": "Department",
+      "stereotype": "Class"
+    },
+    {
+      "id": "c6",
+      "name": "Enrollment",
+      "stereotype": "Class"
+    },
+    {
+      "id": "c7",
+      "name": "Grade",
+      "stereotype": "Class"
+    },
+    {
+      "id": "c8",
+      "name": "Semester",
+      "stereotype": "Class"
+    }
+  ],
+  "associations": [
+    {
+      "id": "a1",
+      "name": "enrolls",
+      "source": "c2",
+      "target": "c6",
+      "sourceCardinality": "1",
+      "targetCardinality": "*"
+    },
+    {
+      "id": "a2",
+      "name": "in",
+      "source": "c6",
+      "target": "c4",
+      "sourceCardinality": "1",
+      "targetCardinality": "*"
+    },
+    {
+      "id": "a3",
+      "name": "teaches",
+      "source": "c3",
+      "target": "c4",
+      "sourceCardinality": "1",
+      "targetCardinality": "*"
+    },
+    {
+      "id": "a4",
+      "name": "offers",
+      "source": "c5",
+      "target": "c4",
+      "sourceCardinality": "1",
+      "targetCardinality": "*"
+    },
+    {
+      "id": "a5",
+      "name": "receives",
+      "source": "c6",
+      "target": "c7",
+      "sourceCardinality": "1",
+      "targetCardinality": "*"
+    },
+    {
+      "id": "a6",
+      "name": "schedules",
+      "source": "c8",
+      "target": "c4",
+      "sourceCardinality": "1",
+      "targetCardinality": "*"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "g1",
+      "general": "c1",
+      "specific": "c2"
+    },
+    {
+      "id": "g2",
+      "general": "c1",
+      "specific": "c3"
+    }
+  ]
+}

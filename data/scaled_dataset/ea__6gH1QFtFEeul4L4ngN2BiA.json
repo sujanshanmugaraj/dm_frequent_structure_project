@@ -1,0 +1,298 @@
+{
+  "model_id": "ea__6gH1QFtFEeul4L4ngN2BiA",
+  "classes": [
+    {
+      "id": "_3jOvkj1zEDmJ8uKRmMUdTQ",
+      "name": "Wirtschaftsunternehmen"
+    },
+    {
+      "id": "_3jPWoT1zEDmJ8uKRmMUdTQ",
+      "name": "Universit\u00e4ten und Forschungseinrichtungen"
+    },
+    {
+      "id": "_3jPWoz1zEDmJ8uKRmMUdTQ",
+      "name": "Politik"
+    },
+    {
+      "id": "_3jPWpT1zEDmJ8uKRmMUdTQ",
+      "name": "Elektro Kleinbus implementieren"
+    },
+    {
+      "id": "_3jP9sT1zEDmJ8uKRmMUdTQ",
+      "name": "Verkehrsunternehmen"
+    },
+    {
+      "id": "_3jP9sz1zEDmJ8uKRmMUdTQ",
+      "name": "Klimawandel"
+    },
+    {
+      "id": "_3jP9tT1zEDmJ8uKRmMUdTQ",
+      "name": "Attraktivit\u00e4t des \u00d6PNV steigern"
+    },
+    {
+      "id": "_3jQkwT1zEDmJ8uKRmMUdTQ",
+      "name": "Lebensqualit\u00e4t in der Stadt"
+    },
+    {
+      "id": "_3jQkxT1zEDmJ8uKRmMUdTQ",
+      "name": "Mobilfunkunternehmen "
+    },
+    {
+      "id": "_3jRL0D1zEDmJ8uKRmMUdTQ",
+      "name": "B\u00fcrger*in/ Touristen"
+    },
+    {
+      "id": "_YfsM8D2dEDmFXcK28xZJSA",
+      "name": "Virtuelles Verkehrsbeeinflussung"
+    },
+    {
+      "id": "_s9DB8D2dEDmFXcK28xZJSA",
+      "name": "Informationsaustausch APP"
+    },
+    {
+      "id": "__o6rMD2dEDmFXcK28xZJSA",
+      "name": "Umfallassistenz"
+    },
+    {
+      "id": "_vPrWcD2eEDmFXcK28xZJSA",
+      "name": "Zentrale, RSU, OBU"
+    },
+    {
+      "id": "_l8fIQD2oEDmFXcK28xZJSA",
+      "name": "Mobilfunkverbindung, Schaltbilder der Anzeigequerschnitt (In funktion der adere Verkehrsteilnehmer), ITS G5"
+    },
+    {
+      "id": "_pYgQQD21EDmFXcK28xZJSA",
+      "name": "Notrufzentrale"
+    },
+    {
+      "id": "__zoZgD21EDmFXcK28xZJSA",
+      "name": "Mobilfunkverbindung, ITS G5"
+    },
+    {
+      "id": "_vN6cED3DEDmFXcK28xZJSA",
+      "name": "Verkehrsunternehmen, OBU"
+    },
+    {
+      "id": "_FI7FYD3FEDmFXcK28xZJSA",
+      "name": "Mobilfunkverbindung, APP f\u00fcr Smartphone"
+    },
+    {
+      "id": "_f-15ID4sEDm3TtXYJC8zfg",
+      "name": "C-ITS"
+    },
+    {
+      "id": "_jxRo8D4sEDm3TtXYJC8zfg",
+      "name": "V2X-Kommunilation"
+    },
+    {
+      "id": "_tzDP4D4sEDm3TtXYJC8zfg",
+      "name": "LDM"
+    },
+    {
+      "id": "_QlWKID4tEDm3TtXYJC8zfg",
+      "name": "App/Webseite"
+    },
+    {
+      "id": "_2ZedsD4tEDm3TtXYJC8zfg",
+      "name": "Kamers"
+    },
+    {
+      "id": "_IuPOgD4uEDm3TtXYJC8zfg",
+      "name": "Plattform"
+    },
+    {
+      "id": "_L2zh8D4uEDm3TtXYJC8zfg",
+      "name": "Digitale Karte"
+    },
+    {
+      "id": "_TttMwD4uEDm3TtXYJC8zfg",
+      "name": "Hochqualitative Internetverbindung (5G)"
+    },
+    {
+      "id": "_P2IxYD5GEDmsV8wuWmdC6A",
+      "name": "Service"
+    },
+    {
+      "id": "_F8cr0D68EDmIK8hgHZuJbg",
+      "name": "Leitstelle der BVG"
+    },
+    {
+      "id": "_MHuiUD68EDmIK8hgHZuJbg",
+      "name": "Spezielle Notfallleitstelle "
+    },
+    {
+      "id": "_kAQ1AD7NEDmlZoCPiaNQrQ",
+      "name": "Anzeigen der H\u00f6chstgeschwindigkeit "
+    },
+    {
+      "id": "_qZr1MD7NEDmlZoCPiaNQrQ",
+      "name": "Rettungsdienst aktivieren"
+    },
+    {
+      "id": "_v0HdkD7NEDmlZoCPiaNQrQ",
+      "name": "Kontaktaufnahme zu Passagieren"
+    },
+    {
+      "id": "_-q2oUD7NEDmlZoCPiaNQrQ",
+      "name": "Benachrichtigung kommunizieren "
+    },
+    {
+      "id": "_CGIcYD7OEDmlZoCPiaNQrQ",
+      "name": "Arbeitsplatz f\u00fcr Notfallassistenten "
+    }
+  ],
+  "associations": [
+    {
+      "id": "_3jRL1j1zEDmJ8uKRmMUdTQ",
+      "name": "Association",
+      "source": "_3jOvkj1zEDmJ8uKRmMUdTQ",
+      "target": "_3jPWpT1zEDmJ8uKRmMUdTQ"
+    },
+    {
+      "id": "_3jRL2D1zEDmJ8uKRmMUdTQ",
+      "name": "Association",
+      "source": "_3jPWoT1zEDmJ8uKRmMUdTQ",
+      "target": "_3jPWpT1zEDmJ8uKRmMUdTQ"
+    },
+    {
+      "id": "_3jRy4T1zEDmJ8uKRmMUdTQ",
+      "name": "Association",
+      "source": "_3jPWoz1zEDmJ8uKRmMUdTQ",
+      "target": "_3jPWpT1zEDmJ8uKRmMUdTQ"
+    },
+    {
+      "id": "_3jRy4z1zEDmJ8uKRmMUdTQ",
+      "name": "Association",
+      "source": "_3jP9sT1zEDmJ8uKRmMUdTQ",
+      "target": "_3jPWpT1zEDmJ8uKRmMUdTQ"
+    },
+    {
+      "id": "_3jRy5T1zEDmJ8uKRmMUdTQ",
+      "name": "Association",
+      "source": "_3jRL0D1zEDmJ8uKRmMUdTQ",
+      "target": "_3jPWpT1zEDmJ8uKRmMUdTQ"
+    },
+    {
+      "id": "_3jRy5z1zEDmJ8uKRmMUdTQ",
+      "name": "Influence",
+      "source": "_3jP9sz1zEDmJ8uKRmMUdTQ",
+      "target": "_3jPWpT1zEDmJ8uKRmMUdTQ"
+    },
+    {
+      "id": "_3jRy6T1zEDmJ8uKRmMUdTQ",
+      "name": "Association",
+      "source": "_3jQkxT1zEDmJ8uKRmMUdTQ",
+      "target": "_3jPWpT1zEDmJ8uKRmMUdTQ"
+    },
+    {
+      "id": "_3jSZ8T1zEDmJ8uKRmMUdTQ",
+      "name": "Influence",
+      "source": "_3jQkwT1zEDmJ8uKRmMUdTQ",
+      "target": "_3jPWpT1zEDmJ8uKRmMUdTQ"
+    },
+    {
+      "id": "_3jSZ8z1zEDmJ8uKRmMUdTQ",
+      "name": "Influence",
+      "source": "_3jP9tT1zEDmJ8uKRmMUdTQ",
+      "target": "_3jPWpT1zEDmJ8uKRmMUdTQ"
+    },
+    {
+      "id": "_AjcMwD4tEDm3TtXYJC8zfg",
+      "name": "Composition",
+      "source": "_f-15ID4sEDm3TtXYJC8zfg",
+      "target": "_jxRo8D4sEDm3TtXYJC8zfg"
+    },
+    {
+      "id": "_B48AED4tEDm3TtXYJC8zfg",
+      "name": "Composition",
+      "source": "_f-15ID4sEDm3TtXYJC8zfg",
+      "target": "_tzDP4D4sEDm3TtXYJC8zfg"
+    },
+    {
+      "id": "_R_B54D4tEDm3TtXYJC8zfg",
+      "name": "Realization",
+      "source": "_f-15ID4sEDm3TtXYJC8zfg",
+      "target": "_QlWKID4tEDm3TtXYJC8zfg"
+    },
+    {
+      "id": "_bfYZUD4uEDm3TtXYJC8zfg",
+      "name": "Realization",
+      "source": "_IuPOgD4uEDm3TtXYJC8zfg",
+      "target": "_f-15ID4sEDm3TtXYJC8zfg"
+    },
+    {
+      "id": "_xP77kD4uEDm3TtXYJC8zfg",
+      "name": "Flow",
+      "source": "_2ZedsD4tEDm3TtXYJC8zfg",
+      "target": "_IuPOgD4uEDm3TtXYJC8zfg"
+    },
+    {
+      "id": "_xxAoUD4uEDm3TtXYJC8zfg",
+      "name": "Flow",
+      "source": "_L2zh8D4uEDm3TtXYJC8zfg",
+      "target": "_IuPOgD4uEDm3TtXYJC8zfg"
+    },
+    {
+      "id": "_yMqpkD4uEDm3TtXYJC8zfg",
+      "name": "Flow",
+      "source": "_TttMwD4uEDm3TtXYJC8zfg",
+      "target": "_IuPOgD4uEDm3TtXYJC8zfg"
+    },
+    {
+      "id": "_RqzM8D5GEDmsV8wuWmdC6A",
+      "name": "Association",
+      "source": "_P2IxYD5GEDmsV8wuWmdC6A",
+      "target": "_3jPWpT1zEDmJ8uKRmMUdTQ"
+    },
+    {
+      "id": "_TTRmoD5GEDmsV8wuWmdC6A",
+      "name": "Association",
+      "source": "_YfsM8D2dEDmFXcK28xZJSA",
+      "target": "_P2IxYD5GEDmsV8wuWmdC6A"
+    },
+    {
+      "id": "_YZ0CoD5GEDmsV8wuWmdC6A",
+      "name": "Association",
+      "source": "_s9DB8D2dEDmFXcK28xZJSA",
+      "target": "_P2IxYD5GEDmsV8wuWmdC6A"
+    },
+    {
+      "id": "_Y8AJsD5GEDmsV8wuWmdC6A",
+      "name": "Association",
+      "source": "__o6rMD2dEDmFXcK28xZJSA",
+      "target": "_P2IxYD5GEDmsV8wuWmdC6A"
+    },
+    {
+      "id": "_o_ZU0D5GEDmsV8wuWmdC6A",
+      "name": "Realization",
+      "source": "_f-15ID4sEDm3TtXYJC8zfg",
+      "target": "_P2IxYD5GEDmsV8wuWmdC6A"
+    },
+    {
+      "id": "_AQ8cYD7OEDmlZoCPiaNQrQ",
+      "name": "Realization",
+      "source": "_-q2oUD7NEDmlZoCPiaNQrQ",
+      "target": "_v0HdkD7NEDmlZoCPiaNQrQ"
+    },
+    {
+      "id": "_D2-H4D7OEDmlZoCPiaNQrQ",
+      "name": "Realization",
+      "source": "_CGIcYD7OEDmlZoCPiaNQrQ",
+      "target": "_v0HdkD7NEDmlZoCPiaNQrQ"
+    },
+    {
+      "id": "_PTo_gD7OEDmlZoCPiaNQrQ",
+      "name": "Realization",
+      "source": "_MHuiUD68EDmIK8hgHZuJbg",
+      "target": "_CGIcYD7OEDmlZoCPiaNQrQ"
+    },
+    {
+      "id": "_P_RWcD7OEDmlZoCPiaNQrQ",
+      "name": "Realization",
+      "source": "_F8cr0D68EDmIK8hgHZuJbg",
+      "target": "_CGIcYD7OEDmlZoCPiaNQrQ"
+    }
+  ],
+  "generalizations": []
+}

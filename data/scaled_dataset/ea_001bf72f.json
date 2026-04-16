@@ -1,0 +1,646 @@
+{
+  "model_id": "ea_001bf72f",
+  "classes": [
+    {
+      "id": "b50b6938",
+      "name": "uploader"
+    },
+    {
+      "id": "9948bfc3",
+      "name": "Mongo"
+    },
+    {
+      "id": "a6516cda",
+      "name": "mongo port"
+    },
+    {
+      "id": "999297fe",
+      "name": "Uploaded files Storage"
+    },
+    {
+      "id": "a0899c71",
+      "name": "Order Repository"
+    },
+    {
+      "id": "d17eb8d8",
+      "name": "Order MetaData storage"
+    },
+    {
+      "id": "d338b9a5",
+      "name": "FileStorage"
+    },
+    {
+      "id": "fdcbfcbb",
+      "name": "Application Function"
+    },
+    {
+      "id": "ac9f728b",
+      "name": "FileSystem"
+    },
+    {
+      "id": "4b5a3184",
+      "name": "UploadView. Show uploaded"
+    },
+    {
+      "id": "9546242f",
+      "name": "UploadView. Load/Save/Update"
+    },
+    {
+      "id": "2ec6cb85",
+      "name": "UploadView. LoadSaved"
+    },
+    {
+      "id": "2d753f00",
+      "name": "UploadView. Uploaded PDF's Icon consumer"
+    },
+    {
+      "id": "92494173",
+      "name": "REST images aware"
+    },
+    {
+      "id": "655ca226",
+      "name": "FileSystem"
+    },
+    {
+      "id": "9a1f4fea",
+      "name": "read-files-rest"
+    },
+    {
+      "id": "6092013f",
+      "name": "Saved files Storage"
+    },
+    {
+      "id": "4105f712",
+      "name": "FileStorage"
+    },
+    {
+      "id": "8b5e92e1",
+      "name": "FileSystem"
+    },
+    {
+      "id": "c6788869",
+      "name": "PDF to Icon converter"
+    },
+    {
+      "id": "54a43dde",
+      "name": "imagemagic / ghost"
+    },
+    {
+      "id": "2e296f29",
+      "name": "FindView. upload"
+    },
+    {
+      "id": "f1b48347",
+      "name": "Barcode from image recognizer"
+    },
+    {
+      "id": "3a262f21",
+      "name": "zbarimg"
+    },
+    {
+      "id": "7c69c460",
+      "name": "Storage. Order print"
+    },
+    {
+      "id": "d44eac25",
+      "name": "one PDF generator"
+    },
+    {
+      "id": "f0ba8878",
+      "name": "Ghostscript"
+    },
+    {
+      "id": "08ea6a16",
+      "name": "REST Merged PDF files aware"
+    },
+    {
+      "id": "561d1b43",
+      "name": "read-files-rest"
+    },
+    {
+      "id": "28aeef00",
+      "name": "FileSystem"
+    },
+    {
+      "id": "46313df2",
+      "name": "FileStorage"
+    },
+    {
+      "id": "dbd7f186",
+      "name": "FileStorage"
+    },
+    {
+      "id": "c3beeee1",
+      "name": "Print BarCode"
+    },
+    {
+      "id": "f2467fcb",
+      "name": "Barcode generator"
+    },
+    {
+      "id": "089f9b2e",
+      "name": "barcode"
+    },
+    {
+      "id": "f91fdd5a",
+      "name": "user finder"
+    },
+    {
+      "id": "4786032b",
+      "name": "read from datastorage"
+    },
+    {
+      "id": "062843fe",
+      "name": "User Storage"
+    },
+    {
+      "id": "21291fef",
+      "name": "H2 filedatabase"
+    },
+    {
+      "id": "2e14cfd5",
+      "name": "bpmn-ui"
+    },
+    {
+      "id": "f913625e",
+      "name": "usermanager"
+    },
+    {
+      "id": "0864df40",
+      "name": "mongoDB"
+    },
+    {
+      "id": "f603b874",
+      "name": "MariaDB"
+    },
+    {
+      "id": "a9d7fcc9",
+      "name": "user data"
+    },
+    {
+      "id": "79265359",
+      "name": "http"
+    },
+    {
+      "id": "185dfdeb",
+      "name": "shell"
+    },
+    {
+      "id": "3f114695",
+      "name": "Docker container"
+    },
+    {
+      "id": "7d679f3b",
+      "name": "application.properties"
+    },
+    {
+      "id": "6bdfc12c",
+      "name": "FileSystem"
+    },
+    {
+      "id": "7daff944",
+      "name": "Icon"
+    },
+    {
+      "id": "959e2ce6",
+      "name": "Original Upload files"
+    },
+    {
+      "id": "52ba25af",
+      "name": "Upload files. Temporary"
+    },
+    {
+      "id": "5279de34",
+      "name": "merged PDF"
+    },
+    {
+      "id": "ce71f657",
+      "name": "usermanager DB file"
+    },
+    {
+      "id": "03c394f9",
+      "name": "Mongo FileStorage"
+    },
+    {
+      "id": "37b77eb7",
+      "name": "hdocker container"
+    },
+    {
+      "id": "2eb44014",
+      "name": "Document storage permanent"
+    },
+    {
+      "id": "c95e239e",
+      "name": "Document storage temporary"
+    },
+    {
+      "id": "4947abc9",
+      "name": "Document storage icons"
+    },
+    {
+      "id": "098cddae",
+      "name": "application.properties"
+    },
+    {
+      "id": "2bc097b8",
+      "name": "docker container"
+    },
+    {
+      "id": "54afd24b",
+      "name": "MariaDB filestorage"
+    }
+  ],
+  "associations": [
+    {
+      "id": "4f19ebd3",
+      "name": "Association",
+      "source": "9948bfc3",
+      "target": "a6516cda"
+    },
+    {
+      "id": "255b15e6",
+      "name": "Assignment",
+      "source": "b50b6938",
+      "target": "999297fe"
+    },
+    {
+      "id": "c982caf9",
+      "name": "Assignment",
+      "source": "b50b6938",
+      "target": "a0899c71"
+    },
+    {
+      "id": "0e3461b3",
+      "name": "Triggering",
+      "source": "a0899c71",
+      "target": "d17eb8d8"
+    },
+    {
+      "id": "52f6139f",
+      "name": "Realization",
+      "source": "9948bfc3",
+      "target": "d17eb8d8"
+    },
+    {
+      "id": "3900dfc3",
+      "name": "Serving",
+      "source": "7d679f3b",
+      "target": "b50b6938"
+    },
+    {
+      "id": "4c6c8e60",
+      "name": "Triggering",
+      "source": "999297fe",
+      "target": "d338b9a5"
+    },
+    {
+      "id": "ea5d1683",
+      "name": "Realization",
+      "source": "d338b9a5",
+      "target": "fdcbfcbb"
+    },
+    {
+      "id": "c2fa0012",
+      "name": "Realization",
+      "source": "ac9f728b",
+      "target": "d338b9a5"
+    },
+    {
+      "id": "108748ec",
+      "name": "Serving",
+      "source": "999297fe",
+      "target": "4b5a3184"
+    },
+    {
+      "id": "69558de1",
+      "name": "Serving",
+      "source": "4b5a3184",
+      "target": "b50b6938"
+    },
+    {
+      "id": "b34f38e1",
+      "name": "Aggregation",
+      "source": "4b5a3184",
+      "target": "2d753f00"
+    },
+    {
+      "id": "09d9adb8",
+      "name": "Serving",
+      "source": "92494173",
+      "target": "2d753f00"
+    },
+    {
+      "id": "9ab41d75",
+      "name": "Realization",
+      "source": "9a1f4fea",
+      "target": "92494173"
+    },
+    {
+      "id": "0dc3dfd7",
+      "name": "Serving",
+      "source": "655ca226",
+      "target": "9a1f4fea"
+    },
+    {
+      "id": "9b793f98",
+      "name": "Serving",
+      "source": "6092013f",
+      "target": "9546242f"
+    },
+    {
+      "id": "442dc1a3",
+      "name": "Serving",
+      "source": "9546242f",
+      "target": "b50b6938"
+    },
+    {
+      "id": "9a9f06f4",
+      "name": "Triggering",
+      "source": "6092013f",
+      "target": "4105f712"
+    },
+    {
+      "id": "9d8daf7a",
+      "name": "Realization",
+      "source": "8b5e92e1",
+      "target": "4105f712"
+    },
+    {
+      "id": "43241e37",
+      "name": "Serving",
+      "source": "a0899c71",
+      "target": "9546242f"
+    },
+    {
+      "id": "b5bcac12",
+      "name": "Serving",
+      "source": "999297fe",
+      "target": "9546242f"
+    },
+    {
+      "id": "d3db9729",
+      "name": "Aggregation",
+      "source": "999297fe",
+      "target": "c6788869"
+    },
+    {
+      "id": "aa1e49c9",
+      "name": "Realization",
+      "source": "54a43dde",
+      "target": "c6788869"
+    },
+    {
+      "id": "e5461ce3",
+      "name": "Association",
+      "source": "54a43dde",
+      "target": "7daff944"
+    },
+    {
+      "id": "0f11d866",
+      "name": "Triggering",
+      "source": "54a43dde",
+      "target": "655ca226"
+    },
+    {
+      "id": "680a445a",
+      "name": "Association",
+      "source": "655ca226",
+      "target": "7daff944"
+    },
+    {
+      "id": "e017840f",
+      "name": "Association",
+      "source": "8b5e92e1",
+      "target": "959e2ce6"
+    },
+    {
+      "id": "1602d20e",
+      "name": "Association",
+      "source": "ac9f728b",
+      "target": "52ba25af"
+    },
+    {
+      "id": "34595bd8",
+      "name": "Serving",
+      "source": "f1b48347",
+      "target": "2e296f29"
+    },
+    {
+      "id": "5041a09f",
+      "name": "Realization",
+      "source": "3a262f21",
+      "target": "f1b48347"
+    },
+    {
+      "id": "a00285aa",
+      "name": "Serving",
+      "source": "d44eac25",
+      "target": "7c69c460"
+    },
+    {
+      "id": "d23f5ba4",
+      "name": "Realization",
+      "source": "f0ba8878",
+      "target": "d44eac25"
+    },
+    {
+      "id": "83449d87",
+      "name": "Serving",
+      "source": "08ea6a16",
+      "target": "7c69c460"
+    },
+    {
+      "id": "6b06f91e",
+      "name": "Realization",
+      "source": "561d1b43",
+      "target": "08ea6a16"
+    },
+    {
+      "id": "e648526b",
+      "name": "Serving",
+      "source": "28aeef00",
+      "target": "561d1b43"
+    },
+    {
+      "id": "fef725b9",
+      "name": "Association",
+      "source": "f0ba8878",
+      "target": "5279de34"
+    },
+    {
+      "id": "e4e63181",
+      "name": "Association",
+      "source": "5279de34",
+      "target": "28aeef00"
+    },
+    {
+      "id": "5701216f",
+      "name": "Triggering",
+      "source": "f0ba8878",
+      "target": "28aeef00"
+    },
+    {
+      "id": "ec99a571",
+      "name": "Serving",
+      "source": "655ca226",
+      "target": "92494173"
+    },
+    {
+      "id": "ff3485fe",
+      "name": "Serving",
+      "source": "28aeef00",
+      "target": "08ea6a16"
+    },
+    {
+      "id": "de9ed631",
+      "name": "Serving",
+      "source": "655ca226",
+      "target": "46313df2"
+    },
+    {
+      "id": "05865258",
+      "name": "Serving",
+      "source": "46313df2",
+      "target": "4b5a3184"
+    },
+    {
+      "id": "53ca917b",
+      "name": "Serving",
+      "source": "28aeef00",
+      "target": "dbd7f186"
+    },
+    {
+      "id": "0f08b904",
+      "name": "Serving",
+      "source": "dbd7f186",
+      "target": "7c69c460"
+    },
+    {
+      "id": "eb44de74",
+      "name": "Serving",
+      "source": "f2467fcb",
+      "target": "c3beeee1"
+    },
+    {
+      "id": "24ad1b66",
+      "name": "Realization",
+      "source": "089f9b2e",
+      "target": "f2467fcb"
+    },
+    {
+      "id": "2134460d",
+      "name": "Serving",
+      "source": "4786032b",
+      "target": "f91fdd5a"
+    },
+    {
+      "id": "fcd0fcf8",
+      "name": "Triggering",
+      "source": "4786032b",
+      "target": "062843fe"
+    },
+    {
+      "id": "2c545447",
+      "name": "Realization",
+      "source": "21291fef",
+      "target": "062843fe"
+    },
+    {
+      "id": "e40fac47",
+      "name": "Serving",
+      "source": "ce71f657",
+      "target": "2e14cfd5"
+    },
+    {
+      "id": "7fbcceeb",
+      "name": "Serving",
+      "source": "ce71f657",
+      "target": "f913625e"
+    },
+    {
+      "id": "2b8fd4f0",
+      "name": "Triggering",
+      "source": "2e14cfd5",
+      "target": "0864df40"
+    },
+    {
+      "id": "c930a389",
+      "name": "Serving",
+      "source": "03c394f9",
+      "target": "0864df40"
+    },
+    {
+      "id": "e7df0b5f",
+      "name": "Serving",
+      "source": "c95e239e",
+      "target": "2e14cfd5"
+    },
+    {
+      "id": "a8325573",
+      "name": "Serving",
+      "source": "4947abc9",
+      "target": "2e14cfd5"
+    },
+    {
+      "id": "23efd14e",
+      "name": "Serving",
+      "source": "2eb44014",
+      "target": "2e14cfd5"
+    },
+    {
+      "id": "14c34ac8",
+      "name": "Serving",
+      "source": "098cddae",
+      "target": "2e14cfd5"
+    },
+    {
+      "id": "f30be1b5",
+      "name": "Triggering",
+      "source": "2e14cfd5",
+      "target": "f603b874"
+    },
+    {
+      "id": "e0667660",
+      "name": "Serving",
+      "source": "54afd24b",
+      "target": "f603b874"
+    },
+    {
+      "id": "eea31a82",
+      "name": "Access",
+      "source": "2e14cfd5",
+      "target": "a9d7fcc9"
+    },
+    {
+      "id": "d1317078",
+      "name": "Access",
+      "source": "f913625e",
+      "target": "a9d7fcc9"
+    },
+    {
+      "id": "b4c6cd0e",
+      "name": "Association",
+      "source": "a9d7fcc9",
+      "target": "f603b874"
+    },
+    {
+      "id": "325bba52",
+      "name": "Aggregation",
+      "source": "2e14cfd5",
+      "target": "79265359"
+    },
+    {
+      "id": "149a4f2c",
+      "name": "Composition",
+      "source": "2e14cfd5",
+      "target": "79265359"
+    },
+    {
+      "id": "30496928",
+      "name": "Composition",
+      "source": "2e14cfd5",
+      "target": "185dfdeb"
+    }
+  ],
+  "generalizations": []
+}

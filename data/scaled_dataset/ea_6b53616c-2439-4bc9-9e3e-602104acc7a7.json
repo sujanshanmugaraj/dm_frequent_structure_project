@@ -1,0 +1,198 @@
+{
+  "model_id": "ea_6b53616c-2439-4bc9-9e3e-602104acc7a7",
+  "classes": [
+    {
+      "id": "_cp6e4NJ1EDaZI6ghBPRmnA",
+      "name": "Merger de la Compa\u00f1\u00eda de seguros ARCHISURANCE"
+    },
+    {
+      "id": "_nW93cdJ1EDaZI6ghBPRmnA",
+      "name": "POWEREDGE M830 - Componente tecnol\u00f3gico que opera de forma transversal en ArchiSurance - Base de Datos"
+    },
+    {
+      "id": "_Vlk-0NKIEDaZI6ghBPRmnA",
+      "name": "Registro de P\u00f3lizas"
+    },
+    {
+      "id": "_mtPqYdKIEDaZI6ghBPRmnA",
+      "name": "Diligenciamiento de formulario"
+    },
+    {
+      "id": "_p8RyMdKIEDaZI6ghBPRmnA",
+      "name": "Suscripci\u00f3n"
+    },
+    {
+      "id": "_wgPOcdKIEDaZI6ghBPRmnA",
+      "name": "Consulta"
+    },
+    {
+      "id": "_zojqQdKIEDaZI6ghBPRmnA",
+      "name": "Validaci\u00f3n de documentos"
+    },
+    {
+      "id": "__2o7QdKJEDaZI6ghBPRmnA",
+      "name": "Back Office Seguro de viajes"
+    },
+    {
+      "id": "_SiDRgdKKEDacIrGyIKIYXQ",
+      "name": "Back Office Seguro de autos"
+    },
+    {
+      "id": "_VwvbENKKEDacIrGyIKIYXQ",
+      "name": "Back Office Seguros legales"
+    },
+    {
+      "id": "_b2AwMNKKEDacIrGyIKIYXQ",
+      "name": "Actuarial"
+    },
+    {
+      "id": "_guKx8dKKEDacIrGyIKIYXQ",
+      "name": "Marketing"
+    },
+    {
+      "id": "_ilLW4NKKEDacIrGyIKIYXQ",
+      "name": "Relaciones con el cliente"
+    },
+    {
+      "id": "_m7iTIdKKEDacIrGyIKIYXQ",
+      "name": "CLIENTE"
+    },
+    {
+      "id": "_QZsBYdKLEDacIrGyIKIYXQ",
+      "name": "FRONT OFFICE"
+    },
+    {
+      "id": "_cLe0cdKLEDacIrGyIKIYXQ",
+      "name": "Reclamos"
+    },
+    {
+      "id": "_eQvQwdKLEDacIrGyIKIYXQ",
+      "name": "Procesamiento documental"
+    },
+    {
+      "id": "_kMs44dKLEDacIrGyIKIYXQ",
+      "name": "Respuestas a las solicitudes"
+    },
+    {
+      "id": "_obWqodKLEDacIrGyIKIYXQ",
+      "name": "Aceptaci\u00f3n de p\u00f3lizas"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_D1M4ANKJEDaZI6ghBPRmnA",
+      "name": "Serving",
+      "source": "_p8RyMdKIEDaZI6ghBPRmnA",
+      "target": "_wgPOcdKIEDaZI6ghBPRmnA"
+    },
+    {
+      "id": "_JZSLodKJEDaZI6ghBPRmnA",
+      "name": "Serving",
+      "source": "_p8RyMdKIEDaZI6ghBPRmnA",
+      "target": "_mtPqYdKIEDaZI6ghBPRmnA"
+    },
+    {
+      "id": "_c7TZwdKJEDaZI6ghBPRmnA",
+      "name": "Composition",
+      "source": "_Vlk-0NKIEDaZI6ghBPRmnA",
+      "target": "_p8RyMdKIEDaZI6ghBPRmnA"
+    },
+    {
+      "id": "_dzu2kdKJEDaZI6ghBPRmnA",
+      "name": "Composition",
+      "source": "_Vlk-0NKIEDaZI6ghBPRmnA",
+      "target": "_wgPOcdKIEDaZI6ghBPRmnA"
+    },
+    {
+      "id": "_eiy8AtKJEDaZI6ghBPRmnA",
+      "name": "Composition",
+      "source": "_Vlk-0NKIEDaZI6ghBPRmnA",
+      "target": "_zojqQdKIEDaZI6ghBPRmnA"
+    },
+    {
+      "id": "_nGKEMNKJEDaZI6ghBPRmnA",
+      "name": "Access",
+      "source": "_mtPqYdKIEDaZI6ghBPRmnA",
+      "target": "_p8RyMdKIEDaZI6ghBPRmnA"
+    },
+    {
+      "id": "_zBw6kNKJEDaZI6ghBPRmnA",
+      "name": "Association",
+      "source": "_Vlk-0NKIEDaZI6ghBPRmnA",
+      "target": "_mtPqYdKIEDaZI6ghBPRmnA"
+    },
+    {
+      "id": "_2dVNENKKEDacIrGyIKIYXQ",
+      "name": "Access",
+      "source": "__2o7QdKJEDaZI6ghBPRmnA",
+      "target": "_b2AwMNKKEDacIrGyIKIYXQ"
+    },
+    {
+      "id": "_7oZjwNKKEDacIrGyIKIYXQ",
+      "name": "Access",
+      "source": "_SiDRgdKKEDacIrGyIKIYXQ",
+      "target": "_b2AwMNKKEDacIrGyIKIYXQ"
+    },
+    {
+      "id": "_-rN0gtKKEDacIrGyIKIYXQ",
+      "name": "Access",
+      "source": "_VwvbENKKEDacIrGyIKIYXQ",
+      "target": "_b2AwMNKKEDacIrGyIKIYXQ"
+    },
+    {
+      "id": "_GmMHAdKLEDacIrGyIKIYXQ",
+      "name": "Access",
+      "source": "_b2AwMNKKEDacIrGyIKIYXQ",
+      "target": "_ilLW4NKKEDacIrGyIKIYXQ"
+    },
+    {
+      "id": "_IYsmcNKLEDacIrGyIKIYXQ",
+      "name": "Access",
+      "source": "_b2AwMNKKEDacIrGyIKIYXQ",
+      "target": "_guKx8dKKEDacIrGyIKIYXQ"
+    },
+    {
+      "id": "_K1ex8NKLEDacIrGyIKIYXQ",
+      "name": "Realization",
+      "source": "_guKx8dKKEDacIrGyIKIYXQ",
+      "target": "_m7iTIdKKEDacIrGyIKIYXQ"
+    },
+    {
+      "id": "_LsnOQ9KLEDacIrGyIKIYXQ",
+      "name": "Realization",
+      "source": "_ilLW4NKKEDacIrGyIKIYXQ",
+      "target": "_m7iTIdKKEDacIrGyIKIYXQ"
+    },
+    {
+      "id": "_z9yzEtKLEDacIrGyIKIYXQ",
+      "name": "Access",
+      "source": "_b2AwMNKKEDacIrGyIKIYXQ",
+      "target": "_cLe0cdKLEDacIrGyIKIYXQ"
+    },
+    {
+      "id": "_3gAVktKLEDacIrGyIKIYXQ",
+      "name": "Access",
+      "source": "_b2AwMNKKEDacIrGyIKIYXQ",
+      "target": "_kMs44dKLEDacIrGyIKIYXQ"
+    },
+    {
+      "id": "_4TzKA9KLEDacIrGyIKIYXQ",
+      "name": "Access",
+      "source": "_b2AwMNKKEDacIrGyIKIYXQ",
+      "target": "_obWqodKLEDacIrGyIKIYXQ"
+    },
+    {
+      "id": "_7TgcYNKLEDacIrGyIKIYXQ",
+      "name": "Access",
+      "source": "_b2AwMNKKEDacIrGyIKIYXQ",
+      "target": "_eQvQwdKLEDacIrGyIKIYXQ"
+    },
+    {
+      "id": "_Mpc0gtKMEDacIrGyIKIYXQ",
+      "name": "Serving",
+      "source": "_cp6e4NJ1EDaZI6ghBPRmnA",
+      "target": "_nW93cdJ1EDaZI6ghBPRmnA"
+    }
+  ],
+  "generalizations": []
+}

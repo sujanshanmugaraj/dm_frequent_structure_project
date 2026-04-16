@@ -1,0 +1,136 @@
+{
+  "model_id": "ea__tyPiQJRmEey7XMPwOAXJ1g",
+  "classes": [
+    {
+      "id": "_8-cI4HaUEDqs-pDggCY_4Q",
+      "name": "Prisna Capital (Shares)"
+    },
+    {
+      "id": "_Sc9DcHaWEDqs-pDggCY_4Q",
+      "name": "Nasdaq100"
+    },
+    {
+      "id": "_WHI2MHaWEDqs-pDggCY_4Q",
+      "name": "Promising Ventures "
+    },
+    {
+      "id": "_pdZDwHaXEDqs-pDggCY_4Q",
+      "name": "Prisna Capital (Coins, erc1155)"
+    },
+    {
+      "id": "_CIg5sHaYEDqs-pDggCY_4Q",
+      "name": "Vesting"
+    },
+    {
+      "id": "_DYUUsHaYEDqs-pDggCY_4Q",
+      "name": "Staking"
+    },
+    {
+      "id": "_SFNm8HaYEDqs-pDggCY_4Q",
+      "name": "1.) proof of ownership"
+    },
+    {
+      "id": "_ZncpUHaYEDqs-pDggCY_4Q",
+      "name": "Mintable"
+    },
+    {
+      "id": "_cQYacHaYEDqs-pDggCY_4Q",
+      "name": "burnable"
+    },
+    {
+      "id": "_aKEYwHaZEDqs-pDggCY_4Q",
+      "name": "wallets"
+    },
+    {
+      "id": "_ZGWAAHabEDqs-pDggCY_4Q",
+      "name": "Yield Farming"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_dgRKcHaXEDqs-pDggCY_4Q",
+      "name": "Association",
+      "source": "_8-cI4HaUEDqs-pDggCY_4Q",
+      "target": "_Sc9DcHaWEDqs-pDggCY_4Q"
+    },
+    {
+      "id": "_e2R7IHaXEDqs-pDggCY_4Q",
+      "name": "Association",
+      "source": "_8-cI4HaUEDqs-pDggCY_4Q",
+      "target": "_WHI2MHaWEDqs-pDggCY_4Q"
+    },
+    {
+      "id": "_zRgpMHaXEDqs-pDggCY_4Q",
+      "name": "Triggering",
+      "source": "_8-cI4HaUEDqs-pDggCY_4Q",
+      "target": "_pdZDwHaXEDqs-pDggCY_4Q"
+    },
+    {
+      "id": "_WTlr4HaYEDqs-pDggCY_4Q",
+      "name": "Access",
+      "source": "_8-cI4HaUEDqs-pDggCY_4Q",
+      "target": "_SFNm8HaYEDqs-pDggCY_4Q"
+    },
+    {
+      "id": "_b4_OIHaYEDqs-pDggCY_4Q",
+      "name": "Access",
+      "source": "_pdZDwHaXEDqs-pDggCY_4Q",
+      "target": "_ZncpUHaYEDqs-pDggCY_4Q"
+    },
+    {
+      "id": "_fEdEkHaYEDqs-pDggCY_4Q",
+      "name": "Access",
+      "source": "_pdZDwHaXEDqs-pDggCY_4Q",
+      "target": "_cQYacHaYEDqs-pDggCY_4Q"
+    },
+    {
+      "id": "_va3SUHaYEDqs-pDggCY_4Q",
+      "name": "Serving",
+      "source": "_pdZDwHaXEDqs-pDggCY_4Q",
+      "target": "_CIg5sHaYEDqs-pDggCY_4Q"
+    },
+    {
+      "id": "_YNkP0HaZEDqs-pDggCY_4Q",
+      "name": "Serving",
+      "source": "_CIg5sHaYEDqs-pDggCY_4Q",
+      "target": "_DYUUsHaYEDqs-pDggCY_4Q"
+    },
+    {
+      "id": "_cmbGcHaZEDqs-pDggCY_4Q",
+      "name": "Serving",
+      "source": "_CIg5sHaYEDqs-pDggCY_4Q",
+      "target": "_aKEYwHaZEDqs-pDggCY_4Q"
+    },
+    {
+      "id": "_ftT-4HaZEDqs-pDggCY_4Q",
+      "name": "Serving",
+      "source": "_aKEYwHaZEDqs-pDggCY_4Q",
+      "target": "_DYUUsHaYEDqs-pDggCY_4Q"
+    },
+    {
+      "id": "_jGzDMHaZEDqs-pDggCY_4Q",
+      "name": "Serving",
+      "source": "_DYUUsHaYEDqs-pDggCY_4Q",
+      "target": "_aKEYwHaZEDqs-pDggCY_4Q"
+    },
+    {
+      "id": "_e1tWkHabEDqs-pDggCY_4Q",
+      "name": "Serving",
+      "source": "_CIg5sHaYEDqs-pDggCY_4Q",
+      "target": "_ZGWAAHabEDqs-pDggCY_4Q"
+    },
+    {
+      "id": "_hoBtMHabEDqs-pDggCY_4Q",
+      "name": "Serving",
+      "source": "_ZGWAAHabEDqs-pDggCY_4Q",
+      "target": "_aKEYwHaZEDqs-pDggCY_4Q"
+    },
+    {
+      "id": "_jbqOAHabEDqs-pDggCY_4Q",
+      "name": "Serving",
+      "source": "_aKEYwHaZEDqs-pDggCY_4Q",
+      "target": "_ZGWAAHabEDqs-pDggCY_4Q"
+    }
+  ],
+  "generalizations": []
+}

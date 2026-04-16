@@ -1,0 +1,317 @@
+{
+  "model_id": "ea_5844c3be",
+  "classes": [
+    {
+      "id": "79053477",
+      "name": "type names"
+    },
+    {
+      "id": "018073cc",
+      "name": "method names"
+    },
+    {
+      "id": "3a604a10",
+      "name": "argument names"
+    },
+    {
+      "id": "d20aac2f",
+      "name": "Business Object"
+    },
+    {
+      "id": "cd469bf0",
+      "name": "domain model"
+    },
+    {
+      "id": "570e5342",
+      "name": "To create a common language for interaction between programmers and specialists in the subject area"
+    },
+    {
+      "id": "debd83ab",
+      "name": "Business Collaboration"
+    },
+    {
+      "id": "cf8b25e6",
+      "name": "Domain specialist"
+    },
+    {
+      "id": "48aa2350",
+      "name": "Program developer"
+    },
+    {
+      "id": "b91c93d1",
+      "name": "diagram"
+    },
+    {
+      "id": "deb96bfa",
+      "name": "Dictionary"
+    },
+    {
+      "id": "96eb66fe",
+      "name": "entities names"
+    },
+    {
+      "id": "72af8b4c",
+      "name": "operations names"
+    },
+    {
+      "id": "c61f2e50",
+      "name": "rules"
+    },
+    {
+      "id": "b483863f",
+      "name": "DDD terms"
+    },
+    {
+      "id": "89eede3c",
+      "name": "patterns names"
+    },
+    {
+      "id": "dc41207a",
+      "name": "Application Component"
+    },
+    {
+      "id": "8621d615",
+      "name": "Application Function 1"
+    },
+    {
+      "id": "8276cc86",
+      "name": "Application Function 2"
+    },
+    {
+      "id": "b206c2de",
+      "name": "Application Function 3"
+    },
+    {
+      "id": "9aa275cb",
+      "name": "Unambiguous interpretation of concepts and terms"
+    },
+    {
+      "id": "a463fa89",
+      "name": "The concepts should not contradict each other"
+    },
+    {
+      "id": "34233c20",
+      "name": "Terms cover all the phenomena of the domain associated with the program being implemented"
+    },
+    {
+      "id": "a6f29301",
+      "name": "intention-revealing interface means that public class names and methods are sufficient  to use the component"
+    },
+    {
+      "id": "3e89e65b",
+      "name": "it is not necessary to delve into the internal arrangement of classes"
+    },
+    {
+      "id": "36a039f8",
+      "name": "Names should describe the purpose and result"
+    },
+    {
+      "id": "b9587e81",
+      "name": "Names should not describe how they perform their functions"
+    },
+    {
+      "id": "67b3a793",
+      "name": "intention-revealing interface"
+    },
+    {
+      "id": "40e3a98d",
+      "name": "ubiqitous language"
+    },
+    {
+      "id": "680af9ee",
+      "name": "Language of technical specialists"
+    },
+    {
+      "id": "18e61ae5",
+      "name": "Language of specialists in the subject area"
+    }
+  ],
+  "associations": [
+    {
+      "id": "5dea038a",
+      "name": "Assignment",
+      "source": "dc41207a",
+      "target": "8621d615"
+    },
+    {
+      "id": "02aec15a",
+      "name": "Assignment",
+      "source": "dc41207a",
+      "target": "8276cc86"
+    },
+    {
+      "id": "67d81959",
+      "name": "Assignment",
+      "source": "dc41207a",
+      "target": "b206c2de"
+    },
+    {
+      "id": "623953e8",
+      "name": "Composition",
+      "source": "67b3a793",
+      "target": "79053477"
+    },
+    {
+      "id": "bacbd6c5",
+      "name": "Composition",
+      "source": "67b3a793",
+      "target": "018073cc"
+    },
+    {
+      "id": "a6f8362c",
+      "name": "Composition",
+      "source": "67b3a793",
+      "target": "3a604a10"
+    },
+    {
+      "id": "258bc992",
+      "name": "Composition",
+      "source": "67b3a793",
+      "target": "d20aac2f"
+    },
+    {
+      "id": "99735512",
+      "name": "Realization",
+      "source": "deb96bfa",
+      "target": "72af8b4c"
+    },
+    {
+      "id": "04c41851",
+      "name": "Realization",
+      "source": "deb96bfa",
+      "target": "89eede3c"
+    },
+    {
+      "id": "b546987d",
+      "name": "Realization",
+      "source": "b91c93d1",
+      "target": "cd469bf0"
+    },
+    {
+      "id": "165e91c6",
+      "name": "Aggregation",
+      "source": "debd83ab",
+      "target": "48aa2350"
+    },
+    {
+      "id": "a7df0253",
+      "name": "Composition",
+      "source": "40e3a98d",
+      "target": "b91c93d1"
+    },
+    {
+      "id": "829b4d55",
+      "name": "Realization",
+      "source": "deb96bfa",
+      "target": "96eb66fe"
+    },
+    {
+      "id": "a84c377a",
+      "name": "Realization",
+      "source": "deb96bfa",
+      "target": "c61f2e50"
+    },
+    {
+      "id": "48ae4467",
+      "name": "Realization",
+      "source": "deb96bfa",
+      "target": "b483863f"
+    },
+    {
+      "id": "6302dcaa",
+      "name": "Assignment",
+      "source": "debd83ab",
+      "target": "570e5342"
+    },
+    {
+      "id": "3a7e8fc0",
+      "name": "Aggregation",
+      "source": "debd83ab",
+      "target": "cf8b25e6"
+    },
+    {
+      "id": "77b07b2a",
+      "name": "Association",
+      "source": "40e3a98d",
+      "target": "34233c20"
+    },
+    {
+      "id": "0c08bbb1",
+      "name": "Realization",
+      "source": "deb96bfa",
+      "target": "cd469bf0"
+    },
+    {
+      "id": "8514aae8",
+      "name": "Composition",
+      "source": "40e3a98d",
+      "target": "deb96bfa"
+    },
+    {
+      "id": "d6fa6373",
+      "name": "Assignment",
+      "source": "570e5342",
+      "target": "40e3a98d"
+    },
+    {
+      "id": "ce16c858",
+      "name": "Association",
+      "source": "a463fa89",
+      "target": "40e3a98d"
+    },
+    {
+      "id": "3d88976c",
+      "name": "Association",
+      "source": "40e3a98d",
+      "target": "9aa275cb"
+    },
+    {
+      "id": "84ac0275",
+      "name": "Association",
+      "source": "cd469bf0",
+      "target": "67b3a793"
+    },
+    {
+      "id": "9c3c9e48",
+      "name": "Association",
+      "source": "a6f29301",
+      "target": "67b3a793"
+    },
+    {
+      "id": "994feb22",
+      "name": "Association",
+      "source": "3e89e65b",
+      "target": "a6f29301"
+    },
+    {
+      "id": "8eeb36e3",
+      "name": "Association",
+      "source": "36a039f8",
+      "target": "018073cc"
+    },
+    {
+      "id": "2f4deedf",
+      "name": "Association",
+      "source": "79053477",
+      "target": "36a039f8"
+    },
+    {
+      "id": "aeef9b1d",
+      "name": "Association",
+      "source": "36a039f8",
+      "target": "b9587e81"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "65476cc3",
+      "child": "40e3a98d",
+      "parent": "680af9ee"
+    },
+    {
+      "id": "dbbbd6ab",
+      "child": "40e3a98d",
+      "parent": "18e61ae5"
+    }
+  ]
+}

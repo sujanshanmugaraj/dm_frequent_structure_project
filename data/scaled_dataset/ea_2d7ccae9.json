@@ -1,0 +1,310 @@
+{
+  "model_id": "ea_2d7ccae9",
+  "classes": [
+    {
+      "id": "5684b656",
+      "name": "class originator"
+    },
+    {
+      "id": "9af48a73",
+      "name": "class memento"
+    },
+    {
+      "id": "38f9e49a",
+      "name": "create memento"
+    },
+    {
+      "id": "2fe8723b",
+      "name": "set memento (MEMENTO)"
+    },
+    {
+      "id": "aba18337",
+      "name": "Application Function"
+    },
+    {
+      "id": "c02e1c51",
+      "name": "set state(STATE O)"
+    },
+    {
+      "id": "d0d8b0b1",
+      "name": "get state"
+    },
+    {
+      "id": "70b047e0",
+      "name": "Application Function"
+    },
+    {
+      "id": "782a77c2",
+      "name": "save state of originator"
+    },
+    {
+      "id": "e378495c",
+      "name": "some operation on originator witch changes state"
+    },
+    {
+      "id": "1d21e797",
+      "name": "load saved state of originator"
+    },
+    {
+      "id": "f87fd2f8",
+      "name": "Application Process"
+    },
+    {
+      "id": "ddba9247",
+      "name": "Application Process"
+    },
+    {
+      "id": "8e287ec5",
+      "name": "Application Process"
+    },
+    {
+      "id": "95b29747",
+      "name": "state M"
+    },
+    {
+      "id": "99ac75bc",
+      "name": "state O"
+    },
+    {
+      "id": "30f6f306",
+      "name": "set VAR=input"
+    },
+    {
+      "id": "fb7db355",
+      "name": "return VAR"
+    },
+    {
+      "id": "5b5db0e3",
+      "name": "set state M of memento (VAR)"
+    },
+    {
+      "id": "5ae1acb2",
+      "name": "return memento"
+    },
+    {
+      "id": "f4470149",
+      "name": "get state M of memento"
+    },
+    {
+      "id": "96eabd75",
+      "name": "create memnto"
+    },
+    {
+      "id": "16df2b92",
+      "name": "Application Process"
+    },
+    {
+      "id": "0626e6f3",
+      "name": "set VAR "
+    },
+    {
+      "id": "0dd86929",
+      "name": "REF to memento"
+    },
+    {
+      "id": "6a2b8bb5",
+      "name": "caretaker"
+    }
+  ],
+  "associations": [
+    {
+      "id": "63526e5d",
+      "name": "Composition",
+      "source": "c02e1c51",
+      "target": "30f6f306"
+    },
+    {
+      "id": "ef7c7131",
+      "name": "Access",
+      "source": "30f6f306",
+      "target": "95b29747"
+    },
+    {
+      "id": "b22c86ed",
+      "name": "Access",
+      "source": "d0d8b0b1",
+      "target": "95b29747"
+    },
+    {
+      "id": "b23d7001",
+      "name": "Composition",
+      "source": "d0d8b0b1",
+      "target": "fb7db355"
+    },
+    {
+      "id": "a79b23e2",
+      "name": "Composition",
+      "source": "38f9e49a",
+      "target": "5b5db0e3"
+    },
+    {
+      "id": "aabb88c3",
+      "name": "Composition",
+      "source": "38f9e49a",
+      "target": "5ae1acb2"
+    },
+    {
+      "id": "19c4c5e3",
+      "name": "Flow",
+      "source": "5b5db0e3",
+      "target": "5ae1acb2"
+    },
+    {
+      "id": "f7ce016d",
+      "name": "Flow",
+      "source": "5b5db0e3",
+      "target": "c02e1c51"
+    },
+    {
+      "id": "91a70855",
+      "name": "Access",
+      "source": "5b5db0e3",
+      "target": "99ac75bc"
+    },
+    {
+      "id": "16995498",
+      "name": "Serving",
+      "source": "38f9e49a",
+      "target": "782a77c2"
+    },
+    {
+      "id": "4d7067ba",
+      "name": "Serving",
+      "source": "5ae1acb2",
+      "target": "782a77c2"
+    },
+    {
+      "id": "80949249",
+      "name": "Composition",
+      "source": "2fe8723b",
+      "target": "f4470149"
+    },
+    {
+      "id": "a5ed088f",
+      "name": "Flow",
+      "source": "f4470149",
+      "target": "d0d8b0b1"
+    },
+    {
+      "id": "8b2b375e",
+      "name": "Composition",
+      "source": "38f9e49a",
+      "target": "96eabd75"
+    },
+    {
+      "id": "a099918b",
+      "name": "Composition",
+      "source": "2fe8723b",
+      "target": "0626e6f3"
+    },
+    {
+      "id": "698282e2",
+      "name": "Flow",
+      "source": "f4470149",
+      "target": "0626e6f3"
+    },
+    {
+      "id": "9334dd54",
+      "name": "Serving",
+      "source": "2fe8723b",
+      "target": "1d21e797"
+    },
+    {
+      "id": "5f4fdf6f",
+      "name": "Flow",
+      "source": "782a77c2",
+      "target": "e378495c"
+    },
+    {
+      "id": "40eb5f2b",
+      "name": "Flow",
+      "source": "e378495c",
+      "target": "1d21e797"
+    },
+    {
+      "id": "964c0efa",
+      "name": "Access",
+      "source": "f4470149",
+      "target": "99ac75bc"
+    },
+    {
+      "id": "ffcbb260",
+      "name": "Access",
+      "source": "782a77c2",
+      "target": "0dd86929"
+    },
+    {
+      "id": "1d39c2b2",
+      "name": "Access",
+      "source": "1d21e797",
+      "target": "0dd86929"
+    },
+    {
+      "id": "d1ca01ce",
+      "name": "Association",
+      "source": "5684b656",
+      "target": "99ac75bc"
+    },
+    {
+      "id": "16d4f9a2",
+      "name": "Assignment",
+      "source": "5684b656",
+      "target": "38f9e49a"
+    },
+    {
+      "id": "930e60f7",
+      "name": "Assignment",
+      "source": "5684b656",
+      "target": "2fe8723b"
+    },
+    {
+      "id": "6fdb44d7",
+      "name": "Association",
+      "source": "9af48a73",
+      "target": "95b29747"
+    },
+    {
+      "id": "0a955442",
+      "name": "Assignment",
+      "source": "9af48a73",
+      "target": "c02e1c51"
+    },
+    {
+      "id": "0079dc00",
+      "name": "Assignment",
+      "source": "9af48a73",
+      "target": "d0d8b0b1"
+    },
+    {
+      "id": "5757517f",
+      "name": "Aggregation",
+      "source": "6a2b8bb5",
+      "target": "9af48a73"
+    },
+    {
+      "id": "4b161f85",
+      "name": "Serving",
+      "source": "9af48a73",
+      "target": "5684b656"
+    },
+    {
+      "id": "a859cf83",
+      "name": "Association",
+      "source": "0dd86929",
+      "target": "9af48a73"
+    },
+    {
+      "id": "0abd58ae",
+      "name": "Access",
+      "source": "5684b656",
+      "target": "99ac75bc"
+    },
+    {
+      "id": "be43908b",
+      "name": "Access",
+      "source": "9af48a73",
+      "target": "95b29747"
+    }
+  ],
+  "generalizations": []
+}

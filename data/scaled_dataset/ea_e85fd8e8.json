@@ -1,0 +1,353 @@
+{
+  "model_id": "ea_e85fd8e8",
+  "classes": [
+    {
+      "id": "a6acc659",
+      "name": "Developer"
+    },
+    {
+      "id": "f68876d7",
+      "name": "Administrator"
+    },
+    {
+      "id": "id-219e72b2",
+      "name": "spider creator"
+    },
+    {
+      "id": "id-0fe3a9ec",
+      "name": "spider fixer"
+    },
+    {
+      "id": "id-94712d04",
+      "name": "Business Service"
+    },
+    {
+      "id": "id-4ede5ef2",
+      "name": "parser creation"
+    },
+    {
+      "id": "dddad5da",
+      "name": "parser execution"
+    },
+    {
+      "id": "id-368a0574",
+      "name": "executor"
+    },
+    {
+      "id": "id-2c9e6c82",
+      "name": "find actual resource"
+    },
+    {
+      "id": "id-2ce6f26a",
+      "name": "Business Process"
+    },
+    {
+      "id": "id-8ef6917a",
+      "name": "Business Role"
+    },
+    {
+      "id": "id-016d244c",
+      "name": "investigator"
+    },
+    {
+      "id": "a31e983d",
+      "name": "spider"
+    },
+    {
+      "id": "id-8cb538ab",
+      "name": "reestr"
+    },
+    {
+      "id": "id-96089211",
+      "name": "executor"
+    },
+    {
+      "id": "ec50cae0",
+      "name": "GUI"
+    },
+    {
+      "id": "e5ce9a30",
+      "name": "image-saver"
+    },
+    {
+      "id": "id-70ba4346",
+      "name": "element-saver"
+    },
+    {
+      "id": "id-4324e7ec",
+      "name": "Application Interface"
+    },
+    {
+      "id": "id-98098168",
+      "name": "parser-controller"
+    },
+    {
+      "id": "id-78fb01f3",
+      "name": "interfaces"
+    },
+    {
+      "id": "id-0144e4f5",
+      "name": "image-saver-disk"
+    },
+    {
+      "id": "id-4ef0cc54",
+      "name": "web-spider"
+    },
+    {
+      "id": "id-74d80b9e",
+      "name": "spider-sexkiev"
+    },
+    {
+      "id": "id-0371d363",
+      "name": "Device"
+    },
+    {
+      "id": "id-0f3d56ec",
+      "name": "File System"
+    },
+    {
+      "id": "fc0a0960",
+      "name": "JMS"
+    },
+    {
+      "id": "cb08f71a",
+      "name": "Image"
+    },
+    {
+      "id": "cb86f217",
+      "name": "XML descriptor"
+    },
+    {
+      "id": "e02bcca7",
+      "name": "process metadata"
+    },
+    {
+      "id": "ce1c308c",
+      "name": "DataBase"
+    },
+    {
+      "id": "id-03a035ce",
+      "name": "maintainance"
+    },
+    {
+      "id": "id-54ca17c0",
+      "name": "growing"
+    },
+    {
+      "id": "e436f29f",
+      "name": "Deliverable"
+    }
+  ],
+  "associations": [
+    {
+      "id": "id-4f35995d",
+      "name": "Assignment",
+      "source": "a6acc659",
+      "target": "id-219e72b2"
+    },
+    {
+      "id": "ee23cae4",
+      "name": "Assignment",
+      "source": "a6acc659",
+      "target": "id-0fe3a9ec"
+    },
+    {
+      "id": "c8ca2229",
+      "name": "Realization",
+      "source": "id-0fe3a9ec",
+      "target": "id-03a035ce"
+    },
+    {
+      "id": "id-5e2e1ed3",
+      "name": "Realization",
+      "source": "id-219e72b2",
+      "target": "id-54ca17c0"
+    },
+    {
+      "id": "id-8707fb1b",
+      "name": "Realization",
+      "source": "id-219e72b2",
+      "target": "id-4ede5ef2"
+    },
+    {
+      "id": "id-682e0d33",
+      "name": "Assignment",
+      "source": "a6acc659",
+      "target": "id-368a0574"
+    },
+    {
+      "id": "id-2e43bb0d",
+      "name": "Assignment",
+      "source": "f68876d7",
+      "target": "id-368a0574"
+    },
+    {
+      "id": "id-6c67517b",
+      "name": "Realization",
+      "source": "id-368a0574",
+      "target": "dddad5da"
+    },
+    {
+      "id": "e53314ba",
+      "name": "Serving",
+      "source": "a31e983d",
+      "target": "id-8cb538ab"
+    },
+    {
+      "id": "id-2fea378d",
+      "name": "Serving",
+      "source": "id-8cb538ab",
+      "target": "id-96089211"
+    },
+    {
+      "id": "id-60f1dda2",
+      "name": "Serving",
+      "source": "id-96089211",
+      "target": "ec50cae0"
+    },
+    {
+      "id": "id-332434d4",
+      "name": "Serving",
+      "source": "e5ce9a30",
+      "target": "a31e983d"
+    },
+    {
+      "id": "id-46806cfb",
+      "name": "Serving",
+      "source": "id-70ba4346",
+      "target": "a31e983d"
+    },
+    {
+      "id": "bca643c5",
+      "name": "Serving",
+      "source": "fc0a0960",
+      "target": "id-70ba4346"
+    },
+    {
+      "id": "c2255374",
+      "name": "Serving",
+      "source": "id-0f3d56ec",
+      "target": "e5ce9a30"
+    },
+    {
+      "id": "ae65ecce",
+      "name": "Association",
+      "source": "cb08f71a",
+      "target": "id-0f3d56ec"
+    },
+    {
+      "id": "id-88f2653b",
+      "name": "Association",
+      "source": "cb86f217",
+      "target": "fc0a0960"
+    },
+    {
+      "id": "id-262918bd",
+      "name": "Aggregation",
+      "source": "cb86f217",
+      "target": "cb08f71a"
+    },
+    {
+      "id": "id-2bf69e12",
+      "name": "Serving",
+      "source": "id-98098168",
+      "target": "a31e983d"
+    },
+    {
+      "id": "id-063aab7e",
+      "name": "Serving",
+      "source": "ce1c308c",
+      "target": "id-98098168"
+    },
+    {
+      "id": "id-079c7a8d",
+      "name": "Association",
+      "source": "ce1c308c",
+      "target": "e02bcca7"
+    },
+    {
+      "id": "id-77f93925",
+      "name": "Aggregation",
+      "source": "cb86f217",
+      "target": "e02bcca7"
+    },
+    {
+      "id": "id-32b49d55",
+      "name": "Realization",
+      "source": "id-016d244c",
+      "target": "id-54ca17c0"
+    },
+    {
+      "id": "id-74d1590f",
+      "name": "Serving",
+      "source": "id-78fb01f3",
+      "target": "e5ce9a30"
+    },
+    {
+      "id": "f9e67366",
+      "name": "Serving",
+      "source": "id-78fb01f3",
+      "target": "id-8cb538ab"
+    },
+    {
+      "id": "id-0cc47e5b",
+      "name": "Serving",
+      "source": "id-78fb01f3",
+      "target": "id-4ef0cc54"
+    },
+    {
+      "id": "id-52b3cf5a",
+      "name": "Serving",
+      "source": "id-78fb01f3",
+      "target": "id-4ef0cc54"
+    },
+    {
+      "id": "a2efa706",
+      "name": "Serving",
+      "source": "id-78fb01f3",
+      "target": "id-98098168"
+    },
+    {
+      "id": "id-4c74dbaf",
+      "name": "Serving",
+      "source": "id-78fb01f3",
+      "target": "id-70ba4346"
+    },
+    {
+      "id": "id-330722a1",
+      "name": "Serving",
+      "source": "id-74d80b9e",
+      "target": "id-8cb538ab"
+    },
+    {
+      "id": "id-00e937d4",
+      "name": "Serving",
+      "source": "id-70ba4346",
+      "target": "id-74d80b9e"
+    },
+    {
+      "id": "id-8aa2b92a",
+      "name": "Serving",
+      "source": "id-98098168",
+      "target": "id-74d80b9e"
+    },
+    {
+      "id": "id-08925eec",
+      "name": "Serving",
+      "source": "id-0144e4f5",
+      "target": "id-74d80b9e"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "c56abf4c",
+      "child": "id-0144e4f5",
+      "parent": "e5ce9a30"
+    },
+    {
+      "id": "id-9104623b",
+      "child": "id-74d80b9e",
+      "parent": "id-4ef0cc54"
+    }
+  ]
+}

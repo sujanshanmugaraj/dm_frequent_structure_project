@@ -1,0 +1,180 @@
+{
+  "model_id": "ea_3d585b1a",
+  "classes": [
+    {
+      "id": "dd75bc7e",
+      "name": "Data API User Program Operator"
+    },
+    {
+      "id": "b8ce8203",
+      "name": "Information Owner"
+    },
+    {
+      "id": "e8d950b1",
+      "name": "Data API Source Operator"
+    },
+    {
+      "id": "172da95b",
+      "name": "Data Owner"
+    },
+    {
+      "id": "cba68c87",
+      "name": "Data API User Program"
+    },
+    {
+      "id": "81336ac1",
+      "name": "Data Source"
+    },
+    {
+      "id": "1c96db2f",
+      "name": "Data API Source"
+    },
+    {
+      "id": "7b1256d0",
+      "name": "Data API"
+    },
+    {
+      "id": "fa5cf1d4",
+      "name": "Data API User Platform"
+    },
+    {
+      "id": "66b22664",
+      "name": "Data API Source Platform"
+    },
+    {
+      "id": "581cc168",
+      "name": "World-Wide Web"
+    },
+    {
+      "id": "d6783d5a",
+      "name": "Data API Source Infrastructure"
+    },
+    {
+      "id": "c1b5220c",
+      "name": "Data API User Infrastructure"
+    }
+  ],
+  "associations": [
+    {
+      "id": "1e69d08f",
+      "name": "Access",
+      "source": "cba68c87",
+      "target": "81336ac1"
+    },
+    {
+      "id": "87d2418d",
+      "name": "Association",
+      "source": "b8ce8203",
+      "target": "81336ac1"
+    },
+    {
+      "id": "b5aedf8e",
+      "name": "Association",
+      "source": "cba68c87",
+      "target": "dd75bc7e"
+    },
+    {
+      "id": "259393c4",
+      "name": "Association",
+      "source": "b8ce8203",
+      "target": "dd75bc7e"
+    },
+    {
+      "id": "c4c56f0d",
+      "name": "Serving",
+      "source": "fa5cf1d4",
+      "target": "cba68c87"
+    },
+    {
+      "id": "b8e87bd7",
+      "name": "Access",
+      "source": "66b22664",
+      "target": "81336ac1"
+    },
+    {
+      "id": "3160a370",
+      "name": "Access",
+      "source": "1c96db2f",
+      "target": "81336ac1"
+    },
+    {
+      "id": "f1872c76",
+      "name": "Assignment",
+      "source": "7b1256d0",
+      "target": "1c96db2f"
+    },
+    {
+      "id": "c53d3683",
+      "name": "Serving",
+      "source": "7b1256d0",
+      "target": "cba68c87"
+    },
+    {
+      "id": "6f3dccc0",
+      "name": "Serving",
+      "source": "66b22664",
+      "target": "1c96db2f"
+    },
+    {
+      "id": "d91ff412",
+      "name": "Association",
+      "source": "b8ce8203",
+      "target": "e8d950b1"
+    },
+    {
+      "id": "59d8c3c6",
+      "name": "Association",
+      "source": "e8d950b1",
+      "target": "dd75bc7e"
+    },
+    {
+      "id": "5f233c2f",
+      "name": "Association",
+      "source": "1c96db2f",
+      "target": "e8d950b1"
+    },
+    {
+      "id": "af0358ea",
+      "name": "Serving",
+      "source": "d6783d5a",
+      "target": "66b22664"
+    },
+    {
+      "id": "e429b711",
+      "name": "Association",
+      "source": "581cc168",
+      "target": "d6783d5a"
+    },
+    {
+      "id": "a3c4b775",
+      "name": "Serving",
+      "source": "c1b5220c",
+      "target": "fa5cf1d4"
+    },
+    {
+      "id": "6fcf3cef",
+      "name": "Association",
+      "source": "581cc168",
+      "target": "c1b5220c"
+    },
+    {
+      "id": "9d1fd915",
+      "name": "Association",
+      "source": "172da95b",
+      "target": "e8d950b1"
+    },
+    {
+      "id": "b936ae6b",
+      "name": "Association",
+      "source": "172da95b",
+      "target": "1c96db2f"
+    },
+    {
+      "id": "4b87be97",
+      "name": "Association",
+      "source": "172da95b",
+      "target": "dd75bc7e"
+    }
+  ],
+  "generalizations": []
+}

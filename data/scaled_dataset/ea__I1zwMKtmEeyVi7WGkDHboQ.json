@@ -1,0 +1,222 @@
+{
+  "model_id": "ea__I1zwMKtmEeyVi7WGkDHboQ",
+  "classes": [
+    {
+      "id": "_I11lvqtmEeyVi7WGkDHboQ",
+      "name": "Zabbix Server"
+    },
+    {
+      "id": "_I11lwKtmEeyVi7WGkDHboQ",
+      "name": "CloudPayments"
+    },
+    {
+      "id": "_I11lwqtmEeyVi7WGkDHboQ",
+      "name": "others"
+    },
+    {
+      "id": "_I11lxKtmEeyVi7WGkDHboQ",
+      "name": "Software"
+    },
+    {
+      "id": "_I11lxqtmEeyVi7WGkDHboQ",
+      "name": "Collaboration"
+    },
+    {
+      "id": "_I11lyKtmEeyVi7WGkDHboQ",
+      "name": "Event Pub\\Sub Bus"
+    },
+    {
+      "id": "_I11lyqtmEeyVi7WGkDHboQ",
+      "name": "MISC"
+    },
+    {
+      "id": "_I11lzKtmEeyVi7WGkDHboQ",
+      "name": "Collaboration"
+    },
+    {
+      "id": "_I11lzqtmEeyVi7WGkDHboQ",
+      "name": "History Data Storage"
+    },
+    {
+      "id": "_I11l0KtmEeyVi7WGkDHboQ",
+      "name": "Data Agregation Service"
+    },
+    {
+      "id": "_I11l0qtmEeyVi7WGkDHboQ",
+      "name": "WEBSOCKET"
+    },
+    {
+      "id": "_I11l1KtmEeyVi7WGkDHboQ",
+      "name": "Zabbix Metric Adapter"
+    },
+    {
+      "id": "_I11l1qtmEeyVi7WGkDHboQ",
+      "name": "Service"
+    },
+    {
+      "id": "_I11l2KtmEeyVi7WGkDHboQ",
+      "name": "Internal Storage"
+    },
+    {
+      "id": "_I11l2qtmEeyVi7WGkDHboQ",
+      "name": "API"
+    },
+    {
+      "id": "_I11l3KtmEeyVi7WGkDHboQ",
+      "name": "Http Form"
+    },
+    {
+      "id": "_I11l3qtmEeyVi7WGkDHboQ",
+      "name": "Proxy Service"
+    },
+    {
+      "id": "_I11l4KtmEeyVi7WGkDHboQ",
+      "name": "New MISC Registration"
+    },
+    {
+      "id": "_I11l4qtmEeyVi7WGkDHboQ",
+      "name": "Proxy Service"
+    },
+    {
+      "id": "_I11l5KtmEeyVi7WGkDHboQ",
+      "name": "History Data Storage"
+    },
+    {
+      "id": "_I11l5qtmEeyVi7WGkDHboQ",
+      "name": "API"
+    },
+    {
+      "id": "_I11l6KtmEeyVi7WGkDHboQ",
+      "name": "WEBSOCKET"
+    },
+    {
+      "id": "_I11l6qtmEeyVi7WGkDHboQ",
+      "name": "Zabbix Metric Adapter"
+    },
+    {
+      "id": "_I11l7KtmEeyVi7WGkDHboQ",
+      "name": "Data Agregation Service"
+    },
+    {
+      "id": "_cN2OYJF0EDqkAd-VYvx-Nw",
+      "name": "Process"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_I11l7qtmEeyVi7WGkDHboQ",
+      "name": "Serving",
+      "source": "_I11lvqtmEeyVi7WGkDHboQ",
+      "target": "_I11l0KtmEeyVi7WGkDHboQ"
+    },
+    {
+      "id": "_I11l8KtmEeyVi7WGkDHboQ",
+      "name": "Serving",
+      "source": "_I11l0KtmEeyVi7WGkDHboQ",
+      "target": "_I11lvqtmEeyVi7WGkDHboQ"
+    },
+    {
+      "id": "_I11l8qtmEeyVi7WGkDHboQ",
+      "name": "Serving",
+      "source": "_I11l0qtmEeyVi7WGkDHboQ",
+      "target": "_I11lyqtmEeyVi7WGkDHboQ"
+    },
+    {
+      "id": "_I11l9KtmEeyVi7WGkDHboQ",
+      "name": "Serving",
+      "source": "_I11l1KtmEeyVi7WGkDHboQ",
+      "target": "_I11lyKtmEeyVi7WGkDHboQ"
+    },
+    {
+      "id": "_I11l9qtmEeyVi7WGkDHboQ",
+      "name": "Triggering",
+      "source": "_I11l0qtmEeyVi7WGkDHboQ",
+      "target": "_I11l1KtmEeyVi7WGkDHboQ"
+    },
+    {
+      "id": "_I11l-KtmEeyVi7WGkDHboQ",
+      "name": "Triggering",
+      "source": "_I11lyKtmEeyVi7WGkDHboQ",
+      "target": "_I11lvqtmEeyVi7WGkDHboQ"
+    },
+    {
+      "id": "_I11l-qtmEeyVi7WGkDHboQ",
+      "name": "Triggering",
+      "source": "_I11l2KtmEeyVi7WGkDHboQ",
+      "target": "_I11l0KtmEeyVi7WGkDHboQ"
+    },
+    {
+      "id": "_I11l_KtmEeyVi7WGkDHboQ",
+      "name": "Triggering",
+      "source": "_I11l0KtmEeyVi7WGkDHboQ",
+      "target": "_I11lzqtmEeyVi7WGkDHboQ"
+    },
+    {
+      "id": "_I11l_qtmEeyVi7WGkDHboQ",
+      "name": "Triggering",
+      "source": "_I11l2KtmEeyVi7WGkDHboQ",
+      "target": "_I11l2qtmEeyVi7WGkDHboQ"
+    },
+    {
+      "id": "_I11mAKtmEeyVi7WGkDHboQ",
+      "name": "Triggering",
+      "source": "_I11lvqtmEeyVi7WGkDHboQ",
+      "target": "_I11l2KtmEeyVi7WGkDHboQ"
+    },
+    {
+      "id": "_I11mAqtmEeyVi7WGkDHboQ",
+      "name": "Triggering",
+      "source": "_I11lyqtmEeyVi7WGkDHboQ",
+      "target": "_I11l3qtmEeyVi7WGkDHboQ"
+    },
+    {
+      "id": "_I11mBKtmEeyVi7WGkDHboQ",
+      "name": "Triggering",
+      "source": "_I11l3KtmEeyVi7WGkDHboQ",
+      "target": "_I11l3qtmEeyVi7WGkDHboQ"
+    },
+    {
+      "id": "_I11mBqtmEeyVi7WGkDHboQ",
+      "name": "Triggering",
+      "source": "_I11l3qtmEeyVi7WGkDHboQ",
+      "target": "_I11l0qtmEeyVi7WGkDHboQ"
+    },
+    {
+      "id": "_I11mCKtmEeyVi7WGkDHboQ",
+      "name": "Triggering",
+      "source": "_I11l3qtmEeyVi7WGkDHboQ",
+      "target": "_I11l2qtmEeyVi7WGkDHboQ"
+    },
+    {
+      "id": "_I11mCqtmEeyVi7WGkDHboQ",
+      "name": "Triggering",
+      "source": "_I11l4KtmEeyVi7WGkDHboQ",
+      "target": "_I11l3qtmEeyVi7WGkDHboQ"
+    },
+    {
+      "id": "_I11mDKtmEeyVi7WGkDHboQ",
+      "name": "Triggering",
+      "source": "_I11l4qtmEeyVi7WGkDHboQ",
+      "target": "_I11l5qtmEeyVi7WGkDHboQ"
+    },
+    {
+      "id": "_I11mDqtmEeyVi7WGkDHboQ",
+      "name": "Triggering",
+      "source": "_I11l4qtmEeyVi7WGkDHboQ",
+      "target": "_I11l6KtmEeyVi7WGkDHboQ"
+    },
+    {
+      "id": "_I11mEKtmEeyVi7WGkDHboQ",
+      "name": "Triggering",
+      "source": "_I11l7KtmEeyVi7WGkDHboQ",
+      "target": "_I11l5KtmEeyVi7WGkDHboQ"
+    },
+    {
+      "id": "_I11mEqtmEeyVi7WGkDHboQ",
+      "name": "Triggering",
+      "source": "_I11l6KtmEeyVi7WGkDHboQ",
+      "target": "_I11l6qtmEeyVi7WGkDHboQ"
+    }
+  ],
+  "generalizations": []
+}

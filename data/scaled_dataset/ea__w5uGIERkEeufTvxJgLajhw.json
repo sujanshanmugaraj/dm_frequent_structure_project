@@ -1,0 +1,330 @@
+{
+  "model_id": "ea__w5uGIERkEeufTvxJgLajhw",
+  "classes": [
+    {
+      "id": "_PN0DgCaUEDmtaKsIHhXkbg",
+      "name": "SWEETEIN"
+    },
+    {
+      "id": "_bcow0CaUEDmtaKsIHhXkbg",
+      "name": "FORMIRANJE PROJEKTNOG TIMA"
+    },
+    {
+      "id": "_dIgcwCaUEDmtaKsIHhXkbg",
+      "name": "PROIZVODNJA"
+    },
+    {
+      "id": "_gCED0CaUEDmtaKsIHhXkbg",
+      "name": "PLASIRANJE  PROIZVODA NA TR\u017dI\u0160TE"
+    },
+    {
+      "id": "_iG0J0CaUEDmtaKsIHhXkbg",
+      "name": "PRODAJA"
+    },
+    {
+      "id": "_OGcTQCd6EDmtaKsIHhXkbg",
+      "name": "INICIRANJE"
+    },
+    {
+      "id": "_PluUsCd6EDmtaKsIHhXkbg",
+      "name": "PLANIRANJE"
+    },
+    {
+      "id": "_Qx3XsCd6EDmtaKsIHhXkbg",
+      "name": "PRIPREMA PROIZVODNJE"
+    },
+    {
+      "id": "_RXtPsCd6EDmtaKsIHhXkbg",
+      "name": "IZVR\u0160ENJE PROIZVODNJE"
+    },
+    {
+      "id": "_R83LMCd6EDmtaKsIHhXkbg",
+      "name": "KONTROLA"
+    },
+    {
+      "id": "_SlX8sCd6EDmtaKsIHhXkbg",
+      "name": "ZAVR\u0160ETAK"
+    },
+    {
+      "id": "_2ppcMCd6EDmtaKsIHhXkbg",
+      "name": "ISTRA\u017dIVANJE TR\u017dI\u0160TA"
+    },
+    {
+      "id": "_7J0bwCd6EDmtaKsIHhXkbg",
+      "name": "STUDIJA IZVODLJIVOSTI"
+    },
+    {
+      "id": "_SDilgCd7EDmtaKsIHhXkbg",
+      "name": "EVALUACIJA"
+    },
+    {
+      "id": "_kC344Cd7EDmtaKsIHhXkbg",
+      "name": "KONKURENTI"
+    },
+    {
+      "id": "_o6K_ACd7EDmtaKsIHhXkbg",
+      "name": "NJIHOVI PROIZVODI"
+    },
+    {
+      "id": "_r40hcCd7EDmtaKsIHhXkbg",
+      "name": "NJIHOVI KONZUMENTI"
+    },
+    {
+      "id": "_6XMPgCd7EDmtaKsIHhXkbg",
+      "name": "KO SU? KOJI SU NJIHOVI POSLOVNI MODELI?"
+    },
+    {
+      "id": "_IUdboCd8EDmtaKsIHhXkbg",
+      "name": "SASTOJCI"
+    },
+    {
+      "id": "_KiZS0Cd8EDmtaKsIHhXkbg",
+      "name": "ANKETE"
+    },
+    {
+      "id": "_WyD4MCd9EDmtaKsIHhXkbg",
+      "name": "DEFINISANJE BUD\u017dETA I ROKOVA"
+    },
+    {
+      "id": "_kFI30Cd9EDmtaKsIHhXkbg",
+      "name": "ODABIR PRIMARNIH TR\u017dI\u0160TA"
+    },
+    {
+      "id": "_o5cUUCd9EDmtaKsIHhXkbg",
+      "name": "SPECIFIKACIJA PROIZVODA"
+    },
+    {
+      "id": "_sTsNoCd9EDmtaKsIHhXkbg",
+      "name": "UTVR\u0110IVANJE TRO\u0160KOVA"
+    },
+    {
+      "id": "_8tkmICd9EDmtaKsIHhXkbg",
+      "name": "ODABIR DOBAVLJA\u010cA I PARTNERA"
+    },
+    {
+      "id": "_AWU1gCd-EDmtaKsIHhXkbg",
+      "name": "KREIRANJE MARKETING STRATEGIJE"
+    },
+    {
+      "id": "_Jkzh0Cd_EDmtaKsIHhXkbg",
+      "name": "NABAVKA MATERIJALA"
+    },
+    {
+      "id": "_KryYACd_EDmtaKsIHhXkbg",
+      "name": "ANGA\u017dOVANJE DODATNE RADNE SNAGE"
+    },
+    {
+      "id": "_eo0HICd_EDmtaKsIHhXkbg",
+      "name": "PROIZVODNJA PROTEINSKIH \u010cOKOLADICA"
+    },
+    {
+      "id": "_kk9VcCd_EDmtaKsIHhXkbg",
+      "name": "TESTIRANJE KVALITETA PROUZVODA"
+    },
+    {
+      "id": "_y6lXMCd_EDmtaKsIHhXkbg",
+      "name": "PU\u0160TANJE MARKETING KAMPANJE"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_HjaZMCd8EDmtaKsIHhXkbg",
+      "name": "Association",
+      "source": "_kC344Cd7EDmtaKsIHhXkbg",
+      "target": "_6XMPgCd7EDmtaKsIHhXkbg"
+    },
+    {
+      "id": "_KEU2wCd8EDmtaKsIHhXkbg",
+      "name": "Association",
+      "source": "_o6K_ACd7EDmtaKsIHhXkbg",
+      "target": "_IUdboCd8EDmtaKsIHhXkbg"
+    },
+    {
+      "id": "_PJuDQCd8EDmtaKsIHhXkbg",
+      "name": "Association",
+      "source": "_r40hcCd7EDmtaKsIHhXkbg",
+      "target": "_KiZS0Cd8EDmtaKsIHhXkbg"
+    },
+    {
+      "id": "_aL-PwCd8EDmtaKsIHhXkbg",
+      "name": "Association",
+      "source": "_2ppcMCd6EDmtaKsIHhXkbg",
+      "target": "_kC344Cd7EDmtaKsIHhXkbg"
+    },
+    {
+      "id": "_aguXwCd8EDmtaKsIHhXkbg",
+      "name": "Association",
+      "source": "_2ppcMCd6EDmtaKsIHhXkbg",
+      "target": "_o6K_ACd7EDmtaKsIHhXkbg"
+    },
+    {
+      "id": "_a8twMCd8EDmtaKsIHhXkbg",
+      "name": "Association",
+      "source": "_2ppcMCd6EDmtaKsIHhXkbg",
+      "target": "_r40hcCd7EDmtaKsIHhXkbg"
+    },
+    {
+      "id": "_O2VXwCd9EDmtaKsIHhXkbg",
+      "name": "Association",
+      "source": "_OGcTQCd6EDmtaKsIHhXkbg",
+      "target": "_bcow0CaUEDmtaKsIHhXkbg"
+    },
+    {
+      "id": "_P1u_QCd9EDmtaKsIHhXkbg",
+      "name": "Association",
+      "source": "_OGcTQCd6EDmtaKsIHhXkbg",
+      "target": "_2ppcMCd6EDmtaKsIHhXkbg"
+    },
+    {
+      "id": "_QSa7QCd9EDmtaKsIHhXkbg",
+      "name": "Association",
+      "source": "_OGcTQCd6EDmtaKsIHhXkbg",
+      "target": "_7J0bwCd6EDmtaKsIHhXkbg"
+    },
+    {
+      "id": "_RzTfMCd9EDmtaKsIHhXkbg",
+      "name": "Association",
+      "source": "_PN0DgCaUEDmtaKsIHhXkbg",
+      "target": "_OGcTQCd6EDmtaKsIHhXkbg"
+    },
+    {
+      "id": "_SLVksCd9EDmtaKsIHhXkbg",
+      "name": "Association",
+      "source": "_PN0DgCaUEDmtaKsIHhXkbg",
+      "target": "_PluUsCd6EDmtaKsIHhXkbg"
+    },
+    {
+      "id": "_SfVewCd9EDmtaKsIHhXkbg",
+      "name": "Association",
+      "source": "_PN0DgCaUEDmtaKsIHhXkbg",
+      "target": "_Qx3XsCd6EDmtaKsIHhXkbg"
+    },
+    {
+      "id": "_S2SmMCd9EDmtaKsIHhXkbg",
+      "name": "Association",
+      "source": "_PN0DgCaUEDmtaKsIHhXkbg",
+      "target": "_RXtPsCd6EDmtaKsIHhXkbg"
+    },
+    {
+      "id": "_TJ6FwCd9EDmtaKsIHhXkbg",
+      "name": "Association",
+      "source": "_PN0DgCaUEDmtaKsIHhXkbg",
+      "target": "_R83LMCd6EDmtaKsIHhXkbg"
+    },
+    {
+      "id": "_Te4QMCd9EDmtaKsIHhXkbg",
+      "name": "Association",
+      "source": "_PN0DgCaUEDmtaKsIHhXkbg",
+      "target": "_SlX8sCd6EDmtaKsIHhXkbg"
+    },
+    {
+      "id": "_T2EoMCd9EDmtaKsIHhXkbg",
+      "name": "Association",
+      "source": "_PN0DgCaUEDmtaKsIHhXkbg",
+      "target": "_SDilgCd7EDmtaKsIHhXkbg"
+    },
+    {
+      "id": "_HbLYUCd-EDmtaKsIHhXkbg",
+      "name": "Association",
+      "source": "_PluUsCd6EDmtaKsIHhXkbg",
+      "target": "_WyD4MCd9EDmtaKsIHhXkbg"
+    },
+    {
+      "id": "_NmS2wCd-EDmtaKsIHhXkbg",
+      "name": "Association",
+      "source": "_PluUsCd6EDmtaKsIHhXkbg",
+      "target": "_kFI30Cd9EDmtaKsIHhXkbg"
+    },
+    {
+      "id": "_VX4jwCd-EDmtaKsIHhXkbg",
+      "name": "Association",
+      "source": "_PluUsCd6EDmtaKsIHhXkbg",
+      "target": "_o5cUUCd9EDmtaKsIHhXkbg"
+    },
+    {
+      "id": "_XuVdwCd-EDmtaKsIHhXkbg",
+      "name": "Association",
+      "source": "_PluUsCd6EDmtaKsIHhXkbg",
+      "target": "_sTsNoCd9EDmtaKsIHhXkbg"
+    },
+    {
+      "id": "_Za-lwCd-EDmtaKsIHhXkbg",
+      "name": "Association",
+      "source": "_PluUsCd6EDmtaKsIHhXkbg",
+      "target": "_8tkmICd9EDmtaKsIHhXkbg"
+    },
+    {
+      "id": "_werK4Cd-EDmtaKsIHhXkbg",
+      "name": "Association",
+      "source": "_PluUsCd6EDmtaKsIHhXkbg",
+      "target": "_WyD4MCd9EDmtaKsIHhXkbg"
+    },
+    {
+      "id": "_6PDf0Cd-EDmtaKsIHhXkbg",
+      "name": "Association",
+      "source": "_PluUsCd6EDmtaKsIHhXkbg",
+      "target": "_kFI30Cd9EDmtaKsIHhXkbg"
+    },
+    {
+      "id": "_7wBjUCd-EDmtaKsIHhXkbg",
+      "name": "Association",
+      "source": "_PluUsCd6EDmtaKsIHhXkbg",
+      "target": "_o5cUUCd9EDmtaKsIHhXkbg"
+    },
+    {
+      "id": "_9k6oYCd-EDmtaKsIHhXkbg",
+      "name": "Association",
+      "source": "_PluUsCd6EDmtaKsIHhXkbg",
+      "target": "_sTsNoCd9EDmtaKsIHhXkbg"
+    },
+    {
+      "id": "__YLVwCd-EDmtaKsIHhXkbg",
+      "name": "Association",
+      "source": "_PluUsCd6EDmtaKsIHhXkbg",
+      "target": "_8tkmICd9EDmtaKsIHhXkbg"
+    },
+    {
+      "id": "_BgvkwCd_EDmtaKsIHhXkbg",
+      "name": "Association",
+      "source": "_PluUsCd6EDmtaKsIHhXkbg",
+      "target": "_AWU1gCd-EDmtaKsIHhXkbg"
+    },
+    {
+      "id": "_R7oC0Cd_EDmtaKsIHhXkbg",
+      "name": "Association",
+      "source": "_Qx3XsCd6EDmtaKsIHhXkbg",
+      "target": "_Jkzh0Cd_EDmtaKsIHhXkbg"
+    },
+    {
+      "id": "_aQYHQCd_EDmtaKsIHhXkbg",
+      "name": "Association",
+      "source": "_Qx3XsCd6EDmtaKsIHhXkbg",
+      "target": "_KryYACd_EDmtaKsIHhXkbg"
+    },
+    {
+      "id": "_g-iBUCd_EDmtaKsIHhXkbg",
+      "name": "Association",
+      "source": "_RXtPsCd6EDmtaKsIHhXkbg",
+      "target": "_eo0HICd_EDmtaKsIHhXkbg"
+    },
+    {
+      "id": "_myxQ0Cd_EDmtaKsIHhXkbg",
+      "name": "Association",
+      "source": "_R83LMCd6EDmtaKsIHhXkbg",
+      "target": "_kk9VcCd_EDmtaKsIHhXkbg"
+    },
+    {
+      "id": "_07_OQCd_EDmtaKsIHhXkbg",
+      "name": "Association",
+      "source": "_SlX8sCd6EDmtaKsIHhXkbg",
+      "target": "_gCED0CaUEDmtaKsIHhXkbg"
+    },
+    {
+      "id": "_1VZMwCd_EDmtaKsIHhXkbg",
+      "name": "Association",
+      "source": "_SlX8sCd6EDmtaKsIHhXkbg",
+      "target": "_y6lXMCd_EDmtaKsIHhXkbg"
+    }
+  ],
+  "generalizations": []
+}

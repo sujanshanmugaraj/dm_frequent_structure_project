@@ -1,0 +1,122 @@
+{
+  "model_id": "ea__ErKQcLe0EeqEM7mFKilpXw",
+  "classes": [
+    {
+      "id": "_FSUgUJniEDihZJHb6TeQZg",
+      "name": "User"
+    },
+    {
+      "id": "_lbbKwJniEDihZJHb6TeQZg",
+      "name": "username"
+    },
+    {
+      "id": "_pxvqwJniEDihZJHb6TeQZg",
+      "name": "password"
+    },
+    {
+      "id": "_qjlXYJniEDihZJHb6TeQZg",
+      "name": "email"
+    },
+    {
+      "id": "_sPjJ8ZniEDihZJHb6TeQZg",
+      "name": "nama depan"
+    },
+    {
+      "id": "_toItgJniEDihZJHb6TeQZg",
+      "name": "nama belakang"
+    },
+    {
+      "id": "_F-lT8ZnjEDihZJHb6TeQZg",
+      "name": "laporan banjir"
+    },
+    {
+      "id": "_n1iAQJnjEDihZJHb6TeQZg",
+      "name": "melaporkan"
+    },
+    {
+      "id": "_UywdcJnkEDihZJHb6TeQZg",
+      "name": "latitude"
+    },
+    {
+      "id": "_YHLbkJnkEDihZJHb6TeQZg",
+      "name": "longitude"
+    },
+    {
+      "id": "_hQoTYJnkEDihZJHb6TeQZg",
+      "name": "level banjir"
+    },
+    {
+      "id": "_jHbc8JnkEDihZJHb6TeQZg",
+      "name": "deskripsi"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_5MeTY5niEDihZJHb6TeQZg",
+      "name": "Association",
+      "source": "_lbbKwJniEDihZJHb6TeQZg",
+      "target": "_FSUgUJniEDihZJHb6TeQZg"
+    },
+    {
+      "id": "_7L08AZniEDihZJHb6TeQZg",
+      "name": "Association",
+      "source": "_pxvqwJniEDihZJHb6TeQZg",
+      "target": "_FSUgUJniEDihZJHb6TeQZg"
+    },
+    {
+      "id": "_7lCtQpniEDihZJHb6TeQZg",
+      "name": "Association",
+      "source": "_qjlXYJniEDihZJHb6TeQZg",
+      "target": "_FSUgUJniEDihZJHb6TeQZg"
+    },
+    {
+      "id": "_75_Cg5niEDihZJHb6TeQZg",
+      "name": "Association",
+      "source": "_sPjJ8ZniEDihZJHb6TeQZg",
+      "target": "_FSUgUJniEDihZJHb6TeQZg"
+    },
+    {
+      "id": "_8O6wsJniEDihZJHb6TeQZg",
+      "name": "Association",
+      "source": "_toItgJniEDihZJHb6TeQZg",
+      "target": "_FSUgUJniEDihZJHb6TeQZg"
+    },
+    {
+      "id": "_uUhc8ZnjEDihZJHb6TeQZg",
+      "name": "Association",
+      "source": "_n1iAQJnjEDihZJHb6TeQZg",
+      "target": "_F-lT8ZnjEDihZJHb6TeQZg"
+    },
+    {
+      "id": "_HCucE5nkEDihZJHb6TeQZg",
+      "name": "Association",
+      "source": "_FSUgUJniEDihZJHb6TeQZg",
+      "target": "_n1iAQJnjEDihZJHb6TeQZg"
+    },
+    {
+      "id": "_mKBEMZnkEDihZJHb6TeQZg",
+      "name": "Association",
+      "source": "_UywdcJnkEDihZJHb6TeQZg",
+      "target": "_F-lT8ZnjEDihZJHb6TeQZg"
+    },
+    {
+      "id": "_nazWoZnkEDihZJHb6TeQZg",
+      "name": "Association",
+      "source": "_hQoTYJnkEDihZJHb6TeQZg",
+      "target": "_F-lT8ZnjEDihZJHb6TeQZg"
+    },
+    {
+      "id": "_obf-opnkEDihZJHb6TeQZg",
+      "name": "Association",
+      "source": "_YHLbkJnkEDihZJHb6TeQZg",
+      "target": "_F-lT8ZnjEDihZJHb6TeQZg"
+    },
+    {
+      "id": "_qCRIIJnkEDihZJHb6TeQZg",
+      "name": "Association",
+      "source": "_jHbc8JnkEDihZJHb6TeQZg",
+      "target": "_F-lT8ZnjEDihZJHb6TeQZg"
+    }
+  ],
+  "generalizations": []
+}

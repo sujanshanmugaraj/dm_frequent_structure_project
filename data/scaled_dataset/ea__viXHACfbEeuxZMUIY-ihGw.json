@@ -1,0 +1,172 @@
+{
+  "model_id": "ea__viXHACfbEeuxZMUIY-ihGw",
+  "classes": [
+    {
+      "id": "_viZjjSfbEeuxZMUIY-ihGw",
+      "name": "WebForm Custom"
+    },
+    {
+      "id": "_viZjjyfbEeuxZMUIY-ihGw",
+      "name": "WebHook Public Node"
+    },
+    {
+      "id": "_viZjkSfbEeuxZMUIY-ihGw",
+      "name": "CloudPayments"
+    },
+    {
+      "id": "_viZjkyfbEeuxZMUIY-ihGw",
+      "name": "others"
+    },
+    {
+      "id": "_viZjlSfbEeuxZMUIY-ihGw",
+      "name": "Software"
+    },
+    {
+      "id": "_viZjlyfbEeuxZMUIY-ihGw",
+      "name": "Collaboration"
+    },
+    {
+      "id": "_viZjmSfbEeuxZMUIY-ihGw",
+      "name": "Event Pub\\Sub Bus"
+    },
+    {
+      "id": "_viZjmyfbEeuxZMUIY-ihGw",
+      "name": "App"
+    },
+    {
+      "id": "_viZjnSfbEeuxZMUIY-ihGw",
+      "name": "General Store"
+    },
+    {
+      "id": "_viZjnyfbEeuxZMUIY-ihGw",
+      "name": "Internal Store"
+    },
+    {
+      "id": "_viZjoSfbEeuxZMUIY-ihGw",
+      "name": "Collaboration"
+    },
+    {
+      "id": "_viZjoyfbEeuxZMUIY-ihGw",
+      "name": "Core Service"
+    },
+    {
+      "id": "_viZjpSfbEeuxZMUIY-ihGw",
+      "name": "Internal store"
+    },
+    {
+      "id": "_viZjpyfbEeuxZMUIY-ihGw",
+      "name": "Http Adapter service"
+    },
+    {
+      "id": "_viZjqyfbEeuxZMUIY-ihGw",
+      "name": "Event Bus Adapter"
+    },
+    {
+      "id": "_viZjrSfbEeuxZMUIY-ihGw",
+      "name": "Service"
+    },
+    {
+      "id": "_viZjryfbEeuxZMUIY-ihGw",
+      "name": "Http Form Service"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_viZjsSfbEeuxZMUIY-ihGw",
+      "name": "Serving",
+      "source": "_viZjkSfbEeuxZMUIY-ihGw",
+      "target": "_viZjjyfbEeuxZMUIY-ihGw"
+    },
+    {
+      "id": "_viZjsyfbEeuxZMUIY-ihGw",
+      "name": "Serving",
+      "source": "_viZjjyfbEeuxZMUIY-ihGw",
+      "target": "_viZjpyfbEeuxZMUIY-ihGw"
+    },
+    {
+      "id": "_viZjtSfbEeuxZMUIY-ihGw",
+      "name": "Serving",
+      "source": "_viZjjSfbEeuxZMUIY-ihGw",
+      "target": "_viZjpyfbEeuxZMUIY-ihGw"
+    },
+    {
+      "id": "_viZjtyfbEeuxZMUIY-ihGw",
+      "name": "Serving",
+      "source": "_viZjpyfbEeuxZMUIY-ihGw",
+      "target": "_viZjoyfbEeuxZMUIY-ihGw"
+    },
+    {
+      "id": "_viZjuSfbEeuxZMUIY-ihGw",
+      "name": "Serving",
+      "source": "_viZjoyfbEeuxZMUIY-ihGw",
+      "target": "_viZjpyfbEeuxZMUIY-ihGw"
+    },
+    {
+      "id": "_viZjuyfbEeuxZMUIY-ihGw",
+      "name": "Serving",
+      "source": "_viZjpyfbEeuxZMUIY-ihGw",
+      "target": "_viZjjSfbEeuxZMUIY-ihGw"
+    },
+    {
+      "id": "_viZjvSfbEeuxZMUIY-ihGw",
+      "name": "Serving",
+      "source": "_viZjoyfbEeuxZMUIY-ihGw",
+      "target": "_viZjpSfbEeuxZMUIY-ihGw"
+    },
+    {
+      "id": "_viZjvyfbEeuxZMUIY-ihGw",
+      "name": "Serving",
+      "source": "_viZjpSfbEeuxZMUIY-ihGw",
+      "target": "_viZjoyfbEeuxZMUIY-ihGw"
+    },
+    {
+      "id": "_viZjwSfbEeuxZMUIY-ihGw",
+      "name": "Serving",
+      "source": "_viZjoyfbEeuxZMUIY-ihGw",
+      "target": "_viZjnSfbEeuxZMUIY-ihGw"
+    },
+    {
+      "id": "_viZjwyfbEeuxZMUIY-ihGw",
+      "name": "Serving",
+      "source": "_viZjnSfbEeuxZMUIY-ihGw",
+      "target": "_viZjoyfbEeuxZMUIY-ihGw"
+    },
+    {
+      "id": "_viZjzSfbEeuxZMUIY-ihGw",
+      "name": "Serving",
+      "source": "_viZjoyfbEeuxZMUIY-ihGw",
+      "target": "_viZjqyfbEeuxZMUIY-ihGw"
+    },
+    {
+      "id": "_viZjzyfbEeuxZMUIY-ihGw",
+      "name": "Serving",
+      "source": "_viZjqyfbEeuxZMUIY-ihGw",
+      "target": "_viZjmSfbEeuxZMUIY-ihGw"
+    },
+    {
+      "id": "_viZj0SfbEeuxZMUIY-ihGw",
+      "name": "Serving",
+      "source": "_viZjmSfbEeuxZMUIY-ihGw",
+      "target": "_viZjmyfbEeuxZMUIY-ihGw"
+    },
+    {
+      "id": "_viZj0yfbEeuxZMUIY-ihGw",
+      "name": "Serving",
+      "source": "_viZjoyfbEeuxZMUIY-ihGw",
+      "target": "_viZjkSfbEeuxZMUIY-ihGw"
+    },
+    {
+      "id": "_viZj1SfbEeuxZMUIY-ihGw",
+      "name": "Serving",
+      "source": "_viZjjSfbEeuxZMUIY-ihGw",
+      "target": "_viZjryfbEeuxZMUIY-ihGw"
+    },
+    {
+      "id": "_viZj1yfbEeuxZMUIY-ihGw",
+      "name": "Serving",
+      "source": "_viZjryfbEeuxZMUIY-ihGw",
+      "target": "_viZjoyfbEeuxZMUIY-ihGw"
+    }
+  ],
+  "generalizations": []
+}

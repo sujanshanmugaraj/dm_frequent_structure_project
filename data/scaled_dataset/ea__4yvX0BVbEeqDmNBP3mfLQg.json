@@ -1,0 +1,288 @@
+{
+  "model_id": "ea__4yvX0BVbEeqDmNBP3mfLQg",
+  "classes": [
+    {
+      "id": "_9GX5cPeJEDeB3fe8sUTDyQ",
+      "name": "Portal Clientes"
+    },
+    {
+      "id": "__n4M4PeJEDeB3fe8sUTDyQ",
+      "name": "Portal Proveedores"
+    },
+    {
+      "id": "_CJOvUfeKEDeB3fe8sUTDyQ",
+      "name": "Aplicaci\u00f3n POS"
+    },
+    {
+      "id": "_FWCpkfeKEDeB3fe8sUTDyQ",
+      "name": "Sistema de gesti\u00f3n de cr\u00e9dito"
+    },
+    {
+      "id": "_IRV9EfeKEDeB3fe8sUTDyQ",
+      "name": "Sistema contable"
+    },
+    {
+      "id": "_LedZUfeKEDeB3fe8sUTDyQ",
+      "name": "Sistema de gesti\u00f3n de inventario"
+    },
+    {
+      "id": "_Nb4vUfeKEDeB3fe8sUTDyQ",
+      "name": "Sistema de gesti\u00f3n de pedidos"
+    },
+    {
+      "id": "_XHsGQfeKEDeB3fe8sUTDyQ",
+      "name": "Portlet-jsr168"
+    },
+    {
+      "id": "_zQRhkfeKEDeB3fe8sUTDyQ",
+      "name": "IBM Websphere Portal 8.0"
+    },
+    {
+      "id": "_04kVEfeKEDeB3fe8sUTDyQ",
+      "name": "Node"
+    },
+    {
+      "id": "_2YDK0feKEDeB3fe8sUTDyQ",
+      "name": "Network"
+    },
+    {
+      "id": "_MX3REPeLEDeB3fe8sUTDyQ",
+      "name": "Java Swing Application"
+    },
+    {
+      "id": "_PmM1UPeLEDeB3fe8sUTDyQ",
+      "name": "Computador personal - Windows 10"
+    },
+    {
+      "id": "_SDNDQfeLEDeB3fe8sUTDyQ",
+      "name": "JRE 6.0"
+    },
+    {
+      "id": "_Y_DbEPeLEDeB3fe8sUTDyQ",
+      "name": "Servidor de aplicaciones - Redhat Enterprise Linux 5"
+    },
+    {
+      "id": "_Z3Uf0feLEDeB3fe8sUTDyQ",
+      "name": "IBM Websphere Portal 8.0"
+    },
+    {
+      "id": "_jY0rQfeLEDeB3fe8sUTDyQ",
+      "name": "JEE5.0"
+    },
+    {
+      "id": "_uzkQQfeLEDeB3fe8sUTDyQ",
+      "name": "Servidor de aplicaciones - Redhat Enterprise Linux 5"
+    },
+    {
+      "id": "_vluF8feLEDeB3fe8sUTDyQ",
+      "name": "JBoss Application Server 5"
+    },
+    {
+      "id": "_70gXAfeLEDeB3fe8sUTDyQ",
+      "name": "Servidor de aplicaciones - Redhat Enterprise Linux 5"
+    },
+    {
+      "id": "_89mGAfeLEDeB3fe8sUTDyQ",
+      "name": "Compiere 3.4 Enterprise Edition (ERP)"
+    },
+    {
+      "id": "_GQmicfeMEDeB3fe8sUTDyQ",
+      "name": "Sistema de gesti\u00f3n de env\u00edos"
+    },
+    {
+      "id": "_JTqq0feMEDeB3fe8sUTDyQ",
+      "name": "Sistema de gesti\u00f3n de producci\u00f3n"
+    },
+    {
+      "id": "_LOzh0feMEDeB3fe8sUTDyQ",
+      "name": "Sistema de gesti\u00f3n de ventas"
+    },
+    {
+      "id": "_PGGjgfeMEDeB3fe8sUTDyQ",
+      "name": "CRM"
+    },
+    {
+      "id": "_QQX-QfeMEDeB3fe8sUTDyQ",
+      "name": "Portal empleados"
+    },
+    {
+      "id": "_kZGAAfeMEDeB3fe8sUTDyQ",
+      "name": "Servidor de aplicaciones - Redhat Enterprise Linux 5"
+    },
+    {
+      "id": "_kvFeIfeMEDeB3fe8sUTDyQ",
+      "name": "IBM Websphere ESB 8.0"
+    },
+    {
+      "id": "_qaPDEfeMEDeB3fe8sUTDyQ",
+      "name": "XSLT"
+    },
+    {
+      "id": "_s8XBkfeMEDeB3fe8sUTDyQ",
+      "name": "Adaptador mensajer\u00eda canal "
+    },
+    {
+      "id": "_wD8dkPeMEDeB3fe8sUTDyQ",
+      "name": "Adaptador mensajer\u00eda proveedor"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_rkwAU_eKEDeB3fe8sUTDyQ",
+      "name": "Realization",
+      "source": "_XHsGQfeKEDeB3fe8sUTDyQ",
+      "target": "__n4M4PeJEDeB3fe8sUTDyQ"
+    },
+    {
+      "id": "_tLetk_eKEDeB3fe8sUTDyQ",
+      "name": "Realization",
+      "source": "_XHsGQfeKEDeB3fe8sUTDyQ",
+      "target": "_9GX5cPeJEDeB3fe8sUTDyQ"
+    },
+    {
+      "id": "_2LMakfeKEDeB3fe8sUTDyQ",
+      "name": "Composition",
+      "source": "_zQRhkfeKEDeB3fe8sUTDyQ",
+      "target": "_04kVEfeKEDeB3fe8sUTDyQ"
+    },
+    {
+      "id": "_4WhCo_eKEDeB3fe8sUTDyQ",
+      "name": "Composition",
+      "source": "_04kVEfeKEDeB3fe8sUTDyQ",
+      "target": "_zQRhkfeKEDeB3fe8sUTDyQ"
+    },
+    {
+      "id": "_J9ti0veLEDeB3fe8sUTDyQ",
+      "name": "Assignment",
+      "source": "_zQRhkfeKEDeB3fe8sUTDyQ",
+      "target": "_XHsGQfeKEDeB3fe8sUTDyQ"
+    },
+    {
+      "id": "_O1kCkfeLEDeB3fe8sUTDyQ",
+      "name": "Realization",
+      "source": "_MX3REPeLEDeB3fe8sUTDyQ",
+      "target": "_CJOvUfeKEDeB3fe8sUTDyQ"
+    },
+    {
+      "id": "_SDO4cPeLEDeB3fe8sUTDyQ",
+      "name": "Composition",
+      "source": "_PmM1UPeLEDeB3fe8sUTDyQ",
+      "target": "_SDNDQfeLEDeB3fe8sUTDyQ"
+    },
+    {
+      "id": "_Z3Vt9veLEDeB3fe8sUTDyQ",
+      "name": "Composition",
+      "source": "_Y_DbEPeLEDeB3fe8sUTDyQ",
+      "target": "_Z3Uf0feLEDeB3fe8sUTDyQ"
+    },
+    {
+      "id": "_ejIusfeLEDeB3fe8sUTDyQ",
+      "name": "Assignment",
+      "source": "_Z3Uf0feLEDeB3fe8sUTDyQ",
+      "target": "_XHsGQfeKEDeB3fe8sUTDyQ"
+    },
+    {
+      "id": "_g9w-EveLEDeB3fe8sUTDyQ",
+      "name": "Assignment",
+      "source": "_SDNDQfeLEDeB3fe8sUTDyQ",
+      "target": "_MX3REPeLEDeB3fe8sUTDyQ"
+    },
+    {
+      "id": "_t7nUkfeLEDeB3fe8sUTDyQ",
+      "name": "Realization",
+      "source": "_jY0rQfeLEDeB3fe8sUTDyQ",
+      "target": "_FWCpkfeKEDeB3fe8sUTDyQ"
+    },
+    {
+      "id": "_vlyXYPeLEDeB3fe8sUTDyQ",
+      "name": "Composition",
+      "source": "_uzkQQfeLEDeB3fe8sUTDyQ",
+      "target": "_vluF8feLEDeB3fe8sUTDyQ"
+    },
+    {
+      "id": "_6s4nofeLEDeB3fe8sUTDyQ",
+      "name": "Assignment",
+      "source": "_vluF8feLEDeB3fe8sUTDyQ",
+      "target": "_jY0rQfeLEDeB3fe8sUTDyQ"
+    },
+    {
+      "id": "_89n7MveLEDeB3fe8sUTDyQ",
+      "name": "Composition",
+      "source": "_70gXAfeLEDeB3fe8sUTDyQ",
+      "target": "_89mGAfeLEDeB3fe8sUTDyQ"
+    },
+    {
+      "id": "_WJTgg_eMEDeB3fe8sUTDyQ",
+      "name": "Association",
+      "source": "_GQmicfeMEDeB3fe8sUTDyQ",
+      "target": "_89mGAfeLEDeB3fe8sUTDyQ"
+    },
+    {
+      "id": "_aBwYwPeMEDeB3fe8sUTDyQ",
+      "name": "Association",
+      "source": "_JTqq0feMEDeB3fe8sUTDyQ",
+      "target": "_89mGAfeLEDeB3fe8sUTDyQ"
+    },
+    {
+      "id": "_asewwveMEDeB3fe8sUTDyQ",
+      "name": "Association",
+      "source": "_QQX-QfeMEDeB3fe8sUTDyQ",
+      "target": "_89mGAfeLEDeB3fe8sUTDyQ"
+    },
+    {
+      "id": "_bNLDAveMEDeB3fe8sUTDyQ",
+      "name": "Association",
+      "source": "_PGGjgfeMEDeB3fe8sUTDyQ",
+      "target": "_89mGAfeLEDeB3fe8sUTDyQ"
+    },
+    {
+      "id": "_bjobM_eMEDeB3fe8sUTDyQ",
+      "name": "Association",
+      "source": "_LOzh0feMEDeB3fe8sUTDyQ",
+      "target": "_89mGAfeLEDeB3fe8sUTDyQ"
+    },
+    {
+      "id": "_eJqCQ_eMEDeB3fe8sUTDyQ",
+      "name": "Association",
+      "source": "_IRV9EfeKEDeB3fe8sUTDyQ",
+      "target": "_89mGAfeLEDeB3fe8sUTDyQ"
+    },
+    {
+      "id": "_eomBA_eMEDeB3fe8sUTDyQ",
+      "name": "Association",
+      "source": "_LedZUfeKEDeB3fe8sUTDyQ",
+      "target": "_89mGAfeLEDeB3fe8sUTDyQ"
+    },
+    {
+      "id": "_fPPKQ_eMEDeB3fe8sUTDyQ",
+      "name": "Association",
+      "source": "_Nb4vUfeKEDeB3fe8sUTDyQ",
+      "target": "_89mGAfeLEDeB3fe8sUTDyQ"
+    },
+    {
+      "id": "_kvHTVPeMEDeB3fe8sUTDyQ",
+      "name": "Composition",
+      "source": "_kZGAAfeMEDeB3fe8sUTDyQ",
+      "target": "_kvFeIfeMEDeB3fe8sUTDyQ"
+    },
+    {
+      "id": "_yIhkcPeMEDeB3fe8sUTDyQ",
+      "name": "Assignment",
+      "source": "_kvFeIfeMEDeB3fe8sUTDyQ",
+      "target": "_qaPDEfeMEDeB3fe8sUTDyQ"
+    },
+    {
+      "id": "_0GPOUfeMEDeB3fe8sUTDyQ",
+      "name": "Flow",
+      "source": "_qaPDEfeMEDeB3fe8sUTDyQ",
+      "target": "_s8XBkfeMEDeB3fe8sUTDyQ"
+    },
+    {
+      "id": "_0bvkQ_eMEDeB3fe8sUTDyQ",
+      "name": "Flow",
+      "source": "_qaPDEfeMEDeB3fe8sUTDyQ",
+      "target": "_wD8dkPeMEDeB3fe8sUTDyQ"
+    }
+  ],
+  "generalizations": []
+}

@@ -1,0 +1,210 @@
+{
+  "model_id": "onto_carolla2014campus-management",
+  "classes": [
+    {
+      "id": "n9S.Lv6AUB1ChwnC",
+      "name": "Unnamed"
+    },
+    {
+      "id": "ORa.Lv6AUB1ChwnQ",
+      "name": "Unnamed"
+    },
+    {
+      "id": "TZe.Lv6AUB1Chwnr",
+      "name": "Unnamed"
+    },
+    {
+      "id": "1El.Lv6AUB1ChwoQ",
+      "name": "Unnamed"
+    },
+    {
+      "id": "rQ_.Lv6AUB1Chwpt",
+      "name": "Unnamed"
+    },
+    {
+      "id": "dQ_hLv6AUB1Chws_",
+      "name": "Unnamed"
+    },
+    {
+      "id": "fgwRLv6AUB1ChwtK",
+      "name": "Unnamed"
+    },
+    {
+      "id": "VtNRLv6AUB1ChwvG",
+      "name": "Unnamed"
+    },
+    {
+      "id": "aHMxLv6AUB1Chww7",
+      "name": "Unnamed"
+    },
+    {
+      "id": "8xuxLv6AUB1Chwx2",
+      "name": "Unnamed"
+    },
+    {
+      "id": "4.pxLv6AUB1Chwye",
+      "name": "Unnamed"
+    },
+    {
+      "id": ".PFxLv6AUB1Chwyv",
+      "name": "Unnamed"
+    },
+    {
+      "id": "iryJLv6AUB1Chw2Q",
+      "name": "Unnamed"
+    },
+    {
+      "id": "pyOJLv6AUB1Chw2w",
+      "name": "Unnamed"
+    },
+    {
+      "id": "FeBJLv6AUB1Chw3B",
+      "name": "Unnamed"
+    },
+    {
+      "id": "rjZJLv6AUB1Chw3S",
+      "name": "Unnamed"
+    },
+    {
+      "id": "EmVJLv6AUB1Chw3d",
+      "name": "Unnamed"
+    }
+  ],
+  "associations": [
+    {
+      "id": "KQr.Lv6AUB1Chwov",
+      "name": null,
+      "source": "1El.Lv6AUB1ChwoQ",
+      "target": "ORa.Lv6AUB1ChwnQ"
+    },
+    {
+      "id": "6HuBLv6AUB1Chwp_",
+      "name": null,
+      "source": "1El.Lv6AUB1ChwoQ",
+      "target": "rQ_.Lv6AUB1Chwpt"
+    },
+    {
+      "id": "l4xBLv6AUB1Chwqh",
+      "name": "regulates",
+      "source": "ORa.Lv6AUB1ChwnQ",
+      "target": "rQ_.Lv6AUB1Chwpt"
+    },
+    {
+      "id": "aGcRLv6AUB1ChwtX",
+      "name": null,
+      "source": "rQ_.Lv6AUB1Chwpt",
+      "target": "fgwRLv6AUB1ChwtK"
+    },
+    {
+      "id": "UEWRLv6AUB1ChwuA",
+      "name": null,
+      "source": "dQ_hLv6AUB1Chws_",
+      "target": "fgwRLv6AUB1ChwtK"
+    },
+    {
+      "id": "0aRRLv6AUB1Chwug",
+      "name": "regulates",
+      "source": "TZe.Lv6AUB1Chwnr",
+      "target": "fgwRLv6AUB1ChwtK"
+    },
+    {
+      "id": "Tn7RLv6AUB1Chwvb",
+      "name": null,
+      "source": "VtNRLv6AUB1ChwvG",
+      "target": "TZe.Lv6AUB1Chwnr"
+    },
+    {
+      "id": "kx_RLv6AUB1ChwwB",
+      "name": null,
+      "source": "fgwRLv6AUB1ChwtK",
+      "target": "VtNRLv6AUB1ChwvG"
+    },
+    {
+      "id": "PhyxLv6AUB1ChwxT",
+      "name": "Var_Struct",
+      "source": "aHMxLv6AUB1Chww7",
+      "target": "fgwRLv6AUB1ChwtK"
+    },
+    {
+      "id": "qA3xLv6AUB1Chwz4",
+      "name": "divides",
+      "source": "8xuxLv6AUB1Chwx2",
+      "target": ".PFxLv6AUB1Chwyv"
+    },
+    {
+      "id": "QTwJLv6AUB1Chw0s",
+      "name": null,
+      "source": "8xuxLv6AUB1Chwx2",
+      "target": "4.pxLv6AUB1Chwye"
+    },
+    {
+      "id": "njkJLv6AUB1Chw1S",
+      "name": null,
+      "source": "4.pxLv6AUB1Chwye",
+      "target": ".PFxLv6AUB1Chwyv"
+    },
+    {
+      "id": "U6TJLv6AUB1Chw30",
+      "name": null,
+      "source": "iryJLv6AUB1Chw2Q",
+      "target": "FeBJLv6AUB1Chw3B"
+    },
+    {
+      "id": "1f7JLv6AUB1Chw4W",
+      "name": null,
+      "source": "FeBJLv6AUB1Chw3B",
+      "target": "pyOJLv6AUB1Chw2w"
+    },
+    {
+      "id": "WLfJLv6AUB1Chw40",
+      "name": "attached to",
+      "source": "iryJLv6AUB1Chw2Q",
+      "target": "pyOJLv6AUB1Chw2w"
+    },
+    {
+      "id": "eWepLv6AUB1Chw6m",
+      "name": null,
+      "source": "pyOJLv6AUB1Chw2w",
+      "target": "EmVJLv6AUB1Chw3d"
+    },
+    {
+      "id": "XvppLv6AUB1Chw7U",
+      "name": null,
+      "source": "rjZJLv6AUB1Chw3S",
+      "target": "EmVJLv6AUB1Chw3d"
+    },
+    {
+      "id": "SeTpLv6AUB1Chw8i",
+      "name": "attached to",
+      "source": "pyOJLv6AUB1Chw2w",
+      "target": "rjZJLv6AUB1Chw3S"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "tlJ.Lv6AUB1Chwn9",
+      "parent": "n9S.Lv6AUB1ChwnC",
+      "child": "ORa.Lv6AUB1ChwnQ"
+    },
+    {
+      "id": "X9Z.Lv6AUB1ChwoD",
+      "parent": "n9S.Lv6AUB1ChwnC",
+      "child": "TZe.Lv6AUB1Chwnr"
+    },
+    {
+      "id": "m4JxLv6AUB1ChwyW",
+      "parent": "aHMxLv6AUB1Chww7",
+      "child": "8xuxLv6AUB1Chwx2"
+    },
+    {
+      "id": "XFdxLv6AUB1ChwzC",
+      "parent": "aHMxLv6AUB1Chww7",
+      "child": ".PFxLv6AUB1Chwyv"
+    },
+    {
+      "id": "SPmJLv6AUB1Chw2i",
+      "parent": "aHMxLv6AUB1Chww7",
+      "child": "iryJLv6AUB1Chw2Q"
+    }
+  ]
+}

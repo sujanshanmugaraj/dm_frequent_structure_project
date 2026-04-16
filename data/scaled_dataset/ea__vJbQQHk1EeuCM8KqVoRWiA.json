@@ -1,0 +1,240 @@
+{
+  "model_id": "ea__vJbQQHk1EeuCM8KqVoRWiA",
+  "classes": [
+    {
+      "id": "_zjxBYFtkEDmg4awG4lU8YA",
+      "name": "Le client se connecte \u00e0 son compte"
+    },
+    {
+      "id": "_9kYxwFtkEDmg4awG4lU8YA",
+      "name": "Le client choisi un \u00e9vement qui l'interesse"
+    },
+    {
+      "id": "_dW79YFtlEDmg4awG4lU8YA",
+      "name": "Le client choisi un nombre de \"participant\""
+    },
+    {
+      "id": "_xQF5IFtlEDmg4awG4lU8YA",
+      "name": "Le client donne un nombre d'id en fonction du nombre du place choisie"
+    },
+    {
+      "id": "_UYm7AFtmEDmg4awG4lU8YA",
+      "name": "Le client paye le total"
+    },
+    {
+      "id": "_tuxckFtnEDmg4awG4lU8YA",
+      "name": "Le syst\u00e8me v\u00e9rifie la validit\u00e9 des informations"
+    },
+    {
+      "id": "_n8XjoFtoEDmg4awG4lU8YA",
+      "name": "Informations valides ?"
+    },
+    {
+      "id": "_vb1l4FtoEDmg4awG4lU8YA",
+      "name": "Le syst\u00e8me envoie les codes pour participer par mail \u00e0 l'utilisateur"
+    },
+    {
+      "id": "_oMTnoFtpEDmg4awG4lU8YA",
+      "name": "le syst\u00e8me ne permet pas le paiement"
+    },
+    {
+      "id": "_WTIxMFtqEDmg4awG4lU8YA",
+      "name": "l'utilisateur choisi un evenement"
+    },
+    {
+      "id": "_kZWd8FtqEDmg4awG4lU8YA",
+      "name": "L'\u00e9v\u00e8nement est termin\u00e9 ?"
+    },
+    {
+      "id": "_uhiO4FtqEDmg4awG4lU8YA",
+      "name": "l'utilisateur y a particip\u00e9 ?"
+    },
+    {
+      "id": "_yJcwwFtqEDmg4awG4lU8YA",
+      "name": "Le syst\u00e8me offre la possibilit\u00e9 de laisser un commentaire /  note"
+    },
+    {
+      "id": "_3DFZMFtqEDmg4awG4lU8YA",
+      "name": "L'utilisateur entre /commentaire note "
+    },
+    {
+      "id": "_8XpDEFtqEDmg4awG4lU8YA",
+      "name": "D\u00e9but"
+    },
+    {
+      "id": "_9anjAFtqEDmg4awG4lU8YA",
+      "name": "Fin"
+    },
+    {
+      "id": "_gOApcFtrEDmg4awG4lU8YA",
+      "name": "Impossibilit\u00e9 de laisser un commentaire / note"
+    },
+    {
+      "id": "_8tMzAFvQEDmtApn8Y5RxxA",
+      "name": "Junction"
+    },
+    {
+      "id": "_My9VoFvREDmtApn8Y5RxxA",
+      "name": "Junction"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_tNslQFtmEDmg4awG4lU8YA",
+      "name": "Triggering",
+      "source": "_zjxBYFtkEDmg4awG4lU8YA",
+      "target": "_9kYxwFtkEDmg4awG4lU8YA"
+    },
+    {
+      "id": "_xCklEFtmEDmg4awG4lU8YA",
+      "name": "Triggering",
+      "source": "_9kYxwFtkEDmg4awG4lU8YA",
+      "target": "_dW79YFtlEDmg4awG4lU8YA"
+    },
+    {
+      "id": "_xiJdAFtmEDmg4awG4lU8YA",
+      "name": "Triggering",
+      "source": "_dW79YFtlEDmg4awG4lU8YA",
+      "target": "_xQF5IFtlEDmg4awG4lU8YA"
+    },
+    {
+      "id": "_fEFUUFtoEDmg4awG4lU8YA",
+      "name": "Triggering",
+      "source": "_tuxckFtnEDmg4awG4lU8YA",
+      "target": "_tuxckFtnEDmg4awG4lU8YA"
+    },
+    {
+      "id": "_ltAwIFtoEDmg4awG4lU8YA",
+      "name": "Triggering",
+      "source": "_tuxckFtnEDmg4awG4lU8YA",
+      "target": "_tuxckFtnEDmg4awG4lU8YA"
+    },
+    {
+      "id": "_n8YKsVtoEDmg4awG4lU8YA",
+      "name": "Triggering",
+      "source": "_n8XjoFtoEDmg4awG4lU8YA",
+      "target": "_n8XjoFtoEDmg4awG4lU8YA"
+    },
+    {
+      "id": "_n8YKs1toEDmg4awG4lU8YA",
+      "name": "Triggering",
+      "source": "_n8XjoFtoEDmg4awG4lU8YA",
+      "target": "_n8XjoFtoEDmg4awG4lU8YA"
+    },
+    {
+      "id": "_t8Ax4FtoEDmg4awG4lU8YA",
+      "name": "Triggering",
+      "source": "_tuxckFtnEDmg4awG4lU8YA",
+      "target": "_n8XjoFtoEDmg4awG4lU8YA"
+    },
+    {
+      "id": "_8wQCQFtoEDmg4awG4lU8YA",
+      "name": "Triggering",
+      "source": "_n8XjoFtoEDmg4awG4lU8YA",
+      "target": "_UYm7AFtmEDmg4awG4lU8YA"
+    },
+    {
+      "id": "_9QCVkFtoEDmg4awG4lU8YA",
+      "name": "Triggering",
+      "source": "_UYm7AFtmEDmg4awG4lU8YA",
+      "target": "_vb1l4FtoEDmg4awG4lU8YA"
+    },
+    {
+      "id": "_oMUOsVtpEDmg4awG4lU8YA",
+      "name": "Triggering",
+      "source": "_oMTnoFtpEDmg4awG4lU8YA",
+      "target": "_oMTnoFtpEDmg4awG4lU8YA"
+    },
+    {
+      "id": "_oMUOs1tpEDmg4awG4lU8YA",
+      "name": "Triggering",
+      "source": "_oMTnoFtpEDmg4awG4lU8YA",
+      "target": "_oMTnoFtpEDmg4awG4lU8YA"
+    },
+    {
+      "id": "_3IQCgFtpEDmg4awG4lU8YA",
+      "name": "Triggering",
+      "source": "_n8XjoFtoEDmg4awG4lU8YA",
+      "target": "_oMTnoFtpEDmg4awG4lU8YA"
+    },
+    {
+      "id": "_5jJ-sFtpEDmg4awG4lU8YA",
+      "name": "Triggering",
+      "source": "_xQF5IFtlEDmg4awG4lU8YA",
+      "target": "_tuxckFtnEDmg4awG4lU8YA"
+    },
+    {
+      "id": "_H8owQFtrEDmg4awG4lU8YA",
+      "name": "Triggering",
+      "source": "_8XpDEFtqEDmg4awG4lU8YA",
+      "target": "_WTIxMFtqEDmg4awG4lU8YA"
+    },
+    {
+      "id": "_IYQVQFtrEDmg4awG4lU8YA",
+      "name": "Triggering",
+      "source": "_WTIxMFtqEDmg4awG4lU8YA",
+      "target": "_kZWd8FtqEDmg4awG4lU8YA"
+    },
+    {
+      "id": "_IySl4FtrEDmg4awG4lU8YA",
+      "name": "Triggering",
+      "source": "_kZWd8FtqEDmg4awG4lU8YA",
+      "target": "_uhiO4FtqEDmg4awG4lU8YA"
+    },
+    {
+      "id": "_KmRsAFtrEDmg4awG4lU8YA",
+      "name": "Triggering",
+      "source": "_uhiO4FtqEDmg4awG4lU8YA",
+      "target": "_yJcwwFtqEDmg4awG4lU8YA"
+    },
+    {
+      "id": "_LBRl8FtrEDmg4awG4lU8YA",
+      "name": "Triggering",
+      "source": "_yJcwwFtqEDmg4awG4lU8YA",
+      "target": "_3DFZMFtqEDmg4awG4lU8YA"
+    },
+    {
+      "id": "_L2syEFtrEDmg4awG4lU8YA",
+      "name": "Triggering",
+      "source": "_3DFZMFtqEDmg4awG4lU8YA",
+      "target": "_9anjAFtqEDmg4awG4lU8YA"
+    },
+    {
+      "id": "_tUGV8FtrEDmg4awG4lU8YA",
+      "name": "Triggering",
+      "source": "_uhiO4FtqEDmg4awG4lU8YA",
+      "target": "_gOApcFtrEDmg4awG4lU8YA"
+    },
+    {
+      "id": "_uCJHsFtrEDmg4awG4lU8YA",
+      "name": "Triggering",
+      "source": "_kZWd8FtqEDmg4awG4lU8YA",
+      "target": "_gOApcFtrEDmg4awG4lU8YA"
+    },
+    {
+      "id": "_yRwiwFtrEDmg4awG4lU8YA",
+      "name": "Triggering",
+      "source": "_gOApcFtrEDmg4awG4lU8YA",
+      "target": "_9anjAFtqEDmg4awG4lU8YA"
+    },
+    {
+      "id": "_9YBRoFvQEDmtApn8Y5RxxA",
+      "name": "Triggering",
+      "source": "_8tMzAFvQEDmtApn8Y5RxxA",
+      "target": "_zjxBYFtkEDmg4awG4lU8YA"
+    },
+    {
+      "id": "_PMCF0FvREDmtApn8Y5RxxA",
+      "name": "Triggering",
+      "source": "_vb1l4FtoEDmg4awG4lU8YA",
+      "target": "_My9VoFvREDmtApn8Y5RxxA"
+    },
+    {
+      "id": "_TzKB8FvREDmtApn8Y5RxxA",
+      "name": "Triggering",
+      "source": "_oMTnoFtpEDmg4awG4lU8YA",
+      "target": "_My9VoFvREDmtApn8Y5RxxA"
+    }
+  ],
+  "generalizations": []
+}

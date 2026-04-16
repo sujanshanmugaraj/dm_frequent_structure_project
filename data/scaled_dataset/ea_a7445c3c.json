@@ -1,0 +1,171 @@
+{
+  "model_id": "ea_a7445c3c",
+  "classes": [
+    {
+      "id": "09fd7d59",
+      "name": "Ajattele"
+    },
+    {
+      "id": "8b6f481b",
+      "name": "Tutki"
+    },
+    {
+      "id": "1e33c746",
+      "name": "Koodaaja"
+    },
+    {
+      "id": "eb1c5a1b",
+      "name": "\"\u00c4l\u00e4 j\u00e4\u00e4 jumiin\""
+    },
+    {
+      "id": "37f8665b",
+      "name": "Kuluttaja"
+    },
+    {
+      "id": "411f5f81",
+      "name": "Tuottaja"
+    },
+    {
+      "id": "620f429c",
+      "name": "Esityskerros"
+    },
+    {
+      "id": "298e5354",
+      "name": "Palvelukerros"
+    },
+    {
+      "id": "e0dfc345",
+      "name": "Liiketoimintakerros"
+    },
+    {
+      "id": "bc0657ca",
+      "name": "Tiedonhallintakerros"
+    },
+    {
+      "id": "836669ee",
+      "name": "N\u00e4kym\u00e4 (View)"
+    },
+    {
+      "id": "11b3de03",
+      "name": "K\u00e4sittelij\u00e4 (Controller)"
+    },
+    {
+      "id": "0cbeb062",
+      "name": "Malli (Model)"
+    },
+    {
+      "id": "11eac608",
+      "name": "Asiakas"
+    },
+    {
+      "id": "5dc51b06",
+      "name": "Logiikka"
+    },
+    {
+      "id": "03ab4dfa",
+      "name": "Tieto"
+    },
+    {
+      "id": "658f36d4",
+      "name": "Asiakas"
+    },
+    {
+      "id": "6e14a592",
+      "name": "Logiikka"
+    },
+    {
+      "id": "76c88b85",
+      "name": "Taustaj\u00e4rjestelm\u00e4t"
+    },
+    {
+      "id": "ab18f2d9",
+      "name": "P\u00e4\u00e4telaite"
+    },
+    {
+      "id": "d3bfb414",
+      "name": "Sovelluspalvelin"
+    },
+    {
+      "id": "d0d224c9",
+      "name": "Tietovarasto"
+    }
+  ],
+  "associations": [
+    {
+      "id": "fe75037b",
+      "name": "Association",
+      "source": "1e33c746",
+      "target": "09fd7d59"
+    },
+    {
+      "id": "6109aff3",
+      "name": "Association",
+      "source": "1e33c746",
+      "target": "eb1c5a1b"
+    },
+    {
+      "id": "be282150",
+      "name": "Association",
+      "source": "1e33c746",
+      "target": "8b6f481b"
+    },
+    {
+      "id": "7bbed3de",
+      "name": "Serving",
+      "source": "37f8665b",
+      "target": "411f5f81"
+    },
+    {
+      "id": "24f8115f",
+      "name": "Serving",
+      "source": "836669ee",
+      "target": "11b3de03"
+    },
+    {
+      "id": "c4ec865c",
+      "name": "Access",
+      "source": "11b3de03",
+      "target": "0cbeb062"
+    },
+    {
+      "id": "477bc30c",
+      "name": "Access",
+      "source": "836669ee",
+      "target": "0cbeb062"
+    },
+    {
+      "id": "e1e9c30b",
+      "name": "Access",
+      "source": "d3bfb414",
+      "target": "d0d224c9"
+    },
+    {
+      "id": "b82fa610",
+      "name": "Serving",
+      "source": "ab18f2d9",
+      "target": "d3bfb414"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "db3f1784",
+      "child": "8b6f481b",
+      "parent": "09fd7d59"
+    },
+    {
+      "id": "73fb7aa1",
+      "child": "eb1c5a1b",
+      "parent": "09fd7d59"
+    },
+    {
+      "id": "5a0e9852",
+      "child": "eb1c5a1b",
+      "parent": "8b6f481b"
+    },
+    {
+      "id": "3dd10837",
+      "child": "09fd7d59",
+      "parent": "eb1c5a1b"
+    }
+  ]
+}

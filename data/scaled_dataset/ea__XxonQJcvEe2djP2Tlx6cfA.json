@@ -1,0 +1,138 @@
+{
+  "model_id": "ea__XxonQJcvEe2djP2Tlx6cfA",
+  "classes": [
+    {
+      "id": "_5rJWsHlfEDujYfItY94yLw",
+      "name": "Detalle"
+    },
+    {
+      "id": "_9ZYjAHlfEDujYfItY94yLw",
+      "name": "Compra"
+    },
+    {
+      "id": "_BM9iUHlgEDujYfItY94yLw",
+      "name": "Administrador"
+    },
+    {
+      "id": "_BiyoYHlgEDujYfItY94yLw",
+      "name": "Venta"
+    },
+    {
+      "id": "_BuKK4HlgEDujYfItY94yLw",
+      "name": "Usuario"
+    },
+    {
+      "id": "_BuKK4nlgEDujYfItY94yLw",
+      "name": "Detalle"
+    },
+    {
+      "id": "_CiRIYHlgEDujYfItY94yLw",
+      "name": "Grupo"
+    },
+    {
+      "id": "_CiRvcXlgEDujYfItY94yLw",
+      "name": "Detalle"
+    },
+    {
+      "id": "_DotMAHlgEDujYfItY94yLw",
+      "name": "Formulario"
+    },
+    {
+      "id": "_DotMAnlgEDujYfItY94yLw",
+      "name": "Detalle"
+    },
+    {
+      "id": "_EBe4YHlgEDujYfItY94yLw",
+      "name": "Accion"
+    },
+    {
+      "id": "_EBe4YnlgEDujYfItY94yLw",
+      "name": "Detalle"
+    },
+    {
+      "id": "_FoBYYHlgEDujYfItY94yLw",
+      "name": "Producto"
+    },
+    {
+      "id": "_GFjB4HlgEDujYfItY94yLw",
+      "name": "Detalle"
+    },
+    {
+      "id": "_HNlA8HlgEDujYfItY94yLw",
+      "name": "Categoria"
+    },
+    {
+      "id": "_Hj52QHlgEDujYfItY94yLw",
+      "name": "Proveedor"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_uGP6sHlgEDujYfItY94yLw",
+      "name": "Association",
+      "source": "_BiyoYHlgEDujYfItY94yLw",
+      "target": "_GFjB4HlgEDujYfItY94yLw"
+    },
+    {
+      "id": "_SmBf4HlgEDujYfItY94yLw",
+      "name": "Association",
+      "source": "_5rJWsHlfEDujYfItY94yLw",
+      "target": "_9ZYjAHlfEDujYfItY94yLw"
+    },
+    {
+      "id": "_YRdYsHlgEDujYfItY94yLw",
+      "name": "Association",
+      "source": "_9ZYjAHlfEDujYfItY94yLw",
+      "target": "_BM9iUHlgEDujYfItY94yLw"
+    },
+    {
+      "id": "_bl_EgHlgEDujYfItY94yLw",
+      "name": "Association",
+      "source": "_BM9iUHlgEDujYfItY94yLw",
+      "target": "_BiyoYHlgEDujYfItY94yLw"
+    },
+    {
+      "id": "_b41vEHlgEDujYfItY94yLw",
+      "name": "Association",
+      "source": "_BM9iUHlgEDujYfItY94yLw",
+      "target": "_BuKK4HlgEDujYfItY94yLw"
+    },
+    {
+      "id": "_rFITEHlgEDujYfItY94yLw",
+      "name": "Association",
+      "source": "_BuKK4HlgEDujYfItY94yLw",
+      "target": "_CiRIYHlgEDujYfItY94yLw"
+    },
+    {
+      "id": "_rXLFUHlgEDujYfItY94yLw",
+      "name": "Association",
+      "source": "_CiRIYHlgEDujYfItY94yLw",
+      "target": "_DotMAHlgEDujYfItY94yLw"
+    },
+    {
+      "id": "_roA9sHlgEDujYfItY94yLw",
+      "name": "Association",
+      "source": "_DotMAHlgEDujYfItY94yLw",
+      "target": "_EBe4YHlgEDujYfItY94yLw"
+    },
+    {
+      "id": "_sl6JUHlgEDujYfItY94yLw",
+      "name": "Association",
+      "source": "_FoBYYHlgEDujYfItY94yLw",
+      "target": "_GFjB4HlgEDujYfItY94yLw"
+    },
+    {
+      "id": "_s0APsHlgEDujYfItY94yLw",
+      "name": "Association",
+      "source": "_FoBYYHlgEDujYfItY94yLw",
+      "target": "_HNlA8HlgEDujYfItY94yLw"
+    },
+    {
+      "id": "_tEI9cHlgEDujYfItY94yLw",
+      "name": "Association",
+      "source": "_HNlA8HlgEDujYfItY94yLw",
+      "target": "_Hj52QHlgEDujYfItY94yLw"
+    }
+  ],
+  "generalizations": []
+}

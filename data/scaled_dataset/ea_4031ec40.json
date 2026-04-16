@@ -1,0 +1,240 @@
+{
+  "model_id": "ea_4031ec40",
+  "classes": [
+    {
+      "id": "2cb95a91",
+      "name": "class"
+    },
+    {
+      "id": "11c65c13",
+      "name": "subclass"
+    },
+    {
+      "id": "e840b97a",
+      "name": "Unknown object"
+    },
+    {
+      "id": "df96fdd7",
+      "name": "Null object"
+    },
+    {
+      "id": "5bb603dd",
+      "name": "some process"
+    },
+    {
+      "id": "83b8ce48",
+      "name": "get object of superclass/interface"
+    },
+    {
+      "id": "b3cecb14",
+      "name": "operations on object"
+    },
+    {
+      "id": "9af26d59",
+      "name": "return result"
+    },
+    {
+      "id": "fb72f527",
+      "name": "Data Object"
+    },
+    {
+      "id": "f2d7c0c0",
+      "name": "func"
+    },
+    {
+      "id": "a6ea680c",
+      "name": "some operations"
+    },
+    {
+      "id": "2c5b6d5a",
+      "name": "return 'unknown'"
+    },
+    {
+      "id": "691436a9",
+      "name": "func"
+    },
+    {
+      "id": "0ec01385",
+      "name": "no operations"
+    },
+    {
+      "id": "91a5fd61",
+      "name": "return 'null'"
+    },
+    {
+      "id": "59242c33",
+      "name": "func"
+    },
+    {
+      "id": "e31a9dfc",
+      "name": "no operations"
+    },
+    {
+      "id": "1b9d4a4b",
+      "name": "interface"
+    },
+    {
+      "id": "0bf47baa",
+      "name": "Data Object"
+    },
+    {
+      "id": "586433d1",
+      "name": "func"
+    },
+    {
+      "id": "2338b9ed",
+      "name": "some operations (copy)"
+    }
+  ],
+  "associations": [
+    {
+      "id": "e09192db",
+      "name": "Composition",
+      "source": "5bb603dd",
+      "target": "83b8ce48"
+    },
+    {
+      "id": "734b6f32",
+      "name": "Serving",
+      "source": "2cb95a91",
+      "target": "83b8ce48"
+    },
+    {
+      "id": "f01328fc",
+      "name": "Composition",
+      "source": "5bb603dd",
+      "target": "b3cecb14"
+    },
+    {
+      "id": "31cda17e",
+      "name": "Composition",
+      "source": "5bb603dd",
+      "target": "9af26d59"
+    },
+    {
+      "id": "c7565f85",
+      "name": "Access",
+      "source": "11c65c13",
+      "target": "fb72f527"
+    },
+    {
+      "id": "80ee837e",
+      "name": "Assignment",
+      "source": "11c65c13",
+      "target": "f2d7c0c0"
+    },
+    {
+      "id": "b0272c6d",
+      "name": "Composition",
+      "source": "f2d7c0c0",
+      "target": "a6ea680c"
+    },
+    {
+      "id": "24f6eabf",
+      "name": "Composition",
+      "source": "691436a9",
+      "target": "0ec01385"
+    },
+    {
+      "id": "99e02389",
+      "name": "Access",
+      "source": "e840b97a",
+      "target": "2c5b6d5a"
+    },
+    {
+      "id": "61cd688d",
+      "name": "Assignment",
+      "source": "e840b97a",
+      "target": "691436a9"
+    },
+    {
+      "id": "31436a32",
+      "name": "Composition",
+      "source": "59242c33",
+      "target": "e31a9dfc"
+    },
+    {
+      "id": "df7b9eb5",
+      "name": "Access",
+      "source": "df96fdd7",
+      "target": "91a5fd61"
+    },
+    {
+      "id": "a7dfe4d3",
+      "name": "Assignment",
+      "source": "df96fdd7",
+      "target": "59242c33"
+    },
+    {
+      "id": "92e5f33a",
+      "name": "Triggering",
+      "source": "83b8ce48",
+      "target": "b3cecb14"
+    },
+    {
+      "id": "4c0f06f4",
+      "name": "Triggering",
+      "source": "b3cecb14",
+      "target": "9af26d59"
+    },
+    {
+      "id": "efe92ef7",
+      "name": "Composition",
+      "source": "586433d1",
+      "target": "2338b9ed"
+    },
+    {
+      "id": "fc518ee3",
+      "name": "Access",
+      "source": "1b9d4a4b",
+      "target": "0bf47baa"
+    },
+    {
+      "id": "45d466ad",
+      "name": "Realization",
+      "source": "df96fdd7",
+      "target": "1b9d4a4b"
+    },
+    {
+      "id": "5f5eddb7",
+      "name": "Realization",
+      "source": "e840b97a",
+      "target": "1b9d4a4b"
+    },
+    {
+      "id": "22b1cab7",
+      "name": "Realization",
+      "source": "11c65c13",
+      "target": "1b9d4a4b"
+    },
+    {
+      "id": "a7aa6bc6",
+      "name": "Serving",
+      "source": "1b9d4a4b",
+      "target": "83b8ce48"
+    },
+    {
+      "id": "b6780653",
+      "name": "Triggering",
+      "source": "b3cecb14",
+      "target": "586433d1"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "4bb8db1f",
+      "child": "11c65c13",
+      "parent": "2cb95a91"
+    },
+    {
+      "id": "08a0afd1",
+      "child": "e840b97a",
+      "parent": "2cb95a91"
+    },
+    {
+      "id": "5fc4ce0a",
+      "child": "df96fdd7",
+      "parent": "2cb95a91"
+    }
+  ]
+}

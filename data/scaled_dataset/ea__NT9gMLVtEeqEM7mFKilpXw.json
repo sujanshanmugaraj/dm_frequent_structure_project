@@ -1,0 +1,288 @@
+{
+  "model_id": "ea__NT9gMLVtEeqEM7mFKilpXw",
+  "classes": [
+    {
+      "id": "_POpBcJgfEDiNNvTojoO_FA",
+      "name": "Digitalisierung von Transport und Speicherung der Transaktionen"
+    },
+    {
+      "id": "_QeKvoZgfEDiNNvTojoO_FA",
+      "name": "Informationsportal"
+    },
+    {
+      "id": "_bhTNcJhBEDiNNvTojoO_FA",
+      "name": "Upload Blockchain"
+    },
+    {
+      "id": "_ix00wJhBEDiNNvTojoO_FA",
+      "name": "Ortung der Fracht"
+    },
+    {
+      "id": "_o4gfIJhBEDiNNvTojoO_FA",
+      "name": "Angebotsverwaltung"
+    },
+    {
+      "id": "_3EYF8JhXEDiNNvTojoO_FA",
+      "name": "GPS-Datenprovider"
+    },
+    {
+      "id": "_8DNz4JkaEDiNNvTojoO_FA",
+      "name": "Blockchainmanager"
+    },
+    {
+      "id": "_gjghAJkbEDiNNvTojoO_FA",
+      "name": "Glaubhafte und echte Nachhaltigkeit"
+    },
+    {
+      "id": "_kYaWAJkbEDiNNvTojoO_FA",
+      "name": "Bessere Verwaltung von Wertsch\u00f6pfungsketten"
+    },
+    {
+      "id": "_sjh9UZkbEDiNNvTojoO_FA",
+      "name": "Pains: Datenschutz, Zuverl\u00e4ssige Informationen, Wirtschaftlich Sinnvoll"
+    },
+    {
+      "id": "_vh39wJkbEDiNNvTojoO_FA",
+      "name": "Datenschutz"
+    },
+    {
+      "id": "_wvkqgZkcEDiNNvTojoO_FA",
+      "name": "Produkthersteller"
+    },
+    {
+      "id": "_0K7-IZkcEDiNNvTojoO_FA",
+      "name": "Stadt/Gesellschaft"
+    },
+    {
+      "id": "_LZ6rkJkwEDiNNvTojoO_FA",
+      "name": "Datenintegrator"
+    },
+    {
+      "id": "_jdUaMJkwEDiNNvTojoO_FA",
+      "name": "Produktverwaltung"
+    },
+    {
+      "id": "_5TpNQJkwEDiNNvTojoO_FA",
+      "name": "Buchungsmanager"
+    },
+    {
+      "id": "_IPik0JkxEDiNNvTojoO_FA",
+      "name": "Fahrzeugsystemkontrolle"
+    },
+    {
+      "id": "_XXLSUJkxEDiNNvTojoO_FA",
+      "name": "Zugangsverwaltung"
+    },
+    {
+      "id": "_n47_AJkyEDiNNvTojoO_FA",
+      "name": "Produktverantwortliche"
+    },
+    {
+      "id": "_rWqqIZkyEDiNNvTojoO_FA",
+      "name": "Transportdienstleister"
+    },
+    {
+      "id": "_vBf9IJkyEDiNNvTojoO_FA",
+      "name": "Informationsserviceprovider"
+    },
+    {
+      "id": "_0pP94Jk0EDiNNvTojoO_FA",
+      "name": "Gains: Nachhaltigkeit, Hoher Wettbewerb, Flexibilit\u00e4t , \u00dcberwachung der Tour"
+    },
+    {
+      "id": "_duXhEJk1EDiNNvTojoO_FA",
+      "name": "Transperenz f\u00fcr Endkunden, weniger Fl\u00e4cheninanspruchnahme"
+    },
+    {
+      "id": "_EzAk0Jk3EDiNNvTojoO_FA",
+      "name": "Transparenz in der Logistik"
+    },
+    {
+      "id": "_Qg9ZsJk3EDiNNvTojoO_FA",
+      "name": "Digitalisierung"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_bxWkMJhYEDiNNvTojoO_FA",
+      "name": "Assignment",
+      "source": "_3EYF8JhXEDiNNvTojoO_FA",
+      "target": "_ix00wJhBEDiNNvTojoO_FA"
+    },
+    {
+      "id": "__qfckJkaEDiNNvTojoO_FA",
+      "name": "Assignment",
+      "source": "_8DNz4JkaEDiNNvTojoO_FA",
+      "target": "_bhTNcJhBEDiNNvTojoO_FA"
+    },
+    {
+      "id": "_LtqTgJkbEDiNNvTojoO_FA",
+      "name": "Association",
+      "source": "_o4gfIJhBEDiNNvTojoO_FA",
+      "target": "_QeKvoZgfEDiNNvTojoO_FA"
+    },
+    {
+      "id": "_ZNgj0JkbEDiNNvTojoO_FA",
+      "name": "Composition",
+      "source": "_POpBcJgfEDiNNvTojoO_FA",
+      "target": "_QeKvoZgfEDiNNvTojoO_FA"
+    },
+    {
+      "id": "_Zn8dEJkbEDiNNvTojoO_FA",
+      "name": "Composition",
+      "source": "_POpBcJgfEDiNNvTojoO_FA",
+      "target": "_bhTNcJhBEDiNNvTojoO_FA"
+    },
+    {
+      "id": "_hGvfAZkdEDiNNvTojoO_FA",
+      "name": "Association",
+      "source": "_wvkqgZkcEDiNNvTojoO_FA",
+      "target": "_sjh9UZkbEDiNNvTojoO_FA"
+    },
+    {
+      "id": "_ndiB8JkdEDiNNvTojoO_FA",
+      "name": "Association",
+      "source": "_0K7-IZkcEDiNNvTojoO_FA",
+      "target": "_vh39wJkbEDiNNvTojoO_FA"
+    },
+    {
+      "id": "_n29MkJkzEDiNNvTojoO_FA",
+      "name": "Assignment",
+      "source": "_n47_AJkyEDiNNvTojoO_FA",
+      "target": "_5TpNQJkwEDiNNvTojoO_FA"
+    },
+    {
+      "id": "_omOGUJkzEDiNNvTojoO_FA",
+      "name": "Assignment",
+      "source": "_n47_AJkyEDiNNvTojoO_FA",
+      "target": "_XXLSUJkxEDiNNvTojoO_FA"
+    },
+    {
+      "id": "_qPWAQJkzEDiNNvTojoO_FA",
+      "name": "Assignment",
+      "source": "_n47_AJkyEDiNNvTojoO_FA",
+      "target": "_jdUaMJkwEDiNNvTojoO_FA"
+    },
+    {
+      "id": "_r5-WEZkzEDiNNvTojoO_FA",
+      "name": "Assignment",
+      "source": "_n47_AJkyEDiNNvTojoO_FA",
+      "target": "_QeKvoZgfEDiNNvTojoO_FA"
+    },
+    {
+      "id": "_tAnOAJkzEDiNNvTojoO_FA",
+      "name": "Assignment",
+      "source": "_vBf9IJkyEDiNNvTojoO_FA",
+      "target": "_LZ6rkJkwEDiNNvTojoO_FA"
+    },
+    {
+      "id": "_t8_9wJkzEDiNNvTojoO_FA",
+      "name": "Assignment",
+      "source": "_n47_AJkyEDiNNvTojoO_FA",
+      "target": "_o4gfIJhBEDiNNvTojoO_FA"
+    },
+    {
+      "id": "_ur5rIZkzEDiNNvTojoO_FA",
+      "name": "Assignment",
+      "source": "_rWqqIZkyEDiNNvTojoO_FA",
+      "target": "_IPik0JkxEDiNNvTojoO_FA"
+    },
+    {
+      "id": "_xeJwUJkzEDiNNvTojoO_FA",
+      "name": "Triggering",
+      "source": "_3EYF8JhXEDiNNvTojoO_FA",
+      "target": "_IPik0JkxEDiNNvTojoO_FA"
+    },
+    {
+      "id": "_CdDhcJk0EDiNNvTojoO_FA",
+      "name": "Association",
+      "source": "_jdUaMJkwEDiNNvTojoO_FA",
+      "target": "_POpBcJgfEDiNNvTojoO_FA"
+    },
+    {
+      "id": "_DVPtsJk0EDiNNvTojoO_FA",
+      "name": "Association",
+      "source": "_IPik0JkxEDiNNvTojoO_FA",
+      "target": "_POpBcJgfEDiNNvTojoO_FA"
+    },
+    {
+      "id": "_JBGdQJk0EDiNNvTojoO_FA",
+      "name": "Association",
+      "source": "_ix00wJhBEDiNNvTojoO_FA",
+      "target": "_POpBcJgfEDiNNvTojoO_FA"
+    },
+    {
+      "id": "_UCwM0Jk0EDiNNvTojoO_FA",
+      "name": "Association",
+      "source": "_QeKvoZgfEDiNNvTojoO_FA",
+      "target": "_jdUaMJkwEDiNNvTojoO_FA"
+    },
+    {
+      "id": "_Wrz5wJk0EDiNNvTojoO_FA",
+      "name": "Association",
+      "source": "_5TpNQJkwEDiNNvTojoO_FA",
+      "target": "_QeKvoZgfEDiNNvTojoO_FA"
+    },
+    {
+      "id": "_hptKsJk0EDiNNvTojoO_FA",
+      "name": "Association",
+      "source": "_LZ6rkJkwEDiNNvTojoO_FA",
+      "target": "_POpBcJgfEDiNNvTojoO_FA"
+    },
+    {
+      "id": "_MBMCwJk3EDiNNvTojoO_FA",
+      "name": "Association",
+      "source": "_0K7-IZkcEDiNNvTojoO_FA",
+      "target": "_duXhEJk1EDiNNvTojoO_FA"
+    },
+    {
+      "id": "_MmrVcZk3EDiNNvTojoO_FA",
+      "name": "Influence",
+      "source": "_duXhEJk1EDiNNvTojoO_FA",
+      "target": "_EzAk0Jk3EDiNNvTojoO_FA"
+    },
+    {
+      "id": "_NVgxYpk3EDiNNvTojoO_FA",
+      "name": "Influence",
+      "source": "_vh39wJkbEDiNNvTojoO_FA",
+      "target": "_EzAk0Jk3EDiNNvTojoO_FA"
+    },
+    {
+      "id": "_N8w-oJk3EDiNNvTojoO_FA",
+      "name": "Influence",
+      "source": "_EzAk0Jk3EDiNNvTojoO_FA",
+      "target": "_gjghAJkbEDiNNvTojoO_FA"
+    },
+    {
+      "id": "_adFEkJk3EDiNNvTojoO_FA",
+      "name": "Influence",
+      "source": "_sjh9UZkbEDiNNvTojoO_FA",
+      "target": "_Qg9ZsJk3EDiNNvTojoO_FA"
+    },
+    {
+      "id": "_bGrbMJk3EDiNNvTojoO_FA",
+      "name": "Influence",
+      "source": "_0pP94Jk0EDiNNvTojoO_FA",
+      "target": "_Qg9ZsJk3EDiNNvTojoO_FA"
+    },
+    {
+      "id": "_b02IwZk3EDiNNvTojoO_FA",
+      "name": "Influence",
+      "source": "_Qg9ZsJk3EDiNNvTojoO_FA",
+      "target": "_kYaWAJkbEDiNNvTojoO_FA"
+    },
+    {
+      "id": "_XQq7gJlOEDiNNvTojoO_FA",
+      "name": "Realization",
+      "source": "_POpBcJgfEDiNNvTojoO_FA",
+      "target": "_kYaWAJkbEDiNNvTojoO_FA"
+    },
+    {
+      "id": "_YP9OQJlOEDiNNvTojoO_FA",
+      "name": "Realization",
+      "source": "_POpBcJgfEDiNNvTojoO_FA",
+      "target": "_gjghAJkbEDiNNvTojoO_FA"
+    }
+  ],
+  "generalizations": []
+}

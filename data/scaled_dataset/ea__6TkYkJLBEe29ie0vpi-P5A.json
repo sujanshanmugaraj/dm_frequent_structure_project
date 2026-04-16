@@ -1,0 +1,204 @@
+{
+  "model_id": "ea__6TkYkJLBEe29ie0vpi-P5A",
+  "classes": [
+    {
+      "id": "_6ToDppLBEe29ie0vpi-P5A",
+      "name": "Cloud GA"
+    },
+    {
+      "id": "_6ToDqJLBEe29ie0vpi-P5A",
+      "name": "Tests VM"
+    },
+    {
+      "id": "_6ToDqpLBEe29ie0vpi-P5A",
+      "name": "Host 2 (Cloud Dev)"
+    },
+    {
+      "id": "_6ToDrJLBEe29ie0vpi-P5A",
+      "name": "WIFI 2 (Cloud Dev)"
+    },
+    {
+      "id": "_6ToDrpLBEe29ie0vpi-P5A",
+      "name": "WIFI 3 (App Dev)"
+    },
+    {
+      "id": "_6ToDsJLBEe29ie0vpi-P5A",
+      "name": "Host 3 (App Dev)"
+    },
+    {
+      "id": "_6ToDspLBEe29ie0vpi-P5A",
+      "name": "Host 1 (Cloud Dev)"
+    },
+    {
+      "id": "_6ToDtJLBEe29ie0vpi-P5A",
+      "name": "WIFI 1 (Cloud Dev)"
+    },
+    {
+      "id": "_6ToDtpLBEe29ie0vpi-P5A",
+      "name": "Host 4 (App Dev)"
+    },
+    {
+      "id": "_6ToDuJLBEe29ie0vpi-P5A",
+      "name": "WIFI 4 (App Dev)"
+    },
+    {
+      "id": "_6ToDypLBEe29ie0vpi-P5A",
+      "name": "Multithreaded IHM"
+    },
+    {
+      "id": "_6ToDzJLBEe29ie0vpi-P5A",
+      "name": "Simulink"
+    },
+    {
+      "id": "_6ToD1pLBEe29ie0vpi-P5A",
+      "name": "Cloud Developer"
+    },
+    {
+      "id": "_6ToD2JLBEe29ie0vpi-P5A",
+      "name": "Application Developer"
+    },
+    {
+      "id": "_6ToD2pLBEe29ie0vpi-P5A",
+      "name": "OVERKIZ CLOUD"
+    },
+    {
+      "id": "_6ToD3JLBEe29ie0vpi-P5A",
+      "name": "Application ATLANTIC"
+    },
+    {
+      "id": "_6ToD3pLBEe29ie0vpi-P5A",
+      "name": "Application ATLANTIC"
+    },
+    {
+      "id": "_6ToD4JLBEe29ie0vpi-P5A",
+      "name": "Stakeholder"
+    },
+    {
+      "id": "_6ToD4pLBEe29ie0vpi-P5A",
+      "name": "Resource"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_6ToDupLBEe29ie0vpi-P5A",
+      "name": "Association",
+      "source": "_6ToDtJLBEe29ie0vpi-P5A",
+      "target": "_6ToD2pLBEe29ie0vpi-P5A"
+    },
+    {
+      "id": "_6ToDvJLBEe29ie0vpi-P5A",
+      "name": "Association",
+      "source": "_6ToDuJLBEe29ie0vpi-P5A",
+      "target": "_6ToD2pLBEe29ie0vpi-P5A"
+    },
+    {
+      "id": "_6ToDvpLBEe29ie0vpi-P5A",
+      "name": "Association",
+      "source": "_6ToDrpLBEe29ie0vpi-P5A",
+      "target": "_6ToD2pLBEe29ie0vpi-P5A"
+    },
+    {
+      "id": "_6ToDwJLBEe29ie0vpi-P5A",
+      "name": "Association",
+      "source": "_6ToDrJLBEe29ie0vpi-P5A",
+      "target": "_6ToD2pLBEe29ie0vpi-P5A"
+    },
+    {
+      "id": "_6ToDwpLBEe29ie0vpi-P5A",
+      "name": "Association",
+      "source": "_6ToDqpLBEe29ie0vpi-P5A",
+      "target": "_6ToDzJLBEe29ie0vpi-P5A"
+    },
+    {
+      "id": "_6ToDxJLBEe29ie0vpi-P5A",
+      "name": "Association",
+      "source": "_6ToDsJLBEe29ie0vpi-P5A",
+      "target": "_6ToDzJLBEe29ie0vpi-P5A"
+    },
+    {
+      "id": "_6ToDxpLBEe29ie0vpi-P5A",
+      "name": "Association",
+      "source": "_6ToDtpLBEe29ie0vpi-P5A",
+      "target": "_6ToDzJLBEe29ie0vpi-P5A"
+    },
+    {
+      "id": "_6ToDyJLBEe29ie0vpi-P5A",
+      "name": "Association",
+      "source": "_6ToDspLBEe29ie0vpi-P5A",
+      "target": "_6ToDzJLBEe29ie0vpi-P5A"
+    },
+    {
+      "id": "_6ToDzpLBEe29ie0vpi-P5A",
+      "name": "Association",
+      "source": "_6ToDypLBEe29ie0vpi-P5A",
+      "target": "_6ToDqJLBEe29ie0vpi-P5A"
+    },
+    {
+      "id": "_6ToD0JLBEe29ie0vpi-P5A",
+      "name": "Association",
+      "source": "_6ToDqJLBEe29ie0vpi-P5A",
+      "target": "_6ToDppLBEe29ie0vpi-P5A"
+    },
+    {
+      "id": "_6ToD0pLBEe29ie0vpi-P5A",
+      "name": "Association",
+      "source": "_6ToDqJLBEe29ie0vpi-P5A",
+      "target": "_6ToDppLBEe29ie0vpi-P5A"
+    },
+    {
+      "id": "_6ToD1JLBEe29ie0vpi-P5A",
+      "name": "Association",
+      "source": "_6ToDypLBEe29ie0vpi-P5A",
+      "target": "_6ToDzJLBEe29ie0vpi-P5A"
+    },
+    {
+      "id": "_6ToD5JLBEe29ie0vpi-P5A",
+      "name": "Association",
+      "source": "_6ToDspLBEe29ie0vpi-P5A",
+      "target": "_6ToDtJLBEe29ie0vpi-P5A"
+    },
+    {
+      "id": "_6ToD5pLBEe29ie0vpi-P5A",
+      "name": "Association",
+      "source": "_6ToDqpLBEe29ie0vpi-P5A",
+      "target": "_6ToDrJLBEe29ie0vpi-P5A"
+    },
+    {
+      "id": "_6ToD6JLBEe29ie0vpi-P5A",
+      "name": "Association",
+      "source": "_6ToD1pLBEe29ie0vpi-P5A",
+      "target": "_6ToDypLBEe29ie0vpi-P5A"
+    },
+    {
+      "id": "_6ToD6pLBEe29ie0vpi-P5A",
+      "name": "Association",
+      "source": "_6ToD2JLBEe29ie0vpi-P5A",
+      "target": "_6ToDypLBEe29ie0vpi-P5A"
+    },
+    {
+      "id": "_6ToD7JLBEe29ie0vpi-P5A",
+      "name": "Association",
+      "source": "_6ToDsJLBEe29ie0vpi-P5A",
+      "target": "_6ToDrpLBEe29ie0vpi-P5A"
+    },
+    {
+      "id": "_6ToD7pLBEe29ie0vpi-P5A",
+      "name": "Association",
+      "source": "_6ToDtpLBEe29ie0vpi-P5A",
+      "target": "_6ToDuJLBEe29ie0vpi-P5A"
+    },
+    {
+      "id": "_6ToD8JLBEe29ie0vpi-P5A",
+      "name": "Association",
+      "source": "_6ToD3JLBEe29ie0vpi-P5A",
+      "target": "_6ToDppLBEe29ie0vpi-P5A"
+    },
+    {
+      "id": "_6ToD8pLBEe29ie0vpi-P5A",
+      "name": "Association",
+      "source": "_6ToD3pLBEe29ie0vpi-P5A",
+      "target": "_6ToD2pLBEe29ie0vpi-P5A"
+    }
+  ],
+  "generalizations": []
+}

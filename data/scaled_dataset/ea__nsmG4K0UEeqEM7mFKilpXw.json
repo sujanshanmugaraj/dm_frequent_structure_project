@@ -1,0 +1,323 @@
+{
+  "model_id": "ea__nsmG4K0UEeqEM7mFKilpXw",
+  "classes": [
+    {
+      "id": "_nspLGK0UEeqEM7mFKilpXw",
+      "name": "Stakeholder"
+    },
+    {
+      "id": "_nspLGq0UEeqEM7mFKilpXw",
+      "name": "Umweltwelt"
+    },
+    {
+      "id": "_nspLHK0UEeqEM7mFKilpXw",
+      "name": "CO 2 Grenzwerte"
+    },
+    {
+      "id": "_nspLHq0UEeqEM7mFKilpXw",
+      "name": "Value"
+    },
+    {
+      "id": "_nspLIK0UEeqEM7mFKilpXw",
+      "name": "Product"
+    },
+    {
+      "id": "_nspLIq0UEeqEM7mFKilpXw",
+      "name": "Klima"
+    },
+    {
+      "id": "_nspLJK0UEeqEM7mFKilpXw",
+      "name": "Schadstoffe"
+    },
+    {
+      "id": "_nspLJq0UEeqEM7mFKilpXw",
+      "name": "e Mobilit\u00e4t"
+    },
+    {
+      "id": "_nspLKK0UEeqEM7mFKilpXw",
+      "name": "mehr \u00d6PNV"
+    },
+    {
+      "id": "_nspLKq0UEeqEM7mFKilpXw",
+      "name": "Betriebliche Mob Management "
+    },
+    {
+      "id": "_nspLLK0UEeqEM7mFKilpXw",
+      "name": "Unternehmen "
+    },
+    {
+      "id": "_nspLLq0UEeqEM7mFKilpXw",
+      "name": "\u00d6PNNV"
+    },
+    {
+      "id": "_nspLMK0UEeqEM7mFKilpXw",
+      "name": "Job Rad zur Verf\u00fcgung stellen"
+    },
+    {
+      "id": "_nspLMq0UEeqEM7mFKilpXw",
+      "name": "Process"
+    },
+    {
+      "id": "_nspLNK0UEeqEM7mFKilpXw",
+      "name": "Service"
+    },
+    {
+      "id": "_nspLNq0UEeqEM7mFKilpXw",
+      "name": "Component"
+    },
+    {
+      "id": "_nspLOK0UEeqEM7mFKilpXw",
+      "name": "Data Object"
+    },
+    {
+      "id": "_nspLOq0UEeqEM7mFKilpXw",
+      "name": "Grouping"
+    },
+    {
+      "id": "_nspLPK0UEeqEM7mFKilpXw",
+      "name": "Aufgabentr\u00e4ger \u00d6PNV"
+    },
+    {
+      "id": "_nspLPq0UEeqEM7mFKilpXw",
+      "name": "VBB (SPNV)"
+    },
+    {
+      "id": "_nspLQK0UEeqEM7mFKilpXw",
+      "name": "Actor"
+    },
+    {
+      "id": "_nspLQq0UEeqEM7mFKilpXw",
+      "name": "Contract"
+    },
+    {
+      "id": "_nspLRK0UEeqEM7mFKilpXw",
+      "name": "Object"
+    },
+    {
+      "id": "_nspLRq0UEeqEM7mFKilpXw",
+      "name": "Event"
+    },
+    {
+      "id": "_nspLSK0UEeqEM7mFKilpXw",
+      "name": "Gesetze "
+    },
+    {
+      "id": "_nspLSq0UEeqEM7mFKilpXw",
+      "name": "Constraint"
+    },
+    {
+      "id": "_nspLTK0UEeqEM7mFKilpXw",
+      "name": "Land Berlin \u00d6PNV (U-bahn, Bus, Tram)"
+    },
+    {
+      "id": "_nspLTq0UEeqEM7mFKilpXw",
+      "name": "Stakeholder"
+    },
+    {
+      "id": "_nspLUK0UEeqEM7mFKilpXw",
+      "name": "Principle"
+    },
+    {
+      "id": "_nspxQa0UEeqEM7mFKilpXw",
+      "name": "Value"
+    },
+    {
+      "id": "_nspxQ60UEeqEM7mFKilpXw",
+      "name": "Principle"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_nspxRa0UEeqEM7mFKilpXw",
+      "name": "Association",
+      "source": "_nspLGq0UEeqEM7mFKilpXw",
+      "target": "_nspLGK0UEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_nspxR60UEeqEM7mFKilpXw",
+      "name": "Association",
+      "source": "_nspLHK0UEeqEM7mFKilpXw",
+      "target": "_nspLGK0UEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_nspxSa0UEeqEM7mFKilpXw",
+      "name": "Association",
+      "source": "_nspLGK0UEeqEM7mFKilpXw",
+      "target": "_nspLHq0UEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_nspxS60UEeqEM7mFKilpXw",
+      "name": "Association",
+      "source": "_nspLIK0UEeqEM7mFKilpXw",
+      "target": "_nspLHq0UEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_nspxUa0UEeqEM7mFKilpXw",
+      "name": "Composition",
+      "source": "_nspLIq0UEeqEM7mFKilpXw",
+      "target": "_nspLJq0UEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_nspxU60UEeqEM7mFKilpXw",
+      "name": "Aggregation",
+      "source": "_nspLIq0UEeqEM7mFKilpXw",
+      "target": "_nspLKK0UEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_nspxVa0UEeqEM7mFKilpXw",
+      "name": "Composition",
+      "source": "_nspLIK0UEeqEM7mFKilpXw",
+      "target": "_nspLLq0UEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_nspxV60UEeqEM7mFKilpXw",
+      "name": "Serving",
+      "source": "_nspLLq0UEeqEM7mFKilpXw",
+      "target": "_nspLKq0UEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_nspxWa0UEeqEM7mFKilpXw",
+      "name": "Composition",
+      "source": "_nspLIK0UEeqEM7mFKilpXw",
+      "target": "_nspLMK0UEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_nspxW60UEeqEM7mFKilpXw",
+      "name": "Serving",
+      "source": "_nspLMK0UEeqEM7mFKilpXw",
+      "target": "_nspLKq0UEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_nspxXa0UEeqEM7mFKilpXw",
+      "name": "Realization",
+      "source": "_nspLMq0UEeqEM7mFKilpXw",
+      "target": "_nspLMK0UEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_nspxX60UEeqEM7mFKilpXw",
+      "name": "Realization",
+      "source": "_nspLNK0UEeqEM7mFKilpXw",
+      "target": "_nspLMK0UEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_nspxYa0UEeqEM7mFKilpXw",
+      "name": "Realization",
+      "source": "_nspLNq0UEeqEM7mFKilpXw",
+      "target": "_nspLNK0UEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_nspxY60UEeqEM7mFKilpXw",
+      "name": "Association",
+      "source": "_nspLNK0UEeqEM7mFKilpXw",
+      "target": "_nspLOK0UEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_nspxZa0UEeqEM7mFKilpXw",
+      "name": "Composition",
+      "source": "_nspLOq0UEeqEM7mFKilpXw",
+      "target": "_nspLNK0UEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_nspxZ60UEeqEM7mFKilpXw",
+      "name": "Composition",
+      "source": "_nspLOq0UEeqEM7mFKilpXw",
+      "target": "_nspLNq0UEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_nspxaa0UEeqEM7mFKilpXw",
+      "name": "Composition",
+      "source": "_nspLOq0UEeqEM7mFKilpXw",
+      "target": "_nspLOK0UEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_nspxa60UEeqEM7mFKilpXw",
+      "name": "Association",
+      "source": "_nspLPK0UEeqEM7mFKilpXw",
+      "target": "_nspLKq0UEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_nspxba0UEeqEM7mFKilpXw",
+      "name": "Association",
+      "source": "_nspLLK0UEeqEM7mFKilpXw",
+      "target": "_nspLKq0UEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_nspxb60UEeqEM7mFKilpXw",
+      "name": "Assignment",
+      "source": "_nspLPq0UEeqEM7mFKilpXw",
+      "target": "_nspLPK0UEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_nspxca0UEeqEM7mFKilpXw",
+      "name": "Assignment",
+      "source": "_nspLQK0UEeqEM7mFKilpXw",
+      "target": "_nspLLK0UEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_nspxc60UEeqEM7mFKilpXw",
+      "name": "Association",
+      "source": "_nspLQq0UEeqEM7mFKilpXw",
+      "target": "_nspLIK0UEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_nspxda0UEeqEM7mFKilpXw",
+      "name": "Composition",
+      "source": "_nspLIK0UEeqEM7mFKilpXw",
+      "target": "_nspLRK0UEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_nspxd60UEeqEM7mFKilpXw",
+      "name": "Association",
+      "source": "_nspLRK0UEeqEM7mFKilpXw",
+      "target": "_nspLLq0UEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_nspxea0UEeqEM7mFKilpXw",
+      "name": "Triggering",
+      "source": "_nspLRq0UEeqEM7mFKilpXw",
+      "target": "_nspLLq0UEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_nspxe60UEeqEM7mFKilpXw",
+      "name": "Influence",
+      "source": "_nspLSK0UEeqEM7mFKilpXw",
+      "target": "_nspLGq0UEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_nspxfa0UEeqEM7mFKilpXw",
+      "name": "Influence",
+      "source": "_nspLSq0UEeqEM7mFKilpXw",
+      "target": "_nspLGq0UEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_nspxf60UEeqEM7mFKilpXw",
+      "name": "Influence",
+      "source": "_nspLSK0UEeqEM7mFKilpXw",
+      "target": "_nspLHK0UEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_nspxga0UEeqEM7mFKilpXw",
+      "name": "Assignment",
+      "source": "_nspLTK0UEeqEM7mFKilpXw",
+      "target": "_nspLPK0UEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_nspxg60UEeqEM7mFKilpXw",
+      "name": "Composition",
+      "source": "_nspxQ60UEeqEM7mFKilpXw",
+      "target": "_nspxQ60UEeqEM7mFKilpXw"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "_nspxTa0UEeqEM7mFKilpXw",
+      "child": "_nspLJK0UEeqEM7mFKilpXw",
+      "parent": "_nspLGq0UEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_nspxT60UEeqEM7mFKilpXw",
+      "child": "_nspLIq0UEeqEM7mFKilpXw",
+      "parent": "_nspLGq0UEeqEM7mFKilpXw"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "model_id": "ea__9uqtIDRHEeyCTvf-ijom_w",
+  "classes": [
+    {
+      "id": "_G0vqEBZ2EDqt3pdA0Z_YRw",
+      "name": "Event"
+    },
+    {
+      "id": "_H231cBZ2EDqt3pdA0Z_YRw",
+      "name": " DESARROLLO CALL CENTER "
+    },
+    {
+      "id": "_PgIs4BZ2EDqt3pdA0Z_YRw",
+      "name": "TEST DE FUNCIONAMIENTO"
+    },
+    {
+      "id": "_kJ170BZ2EDqt3pdA0Z_YRw",
+      "name": "TECNICO TERRENO"
+    },
+    {
+      "id": "_voxn0BZ3EDqt3pdA0Z_YRw",
+      "name": ""
+    },
+    {
+      "id": "_zV8LMBZ5EDqt3pdA0Z_YRw",
+      "name": "UAT-CRONOGRAMA.-PLANIFICACION ACTIVIDADES.-VALIDACION DEL PRODUCTO."
+    },
+    {
+      "id": "_wqhfEBZ_EDqt3pdA0Z_YRw",
+      "name": "FUNCIONALANALISIS DE VIAVILIDAD DEL PROYECTO"
+    },
+    {
+      "id": "_E6c8EBaAEDqt3pdA0Z_YRw",
+      "name": "DESARROLLOMETRICAS Y MEDIDAS DEL DESARROLLO DEL PRODUCTO"
+    },
+    {
+      "id": "_MxrXABaAEDqt3pdA0Z_YRw",
+      "name": "Work Package"
+    },
+    {
+      "id": "_xoHCUBZ3EDqt3pdA0Z_YRw",
+      "name": "SISTEMA OPERATIVO.LENGUAJE DE PROGRAMACION.DRIVERS.GESTOR DE BASE DE DATOS.PAQUETES DE SOFTWARE"
+    },
+    {
+      "id": "_yC9yUBZ3EDqt3pdA0Z_YRw",
+      "name": "OPERADOR DE TELEFONO.EQUIPO DE DESARROLLO.CAPACITACION."
+    },
+    {
+      "id": "_yhpSYBZ3EDqt3pdA0Z_YRw",
+      "name": "CONTRATISTA AREA TECNICA EN TERRENO"
+    },
+    {
+      "id": "_IBMuwBZ5EDqt3pdA0Z_YRw",
+      "name": "SCRUM"
+    },
+    {
+      "id": "_qPJl0BZ5EDqt3pdA0Z_YRw",
+      "name": "COMITE FINANCIERO"
+    },
+    {
+      "id": "_4rblABaAEDqt3pdA0Z_YRw",
+      "name": "SALIDA DE PRODUCCION"
+    },
+    {
+      "id": "_8zHzIBaAEDqt3pdA0Z_YRw",
+      "name": "MODELO DE GESTION DE FABRICA"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_-eQKIBZ-EDqt3pdA0Z_YRw",
+      "name": "Triggering",
+      "source": "_xoHCUBZ3EDqt3pdA0Z_YRw",
+      "target": "_voxn0BZ3EDqt3pdA0Z_YRw"
+    },
+    {
+      "id": "__LfDkBZ-EDqt3pdA0Z_YRw",
+      "name": "Triggering",
+      "source": "_yC9yUBZ3EDqt3pdA0Z_YRw",
+      "target": "_voxn0BZ3EDqt3pdA0Z_YRw"
+    },
+    {
+      "id": "__nVSEBZ-EDqt3pdA0Z_YRw",
+      "name": "Triggering",
+      "source": "_yhpSYBZ3EDqt3pdA0Z_YRw",
+      "target": "_voxn0BZ3EDqt3pdA0Z_YRw"
+    },
+    {
+      "id": "_AP7jIBZ_EDqt3pdA0Z_YRw",
+      "name": "Triggering",
+      "source": "_IBMuwBZ5EDqt3pdA0Z_YRw",
+      "target": "_voxn0BZ3EDqt3pdA0Z_YRw"
+    },
+    {
+      "id": "_Ay8JkBZ_EDqt3pdA0Z_YRw",
+      "name": "Triggering",
+      "source": "_qPJl0BZ5EDqt3pdA0Z_YRw",
+      "target": "_voxn0BZ3EDqt3pdA0Z_YRw"
+    },
+    {
+      "id": "_tyIVoBZ_EDqt3pdA0Z_YRw",
+      "name": "Triggering",
+      "source": "_H231cBZ2EDqt3pdA0Z_YRw",
+      "target": "_voxn0BZ3EDqt3pdA0Z_YRw"
+    },
+    {
+      "id": "_uPaukBZ_EDqt3pdA0Z_YRw",
+      "name": "Triggering",
+      "source": "_PgIs4BZ2EDqt3pdA0Z_YRw",
+      "target": "_voxn0BZ3EDqt3pdA0Z_YRw"
+    },
+    {
+      "id": "_uxObIBZ_EDqt3pdA0Z_YRw",
+      "name": "Triggering",
+      "source": "_kJ170BZ2EDqt3pdA0Z_YRw",
+      "target": "_voxn0BZ3EDqt3pdA0Z_YRw"
+    },
+    {
+      "id": "_MN10sBaBEDqt3pdA0Z_YRw",
+      "name": "Triggering",
+      "source": "_voxn0BZ3EDqt3pdA0Z_YRw",
+      "target": "_4rblABaAEDqt3pdA0Z_YRw"
+    }
+  ],
+  "generalizations": []
+}

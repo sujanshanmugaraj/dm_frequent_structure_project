@@ -1,0 +1,970 @@
+{
+  "model_id": "ea_570928ca",
+  "classes": [
+    {
+      "id": "9b4ec2ed",
+      "name": "Business Function"
+    },
+    {
+      "id": "c22a2f7a",
+      "name": "Business Actor"
+    },
+    {
+      "id": "55235b3c",
+      "name": "Business Role"
+    },
+    {
+      "id": "511f1259",
+      "name": "Business Interface"
+    },
+    {
+      "id": "f97ed565",
+      "name": "Business Collaboration"
+    },
+    {
+      "id": "95582d06",
+      "name": "Location"
+    },
+    {
+      "id": "e1e24dac",
+      "name": "Contract"
+    },
+    {
+      "id": "44bfc0e4",
+      "name": "Business Service"
+    },
+    {
+      "id": "968572ce",
+      "name": "Product"
+    },
+    {
+      "id": "716287bf",
+      "name": "Value"
+    },
+    {
+      "id": "23835025",
+      "name": "Business Object"
+    },
+    {
+      "id": "cadf53ec",
+      "name": "Representation"
+    },
+    {
+      "id": "41e2d8b9",
+      "name": "Meaning"
+    },
+    {
+      "id": "27eae62a",
+      "name": "Business Event"
+    },
+    {
+      "id": "4b6fbe60",
+      "name": "Business Interaction"
+    },
+    {
+      "id": "786b8226",
+      "name": "Business Process"
+    },
+    {
+      "id": "49d21c1f",
+      "name": "Student"
+    },
+    {
+      "id": "854af4c6",
+      "name": ""
+    },
+    {
+      "id": "88df8c1b",
+      "name": "User"
+    },
+    {
+      "id": "8df93f7c",
+      "name": "Business Interaction"
+    },
+    {
+      "id": "4c1a7ce2",
+      "name": "Simulate Disaster"
+    },
+    {
+      "id": "efb08a89",
+      "name": "Understand impact"
+    },
+    {
+      "id": "db2bf9a5",
+      "name": "Student"
+    },
+    {
+      "id": "0a30b213",
+      "name": "FE user"
+    },
+    {
+      "id": "17827c10",
+      "name": "Simulation"
+    },
+    {
+      "id": "972fbe87",
+      "name": "Business Interface"
+    },
+    {
+      "id": "82bd598c",
+      "name": "Business Role"
+    },
+    {
+      "id": "dfe9aabb",
+      "name": "Feature"
+    },
+    {
+      "id": "2e95f72c",
+      "name": "Zone"
+    },
+    {
+      "id": "e31e7a2e",
+      "name": "FeatureType"
+    },
+    {
+      "id": "2c239215",
+      "name": "ZoneType"
+    },
+    {
+      "id": "233ce948",
+      "name": "Informational"
+    },
+    {
+      "id": "480e8e32",
+      "name": "InformationalType"
+    },
+    {
+      "id": "b5dae02f",
+      "name": "Application Component"
+    },
+    {
+      "id": "4bc5e2e2",
+      "name": "Application Collaboration"
+    },
+    {
+      "id": "5f2b7417",
+      "name": "Application Interaction"
+    },
+    {
+      "id": "c4b03583",
+      "name": "Application Interface"
+    },
+    {
+      "id": "48e05a60",
+      "name": "Application Service"
+    },
+    {
+      "id": "654afbbf",
+      "name": "Data Object"
+    },
+    {
+      "id": "a136ce58",
+      "name": "Application Function"
+    },
+    {
+      "id": "c352494d",
+      "name": "Simulation Framework"
+    },
+    {
+      "id": "e00ecf28",
+      "name": "Web Framework"
+    },
+    {
+      "id": "9f2b1d17",
+      "name": "Application Component"
+    },
+    {
+      "id": "9a342e55",
+      "name": "Data Service"
+    },
+    {
+      "id": "f2caa345",
+      "name": "GIS Service"
+    },
+    {
+      "id": "4551ee43",
+      "name": "Browser"
+    },
+    {
+      "id": "71605523",
+      "name": "MDM"
+    },
+    {
+      "id": "713aedd7",
+      "name": "Web Framework"
+    },
+    {
+      "id": "4a48da94",
+      "name": "Data Service"
+    },
+    {
+      "id": "03f9a495",
+      "name": "GIS Service"
+    },
+    {
+      "id": "989bdc0a",
+      "name": "Browser (copy)"
+    },
+    {
+      "id": "b31addc2",
+      "name": "Simulation Framework (copy)"
+    },
+    {
+      "id": "a8a6fc41",
+      "name": "Web Framework (copy)"
+    },
+    {
+      "id": "c706936b",
+      "name": "Data Service (copy)"
+    },
+    {
+      "id": "e77de4b9",
+      "name": "Embedded Mapping"
+    },
+    {
+      "id": "91edcc35",
+      "name": "Upstream Data"
+    },
+    {
+      "id": "af5c04fd",
+      "name": "GIS"
+    },
+    {
+      "id": "a911a89f",
+      "name": "Embedded mapping"
+    },
+    {
+      "id": "dee12d3a",
+      "name": "Android"
+    },
+    {
+      "id": "50981187",
+      "name": "iOS"
+    },
+    {
+      "id": "8b127e88",
+      "name": "MDM (copy)"
+    },
+    {
+      "id": "a5e1a27f",
+      "name": "APNS"
+    },
+    {
+      "id": "fde8c684",
+      "name": "APNS"
+    },
+    {
+      "id": "e5fa5083",
+      "name": "Infrastructure Function"
+    },
+    {
+      "id": "20cb1e7c",
+      "name": "Artifact"
+    },
+    {
+      "id": "1f8cc6bc",
+      "name": "Communication Path"
+    },
+    {
+      "id": "7a61f46e",
+      "name": "Infrastructure Interface"
+    },
+    {
+      "id": "e5308e3f",
+      "name": "Network"
+    },
+    {
+      "id": "aa2c4dd5",
+      "name": "Device"
+    },
+    {
+      "id": "1d0b807c",
+      "name": "System Software"
+    },
+    {
+      "id": "2e37098f",
+      "name": "Node"
+    },
+    {
+      "id": "f40772ad",
+      "name": "Infrastructure Service"
+    },
+    {
+      "id": "36da0979",
+      "name": "AWS Instance - Worker 1"
+    },
+    {
+      "id": "1119c789",
+      "name": "AWS Instance - Worker 2"
+    },
+    {
+      "id": "a0d96f6e",
+      "name": "AWS Instance (copy)"
+    },
+    {
+      "id": "25f8ee0c",
+      "name": "Apple Device"
+    },
+    {
+      "id": "076f9266",
+      "name": "Nginx Pod"
+    },
+    {
+      "id": "ef6553b1",
+      "name": "PHPFPM Pod"
+    },
+    {
+      "id": "0c272e9e",
+      "name": "MariaDB Pod"
+    },
+    {
+      "id": "827cb626",
+      "name": "Pods"
+    },
+    {
+      "id": "dbe8f158",
+      "name": "AWS Instance - Master"
+    },
+    {
+      "id": "82c9ebba",
+      "name": "Kubernetes"
+    },
+    {
+      "id": "04070401",
+      "name": "Glossia Pod"
+    },
+    {
+      "id": "96a02528",
+      "name": "Simulation Pod"
+    },
+    {
+      "id": "c04c43f1",
+      "name": "Commandment Pod"
+    },
+    {
+      "id": "1e15854e",
+      "name": "Phone, Tablet, Laptop"
+    },
+    {
+      "id": "2092091f",
+      "name": "Nginx"
+    },
+    {
+      "id": "5bc5212d",
+      "name": "Laravel"
+    },
+    {
+      "id": "c12ef8ce",
+      "name": "MariaDB"
+    },
+    {
+      "id": "c3aeb439",
+      "name": "commandment-db Pod"
+    },
+    {
+      "id": "b931ec80",
+      "name": "Postgres"
+    },
+    {
+      "id": "227b7158",
+      "name": "Flask"
+    },
+    {
+      "id": "54d108d5",
+      "name": "Gunicorn"
+    },
+    {
+      "id": "1597ef6d",
+      "name": "Gunicorn"
+    },
+    {
+      "id": "1c7a38f3",
+      "name": "Sqlalchemy"
+    },
+    {
+      "id": "d4c1b2d5",
+      "name": "Flask"
+    },
+    {
+      "id": "f16ccb46",
+      "name": "Pandas"
+    },
+    {
+      "id": "9198bad8",
+      "name": "Numpy"
+    },
+    {
+      "id": "8de93007",
+      "name": "FEniCS"
+    },
+    {
+      "id": "95b2480c",
+      "name": "Python"
+    },
+    {
+      "id": "b567e8e8",
+      "name": "commandment"
+    },
+    {
+      "id": "b11c47f5",
+      "name": "Flask"
+    },
+    {
+      "id": "c569831e",
+      "name": "Gunicorn"
+    },
+    {
+      "id": "7fe59c88",
+      "name": "SqlAlchemy"
+    },
+    {
+      "id": "e7bfeab5",
+      "name": "FEniCS (copy)"
+    },
+    {
+      "id": "df1718b0",
+      "name": "Stored Open Data"
+    },
+    {
+      "id": "a38b69ac",
+      "name": "Redis Pod"
+    },
+    {
+      "id": "aaf6206f",
+      "name": "Redis"
+    },
+    {
+      "id": "8101c326",
+      "name": "Phone, Tablet, Laptop (copy)"
+    },
+    {
+      "id": "722e7f0b",
+      "name": "Android Device"
+    },
+    {
+      "id": "2aded91a",
+      "name": "commandment-api"
+    },
+    {
+      "id": "746ae0b3",
+      "name": "commandment-worker"
+    },
+    {
+      "id": "ac793b98",
+      "name": "Artisan Pod"
+    },
+    {
+      "id": "136d3a1d",
+      "name": "Laravel cron"
+    },
+    {
+      "id": "48d4eab2",
+      "name": "Laravel event subscriber"
+    },
+    {
+      "id": "3400bd27",
+      "name": "Laravel worker (copy)"
+    },
+    {
+      "id": "580eba72",
+      "name": "Laravel worker"
+    },
+    {
+      "id": "1545202c",
+      "name": "Stakeholder"
+    },
+    {
+      "id": "f3ba554d",
+      "name": "Driver"
+    },
+    {
+      "id": "e6cafd17",
+      "name": "Assessment"
+    },
+    {
+      "id": "4fbe030c",
+      "name": "Goal"
+    },
+    {
+      "id": "dbfbfd06",
+      "name": "Principle"
+    },
+    {
+      "id": "e67efe0e",
+      "name": "Requirement"
+    },
+    {
+      "id": "4548b5ef",
+      "name": "Constraint"
+    },
+    {
+      "id": "2719e649",
+      "name": "Work Package"
+    },
+    {
+      "id": "9c95bc78",
+      "name": "Deliverable"
+    },
+    {
+      "id": "f4647724",
+      "name": "Plateau"
+    },
+    {
+      "id": "e30a247b",
+      "name": "Gap"
+    }
+  ],
+  "associations": [
+    {
+      "id": "a3cc56e3",
+      "name": "Assignment",
+      "source": "49d21c1f",
+      "target": "88df8c1b"
+    },
+    {
+      "id": "80c1750e",
+      "name": "Assignment",
+      "source": "88df8c1b",
+      "target": "4c1a7ce2"
+    },
+    {
+      "id": "636ed6c0",
+      "name": "Triggering",
+      "source": "4c1a7ce2",
+      "target": "efb08a89"
+    },
+    {
+      "id": "c00efa6b",
+      "name": "Serving",
+      "source": "e00ecf28",
+      "target": "4c1a7ce2"
+    },
+    {
+      "id": "78afffc3",
+      "name": "Serving",
+      "source": "4551ee43",
+      "target": "4c1a7ce2"
+    },
+    {
+      "id": "db476397",
+      "name": "Serving",
+      "source": "713aedd7",
+      "target": "dee12d3a"
+    },
+    {
+      "id": "aeaf341c",
+      "name": "Serving",
+      "source": "e77de4b9",
+      "target": "4551ee43"
+    },
+    {
+      "id": "4bac37fe",
+      "name": "Serving",
+      "source": "a911a89f",
+      "target": "4551ee43"
+    },
+    {
+      "id": "c9b809bc",
+      "name": "Serving",
+      "source": "af5c04fd",
+      "target": "713aedd7"
+    },
+    {
+      "id": "bc1ece72",
+      "name": "Serving",
+      "source": "71605523",
+      "target": "713aedd7"
+    },
+    {
+      "id": "e14245fc",
+      "name": "Serving",
+      "source": "4a48da94",
+      "target": "713aedd7"
+    },
+    {
+      "id": "75b277bb",
+      "name": "Serving",
+      "source": "91edcc35",
+      "target": "4a48da94"
+    },
+    {
+      "id": "fb769850",
+      "name": "Association",
+      "source": "1e15854e",
+      "target": "4551ee43"
+    },
+    {
+      "id": "5bfb7e81",
+      "name": "Association",
+      "source": "82c9ebba",
+      "target": "827cb626"
+    },
+    {
+      "id": "b24c9cd0",
+      "name": "Realization",
+      "source": "5bc5212d",
+      "target": "713aedd7"
+    },
+    {
+      "id": "a7ffd37f",
+      "name": "Realization",
+      "source": "2092091f",
+      "target": "713aedd7"
+    },
+    {
+      "id": "52cb3d11",
+      "name": "Realization",
+      "source": "96a02528",
+      "target": "71605523"
+    },
+    {
+      "id": "5f800996",
+      "name": "Realization",
+      "source": "c04c43f1",
+      "target": "4a48da94"
+    },
+    {
+      "id": "44ae8490",
+      "name": "Aggregation",
+      "source": "4551ee43",
+      "target": "dee12d3a"
+    },
+    {
+      "id": "af545fca",
+      "name": "Serving",
+      "source": "713aedd7",
+      "target": "4551ee43"
+    },
+    {
+      "id": "090b3030",
+      "name": "Composition",
+      "source": "076f9266",
+      "target": "2092091f"
+    },
+    {
+      "id": "c851edb3",
+      "name": "Composition",
+      "source": "ef6553b1",
+      "target": "5bc5212d"
+    },
+    {
+      "id": "310c5d41",
+      "name": "Composition",
+      "source": "0c272e9e",
+      "target": "c12ef8ce"
+    },
+    {
+      "id": "900d32f2",
+      "name": "Flow",
+      "source": "2092091f",
+      "target": "5bc5212d"
+    },
+    {
+      "id": "254c7c9b",
+      "name": "Serving",
+      "source": "c12ef8ce",
+      "target": "5bc5212d"
+    },
+    {
+      "id": "6af53221",
+      "name": "Composition",
+      "source": "c04c43f1",
+      "target": "227b7158"
+    },
+    {
+      "id": "fdb30275",
+      "name": "Composition",
+      "source": "c04c43f1",
+      "target": "54d108d5"
+    },
+    {
+      "id": "dba873c2",
+      "name": "Composition",
+      "source": "c04c43f1",
+      "target": "1597ef6d"
+    },
+    {
+      "id": "38b1e5bb",
+      "name": "Composition",
+      "source": "c04c43f1",
+      "target": "1c7a38f3"
+    },
+    {
+      "id": "815e81da",
+      "name": "Composition",
+      "source": "96a02528",
+      "target": "9198bad8"
+    },
+    {
+      "id": "cfe41c2a",
+      "name": "Composition",
+      "source": "96a02528",
+      "target": "f16ccb46"
+    },
+    {
+      "id": "c7fda191",
+      "name": "Composition",
+      "source": "96a02528",
+      "target": "d4c1b2d5"
+    },
+    {
+      "id": "75f9583d",
+      "name": "Composition",
+      "source": "96a02528",
+      "target": "8de93007"
+    },
+    {
+      "id": "db5fe802",
+      "name": "Composition",
+      "source": "96a02528",
+      "target": "95b2480c"
+    },
+    {
+      "id": "dcc155c6",
+      "name": "Composition",
+      "source": "95b2480c",
+      "target": "d4c1b2d5"
+    },
+    {
+      "id": "f3f92268",
+      "name": "Composition",
+      "source": "95b2480c",
+      "target": "f16ccb46"
+    },
+    {
+      "id": "0bb4751b",
+      "name": "Composition",
+      "source": "95b2480c",
+      "target": "9198bad8"
+    },
+    {
+      "id": "2f852ee0",
+      "name": "Composition",
+      "source": "95b2480c",
+      "target": "8de93007"
+    },
+    {
+      "id": "81935991",
+      "name": "Composition",
+      "source": "c04c43f1",
+      "target": "b567e8e8"
+    },
+    {
+      "id": "145e4c1a",
+      "name": "Flow",
+      "source": "b931ec80",
+      "target": "7fe59c88"
+    },
+    {
+      "id": "c587496c",
+      "name": "Serving",
+      "source": "b11c47f5",
+      "target": "95b2480c"
+    },
+    {
+      "id": "51717d6d",
+      "name": "Serving",
+      "source": "b567e8e8",
+      "target": "5bc5212d"
+    },
+    {
+      "id": "b1937be6",
+      "name": "Serving",
+      "source": "95b2480c",
+      "target": "5bc5212d"
+    },
+    {
+      "id": "e480533e",
+      "name": "Serving",
+      "source": "b567e8e8",
+      "target": "95b2480c"
+    },
+    {
+      "id": "45344516",
+      "name": "Serving",
+      "source": "076f9266",
+      "target": "1e15854e"
+    },
+    {
+      "id": "651a01fa",
+      "name": "Realization",
+      "source": "c3aeb439",
+      "target": "4a48da94"
+    },
+    {
+      "id": "b2e056ac",
+      "name": "Assignment",
+      "source": "b931ec80",
+      "target": "df1718b0"
+    },
+    {
+      "id": "e96b72c6",
+      "name": "Flow",
+      "source": "713aedd7",
+      "target": "71605523"
+    },
+    {
+      "id": "6c31dc58",
+      "name": "Serving",
+      "source": "713aedd7",
+      "target": "50981187"
+    },
+    {
+      "id": "4ff094e1",
+      "name": "Flow",
+      "source": "a5e1a27f",
+      "target": "8b127e88"
+    },
+    {
+      "id": "02e3f5a5",
+      "name": "Serving",
+      "source": "fde8c684",
+      "target": "50981187"
+    },
+    {
+      "id": "f1c72457",
+      "name": "Serving",
+      "source": "50981187",
+      "target": "fde8c684"
+    },
+    {
+      "id": "2307a939",
+      "name": "Serving",
+      "source": "fde8c684",
+      "target": "71605523"
+    },
+    {
+      "id": "15565165",
+      "name": "Serving",
+      "source": "71605523",
+      "target": "fde8c684"
+    },
+    {
+      "id": "a08ebaa3",
+      "name": "Realization",
+      "source": "25f8ee0c",
+      "target": "50981187"
+    },
+    {
+      "id": "a9061a56",
+      "name": "Realization",
+      "source": "722e7f0b",
+      "target": "dee12d3a"
+    },
+    {
+      "id": "82a1f33c",
+      "name": "Realization",
+      "source": "1e15854e",
+      "target": "4551ee43"
+    },
+    {
+      "id": "123b3d17",
+      "name": "Serving",
+      "source": "746ae0b3",
+      "target": "a38b69ac"
+    },
+    {
+      "id": "d14fb9b2",
+      "name": "Serving",
+      "source": "5bc5212d",
+      "target": "a38b69ac"
+    },
+    {
+      "id": "085ed130",
+      "name": "Serving",
+      "source": "5bc5212d",
+      "target": "c04c43f1"
+    },
+    {
+      "id": "fc14ba78",
+      "name": "Serving",
+      "source": "b567e8e8",
+      "target": "a38b69ac"
+    },
+    {
+      "id": "0f2e2a78",
+      "name": "Triggering",
+      "source": "a38b69ac",
+      "target": "48d4eab2"
+    },
+    {
+      "id": "4f0d21a1",
+      "name": "Triggering",
+      "source": "5bc5212d",
+      "target": "2aded91a"
+    },
+    {
+      "id": "7ce95eb8",
+      "name": "Realization",
+      "source": "b567e8e8",
+      "target": "71605523"
+    },
+    {
+      "id": "70739872",
+      "name": "Serving",
+      "source": "5bc5212d",
+      "target": "c12ef8ce"
+    },
+    {
+      "id": "5becb7bb",
+      "name": "Serving",
+      "source": "48d4eab2",
+      "target": "c12ef8ce"
+    },
+    {
+      "id": "c07289d2",
+      "name": "Serving",
+      "source": "136d3a1d",
+      "target": "c12ef8ce"
+    },
+    {
+      "id": "18661d9d",
+      "name": "Serving",
+      "source": "580eba72",
+      "target": "c12ef8ce"
+    },
+    {
+      "id": "0eefe3ec",
+      "name": "Serving",
+      "source": "580eba72",
+      "target": "aaf6206f"
+    },
+    {
+      "id": "bdef8192",
+      "name": "Triggering",
+      "source": "48d4eab2",
+      "target": "aaf6206f"
+    },
+    {
+      "id": "31e5e998",
+      "name": "Serving",
+      "source": "2aded91a",
+      "target": "aaf6206f"
+    },
+    {
+      "id": "9f8dea77",
+      "name": "Serving",
+      "source": "25f8ee0c",
+      "target": "b567e8e8"
+    },
+    {
+      "id": "b624d883",
+      "name": "Triggering",
+      "source": "25f8ee0c",
+      "target": "2092091f"
+    },
+    {
+      "id": "b67bd115",
+      "name": "Triggering",
+      "source": "722e7f0b",
+      "target": "2092091f"
+    },
+    {
+      "id": "6fd9fdee",
+      "name": "Triggering",
+      "source": "1e15854e",
+      "target": "2092091f"
+    }
+  ],
+  "generalizations": []
+}

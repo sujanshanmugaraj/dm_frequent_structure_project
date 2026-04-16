@@ -1,0 +1,164 @@
+{
+  "model_id": "ea__jYI1EBeYEeqDmNBP3mfLQg",
+  "classes": [
+    {
+      "id": "_7RS-EB1VEDWs7MtDTwV3WQ",
+      "name": "SYSTEM LOGIN "
+    },
+    {
+      "id": "_EAQSQB1WEDWs7MtDTwV3WQ",
+      "name": "CUSTOMER DATABASE"
+    },
+    {
+      "id": "_mW39IB1WEDWs7MtDTwV3WQ",
+      "name": "CUSTOMERS"
+    },
+    {
+      "id": "_tzBloB1WEDWs7MtDTwV3WQ",
+      "name": "FEEDBACK"
+    },
+    {
+      "id": "_55lHwB1WEDWs7MtDTwV3WQ",
+      "name": "CHECK LOCATION"
+    },
+    {
+      "id": "_HTu_wB1XEDWs7MtDTwV3WQ",
+      "name": "SHOW THE NEAR BY TEXI"
+    },
+    {
+      "id": "_Tp5EIB1XEDWs7MtDTwV3WQ",
+      "name": "BOOKING INFORMATION "
+    },
+    {
+      "id": "_bmZAoB1XEDWs7MtDTwV3WQ",
+      "name": "VEHICLES "
+    },
+    {
+      "id": "_9Js_QB1XEDWs7MtDTwV3WQ",
+      "name": "KEEP TRACKING"
+    },
+    {
+      "id": "_HetEMB1YEDWs7MtDTwV3WQ",
+      "name": "GENERATE REPORTS"
+    },
+    {
+      "id": "_TVfsAB1YEDWs7MtDTwV3WQ",
+      "name": "MANAGER"
+    },
+    {
+      "id": "_30MLwfnGEDexdfP66z2P2w",
+      "name": "Russel"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_ZNaMgB1WEDWs7MtDTwV3WQ",
+      "name": "Flow",
+      "source": "_EAQSQB1WEDWs7MtDTwV3WQ",
+      "target": "_7RS-EB1VEDWs7MtDTwV3WQ"
+    },
+    {
+      "id": "_zC48wR1WEDWs7MtDTwV3WQ",
+      "name": "Flow",
+      "source": "_mW39IB1WEDWs7MtDTwV3WQ",
+      "target": "_tzBloB1WEDWs7MtDTwV3WQ"
+    },
+    {
+      "id": "_DOaJIB1XEDWs7MtDTwV3WQ",
+      "name": "Flow",
+      "source": "_mW39IB1WEDWs7MtDTwV3WQ",
+      "target": "_55lHwB1WEDWs7MtDTwV3WQ"
+    },
+    {
+      "id": "_O34tsB1XEDWs7MtDTwV3WQ",
+      "name": "Flow",
+      "source": "_HTu_wB1XEDWs7MtDTwV3WQ",
+      "target": "_55lHwB1WEDWs7MtDTwV3WQ"
+    },
+    {
+      "id": "_i4Iv8B1XEDWs7MtDTwV3WQ",
+      "name": "Flow",
+      "source": "_bmZAoB1XEDWs7MtDTwV3WQ",
+      "target": "_Tp5EIB1XEDWs7MtDTwV3WQ"
+    },
+    {
+      "id": "_qmSucB1XEDWs7MtDTwV3WQ",
+      "name": "Flow",
+      "source": "_7RS-EB1VEDWs7MtDTwV3WQ",
+      "target": "_mW39IB1WEDWs7MtDTwV3WQ"
+    },
+    {
+      "id": "_r1eeYB1XEDWs7MtDTwV3WQ",
+      "name": "Flow",
+      "source": "_mW39IB1WEDWs7MtDTwV3WQ",
+      "target": "_HTu_wB1XEDWs7MtDTwV3WQ"
+    },
+    {
+      "id": "_wxNYkB1XEDWs7MtDTwV3WQ",
+      "name": "Flow",
+      "source": "_HTu_wB1XEDWs7MtDTwV3WQ",
+      "target": "_Tp5EIB1XEDWs7MtDTwV3WQ"
+    },
+    {
+      "id": "_0V0u0B1XEDWs7MtDTwV3WQ",
+      "name": "Flow",
+      "source": "_7RS-EB1VEDWs7MtDTwV3WQ",
+      "target": "_EAQSQB1WEDWs7MtDTwV3WQ"
+    },
+    {
+      "id": "_1XUBAB1XEDWs7MtDTwV3WQ",
+      "name": "Flow",
+      "source": "_EAQSQB1WEDWs7MtDTwV3WQ",
+      "target": "_tzBloB1WEDWs7MtDTwV3WQ"
+    },
+    {
+      "id": "_21VeMB1XEDWs7MtDTwV3WQ",
+      "name": "Flow",
+      "source": "_tzBloB1WEDWs7MtDTwV3WQ",
+      "target": "_55lHwB1WEDWs7MtDTwV3WQ"
+    },
+    {
+      "id": "_5mVmMB1XEDWs7MtDTwV3WQ",
+      "name": "Flow",
+      "source": "_55lHwB1WEDWs7MtDTwV3WQ",
+      "target": "_bmZAoB1XEDWs7MtDTwV3WQ"
+    },
+    {
+      "id": "_CoT9AB1YEDWs7MtDTwV3WQ",
+      "name": "Flow",
+      "source": "_Tp5EIB1XEDWs7MtDTwV3WQ",
+      "target": "_9Js_QB1XEDWs7MtDTwV3WQ"
+    },
+    {
+      "id": "_D97FEB1YEDWs7MtDTwV3WQ",
+      "name": "Flow",
+      "source": "_bmZAoB1XEDWs7MtDTwV3WQ",
+      "target": "_9Js_QB1XEDWs7MtDTwV3WQ"
+    },
+    {
+      "id": "_Qf9CQB1YEDWs7MtDTwV3WQ",
+      "name": "Flow",
+      "source": "_HetEMB1YEDWs7MtDTwV3WQ",
+      "target": "_mW39IB1WEDWs7MtDTwV3WQ"
+    },
+    {
+      "id": "_V75GgB1YEDWs7MtDTwV3WQ",
+      "name": "Flow",
+      "source": "_TVfsAB1YEDWs7MtDTwV3WQ",
+      "target": "_HetEMB1YEDWs7MtDTwV3WQ"
+    },
+    {
+      "id": "_YsgM8R1YEDWs7MtDTwV3WQ",
+      "name": "Flow",
+      "source": "_TVfsAB1YEDWs7MtDTwV3WQ",
+      "target": "_9Js_QB1XEDWs7MtDTwV3WQ"
+    },
+    {
+      "id": "_d_CdkB1YEDWs7MtDTwV3WQ",
+      "name": "Flow",
+      "source": "_TVfsAB1YEDWs7MtDTwV3WQ",
+      "target": "_EAQSQB1WEDWs7MtDTwV3WQ"
+    }
+  ],
+  "generalizations": []
+}

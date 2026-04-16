@@ -1,0 +1,186 @@
+{
+  "model_id": "ea_4e77bd07-7806-4936-beec-3b2b9c8bc5a6",
+  "classes": [
+    {
+      "id": "272c91e0-acfe-44b4-8ad0-30bbcb54a377",
+      "name": "Data Consumer"
+    },
+    {
+      "id": "2b7419e9-1975-44a9-96c7-462e70eb083b",
+      "name": "Cross-Border Evidence Access"
+    },
+    {
+      "id": "e50ab1b7-261d-477b-9d56-ac9cabc5c5da",
+      "name": "Cross-Border Procedure Provision"
+    },
+    {
+      "id": "f6dabef4-3b46-46db-a5db-d98ea35869d9",
+      "name": "Cross-Border Event Processing"
+    },
+    {
+      "id": "b633abda-32f7-4819-980e-ae598e2de8b3",
+      "name": "Service Delivery"
+    },
+    {
+      "id": "aef0cdf2-e149-4bd4-b7e4-83ba38ffffc5",
+      "name": "Data Provider"
+    },
+    {
+      "id": "58ee025f-196c-4206-b791-731f638e6200",
+      "name": "Evidence Management"
+    },
+    {
+      "id": "485ffabf-4003-4ad1-aa57-5dbc93c8b036",
+      "name": "Cross-Border Evidence Provision"
+    },
+    {
+      "id": "18abac1a-623e-49a8-891a-0cef6034b206",
+      "name": "Evidence Notification"
+    },
+    {
+      "id": "46743541-29ae-4169-bd71-14807dfeb433",
+      "name": "Data Register Management"
+    },
+    {
+      "id": "fcc06357-e6f1-4d44-aba8-7d21897a5db0",
+      "name": "Deputy Data Subject"
+    },
+    {
+      "id": "6bc28e1f-e40a-4223-9493-c01f97f96ae2",
+      "name": "DAE Governor"
+    },
+    {
+      "id": "2e8fa54a-e937-438b-9e1e-0a2ad61187ad",
+      "name": "Data Governance"
+    },
+    {
+      "id": "c962eefc-b125-4046-8443-57479c089805",
+      "name": "Data Subject"
+    },
+    {
+      "id": "60b8d7f2-1a65-45be-a683-a5ac51a7b942",
+      "name": "Authoritative Data Source"
+    },
+    {
+      "id": "fe58ec82-cce4-4f8c-8088-c3168c663573",
+      "name": "Data"
+    }
+  ],
+  "associations": [
+    {
+      "id": "900a0efb-f245-4db6-bb90-9ee96882f2a3",
+      "name": "Assignment",
+      "source": "aef0cdf2-e149-4bd4-b7e4-83ba38ffffc5",
+      "target": "46743541-29ae-4169-bd71-14807dfeb433"
+    },
+    {
+      "id": "9e60b2f6-68ab-4d1c-a77b-56d1b5c73a18",
+      "name": "Assignment",
+      "source": "aef0cdf2-e149-4bd4-b7e4-83ba38ffffc5",
+      "target": "485ffabf-4003-4ad1-aa57-5dbc93c8b036"
+    },
+    {
+      "id": "a8a15160-8cd3-4671-9651-81bf74317dba",
+      "name": "Flow",
+      "source": "2b7419e9-1975-44a9-96c7-462e70eb083b",
+      "target": "2e8fa54a-e937-438b-9e1e-0a2ad61187ad"
+    },
+    {
+      "id": "3e102c93-9b09-489f-8faa-4ffe386ad7e1",
+      "name": "Flow",
+      "source": "2b7419e9-1975-44a9-96c7-462e70eb083b",
+      "target": "485ffabf-4003-4ad1-aa57-5dbc93c8b036"
+    },
+    {
+      "id": "6feadbe5-12d7-4a1c-afff-d528c15e491e",
+      "name": "Flow",
+      "source": "e50ab1b7-261d-477b-9d56-ac9cabc5c5da",
+      "target": "2b7419e9-1975-44a9-96c7-462e70eb083b"
+    },
+    {
+      "id": "eef24f53-dacc-4e57-9240-0894cf61cc7e",
+      "name": "Assignment",
+      "source": "272c91e0-acfe-44b4-8ad0-30bbcb54a377",
+      "target": "2b7419e9-1975-44a9-96c7-462e70eb083b"
+    },
+    {
+      "id": "2a8d9367-b061-4656-b0c3-daa4a9f2f0f8",
+      "name": "Flow",
+      "source": "485ffabf-4003-4ad1-aa57-5dbc93c8b036",
+      "target": "2e8fa54a-e937-438b-9e1e-0a2ad61187ad"
+    },
+    {
+      "id": "7c669cc0-ebf2-47cd-b6be-96edb46eac87",
+      "name": "Flow",
+      "source": "18abac1a-623e-49a8-891a-0cef6034b206",
+      "target": "f6dabef4-3b46-46db-a5db-d98ea35869d9"
+    },
+    {
+      "id": "1d5dad2b-d999-4c68-8672-c3f9c891cfca",
+      "name": "Flow",
+      "source": "485ffabf-4003-4ad1-aa57-5dbc93c8b036",
+      "target": "2b7419e9-1975-44a9-96c7-462e70eb083b"
+    },
+    {
+      "id": "6ac6b977-6cd1-4acb-824d-83335d3467af",
+      "name": "Assignment",
+      "source": "272c91e0-acfe-44b4-8ad0-30bbcb54a377",
+      "target": "f6dabef4-3b46-46db-a5db-d98ea35869d9"
+    },
+    {
+      "id": "e2a18d0c-86d9-4026-be08-c96ddad34e9f",
+      "name": "Assignment",
+      "source": "aef0cdf2-e149-4bd4-b7e4-83ba38ffffc5",
+      "target": "58ee025f-196c-4206-b791-731f638e6200"
+    },
+    {
+      "id": "ae9199ad-b3a0-4182-be8d-8b178b7c50b9",
+      "name": "Flow",
+      "source": "2b7419e9-1975-44a9-96c7-462e70eb083b",
+      "target": "b633abda-32f7-4819-980e-ae598e2de8b3"
+    },
+    {
+      "id": "540d6774-3214-47f6-bd9d-d2c074c3fe61",
+      "name": "Assignment",
+      "source": "6bc28e1f-e40a-4223-9493-c01f97f96ae2",
+      "target": "2e8fa54a-e937-438b-9e1e-0a2ad61187ad"
+    },
+    {
+      "id": "f5f91ac1-fd83-4933-8e95-5705c2b894dd",
+      "name": "Flow",
+      "source": "fcc06357-e6f1-4d44-aba8-7d21897a5db0",
+      "target": "e50ab1b7-261d-477b-9d56-ac9cabc5c5da"
+    },
+    {
+      "id": "d4bb9c90-1baf-450e-8577-a5e985512fca",
+      "name": "Assignment",
+      "source": "272c91e0-acfe-44b4-8ad0-30bbcb54a377",
+      "target": "b633abda-32f7-4819-980e-ae598e2de8b3"
+    },
+    {
+      "id": "ee2a9e40-3c0b-445e-a995-4776cf49a63b",
+      "name": "Flow",
+      "source": "fcc06357-e6f1-4d44-aba8-7d21897a5db0",
+      "target": "58ee025f-196c-4206-b791-731f638e6200"
+    },
+    {
+      "id": "85e3bbba-a2f8-4c8e-b3b4-75cc6118c622",
+      "name": "Assignment",
+      "source": "272c91e0-acfe-44b4-8ad0-30bbcb54a377",
+      "target": "e50ab1b7-261d-477b-9d56-ac9cabc5c5da"
+    },
+    {
+      "id": "e521ffa1-bb2a-4900-acac-de9dea432568",
+      "name": "Serving",
+      "source": "aef0cdf2-e149-4bd4-b7e4-83ba38ffffc5",
+      "target": "272c91e0-acfe-44b4-8ad0-30bbcb54a377"
+    },
+    {
+      "id": "5bf922a4-7e02-41db-89c5-52a9a61f2225",
+      "name": "Serving",
+      "source": "fcc06357-e6f1-4d44-aba8-7d21897a5db0",
+      "target": "c962eefc-b125-4046-8443-57479c089805"
+    }
+  ],
+  "generalizations": []
+}

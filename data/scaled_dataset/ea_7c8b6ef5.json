@@ -1,0 +1,352 @@
+{
+  "model_id": "ea_7c8b6ef5",
+  "classes": [
+    {
+      "id": "5ffa87e3",
+      "name": "Accept Damage Claim"
+    },
+    {
+      "id": "b1a6f360",
+      "name": "Business Actor"
+    },
+    {
+      "id": "047289a4",
+      "name": "Business Actor"
+    },
+    {
+      "id": "f973e5a9",
+      "name": "Business Event"
+    },
+    {
+      "id": "4088302f",
+      "name": "Business Interaction"
+    },
+    {
+      "id": "7a77302a",
+      "name": "Business Interface"
+    },
+    {
+      "id": "978b0757",
+      "name": "Business Object"
+    },
+    {
+      "id": "f521a19b",
+      "name": "Business Process"
+    },
+    {
+      "id": "76667cd5",
+      "name": "Business Role"
+    },
+    {
+      "id": "2c159f6f",
+      "name": "Business Role"
+    },
+    {
+      "id": "8f115367",
+      "name": "Business Service"
+    },
+    {
+      "id": "6225c05d",
+      "name": "Customer Info"
+    },
+    {
+      "id": "f120cbd4",
+      "name": "Damage Claim"
+    },
+    {
+      "id": "b13b4aa8",
+      "name": "Damage Occured"
+    },
+    {
+      "id": "da624149",
+      "name": "Evaluate Damage Claim"
+    },
+    {
+      "id": "e503c599",
+      "name": "Insurrance Policy"
+    },
+    {
+      "id": "a1ac18dd",
+      "name": "Meaning"
+    },
+    {
+      "id": "7b0d47a8",
+      "name": "Pay"
+    },
+    {
+      "id": "2ea88bdb",
+      "name": "Register Damage"
+    },
+    {
+      "id": "0fa23d54",
+      "name": "Value"
+    },
+    {
+      "id": "af2be141",
+      "name": "Data Object"
+    },
+    {
+      "id": "f6efb5b0",
+      "name": "Application Service"
+    },
+    {
+      "id": "e221080d",
+      "name": "Application Function"
+    },
+    {
+      "id": "cabbe968",
+      "name": "Application Component"
+    },
+    {
+      "id": "ccf774c6",
+      "name": "Application Interface"
+    },
+    {
+      "id": "2fadd6ff",
+      "name": "Application Component"
+    },
+    {
+      "id": "6a22992d",
+      "name": "Artifact"
+    },
+    {
+      "id": "76485697",
+      "name": "System Software"
+    },
+    {
+      "id": "7ce23f84",
+      "name": "Infrastructure Service"
+    },
+    {
+      "id": "8894926b",
+      "name": "Device"
+    },
+    {
+      "id": "566c8c20",
+      "name": "Infrastructure Interface"
+    },
+    {
+      "id": "f9b85f33",
+      "name": "Network"
+    }
+  ],
+  "associations": [
+    {
+      "id": "81cc6304",
+      "name": "Association",
+      "source": "a1ac18dd",
+      "target": "978b0757"
+    },
+    {
+      "id": "b881531a",
+      "name": "Access",
+      "source": "f521a19b",
+      "target": "978b0757"
+    },
+    {
+      "id": "3065d35b",
+      "name": "Triggering",
+      "source": "f973e5a9",
+      "target": "f521a19b"
+    },
+    {
+      "id": "e82ad18d",
+      "name": "Realization",
+      "source": "f521a19b",
+      "target": "8f115367"
+    },
+    {
+      "id": "01277c08",
+      "name": "Association",
+      "source": "0fa23d54",
+      "target": "8f115367"
+    },
+    {
+      "id": "2205942a",
+      "name": "Assignment",
+      "source": "76667cd5",
+      "target": "f521a19b"
+    },
+    {
+      "id": "c61cb31e",
+      "name": "Assignment",
+      "source": "b1a6f360",
+      "target": "76667cd5"
+    },
+    {
+      "id": "53bb4584",
+      "name": "Realization",
+      "source": "af2be141",
+      "target": "978b0757"
+    },
+    {
+      "id": "2cba84bf",
+      "name": "Access",
+      "source": "e221080d",
+      "target": "af2be141"
+    },
+    {
+      "id": "77efc425",
+      "name": "Serving",
+      "source": "f6efb5b0",
+      "target": "f521a19b"
+    },
+    {
+      "id": "3358aa97",
+      "name": "Realization",
+      "source": "e221080d",
+      "target": "f6efb5b0"
+    },
+    {
+      "id": "ce219228",
+      "name": "Assignment",
+      "source": "7a77302a",
+      "target": "8f115367"
+    },
+    {
+      "id": "430c73f1",
+      "name": "Assignment",
+      "source": "ccf774c6",
+      "target": "f6efb5b0"
+    },
+    {
+      "id": "bc6c10ea",
+      "name": "Association",
+      "source": "76667cd5",
+      "target": "ccf774c6"
+    },
+    {
+      "id": "ac9b59e9",
+      "name": "Realization",
+      "source": "6a22992d",
+      "target": "af2be141"
+    },
+    {
+      "id": "49fb4455",
+      "name": "Association",
+      "source": "f9b85f33",
+      "target": "8894926b"
+    },
+    {
+      "id": "f217ed27",
+      "name": "Association",
+      "source": "cabbe968",
+      "target": "566c8c20"
+    },
+    {
+      "id": "a9d13b68",
+      "name": "Assignment",
+      "source": "cabbe968",
+      "target": "e221080d"
+    },
+    {
+      "id": "d0a196ee",
+      "name": "Serving",
+      "source": "7ce23f84",
+      "target": "e221080d"
+    },
+    {
+      "id": "a585a87f",
+      "name": "Realization",
+      "source": "76485697",
+      "target": "7ce23f84"
+    },
+    {
+      "id": "b1417f70",
+      "name": "Assignment",
+      "source": "8894926b",
+      "target": "76485697"
+    },
+    {
+      "id": "cdc7084f",
+      "name": "Assignment",
+      "source": "76485697",
+      "target": "6a22992d"
+    },
+    {
+      "id": "2eaa7de9",
+      "name": "Composition",
+      "source": "76667cd5",
+      "target": "7a77302a"
+    },
+    {
+      "id": "54604954",
+      "name": "Composition",
+      "source": "cabbe968",
+      "target": "ccf774c6"
+    },
+    {
+      "id": "53cc93b6",
+      "name": "Composition",
+      "source": "8894926b",
+      "target": "566c8c20"
+    },
+    {
+      "id": "51b57aa8",
+      "name": "Triggering",
+      "source": "b13b4aa8",
+      "target": "2ea88bdb"
+    },
+    {
+      "id": "ac4e89ed",
+      "name": "Triggering",
+      "source": "2ea88bdb",
+      "target": "5ffa87e3"
+    },
+    {
+      "id": "431d197c",
+      "name": "Triggering",
+      "source": "5ffa87e3",
+      "target": "da624149"
+    },
+    {
+      "id": "db0be9c6",
+      "name": "Triggering",
+      "source": "da624149",
+      "target": "7b0d47a8"
+    },
+    {
+      "id": "4aeec17b",
+      "name": "Access",
+      "source": "2ea88bdb",
+      "target": "f120cbd4"
+    },
+    {
+      "id": "34857074",
+      "name": "Access",
+      "source": "5ffa87e3",
+      "target": "f120cbd4"
+    },
+    {
+      "id": "a9079f8d",
+      "name": "Access",
+      "source": "da624149",
+      "target": "f120cbd4"
+    },
+    {
+      "id": "e57c9fe2",
+      "name": "Access",
+      "source": "2ea88bdb",
+      "target": "6225c05d"
+    },
+    {
+      "id": "088bc1c5",
+      "name": "Access",
+      "source": "5ffa87e3",
+      "target": "6225c05d"
+    },
+    {
+      "id": "d89a0149",
+      "name": "Access",
+      "source": "7b0d47a8",
+      "target": "6225c05d"
+    },
+    {
+      "id": "a8303ab9",
+      "name": "Access",
+      "source": "5ffa87e3",
+      "target": "e503c599"
+    }
+  ],
+  "generalizations": []
+}

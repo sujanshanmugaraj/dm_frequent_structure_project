@@ -1,0 +1,106 @@
+{
+  "id": "model_12_banking",
+  "domain": "banking",
+  "quality": "good",
+  "classes": [
+    {
+      "id": "c1",
+      "name": "Account",
+      "stereotype": "Class"
+    },
+    {
+      "id": "c2",
+      "name": "SavingsAccount",
+      "stereotype": "Class"
+    },
+    {
+      "id": "c3",
+      "name": "CheckingAccount",
+      "stereotype": "Class"
+    },
+    {
+      "id": "c4",
+      "name": "Customer",
+      "stereotype": "Class"
+    },
+    {
+      "id": "c5",
+      "name": "Transaction",
+      "stereotype": "Class"
+    },
+    {
+      "id": "c6",
+      "name": "Branch",
+      "stereotype": "Class"
+    },
+    {
+      "id": "c7",
+      "name": "Loan",
+      "stereotype": "Class"
+    },
+    {
+      "id": "c8",
+      "name": "Card",
+      "stereotype": "Class"
+    },
+    {
+      "id": "c9",
+      "name": "Employee",
+      "stereotype": "Class"
+    }
+  ],
+  "associations": [
+    {
+      "id": "a1",
+      "name": "owns",
+      "source": "c4",
+      "target": "c1",
+      "sourceCardinality": "1",
+      "targetCardinality": "*"
+    },
+    {
+      "id": "a2",
+      "name": "records",
+      "source": "c1",
+      "target": "c5",
+      "sourceCardinality": "1",
+      "targetCardinality": "*"
+    },
+    {
+      "id": "a3",
+      "name": "manages",
+      "source": "c6",
+      "target": "c1",
+      "sourceCardinality": "1",
+      "targetCardinality": "*"
+    },
+    {
+      "id": "a4",
+      "name": "applies",
+      "source": "c4",
+      "target": "c7",
+      "sourceCardinality": "1",
+      "targetCardinality": "*"
+    },
+    {
+      "id": "a5",
+      "name": "employs",
+      "source": "c6",
+      "target": "c9",
+      "sourceCardinality": "1",
+      "targetCardinality": "*"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "g1",
+      "general": "c1",
+      "specific": "c2"
+    },
+    {
+      "id": "g2",
+      "general": "c1",
+      "specific": "c3"
+    }
+  ]
+}

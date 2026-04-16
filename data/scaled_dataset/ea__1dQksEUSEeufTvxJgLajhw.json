@@ -1,0 +1,132 @@
+{
+  "model_id": "ea__1dQksEUSEeufTvxJgLajhw",
+  "classes": [
+    {
+      "id": "_C08gwCdBEDmCHdCPXos9Ug",
+      "name": "Suse Linux 15 (host)"
+    },
+    {
+      "id": "__PZ9cCdAEDmCHdCPXos9Ug",
+      "name": "Windows 7 x64"
+    },
+    {
+      "id": "_UCyFwCdBEDmCHdCPXos9Ug",
+      "name": "WDM"
+    },
+    {
+      "id": "_XYD_gCdBEDmCHdCPXos9Ug",
+      "name": "Genie-2000"
+    },
+    {
+      "id": "_psfZICdBEDmCHdCPXos9Ug",
+      "name": "SGL-Canberra-driver"
+    },
+    {
+      "id": "__Y9soCdBEDmCHdCPXos9Ug",
+      "name": "SGL-102-core"
+    },
+    {
+      "id": "_yfiGoCdCEDmCHdCPXos9Ug",
+      "name": "SQLite"
+    },
+    {
+      "id": "_4SXn8CdCEDmCHdCPXos9Ug",
+      "name": "\u041a\u043e\u043c\u043c\u0443\u043d\u0438\u043a\u0430\u0446\u0438\u043e\u043d\u043d\u044b\u0439 \u043c\u043e\u0434\u0443\u043b\u044c (ModBus, \u043e\u0431\u0440\u0430\u0449\u0435\u043d\u0438\u0435 \u043a SGL-Canberra-driver, \u0440\u0430\u0431\u043e\u0442\u0430 \u0441 WAGO \u0438 \u0442.\u043f.)"
+    },
+    {
+      "id": "_GdoMwCdDEDmCHdCPXos9Ug",
+      "name": "\u041c\u043e\u0434\u0443\u043b\u044c \u0431\u0438\u0437\u043d\u0435\u0441-\u043b\u043e\u0433\u0438\u043a\u0438 (\u0440\u0435\u0430\u043b\u0438\u0437\u0430\u0446\u0438\u044f \u0440\u0435\u0436\u0438\u043c\u043e\u0432 \u0440\u0430\u0431\u043e\u0442\u044b)"
+    },
+    {
+      "id": "_QpEGACdDEDmCHdCPXos9Ug",
+      "name": "LibSpectrum"
+    },
+    {
+      "id": "_AIUtACdCEDmCHdCPXos9Ug",
+      "name": "SGL-102-GUI"
+    },
+    {
+      "id": "_tRTuQCdCEDmCHdCPXos9Ug",
+      "name": "Database (archive data)"
+    },
+    {
+      "id": "_Yq1kECdDEDmCHdCPXos9Ug",
+      "name": "\u0421\u043f\u0435\u043a\u0442\u0440\u043e\u043c\u0435\u0442\u0440\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u0444\u0443\u043d\u043a\u0446\u0438\u0438"
+    },
+    {
+      "id": "_d-AG0CdDEDmCHdCPXos9Ug",
+      "name": "\u041c\u0430\u0442\u0435\u043c\u0430\u0442\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u0444\u0443\u043d\u043a\u0446\u0438\u0438"
+    },
+    {
+      "id": "_0yy_MCdBEDmCHdCPXos9Ug",
+      "name": "LYNX"
+    },
+    {
+      "id": "_5uZ9kCdBEDmCHdCPXos9Ug",
+      "name": "GC3018"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_aRUEkCdBEDmCHdCPXos9Ug",
+      "name": "Association",
+      "source": "_XYD_gCdBEDmCHdCPXos9Ug",
+      "target": "_UCyFwCdBEDmCHdCPXos9Ug"
+    },
+    {
+      "id": "_xYnXUCdBEDmCHdCPXos9Ug",
+      "name": "Association",
+      "source": "_UCyFwCdBEDmCHdCPXos9Ug",
+      "target": "_psfZICdBEDmCHdCPXos9Ug"
+    },
+    {
+      "id": "_9XS6YCdCEDmCHdCPXos9Ug",
+      "name": "Association",
+      "source": "_psfZICdBEDmCHdCPXos9Ug",
+      "target": "_4SXn8CdCEDmCHdCPXos9Ug"
+    },
+    {
+      "id": "_NYK9ACdDEDmCHdCPXos9Ug",
+      "name": "Association",
+      "source": "_GdoMwCdDEDmCHdCPXos9Ug",
+      "target": "_yfiGoCdCEDmCHdCPXos9Ug"
+    },
+    {
+      "id": "_OISyYCdDEDmCHdCPXos9Ug",
+      "name": "Association",
+      "source": "_GdoMwCdDEDmCHdCPXos9Ug",
+      "target": "_4SXn8CdCEDmCHdCPXos9Ug"
+    },
+    {
+      "id": "_ix1CMCdDEDmCHdCPXos9Ug",
+      "name": "Association",
+      "source": "_GdoMwCdDEDmCHdCPXos9Ug",
+      "target": "_QpEGACdDEDmCHdCPXos9Ug"
+    },
+    {
+      "id": "_GWQ18CdCEDmCHdCPXos9Ug",
+      "name": "Association",
+      "source": "__Y9soCdBEDmCHdCPXos9Ug",
+      "target": "_AIUtACdCEDmCHdCPXos9Ug"
+    },
+    {
+      "id": "_hyyAACdDEDmCHdCPXos9Ug",
+      "name": "Association",
+      "source": "_Yq1kECdDEDmCHdCPXos9Ug",
+      "target": "_d-AG0CdDEDmCHdCPXos9Ug"
+    },
+    {
+      "id": "_2hNo0CdBEDmCHdCPXos9Ug",
+      "name": "Association",
+      "source": "_0yy_MCdBEDmCHdCPXos9Ug",
+      "target": "_psfZICdBEDmCHdCPXos9Ug"
+    },
+    {
+      "id": "_7e31oCdBEDmCHdCPXos9Ug",
+      "name": "Association",
+      "source": "_5uZ9kCdBEDmCHdCPXos9Ug",
+      "target": "_0yy_MCdBEDmCHdCPXos9Ug"
+    }
+  ],
+  "generalizations": []
+}

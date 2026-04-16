@@ -79,6 +79,15 @@ class PatternVisualizer:
 
         plt.close()
 
+    def visualize_pattern(
+        self,
+        pattern: Dict[str, Any],
+        output_path: str = None,
+        show: bool = False
+    ) -> None:
+        """Alias for draw_pattern — used by the dashboard."""
+        self.draw_pattern(pattern, output_path=output_path, show=show)
+
     def visualize_top_k_patterns(
         self,
         patterns: List[Dict[str, Any]],

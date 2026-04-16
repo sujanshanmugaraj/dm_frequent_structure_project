@@ -1,0 +1,126 @@
+{
+  "model_id": "ea_id-7b8f2a6a",
+  "classes": [
+    {
+      "id": "id-20d1660e",
+      "name": "Mobile User"
+    },
+    {
+      "id": "id-74565ddf",
+      "name": "Device Manager"
+    },
+    {
+      "id": "e0c860c3",
+      "name": "Device Management Operator"
+    },
+    {
+      "id": "id-89783ecd",
+      "name": "Mobile App"
+    },
+    {
+      "id": "dd5c7b41",
+      "name": "Device Management Application"
+    },
+    {
+      "id": "ff166617",
+      "name": "Mobile Device Platform"
+    },
+    {
+      "id": "id-80a4569f",
+      "name": "Mobile Device Infrastructure"
+    },
+    {
+      "id": "a6416861",
+      "name": "World-Wide Web"
+    },
+    {
+      "id": "id-8570da7e",
+      "name": "Device Management Platform"
+    },
+    {
+      "id": "f281a35b",
+      "name": "Device Management Infrastructure"
+    }
+  ],
+  "associations": [
+    {
+      "id": "id-17deb8c3",
+      "name": "Serving",
+      "source": "ff166617",
+      "target": "id-89783ecd"
+    },
+    {
+      "id": "ed2a9baa",
+      "name": "Serving",
+      "source": "id-80a4569f",
+      "target": "ff166617"
+    },
+    {
+      "id": "id-01dfe462",
+      "name": "Serving",
+      "source": "id-89783ecd",
+      "target": "id-20d1660e"
+    },
+    {
+      "id": "id-8c06517b",
+      "name": "Serving",
+      "source": "dd5c7b41",
+      "target": "id-74565ddf"
+    },
+    {
+      "id": "id-3f0d467e",
+      "name": "Serving",
+      "source": "ff166617",
+      "target": "dd5c7b41"
+    },
+    {
+      "id": "id-5495ffff",
+      "name": "Serving",
+      "source": "id-8570da7e",
+      "target": "dd5c7b41"
+    },
+    {
+      "id": "id-0b103bc3",
+      "name": "Serving",
+      "source": "f281a35b",
+      "target": "id-8570da7e"
+    },
+    {
+      "id": "id-9f700577",
+      "name": "Association",
+      "source": "a6416861",
+      "target": "f281a35b"
+    },
+    {
+      "id": "ae253c22",
+      "name": "Association",
+      "source": "a6416861",
+      "target": "id-80a4569f"
+    },
+    {
+      "id": "id-7d38161d",
+      "name": "Association",
+      "source": "id-80a4569f",
+      "target": "dd5c7b41"
+    },
+    {
+      "id": "d56664c3",
+      "name": "Association",
+      "source": "dd5c7b41",
+      "target": "e0c860c3"
+    },
+    {
+      "id": "id-14f72de6",
+      "name": "Association",
+      "source": "e0c860c3",
+      "target": "id-74565ddf"
+    },
+    {
+      "id": "id-5c77bcfc",
+      "name": "Association",
+      "source": "id-20d1660e",
+      "target": "e0c860c3"
+    }
+  ],
+  "generalizations": []
+}

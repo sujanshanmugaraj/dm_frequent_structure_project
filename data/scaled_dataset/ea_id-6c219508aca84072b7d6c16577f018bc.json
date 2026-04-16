@@ -1,0 +1,124 @@
+{
+  "model_id": "ea_id-6c219508aca84072b7d6c16577f018bc",
+  "classes": [
+    {
+      "id": "id-2e131c6c27a34e64b9f983a63aa235db",
+      "name": "Aplikacija"
+    },
+    {
+      "id": "id-e24a9ace607843b08916a9596dfa5f43",
+      "name": "Proces 1"
+    },
+    {
+      "id": "id-f85a9ceb7c99465daa85ad9c807c563a",
+      "name": "Proces 2"
+    },
+    {
+      "id": "id-958e88e1563e4542b711a4036dd3c016",
+      "name": "Zahteva 1 1"
+    },
+    {
+      "id": "id-dfbcdf36d9554c86a7092f0b721740ce",
+      "name": "Zahteva 1 2"
+    },
+    {
+      "id": "id-9eb72406d8f14f349c9d1f77478ed570",
+      "name": "Zahteva 2 1"
+    },
+    {
+      "id": "id-28132de9e37d48438791e5486c68a9a5",
+      "name": "Zahteva 2 2"
+    },
+    {
+      "id": "id-bd896c8398c4426abeba0b84011d4532",
+      "name": "Storitev 1"
+    },
+    {
+      "id": "id-0779604402c04775acf7cc16bd59d839",
+      "name": "Storitev 2"
+    },
+    {
+      "id": "id-9ffb545bea7a46db90b0803878f95a02",
+      "name": "Storitev 3"
+    },
+    {
+      "id": "id-669998a43d05428a8196a81842e3a313",
+      "name": "Storitev 4"
+    }
+  ],
+  "associations": [
+    {
+      "id": "id-9b4b8ad5ab864f0b9840f1c42cfc302e",
+      "name": "Realization",
+      "source": "id-e24a9ace607843b08916a9596dfa5f43",
+      "target": "id-2e131c6c27a34e64b9f983a63aa235db"
+    },
+    {
+      "id": "id-05fd67062bd741e6ae56e0a157edc3a0",
+      "name": "Serving",
+      "source": "id-958e88e1563e4542b711a4036dd3c016",
+      "target": "id-e24a9ace607843b08916a9596dfa5f43"
+    },
+    {
+      "id": "id-1a27ecc819944e7494ae047c1075441b",
+      "name": "Serving",
+      "source": "id-dfbcdf36d9554c86a7092f0b721740ce",
+      "target": "id-e24a9ace607843b08916a9596dfa5f43"
+    },
+    {
+      "id": "id-85a5892bc4214e6ea20de3d338797293",
+      "name": "Serving",
+      "source": "id-28132de9e37d48438791e5486c68a9a5",
+      "target": "id-f85a9ceb7c99465daa85ad9c807c563a"
+    },
+    {
+      "id": "id-86f8e595440c4093811a256cdffd15d4",
+      "name": "Serving",
+      "source": "id-9eb72406d8f14f349c9d1f77478ed570",
+      "target": "id-f85a9ceb7c99465daa85ad9c807c563a"
+    },
+    {
+      "id": "id-1a39a533183f4da5be4fb6a0115e40d0",
+      "name": "Realization",
+      "source": "id-f85a9ceb7c99465daa85ad9c807c563a",
+      "target": "id-2e131c6c27a34e64b9f983a63aa235db"
+    },
+    {
+      "id": "id-9701a954667048668ab8551c1d3e7d8f",
+      "name": "Realization",
+      "source": "id-bd896c8398c4426abeba0b84011d4532",
+      "target": "id-958e88e1563e4542b711a4036dd3c016"
+    },
+    {
+      "id": "id-a502d91acfa94b4ab1d77a5d291c7bcb",
+      "name": "Realization",
+      "source": "id-0779604402c04775acf7cc16bd59d839",
+      "target": "id-dfbcdf36d9554c86a7092f0b721740ce"
+    },
+    {
+      "id": "id-5eedde1575164c3b8f6ea9090b954e21",
+      "name": "Realization",
+      "source": "id-0779604402c04775acf7cc16bd59d839",
+      "target": "id-9eb72406d8f14f349c9d1f77478ed570"
+    },
+    {
+      "id": "id-a015bee569054073909b3d1c8215a7f2",
+      "name": "Realization",
+      "source": "id-9ffb545bea7a46db90b0803878f95a02",
+      "target": "id-9eb72406d8f14f349c9d1f77478ed570"
+    },
+    {
+      "id": "id-377c899959a74f09bab8593775362bc0",
+      "name": "Flow",
+      "source": "id-9ffb545bea7a46db90b0803878f95a02",
+      "target": "id-669998a43d05428a8196a81842e3a313"
+    },
+    {
+      "id": "id-cacd9cb7edcd4121a380dfa663bdf10c",
+      "name": "Realization",
+      "source": "id-669998a43d05428a8196a81842e3a313",
+      "target": "id-28132de9e37d48438791e5486c68a9a5"
+    }
+  ],
+  "generalizations": []
+}

@@ -1,0 +1,372 @@
+{
+  "model_id": "ea__KFeL0LIIEeqEM7mFKilpXw",
+  "classes": [
+    {
+      "id": "_UQpIkJQ2EDiXKu-Wfz0UlA",
+      "name": "Integrierter Mobilit\u00e4tsdienst"
+    },
+    {
+      "id": "_3wN_kJQ2EDiXKu-Wfz0UlA",
+      "name": "Service muss angeboten werden"
+    },
+    {
+      "id": "__Tm4gJQ2EDiXKu-Wfz0UlA",
+      "name": "Service ist optional"
+    },
+    {
+      "id": "_LAvOAJQ3EDiXKu-Wfz0UlA",
+      "name": "Informationsportal Angebot"
+    },
+    {
+      "id": "_Ry3CEZQ3EDiXKu-Wfz0UlA",
+      "name": "Kunden- und Vertragsverwaltung"
+    },
+    {
+      "id": "_jq0iIZQ3EDiXKu-Wfz0UlA",
+      "name": "Buchungsmanager"
+    },
+    {
+      "id": "_oImVAZQ3EDiXKu-Wfz0UlA",
+      "name": "Intermodale Auskunft"
+    },
+    {
+      "id": "_toGDkJQ3EDiXKu-Wfz0UlA",
+      "name": "DRT disponieren"
+    },
+    {
+      "id": "_I5ZRkZQ4EDiXKu-Wfz0UlA",
+      "name": "Zugangsverwaltung Sharing"
+    },
+    {
+      "id": "_d7ekQJQ4EDiXKu-Wfz0UlA",
+      "name": "Auskunftsgeber"
+    },
+    {
+      "id": "_pUxXwJQ4EDiXKu-Wfz0UlA",
+      "name": "Mobilit\u00e4tsdienstleister"
+    },
+    {
+      "id": "_tK5UwZQ4EDiXKu-Wfz0UlA",
+      "name": "Mobilit\u00e4tsdienstleister Sharing"
+    },
+    {
+      "id": "_yT4n0JQ4EDiXKu-Wfz0UlA",
+      "name": "Kundenvertragspartner"
+    },
+    {
+      "id": "_6hzrgZQ4EDiXKu-Wfz0UlA",
+      "name": "Zahlungsdienstleister"
+    },
+    {
+      "id": "_7t_x0JQ4EDiXKu-Wfz0UlA",
+      "name": "Zahlungssystem"
+    },
+    {
+      "id": "_CnSk4ZQ5EDiXKu-Wfz0UlA",
+      "name": "VBB"
+    },
+    {
+      "id": "_I84N8JQ5EDiXKu-Wfz0UlA",
+      "name": "Service Privat"
+    },
+    {
+      "id": "_QT5e0JQ5EDiXKu-Wfz0UlA",
+      "name": "ViP"
+    },
+    {
+      "id": "_pLBwcJQ5EDiXKu-Wfz0UlA",
+      "name": "Initiale Buchung"
+    },
+    {
+      "id": "_tb8MAJQ5EDiXKu-Wfz0UlA",
+      "name": "Umbuchen"
+    },
+    {
+      "id": "__QZsIJQ5EDiXKu-Wfz0UlA",
+      "name": "Integration von Daten"
+    },
+    {
+      "id": "_Dk3yAZQ6EDiXKu-Wfz0UlA",
+      "name": "Geokodierung von Adressen oder POI"
+    },
+    {
+      "id": "_amVigZQ6EDiXKu-Wfz0UlA",
+      "name": "Auskunft \u00d6PNV"
+    },
+    {
+      "id": "_dg4BAZQ6EDiXKu-Wfz0UlA",
+      "name": "Auskunft IV"
+    },
+    {
+      "id": "_iJCe8ZQ6EDiXKu-Wfz0UlA",
+      "name": "Darstellung Karte / Map"
+    },
+    {
+      "id": "_oNn3kZQ6EDiXKu-Wfz0UlA",
+      "name": "Stra\u00dfennetz"
+    },
+    {
+      "id": "_qW9ioJQ6EDiXKu-Wfz0UlA",
+      "name": "Adressdaten"
+    },
+    {
+      "id": "_sxN-kZQ6EDiXKu-Wfz0UlA",
+      "name": "Soll- und Ist-Fahrplan"
+    },
+    {
+      "id": "_wz3UoZQ6EDiXKu-Wfz0UlA",
+      "name": "Aktuelle Verkehrslage"
+    },
+    {
+      "id": "_54FHIJQ6EDiXKu-Wfz0UlA",
+      "name": "Auskunftsdatenverantwortlichen"
+    },
+    {
+      "id": "_QhlqoZQ7EDiXKu-Wfz0UlA",
+      "name": "Nutzer*in"
+    },
+    {
+      "id": "_UiIH4JQ7EDiXKu-Wfz0UlA",
+      "name": "Reisende"
+    },
+    {
+      "id": "_YuW3wJQ7EDiXKu-Wfz0UlA",
+      "name": "Buchende"
+    },
+    {
+      "id": "_bHxmMZQ7EDiXKu-Wfz0UlA",
+      "name": "Zahlende"
+    },
+    {
+      "id": "_nnhEYJQ7EDiXKu-Wfz0UlA",
+      "name": "Tochter / Sohn"
+    },
+    {
+      "id": "_q-WdUJQ7EDiXKu-Wfz0UlA",
+      "name": "Mutter / Vater"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_6ZquEpQ2EDiXKu-Wfz0UlA",
+      "name": "Composition",
+      "source": "_UQpIkJQ2EDiXKu-Wfz0UlA",
+      "target": "_3wN_kJQ2EDiXKu-Wfz0UlA"
+    },
+    {
+      "id": "_AFrOoJQ3EDiXKu-Wfz0UlA",
+      "name": "Aggregation",
+      "source": "_UQpIkJQ2EDiXKu-Wfz0UlA",
+      "target": "__Tm4gJQ2EDiXKu-Wfz0UlA"
+    },
+    {
+      "id": "_NbdkAJQ3EDiXKu-Wfz0UlA",
+      "name": "Composition",
+      "source": "_UQpIkJQ2EDiXKu-Wfz0UlA",
+      "target": "_LAvOAJQ3EDiXKu-Wfz0UlA"
+    },
+    {
+      "id": "_fm9rIZQ3EDiXKu-Wfz0UlA",
+      "name": "Composition",
+      "source": "_UQpIkJQ2EDiXKu-Wfz0UlA",
+      "target": "_Ry3CEZQ3EDiXKu-Wfz0UlA"
+    },
+    {
+      "id": "_lsEoMpQ3EDiXKu-Wfz0UlA",
+      "name": "Composition",
+      "source": "_UQpIkJQ2EDiXKu-Wfz0UlA",
+      "target": "_jq0iIZQ3EDiXKu-Wfz0UlA"
+    },
+    {
+      "id": "_xbW50pQ3EDiXKu-Wfz0UlA",
+      "name": "Aggregation",
+      "source": "_UQpIkJQ2EDiXKu-Wfz0UlA",
+      "target": "_toGDkJQ3EDiXKu-Wfz0UlA"
+    },
+    {
+      "id": "_L5iBwJQ4EDiXKu-Wfz0UlA",
+      "name": "Composition",
+      "source": "_UQpIkJQ2EDiXKu-Wfz0UlA",
+      "target": "_I5ZRkZQ4EDiXKu-Wfz0UlA"
+    },
+    {
+      "id": "_m2uA8JQ4EDiXKu-Wfz0UlA",
+      "name": "Assignment",
+      "source": "_d7ekQJQ4EDiXKu-Wfz0UlA",
+      "target": "_oImVAZQ3EDiXKu-Wfz0UlA"
+    },
+    {
+      "id": "_r5c7AZQ4EDiXKu-Wfz0UlA",
+      "name": "Assignment",
+      "source": "_pUxXwJQ4EDiXKu-Wfz0UlA",
+      "target": "_toGDkJQ3EDiXKu-Wfz0UlA"
+    },
+    {
+      "id": "_vznDcJQ4EDiXKu-Wfz0UlA",
+      "name": "Assignment",
+      "source": "_tK5UwZQ4EDiXKu-Wfz0UlA",
+      "target": "_I5ZRkZQ4EDiXKu-Wfz0UlA"
+    },
+    {
+      "id": "_2Jtp4JQ4EDiXKu-Wfz0UlA",
+      "name": "Assignment",
+      "source": "_yT4n0JQ4EDiXKu-Wfz0UlA",
+      "target": "_Ry3CEZQ3EDiXKu-Wfz0UlA"
+    },
+    {
+      "id": "_-QcgcZQ4EDiXKu-Wfz0UlA",
+      "name": "Assignment",
+      "source": "_6hzrgZQ4EDiXKu-Wfz0UlA",
+      "target": "_7t_x0JQ4EDiXKu-Wfz0UlA"
+    },
+    {
+      "id": "_E4qKkZQ5EDiXKu-Wfz0UlA",
+      "name": "Assignment",
+      "source": "_CnSk4ZQ5EDiXKu-Wfz0UlA",
+      "target": "_yT4n0JQ4EDiXKu-Wfz0UlA"
+    },
+    {
+      "id": "_Gp3CcZQ5EDiXKu-Wfz0UlA",
+      "name": "Assignment",
+      "source": "_CnSk4ZQ5EDiXKu-Wfz0UlA",
+      "target": "_d7ekQJQ4EDiXKu-Wfz0UlA"
+    },
+    {
+      "id": "_M-Y7k5Q5EDiXKu-Wfz0UlA",
+      "name": "Assignment",
+      "source": "_I84N8JQ5EDiXKu-Wfz0UlA",
+      "target": "_d7ekQJQ4EDiXKu-Wfz0UlA"
+    },
+    {
+      "id": "_NyU58pQ5EDiXKu-Wfz0UlA",
+      "name": "Assignment",
+      "source": "_I84N8JQ5EDiXKu-Wfz0UlA",
+      "target": "_tK5UwZQ4EDiXKu-Wfz0UlA"
+    },
+    {
+      "id": "_R6__g5Q5EDiXKu-Wfz0UlA",
+      "name": "Assignment",
+      "source": "_QT5e0JQ5EDiXKu-Wfz0UlA",
+      "target": "_pUxXwJQ4EDiXKu-Wfz0UlA"
+    },
+    {
+      "id": "_rauiMJQ5EDiXKu-Wfz0UlA",
+      "name": "Realization",
+      "source": "_pLBwcJQ5EDiXKu-Wfz0UlA",
+      "target": "_jq0iIZQ3EDiXKu-Wfz0UlA"
+    },
+    {
+      "id": "_8mGpEpQ5EDiXKu-Wfz0UlA",
+      "name": "Composition",
+      "source": "_oImVAZQ3EDiXKu-Wfz0UlA",
+      "target": "_oImVAZQ3EDiXKu-Wfz0UlA"
+    },
+    {
+      "id": "_vDUZgpQ5EDiXKu-Wfz0UlA",
+      "name": "Realization",
+      "source": "_tb8MAJQ5EDiXKu-Wfz0UlA",
+      "target": "_jq0iIZQ3EDiXKu-Wfz0UlA"
+    },
+    {
+      "id": "_BwPysJQ6EDiXKu-Wfz0UlA",
+      "name": "Realization",
+      "source": "__QZsIJQ5EDiXKu-Wfz0UlA",
+      "target": "_oImVAZQ3EDiXKu-Wfz0UlA"
+    },
+    {
+      "id": "_EWkUsJQ6EDiXKu-Wfz0UlA",
+      "name": "Realization",
+      "source": "_Dk3yAZQ6EDiXKu-Wfz0UlA",
+      "target": "_oImVAZQ3EDiXKu-Wfz0UlA"
+    },
+    {
+      "id": "_cuMm4ZQ6EDiXKu-Wfz0UlA",
+      "name": "Realization",
+      "source": "_amVigZQ6EDiXKu-Wfz0UlA",
+      "target": "_oImVAZQ3EDiXKu-Wfz0UlA"
+    },
+    {
+      "id": "_f9J2M5Q6EDiXKu-Wfz0UlA",
+      "name": "Realization",
+      "source": "_dg4BAZQ6EDiXKu-Wfz0UlA",
+      "target": "_oImVAZQ3EDiXKu-Wfz0UlA"
+    },
+    {
+      "id": "_kbbYU5Q6EDiXKu-Wfz0UlA",
+      "name": "Realization",
+      "source": "_iJCe8ZQ6EDiXKu-Wfz0UlA",
+      "target": "_oImVAZQ3EDiXKu-Wfz0UlA"
+    },
+    {
+      "id": "_zbHqwZQ6EDiXKu-Wfz0UlA",
+      "name": "Association",
+      "source": "_oNn3kZQ6EDiXKu-Wfz0UlA",
+      "target": "__QZsIJQ5EDiXKu-Wfz0UlA"
+    },
+    {
+      "id": "_0UkbQZQ6EDiXKu-Wfz0UlA",
+      "name": "Association",
+      "source": "_qW9ioJQ6EDiXKu-Wfz0UlA",
+      "target": "__QZsIJQ5EDiXKu-Wfz0UlA"
+    },
+    {
+      "id": "_09YHs5Q6EDiXKu-Wfz0UlA",
+      "name": "Association",
+      "source": "_sxN-kZQ6EDiXKu-Wfz0UlA",
+      "target": "__QZsIJQ5EDiXKu-Wfz0UlA"
+    },
+    {
+      "id": "_1qnoMpQ6EDiXKu-Wfz0UlA",
+      "name": "Association",
+      "source": "_wz3UoZQ6EDiXKu-Wfz0UlA",
+      "target": "__QZsIJQ5EDiXKu-Wfz0UlA"
+    },
+    {
+      "id": "_869CQJQ6EDiXKu-Wfz0UlA",
+      "name": "Assignment",
+      "source": "_54FHIJQ6EDiXKu-Wfz0UlA",
+      "target": "__QZsIJQ5EDiXKu-Wfz0UlA"
+    },
+    {
+      "id": "_SV5g4ZQ7EDiXKu-Wfz0UlA",
+      "name": "Association",
+      "source": "_QhlqoZQ7EDiXKu-Wfz0UlA",
+      "target": "_UQpIkJQ2EDiXKu-Wfz0UlA"
+    },
+    {
+      "id": "_ostx4pQ7EDiXKu-Wfz0UlA",
+      "name": "Assignment",
+      "source": "_nnhEYJQ7EDiXKu-Wfz0UlA",
+      "target": "_UiIH4JQ7EDiXKu-Wfz0UlA"
+    },
+    {
+      "id": "_sqnK0ZQ7EDiXKu-Wfz0UlA",
+      "name": "Assignment",
+      "source": "_q-WdUJQ7EDiXKu-Wfz0UlA",
+      "target": "_YuW3wJQ7EDiXKu-Wfz0UlA"
+    },
+    {
+      "id": "_tQ684ZQ7EDiXKu-Wfz0UlA",
+      "name": "Assignment",
+      "source": "_q-WdUJQ7EDiXKu-Wfz0UlA",
+      "target": "_bHxmMZQ7EDiXKu-Wfz0UlA"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "_diD3UZQ7EDiXKu-Wfz0UlA",
+      "child": "_QhlqoZQ7EDiXKu-Wfz0UlA",
+      "parent": "_UiIH4JQ7EDiXKu-Wfz0UlA"
+    },
+    {
+      "id": "_exyZ0JQ7EDiXKu-Wfz0UlA",
+      "child": "_QhlqoZQ7EDiXKu-Wfz0UlA",
+      "parent": "_YuW3wJQ7EDiXKu-Wfz0UlA"
+    },
+    {
+      "id": "_g7B-QJQ7EDiXKu-Wfz0UlA",
+      "child": "_QhlqoZQ7EDiXKu-Wfz0UlA",
+      "parent": "_bHxmMZQ7EDiXKu-Wfz0UlA"
+    }
+  ]
+}

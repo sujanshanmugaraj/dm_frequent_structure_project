@@ -1,0 +1,888 @@
+{
+  "model_id": "ea_f9987c2d-3505-4c0b-af12-de68fd75bbd9",
+  "classes": [
+    {
+      "id": "c879e946-a492-40b8-8563-e38a24759c8a",
+      "name": "RFP"
+    },
+    {
+      "id": "7284d0e8-c20e-44f6-9531-c172e0e208e3",
+      "name": "Pre Sale"
+    },
+    {
+      "id": "c1fafc4b-f96c-486f-b2fd-6b4c084c7bf2",
+      "name": "\u0421\u043e\u0433\u043b\u0430\u0441\u043e\u0432\u0430\u043d\u0438\u0435 \u043a\u0440\u0438\u0442\u0435\u0440\u0438\u0435\u0432 \"\u043a\u043e\u043d\u043a\u0443\u0440\u0441\u0430\" \u043b\u0438\u0431\u043e \u0443\u0441\u043b\u043e\u0432\u0438\u0439 \u043f\u0440\u044f\u043c\u043e\u0439 \u0437\u0430\u043a\u0443\u043f\u043a\u0438"
+    },
+    {
+      "id": "1b086a13-d0ff-4519-8b31-4b15808adf82",
+      "name": "\u041f\u043e\u0441\u0442\u0443\u043f\u0438\u043b\u043e \u043e\u0431\u0440\u0430\u0449\u0435\u043d\u0438\u0435 \u043a\u043b\u0438\u0435\u043d\u0442\u0430"
+    },
+    {
+      "id": "a4ca2255-623d-46fe-b99a-c088d7fdc403",
+      "name": "\u041d\u0430\u0437\u043d\u0430\u0447\u0435\u043d \u0438\u043d\u0438\u0446\u0438\u0430\u0442\u043e\u0440 \u0434\u043e\u0433\u043e\u0432\u043e\u0440\u0430"
+    },
+    {
+      "id": "c85e2a10-8592-4626-911b-d878688f1cc0",
+      "name": "\u041f\u0430\u043a\u0435\u0442 \u0443\u0441\u043b\u0443\u0433 \u0441\u043e\u0433\u043b\u0430\u0441\u043e\u0432\u0430\u043d \u0441 \u043a\u043b\u0438\u0435\u043d\u0442\u043e\u043c"
+    },
+    {
+      "id": "6a75ab2c-b936-4e17-a401-286e027b8fa0",
+      "name": "RFQ"
+    },
+    {
+      "id": "950db2ec-d8a9-471d-98a7-bf0186554ff8",
+      "name": "\u0422\u0435\u0445 \u0442\u0440\u0435\u0431\u043e\u0432\u0430\u043d\u0438\u044f \u043f\u043e\u0434\u0433\u043e\u0442\u043e\u0432\u043b\u0435\u043d\u044b"
+    },
+    {
+      "id": "55f1e4d8-275f-4e9b-844d-4a534b92eac2",
+      "name": "\u041a\u0440\u0438\u0442\u0435\u0440\u0438\u0438 \u043e\u0442\u0431\u043e\u0440\u0430 \u043f\u043e\u0441\u0442\u0430\u0432\u0449\u0438\u043a\u043e\u0432 \u0441\u043e\u0433\u043b\u0430\u0441\u043e\u0432\u0430\u043d\u044b/\u043e\u0437\u0432\u0443\u0447\u0435\u043d\u044b"
+    },
+    {
+      "id": "ed6a2a44-90ba-4c4e-9116-dea2b1c53e01",
+      "name": "\u041a\u043e\u043d\u0444\u0438\u0433\u0443\u0440\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u0435 \u0438 \u0442\u0435\u0445 \u043f\u043e\u0434\u043a\u043b\u044e\u0447\u0435\u043d\u0438\u0435"
+    },
+    {
+      "id": "28ad621a-d517-4acf-af95-c40d3ad5bf21",
+      "name": "\u041e\u043a\u0430\u0437\u0430\u043d\u0438\u0435 \u0443\u0441\u043b\u0443\u0433 \u0441\u0432\u044f\u0437\u0438"
+    },
+    {
+      "id": "1f062682-5645-4334-bbfa-75747bd7d162",
+      "name": "\u0421\u043e\u0433\u043b\u0430\u0441\u043e\u0432\u0430\u043d\u0438\u0435 \u0438 \u0440\u0430\u0437\u0440\u0430\u0431\u043e\u0442\u043a\u0430 \u0442\u0435\u0445 \u0442\u0440\u0435\u0431\u043e\u0432\u0430\u043d\u0438\u0439 \u043d\u0430 \u043f\u043e\u0434\u043a\u043b\u044e\u0447\u0435\u043d\u0438\u0435"
+    },
+    {
+      "id": "79032678-0477-477e-8fe3-1473d58c2df2",
+      "name": "\u0420\u0430\u0437\u0440\u0430\u0431\u043e\u0442\u043a\u0430 \u0442\u0435\u0445 \u043a\u043e\u043d\u0444\u0438\u0433\u0443\u0440\u0430\u0446\u0438\u0438"
+    },
+    {
+      "id": "4b9b938b-1f53-4026-af42-579590da4b2e",
+      "name": "\u0420\u0430\u0441\u0447\u0435\u0442 \u0446\u0435\u043d\u044b \u0434\u043e\u0433\u043e\u0432\u043e\u0440\u0430/\u043a\u043e\u043d\u0442\u0440\u0430\u043a\u0442\u0430"
+    },
+    {
+      "id": "c103ee58-16e9-4e90-b31c-bc1cce633b64",
+      "name": "\u0423\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u0438\u0435 \u043f\u043e\u0440\u0442\u0444\u0435\u043b\u0435\u043c \u0437\u0430\u043a\u0430\u0437\u043e\u0432"
+    },
+    {
+      "id": "dda8fea0-065c-4d91-b8ce-f2321549595f",
+      "name": "\u0417\u0430\u043a\u043b\u044e\u0447\u0435\u043d\u0438\u0435 \u0434\u043e\u0433\u043e\u0432\u043e\u0440\u0430"
+    },
+    {
+      "id": "85de56b3-8930-426f-a2bd-33735cad4e8c",
+      "name": "\u0422\u0435\u0445\u043d\u0438\u0447\u0435\u0441\u043a\u043e\u0435 \u043f\u043e\u0434\u043a\u043b\u044e\u0447\u0435\u043d\u0438\u0435"
+    },
+    {
+      "id": "8a6e62f6-47e4-4bd8-99ac-4c39bbd8a12d",
+      "name": "\u041f\u0440\u0438\u0435\u043c\u043e\u0447\u043d\u044b\u0435 \u0438\u0441\u043f\u044b\u0442\u0430\u043d\u0438\u044f"
+    },
+    {
+      "id": "c2fb7437-ddd9-49b9-bd40-52b4f4194a26",
+      "name": "\u041f\u0440\u0438\u0435\u043c\u043a\u0430 \u0434\u043e\u0433\u043e\u0432\u043e\u0440\u0430 \u0432 \u044d\u043a\u0441\u043f\u043b\u0443\u0430\u0442\u0430\u0446\u0438\u044e"
+    },
+    {
+      "id": "a7202b1a-339f-42f4-a005-bfb18dbca8c5",
+      "name": "in\u0441ident management \u0438 \u043c\u043e\u0434\u0435\u0440\u043d\u0438\u0437\u0430\u0446\u0438\u044f"
+    },
+    {
+      "id": "de409733-0b93-4227-9fa4-08926eef6107",
+      "name": "\u041e\u0442\u043a\u043b\u044e\u0447\u0435\u043d\u0438\u0435 \u0443\u0441\u043b\u0443\u0433 \u0441\u0432\u044f\u0437\u0438"
+    },
+    {
+      "id": "f28d2103-042d-427f-92ef-d6f1bc4b7076",
+      "name": "\u0422\u0435\u0445\u043d\u0438\u0447\u0435\u0441\u043a\u043e\u0435 \u043e\u0442\u043a\u043b\u044e\u0447\u0435\u043d\u0438\u0435"
+    },
+    {
+      "id": "80d780ae-c39f-471a-beaa-ca0cddec3f16",
+      "name": "\u0410\u0434\u043c \u0437\u0430\u043a\u0440\u044b\u0442\u0438\u0435 \u0434\u043e\u0433\u043e\u0432\u043e\u0440\u0430"
+    },
+    {
+      "id": "93cfb8fe-3fed-45eb-9832-ef502cc4d7a1",
+      "name": "\u0417\u0430\u043d\u0435\u0441\u0435\u043d\u0438\u0435 \u0432 CRM"
+    },
+    {
+      "id": "3170f367-d81c-45e7-bdc4-4ab3660da3c7",
+      "name": "\u0423\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u0438\u0435\u043c \u043f\u043e\u0440\u0442\u0444\u0435\u043b\u0435\u043c \u0437\u0430\u043a\u0430\u0437\u043e\u0432 (\u0442\u0430\u0440\u0438\u0444\u0438\u043a\u0430\u0446\u0438\u044f)"
+    },
+    {
+      "id": "902affec-858e-424b-b08f-bc5f5fe8818c",
+      "name": "\u041f\u043e\u0434\u0434\u0435\u0440\u0436\u043a\u0430 \u0438 \u0433\u043e\u0442\u043e\u0432\u043d\u043e\u0441\u0442\u044c SM&O "
+    },
+    {
+      "id": "222bb557-d473-4796-b38b-0c7afa76aa82",
+      "name": "\u0423\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u0438\u0435 \u043a\u0430\u0447\u0435\u0441\u0442\u0432\u043e\u043c \u043e\u0431\u0441\u043b\u0443\u0436\u0438\u0432\u0430\u043d\u0438\u044f"
+    },
+    {
+      "id": "ae5dc10c-9293-42f3-b1c2-4d496bdf39e5",
+      "name": "Service Guiding & Mediation "
+    },
+    {
+      "id": "89ca0f7c-8c5f-4230-8854-2dd36b4d9f9b",
+      "name": "\u0420\u0435\u0430\u043b\u0438\u0437\u0443\u0435\u043c\u043e\u0441\u0442\u044c \u0442\u0435\u0445. \u0442\u0440\u0435\u0431\u043e\u0432\u0430\u043d\u0438\u0439 \u043f\u043e\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043d\u0430"
+    },
+    {
+      "id": "f3ba171c-2616-42ea-9820-e4c61d7d2e4c",
+      "name": "\u0422\u0430\u0440\u0438\u0444\u044b/\u0443\u0441\u043b\u043e\u0432\u0438\u044f \u0441\u043e\u0433\u043b\u0430\u0441\u043e\u0432\u0430\u043d\u044b"
+    },
+    {
+      "id": "b1f4d323-2666-4bd1-b744-944f8aba5164",
+      "name": "\u041a\u043e\u043d\u0444\u0438\u0433\u0443\u0440\u0430\u0446\u0438\u0438 \u0441\u043e\u0433\u043b\u0430\u0441\u043e\u0432\u0430\u043d\u044b"
+    },
+    {
+      "id": "af56bd9d-e72a-4575-b484-80981e8c5fe7",
+      "name": "\u041f\u0440\u0435\u0434\u0432\u0430\u0440\u0438\u0442\u0435\u043b\u044c\u043d\u044b\u0439 \u0440\u0435\u0437\u0435\u0440\u0432  \u0440\u0435\u0441\u0443\u0440\u0441\u043e\u0432"
+    },
+    {
+      "id": "2b191699-d72b-43c6-82cb-2d0ae688494d",
+      "name": "\u041f\u0440\u043e\u0435\u043a\u0442 \u0434\u043e\u0433\u043e\u0432\u043e\u0440\u0430 \u043f\u043e\u0434\u0433\u043e\u0442\u043e\u0432\u043b\u0435\u043d \u0438 \u0443\u0448\u0435\u043b \u043d\u0430 \u0441\u043e\u0433\u043b\u0430\u0441\u043e\u0432\u0430\u043d\u0438\u0435"
+    },
+    {
+      "id": "41491b89-57b4-4044-9fb8-004f5f03c091",
+      "name": "\u0421\u043a\u043e\u043d\u0444\u0438\u0433\u0443\u0440\u0438\u0440\u043e\u0432\u0430\u043d\u043e \u043f\u043e\u0434\u043a\u043b\u044e\u0447\u0435\u043d\u0438\u0435 "
+    },
+    {
+      "id": "d59c9663-b45b-4038-b07a-43b254f5bd61",
+      "name": "\u041f\u0440\u043e\u0442\u043e\u043a\u043e\u043b \u043f\u0440\u0438\u0435\u043c\u043e\u0447\u043d\u044b\u0445 \u0438\u0441\u043f\u044b\u0442\u0430\u043d\u0438 \u0441\u043e\u0433\u043b\u0430\u0441\u043e\u0432\u0430\u043d"
+    },
+    {
+      "id": "d479e5bf-001b-4d96-a224-7208fb3d2de7",
+      "name": "\u0414\u043e\u0433\u043e\u0432\u043e\u0440 \u0437\u0430\u043a\u043b\u044e\u0447\u0435\u043d"
+    },
+    {
+      "id": "c2238b99-6d7e-4571-a806-0b07074bbc33",
+      "name": "Business Event"
+    },
+    {
+      "id": "9f7c84ff-792f-4de8-b310-c1c3468f6199",
+      "name": "\u0413\u0440\u0430\u0444\u0438\u043a \u043f\u043b\u0430\u0442\u0435\u0436\u0435\u0439 \u0441\u043e\u0433\u043b\u0430\u0441\u043e\u0432\u0430\u043d"
+    },
+    {
+      "id": "88f9fe8d-c3da-4327-b7b3-4b6bea51a95a",
+      "name": "\u0417\u0430\u043f\u0443\u0449\u0435\u043d\u0430 \u0440\u0430\u0431\u043e\u0442\u0430 \u0441\u0435\u0442\u0438"
+    },
+    {
+      "id": "af459c21-62fb-4de1-b10d-933696c5e61c",
+      "name": "\u0422\u0435\u0445 \u0442\u0440\u0435\u0431\u043e\u0432\u0430\u043d\u0438\u044f \u0443\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043d\u044b \u0437\u0430\u043a\u0430\u0437\u0447\u0438\u043a\u043e\u043c"
+    },
+    {
+      "id": "df0fbeaf-a503-4658-943c-63318c36cacf",
+      "name": "\u0421\u0435\u0431\u0435\u0441\u0442\u043e\u0438\u043c\u043e\u0441\u0442\u044c \u0438 \u043c\u0430\u0440\u0436\u0438\u043d\u0430\u043b\u044c\u043d\u043e\u0441\u0442\u044c \u043f\u043e\u0441\u0447\u0438\u0442\u0430\u043d\u0430"
+    },
+    {
+      "id": "3ca3cafa-7e2a-4656-aa76-1c3bdecd8ed0",
+      "name": "\u0424\u0438\u043d \u043c\u043e\u0434\u0435\u043b\u044c \u043f\u0435\u0440\u0435\u0441\u043c\u043e\u0442\u0440\u0435\u043d\u0430"
+    },
+    {
+      "id": "a48ffa12-24b6-461b-9dfa-4ca6d65e9714",
+      "name": "\u0422\u0435\u0445\u043d\u0438\u0447\u0435\u0441\u043a\u0430\u044f \u0433\u043e\u0442\u043e\u0432\u043d\u043e\u0441\u0442\u044c \u0441\u043e \u0441\u0442\u043e\u0440\u043e\u043d\u044b RETN"
+    },
+    {
+      "id": "e5517337-63bd-48c1-9e18-058c05c1128a",
+      "name": "\u0422\u0435\u0445\u043d\u0438\u0447\u0435\u0441\u043a\u0430\u044f \u0433\u043e\u0442\u043e\u0432\u043d\u043e\u0441\u0442\u044c \u0441\u043e \u0441\u0442\u043e\u0440\u043e\u043d\u044b \u0437\u0430\u043a\u0430\u0437\u0447\u0438\u043a\u0430 "
+    },
+    {
+      "id": "6979fceb-c35a-45ee-95ee-980abf86d303",
+      "name": "\u0421\u0444\u043e\u0440\u043c\u0438\u0440\u043e\u0432\u0430\u043d\u0430 \u043c\u0435\u0442\u043e\u0434\u0438\u043a\u0430 \u0438\u0441\u043f\u044b\u0442\u0430\u043d\u0438\u0439"
+    },
+    {
+      "id": "415bb3ab-13da-49e1-a8c2-cb88f2cdc834",
+      "name": "\u041a\u043b\u0438\u0435\u043d\u0442 \u043f\u043e\u0441\u0442\u0430\u0432\u043b\u0435\u043d \u043d\u0430 \u0442\u0435\u0445 \u043e\u0431\u0441\u043b\u0443\u0436\u0438\u0432\u0430\u043d\u0438\u0435"
+    },
+    {
+      "id": "f89d5e7b-59fa-4ee3-aca9-8cff24bc1a40",
+      "name": "\u041a\u043e\u043d\u0444\u0438\u0433\u0443\u0440\u0430\u0446\u0438\u044f \u0440\u0435\u0441\u0443\u0440\u0441\u043e\u0432 \u0438\u0437\u043c\u0435\u043d\u0435\u043d\u0430"
+    },
+    {
+      "id": "e2429d0e-20cb-45cc-81f1-0f0714331eed",
+      "name": "\u0417\u0430\u043a\u0440\u044b\u0432\u0430\u044e\u0449\u0438\u0435 \u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b \u043f\u043e\u0434\u0433\u043e\u0442\u043e\u0432\u043b\u0435\u043d\u044b"
+    },
+    {
+      "id": "ecc8e08e-bfd7-4c78-851b-2bc946ad6ce4",
+      "name": "\u041e\u043f\u043b\u0430\u0442\u044b \u043f\u043e \u0434\u043e\u0433\u043e\u0432\u043e\u0440\u0443 \u0432\u044b\u043f\u043e\u043b\u043d\u0435\u043d\u044b \u0432 \u043f\u043e\u043b\u043d\u043e\u043c \u043e\u0431\u044a\u0435\u043c\u0435"
+    },
+    {
+      "id": "746d42ba-5a76-4d01-86f2-22c5661c51bd",
+      "name": "\u0424\u0438\u043d \u0431\u043b\u043e\u043a \u043f\u0440\u0438\u043d\u044f\u043b \u0437\u0430\u043a\u0440\u044b\u0432\u0430\u044e\u0449\u0438\u0435 \u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b \u043a \u0443\u0447\u0435\u0442\u0443"
+    },
+    {
+      "id": "2e3cdc69-90fe-482d-8f7d-cff11445eb16",
+      "name": "\u041a\u043e\u043c\u043b\u0435\u043a\u0442 \u0437\u0430\u043a\u0440\u044b\u0432\u0430\u044e\u0449\u0438\u0445 \u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u043e\u0432 \u0437\u0430\u0433\u0440\u0443\u0436\u0435\u043d"
+    },
+    {
+      "id": "2447ff1b-6d23-4378-9b1f-2d147d5f9d12",
+      "name": "Business Event"
+    },
+    {
+      "id": "66ac3333-4e68-4e86-8f92-0dd3ce71667a",
+      "name": "\u041a\u0430\u0440\u0442\u043e\u0447\u043a\u0430 \u043a\u043b\u0438\u0435\u043d\u0442\u0430 \u043e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0430"
+    },
+    {
+      "id": "8d1447fc-f522-4956-8c2b-cc34223cd332",
+      "name": "\u041f\u0440\u043e\u0444\u0438\u043b\u044c \u0440\u0438\u0441\u043a\u0430 \u0434\u043b\u044f \u043a\u043b\u0438\u0435\u043d\u0442\u0430 \u043f\u0435\u0440\u0435\u0441\u043c\u043e\u0442\u0440\u0435\u043d"
+    },
+    {
+      "id": "366b91a6-6f98-48f1-bbde-443dc1458673",
+      "name": "\u041a\u043e\u043d\u0444\u0438\u0433\u0443\u0440\u0430\u0446\u0438\u044f \u0440\u0435\u0441\u0443\u0440\u0441\u043e\u0432 \u043f\u0435\u0440\u0435\u0441\u043c\u043e\u0442\u0440\u0435\u043d\u0430"
+    },
+    {
+      "id": "83828143-f22d-4d4b-a865-680101080a7d",
+      "name": "\u0424\u0438\u043d \u043c\u043e\u0434\u0435\u043b\u044c \u043f\u0435\u0440\u0435\u0441\u043c\u043e\u0442\u0440\u0435\u043d\u0430"
+    },
+    {
+      "id": "83a7b40a-ae0c-42f0-8dd0-3b486c439381",
+      "name": "\u041c\u0435\u043d\u0435\u0434\u0436\u0435\u0440 (\u043f\u0440\u043e\u0434\u0430\u0436\u043d\u0438\u043a)"
+    },
+    {
+      "id": "476dd8d8-5a67-4c50-997b-22f07e54f506",
+      "name": "\u041a\u043e\u043c\u043c\u0435\u0440\u0441\u0430\u043d\u0442"
+    },
+    {
+      "id": "e2a6c740-f57d-4ff5-8dbe-9cb6b2795bc2",
+      "name": "\u0424\u0438\u043d\u0430\u043d\u0441\u0438\u0441\u0442"
+    },
+    {
+      "id": "6ea31c72-830d-41e3-8a82-a32ec7f5c088",
+      "name": "\u042d\u043a\u0441\u043f\u043b\u0443\u0430\u0442\u0430\u043d\u0446\u0438\u043e\u043d\u0449\u0438\u043a"
+    },
+    {
+      "id": "9d4613ab-a1d8-445b-a81d-3c9f790bc5cc",
+      "name": "\u0418\u043d\u0436\u0435\u043d\u0435\u0440 \u043a\u043e\u043d\u0444\u0438\u0433\u0443\u0440\u0430\u0442\u043e\u0440"
+    },
+    {
+      "id": "487bdcaf-2f73-4f7c-a7fc-8f566a24219a",
+      "name": "\u041c\u0435\u043d\u0435\u0434\u0436\u0435\u0440 \u043f\u0440\u043e\u0435\u043a\u0442\u0430"
+    },
+    {
+      "id": "8235154e-35bf-4edc-a041-1c55287f2bfd",
+      "name": "\u041f\u0440\u0435\u0434\u0441\u0442\u0430\u0432\u0438\u0442\u0435\u043b\u044c \u0437\u0430\u043a\u0430\u0437\u0447\u0438\u043a\u0430"
+    },
+    {
+      "id": "9b141f10-2385-4b6c-971f-55d589ac8c75",
+      "name": "\u0417\u0430\u043f\u0440\u043e\u0441 \u043d\u0430  RFP"
+    },
+    {
+      "id": "08d1d9a8-c42b-4ad1-ab35-f60f7a8489de",
+      "name": "\u041e\u0442\u0432\u0435\u0442 \u043d\u0430 RFP"
+    },
+    {
+      "id": "de44b4de-cb95-4f81-85e6-80cafb65739f",
+      "name": "\u0414\u043e\u0433\u043e\u0432\u043e\u0440/\u0438\u043d\u0432\u043e\u0439\u0441"
+    },
+    {
+      "id": "ceac2741-33b9-4409-b1e2-d4e2cc435613",
+      "name": "\u0422\u0435\u0445\u043d\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u0442\u0440\u0435\u0431\u043e\u0432\u0430\u043d\u0438\u044f"
+    },
+    {
+      "id": "2caa0064-cdef-41a0-9788-4c1c08dfca9a",
+      "name": "\u041f\u043b\u0430\u043d \u043f\u0440\u043e\u0435\u043a\u0442\u0430"
+    },
+    {
+      "id": "f6f33c2f-46be-4d7b-bcec-61d739c11fe0",
+      "name": "\u041a\u043e\u043d\u0444\u0438\u0433\u0443\u0440\u0430\u0446\u0438\u044f \u0440\u0435\u0441\u0443\u0440\u0441\u043e\u0432"
+    },
+    {
+      "id": "b02a4723-969d-4552-a6f1-122ea76b5bdf",
+      "name": "\u041d\u0430\u0431\u043e\u0440 \u0443\u0441\u043b\u0443\u0433 \u0441\u0432\u044f\u0437\u0438"
+    },
+    {
+      "id": "39de2922-9648-4066-9538-c30398154738",
+      "name": "\u0426\u0435\u043d\u0430 \u0434\u043e\u0433\u043e\u0432\u043e\u0440\u0430"
+    },
+    {
+      "id": "f94e1820-5775-48a5-aca0-2c56a5d38dd3",
+      "name": "\u0421\u0443\u0449\u0435\u0441\u0442\u0432\u0435\u043d\u043d\u044b\u0435 \u0443\u0441\u043b\u043e\u0432\u0438\u044f \u0434\u043e\u0433\u043e\u0432\u043e\u0440\u0430"
+    },
+    {
+      "id": "f4c89e07-e28d-44be-bd02-1496c31d4abf",
+      "name": "\u041c\u043e\u0434\u0435\u043b\u044c \u0446\u0435\u043d\u043e\u043e\u0431\u0440\u0430\u0437\u043e\u0432\u0430\u043d\u0438\u044f"
+    }
+  ],
+  "associations": [
+    {
+      "id": "c034a5bd-45ad-4857-950f-5faa1998de53",
+      "name": "Composition",
+      "source": "c879e946-a492-40b8-8563-e38a24759c8a",
+      "target": "7284d0e8-c20e-44f6-9531-c172e0e208e3"
+    },
+    {
+      "id": "3f554746-1a24-4ea3-9727-e5f612b75473",
+      "name": "Composition",
+      "source": "c879e946-a492-40b8-8563-e38a24759c8a",
+      "target": "c1fafc4b-f96c-486f-b2fd-6b4c084c7bf2"
+    },
+    {
+      "id": "2d226e7b-d4f8-4139-bc6e-a19086439f0a",
+      "name": "Flow",
+      "source": "7284d0e8-c20e-44f6-9531-c172e0e208e3",
+      "target": "c1fafc4b-f96c-486f-b2fd-6b4c084c7bf2"
+    },
+    {
+      "id": "a18f0d88-e485-4195-b3e4-aa47a50861a6",
+      "name": "Triggering",
+      "source": "7284d0e8-c20e-44f6-9531-c172e0e208e3",
+      "target": "1b086a13-d0ff-4519-8b31-4b15808adf82"
+    },
+    {
+      "id": "c586401a-2045-4fcc-aa19-2fb96bb35c43",
+      "name": "Triggering",
+      "source": "1b086a13-d0ff-4519-8b31-4b15808adf82",
+      "target": "a4ca2255-623d-46fe-b99a-c088d7fdc403"
+    },
+    {
+      "id": "c4c950ba-2763-446a-93ca-4ee92f414f61",
+      "name": "Triggering",
+      "source": "a4ca2255-623d-46fe-b99a-c088d7fdc403",
+      "target": "c85e2a10-8592-4626-911b-d878688f1cc0"
+    },
+    {
+      "id": "96e39ecf-708e-4fc9-b462-63985faeeefd",
+      "name": "Flow",
+      "source": "c879e946-a492-40b8-8563-e38a24759c8a",
+      "target": "6a75ab2c-b936-4e17-a401-286e027b8fa0"
+    },
+    {
+      "id": "b1497620-2aed-4a76-b029-0cca0332293a",
+      "name": "Triggering",
+      "source": "c1fafc4b-f96c-486f-b2fd-6b4c084c7bf2",
+      "target": "950db2ec-d8a9-471d-98a7-bf0186554ff8"
+    },
+    {
+      "id": "c34dc0b3-d5f1-4ff5-a0df-70c1055f842c",
+      "name": "Triggering",
+      "source": "950db2ec-d8a9-471d-98a7-bf0186554ff8",
+      "target": "55f1e4d8-275f-4e9b-844d-4a534b92eac2"
+    },
+    {
+      "id": "114ce919-51a1-4444-baf5-27d45fbd1e8b",
+      "name": "Flow",
+      "source": "6a75ab2c-b936-4e17-a401-286e027b8fa0",
+      "target": "ed6a2a44-90ba-4c4e-9116-dea2b1c53e01"
+    },
+    {
+      "id": "cc9ed948-c18d-4dff-a509-d1119ef0d2fe",
+      "name": "Composition",
+      "source": "6a75ab2c-b936-4e17-a401-286e027b8fa0",
+      "target": "1f062682-5645-4334-bbfa-75747bd7d162"
+    },
+    {
+      "id": "06fc0369-07b5-456f-89ac-6df2de4fa06c",
+      "name": "Composition",
+      "source": "6a75ab2c-b936-4e17-a401-286e027b8fa0",
+      "target": "79032678-0477-477e-8fe3-1473d58c2df2"
+    },
+    {
+      "id": "c3635287-8146-4bb4-8875-ff51f61f77a4",
+      "name": "Composition",
+      "source": "6a75ab2c-b936-4e17-a401-286e027b8fa0",
+      "target": "4b9b938b-1f53-4026-af42-579590da4b2e"
+    },
+    {
+      "id": "8b405971-10d4-456d-8a45-ed95e63ab566",
+      "name": "Flow",
+      "source": "1f062682-5645-4334-bbfa-75747bd7d162",
+      "target": "79032678-0477-477e-8fe3-1473d58c2df2"
+    },
+    {
+      "id": "7ea0bf52-1ed3-4f3d-8298-08592da58b86",
+      "name": "Flow",
+      "source": "79032678-0477-477e-8fe3-1473d58c2df2",
+      "target": "4b9b938b-1f53-4026-af42-579590da4b2e"
+    },
+    {
+      "id": "62021d73-4814-4567-8713-c98046498d79",
+      "name": "Composition",
+      "source": "ed6a2a44-90ba-4c4e-9116-dea2b1c53e01",
+      "target": "dda8fea0-065c-4d91-b8ce-f2321549595f"
+    },
+    {
+      "id": "8f8de912-0b03-4cb4-bcc9-ca0e9fd16e57",
+      "name": "Composition",
+      "source": "ed6a2a44-90ba-4c4e-9116-dea2b1c53e01",
+      "target": "85de56b3-8930-426f-a2bd-33735cad4e8c"
+    },
+    {
+      "id": "54bedcb0-f71c-4f97-93d8-3b0e40dd4c4f",
+      "name": "Composition",
+      "source": "ed6a2a44-90ba-4c4e-9116-dea2b1c53e01",
+      "target": "8a6e62f6-47e4-4bd8-99ac-4c39bbd8a12d"
+    },
+    {
+      "id": "f50ac21c-43e2-4589-b6da-abc5f5cc1773",
+      "name": "Composition",
+      "source": "ed6a2a44-90ba-4c4e-9116-dea2b1c53e01",
+      "target": "c2fb7437-ddd9-49b9-bd40-52b4f4194a26"
+    },
+    {
+      "id": "7387ebe9-01a1-41da-980e-5c6dd27a037a",
+      "name": "Flow",
+      "source": "dda8fea0-065c-4d91-b8ce-f2321549595f",
+      "target": "85de56b3-8930-426f-a2bd-33735cad4e8c"
+    },
+    {
+      "id": "465b2a0f-c2d0-4f58-9faf-6e87b2173707",
+      "name": "Flow",
+      "source": "85de56b3-8930-426f-a2bd-33735cad4e8c",
+      "target": "8a6e62f6-47e4-4bd8-99ac-4c39bbd8a12d"
+    },
+    {
+      "id": "17782712-debc-4381-8d80-becf6588b51c",
+      "name": "Flow",
+      "source": "8a6e62f6-47e4-4bd8-99ac-4c39bbd8a12d",
+      "target": "c2fb7437-ddd9-49b9-bd40-52b4f4194a26"
+    },
+    {
+      "id": "521bbef1-1c9d-4756-a8e6-fd4ea06b085b",
+      "name": "Flow",
+      "source": "ed6a2a44-90ba-4c4e-9116-dea2b1c53e01",
+      "target": "28ad621a-d517-4acf-af95-c40d3ad5bf21"
+    },
+    {
+      "id": "965e4040-587e-4081-b11b-360294364e0e",
+      "name": "Composition",
+      "source": "28ad621a-d517-4acf-af95-c40d3ad5bf21",
+      "target": "a7202b1a-339f-42f4-a005-bfb18dbca8c5"
+    },
+    {
+      "id": "c02103af-48a9-45d0-875d-5a2f4d28e758",
+      "name": "Composition",
+      "source": "de409733-0b93-4227-9fa4-08926eef6107",
+      "target": "f28d2103-042d-427f-92ef-d6f1bc4b7076"
+    },
+    {
+      "id": "8b330137-68c1-4b02-8108-8bf108ba98dd",
+      "name": "Composition",
+      "source": "de409733-0b93-4227-9fa4-08926eef6107",
+      "target": "80d780ae-c39f-471a-beaa-ca0cddec3f16"
+    },
+    {
+      "id": "3cadf085-9d85-42e0-8e1e-35633f9e4b08",
+      "name": "Composition",
+      "source": "de409733-0b93-4227-9fa4-08926eef6107",
+      "target": "93cfb8fe-3fed-45eb-9832-ef502cc4d7a1"
+    },
+    {
+      "id": "7c13f8db-1506-4fcc-b406-81516ab2599c",
+      "name": "Flow",
+      "source": "28ad621a-d517-4acf-af95-c40d3ad5bf21",
+      "target": "de409733-0b93-4227-9fa4-08926eef6107"
+    },
+    {
+      "id": "a65f5470-0feb-4a3a-8d62-dbe88dcf63a6",
+      "name": "Flow",
+      "source": "f28d2103-042d-427f-92ef-d6f1bc4b7076",
+      "target": "80d780ae-c39f-471a-beaa-ca0cddec3f16"
+    },
+    {
+      "id": "4677a953-c286-4a0b-9de5-449cd4910e86",
+      "name": "Flow",
+      "source": "80d780ae-c39f-471a-beaa-ca0cddec3f16",
+      "target": "93cfb8fe-3fed-45eb-9832-ef502cc4d7a1"
+    },
+    {
+      "id": "0748412a-961b-4891-8b45-e59a0cdaf959",
+      "name": "Flow",
+      "source": "93cfb8fe-3fed-45eb-9832-ef502cc4d7a1",
+      "target": "3170f367-d81c-45e7-bdc4-4ab3660da3c7"
+    },
+    {
+      "id": "7317b5d9-d2e6-4efd-a5a2-67fd4c56215b",
+      "name": "Composition",
+      "source": "28ad621a-d517-4acf-af95-c40d3ad5bf21",
+      "target": "902affec-858e-424b-b08f-bc5f5fe8818c"
+    },
+    {
+      "id": "c5503a5c-e409-4036-a888-b9b01f1c11a3",
+      "name": "Composition",
+      "source": "28ad621a-d517-4acf-af95-c40d3ad5bf21",
+      "target": "222bb557-d473-4796-b38b-0c7afa76aa82"
+    },
+    {
+      "id": "62f3e2d9-6f62-46ed-a06f-7882ec139a92",
+      "name": "Composition",
+      "source": "de409733-0b93-4227-9fa4-08926eef6107",
+      "target": "3170f367-d81c-45e7-bdc4-4ab3660da3c7"
+    },
+    {
+      "id": "693bf282-506e-4e6f-996c-9c7eb7657db5",
+      "name": "Composition",
+      "source": "28ad621a-d517-4acf-af95-c40d3ad5bf21",
+      "target": "ae5dc10c-9293-42f3-b1c2-4d496bdf39e5"
+    },
+    {
+      "id": "7b9db58c-cd7d-4620-8018-c13e818e800a",
+      "name": "Triggering",
+      "source": "1f062682-5645-4334-bbfa-75747bd7d162",
+      "target": "89ca0f7c-8c5f-4230-8854-2dd36b4d9f9b"
+    },
+    {
+      "id": "8128d64b-a5ab-4066-a140-9a55944756c9",
+      "name": "Triggering",
+      "source": "89ca0f7c-8c5f-4230-8854-2dd36b4d9f9b",
+      "target": "af459c21-62fb-4de1-b10d-933696c5e61c"
+    },
+    {
+      "id": "4c57fc69-ab97-4952-a1dc-9e4feb77307e",
+      "name": "Triggering",
+      "source": "79032678-0477-477e-8fe3-1473d58c2df2",
+      "target": "b1f4d323-2666-4bd1-b744-944f8aba5164"
+    },
+    {
+      "id": "c1738de9-3220-4320-8db2-5cc27d9458b0",
+      "name": "Triggering",
+      "source": "b1f4d323-2666-4bd1-b744-944f8aba5164",
+      "target": "af56bd9d-e72a-4575-b484-80981e8c5fe7"
+    },
+    {
+      "id": "ee799f2f-fb47-4e9d-92d3-6fefe1b4f14d",
+      "name": "Triggering",
+      "source": "4b9b938b-1f53-4026-af42-579590da4b2e",
+      "target": "df0fbeaf-a503-4658-943c-63318c36cacf"
+    },
+    {
+      "id": "0fd1f24a-77b3-4ca2-93a0-13969b800721",
+      "name": "Triggering",
+      "source": "df0fbeaf-a503-4658-943c-63318c36cacf",
+      "target": "f3ba171c-2616-42ea-9820-e4c61d7d2e4c"
+    },
+    {
+      "id": "54acaf30-83a7-4b08-bc59-d8d18b036e58",
+      "name": "Composition",
+      "source": "ed6a2a44-90ba-4c4e-9116-dea2b1c53e01",
+      "target": "c103ee58-16e9-4e90-b31c-bc1cce633b64"
+    },
+    {
+      "id": "0158ba53-585b-4759-ac3f-636646dc7a07",
+      "name": "Flow",
+      "source": "c2fb7437-ddd9-49b9-bd40-52b4f4194a26",
+      "target": "c103ee58-16e9-4e90-b31c-bc1cce633b64"
+    },
+    {
+      "id": "12408887-076a-4a95-90fa-d5d8a77f2a4e",
+      "name": "Triggering",
+      "source": "dda8fea0-065c-4d91-b8ce-f2321549595f",
+      "target": "2b191699-d72b-43c6-82cb-2d0ae688494d"
+    },
+    {
+      "id": "da2feccc-c18e-4425-abb8-e795f91bc70c",
+      "name": "Triggering",
+      "source": "2b191699-d72b-43c6-82cb-2d0ae688494d",
+      "target": "d479e5bf-001b-4d96-a224-7208fb3d2de7"
+    },
+    {
+      "id": "698d7a53-326a-45cc-9ed0-39aeb1d7be0e",
+      "name": "Triggering",
+      "source": "d479e5bf-001b-4d96-a224-7208fb3d2de7",
+      "target": "9f7c84ff-792f-4de8-b310-c1c3468f6199"
+    },
+    {
+      "id": "9dd56ead-951a-4a5f-a8fe-f8c178468997",
+      "name": "Triggering",
+      "source": "85de56b3-8930-426f-a2bd-33735cad4e8c",
+      "target": "a48ffa12-24b6-461b-9dfa-4ca6d65e9714"
+    },
+    {
+      "id": "b86ee0a4-9572-43c0-98bc-06d2adea8d90",
+      "name": "Triggering",
+      "source": "a48ffa12-24b6-461b-9dfa-4ca6d65e9714",
+      "target": "e5517337-63bd-48c1-9e18-058c05c1128a"
+    },
+    {
+      "id": "7236c335-407f-4a77-94d4-818d838209f8",
+      "name": "Triggering",
+      "source": "e5517337-63bd-48c1-9e18-058c05c1128a",
+      "target": "41491b89-57b4-4044-9fb8-004f5f03c091"
+    },
+    {
+      "id": "edb3bda5-f22d-4c8b-9984-24438445ae52",
+      "name": "Triggering",
+      "source": "8a6e62f6-47e4-4bd8-99ac-4c39bbd8a12d",
+      "target": "6979fceb-c35a-45ee-95ee-980abf86d303"
+    },
+    {
+      "id": "402dccdf-1419-4d57-9e7e-dad5c082ac76",
+      "name": "Triggering",
+      "source": "6979fceb-c35a-45ee-95ee-980abf86d303",
+      "target": "d59c9663-b45b-4038-b07a-43b254f5bd61"
+    },
+    {
+      "id": "cf9af1cf-729d-45eb-bbbd-d94f3a7c4be0",
+      "name": "Triggering",
+      "source": "c2fb7437-ddd9-49b9-bd40-52b4f4194a26",
+      "target": "88f9fe8d-c3da-4327-b7b3-4b6bea51a95a"
+    },
+    {
+      "id": "9638d3bb-0c4a-4d63-9396-1296df94ce56",
+      "name": "Triggering",
+      "source": "88f9fe8d-c3da-4327-b7b3-4b6bea51a95a",
+      "target": "415bb3ab-13da-49e1-a8c2-cb88f2cdc834"
+    },
+    {
+      "id": "02f7e7ab-ad1d-419c-a90c-9c0e7a784e39",
+      "name": "Triggering",
+      "source": "c103ee58-16e9-4e90-b31c-bc1cce633b64",
+      "target": "3ca3cafa-7e2a-4656-aa76-1c3bdecd8ed0"
+    },
+    {
+      "id": "0e70a548-8afe-4819-8fcc-89c62ad7f62f",
+      "name": "Triggering",
+      "source": "3ca3cafa-7e2a-4656-aa76-1c3bdecd8ed0",
+      "target": "f89d5e7b-59fa-4ee3-aca9-8cff24bc1a40"
+    },
+    {
+      "id": "e9b65543-227b-4792-a9ad-b3d28db164c8",
+      "name": "Flow",
+      "source": "a7202b1a-339f-42f4-a005-bfb18dbca8c5",
+      "target": "902affec-858e-424b-b08f-bc5f5fe8818c"
+    },
+    {
+      "id": "7b4877d7-60db-47d9-b4b1-378092c5bf35",
+      "name": "Flow",
+      "source": "222bb557-d473-4796-b38b-0c7afa76aa82",
+      "target": "ae5dc10c-9293-42f3-b1c2-4d496bdf39e5"
+    },
+    {
+      "id": "831c507c-c918-4196-a969-a2d1268ebbfe",
+      "name": "Flow",
+      "source": "902affec-858e-424b-b08f-bc5f5fe8818c",
+      "target": "222bb557-d473-4796-b38b-0c7afa76aa82"
+    },
+    {
+      "id": "bd9c482a-6024-4106-9d2c-3982778e6254",
+      "name": "Triggering",
+      "source": "80d780ae-c39f-471a-beaa-ca0cddec3f16",
+      "target": "e2429d0e-20cb-45cc-81f1-0f0714331eed"
+    },
+    {
+      "id": "e95a76b6-c075-41a4-9e2f-b26de42ca7be",
+      "name": "Triggering",
+      "source": "e2429d0e-20cb-45cc-81f1-0f0714331eed",
+      "target": "ecc8e08e-bfd7-4c78-851b-2bc946ad6ce4"
+    },
+    {
+      "id": "ee2a1b0a-3684-4eff-a98c-ae02e13583b6",
+      "name": "Triggering",
+      "source": "ecc8e08e-bfd7-4c78-851b-2bc946ad6ce4",
+      "target": "746d42ba-5a76-4d01-86f2-22c5661c51bd"
+    },
+    {
+      "id": "d20281bd-1ea4-4edb-a678-a130832e620f",
+      "name": "Triggering",
+      "source": "93cfb8fe-3fed-45eb-9832-ef502cc4d7a1",
+      "target": "2e3cdc69-90fe-482d-8f7d-cff11445eb16"
+    },
+    {
+      "id": "1d93e27c-a58a-45cf-a7d3-3cc2deaa0722",
+      "name": "Triggering",
+      "source": "2e3cdc69-90fe-482d-8f7d-cff11445eb16",
+      "target": "66ac3333-4e68-4e86-8f92-0dd3ce71667a"
+    },
+    {
+      "id": "5b04e31b-2647-4185-b919-0e96f220c43b",
+      "name": "Triggering",
+      "source": "66ac3333-4e68-4e86-8f92-0dd3ce71667a",
+      "target": "8d1447fc-f522-4956-8c2b-cc34223cd332"
+    },
+    {
+      "id": "23457805-f946-4a6c-862f-57611d34271b",
+      "name": "Triggering",
+      "source": "3170f367-d81c-45e7-bdc4-4ab3660da3c7",
+      "target": "366b91a6-6f98-48f1-bbde-443dc1458673"
+    },
+    {
+      "id": "c6ab3d5f-f61b-4cb1-b7c5-bf87d7679bba",
+      "name": "Triggering",
+      "source": "366b91a6-6f98-48f1-bbde-443dc1458673",
+      "target": "83828143-f22d-4d4b-a865-680101080a7d"
+    },
+    {
+      "id": "48d32f6f-8909-4091-995a-55cc9be7cd60",
+      "name": "Access",
+      "source": "8235154e-35bf-4edc-a041-1c55287f2bfd",
+      "target": "9b141f10-2385-4b6c-971f-55d589ac8c75"
+    },
+    {
+      "id": "eb58eb48-2ff5-4f41-8405-9988beb18e9c",
+      "name": "Access",
+      "source": "83a7b40a-ae0c-42f0-8dd0-3b486c439381",
+      "target": "9b141f10-2385-4b6c-971f-55d589ac8c75"
+    },
+    {
+      "id": "60773623-90a4-4bcb-8ef3-17f8535f85b4",
+      "name": "Access",
+      "source": "83a7b40a-ae0c-42f0-8dd0-3b486c439381",
+      "target": "08d1d9a8-c42b-4ad1-ab35-f60f7a8489de"
+    },
+    {
+      "id": "523d2493-a82c-4c07-aa3d-93a8c34541c6",
+      "name": "Access",
+      "source": "8235154e-35bf-4edc-a041-1c55287f2bfd",
+      "target": "08d1d9a8-c42b-4ad1-ab35-f60f7a8489de"
+    },
+    {
+      "id": "00f608d1-46a2-4ab8-9110-82effd3a4c78",
+      "name": "Access",
+      "source": "83a7b40a-ae0c-42f0-8dd0-3b486c439381",
+      "target": "de44b4de-cb95-4f81-85e6-80cafb65739f"
+    },
+    {
+      "id": "4519b182-59dc-4e52-8063-f81fc34c1f2e",
+      "name": "Access",
+      "source": "8235154e-35bf-4edc-a041-1c55287f2bfd",
+      "target": "de44b4de-cb95-4f81-85e6-80cafb65739f"
+    },
+    {
+      "id": "13c6c241-2888-4899-80e2-54f8af7899e4",
+      "name": "Access",
+      "source": "83a7b40a-ae0c-42f0-8dd0-3b486c439381",
+      "target": "ceac2741-33b9-4409-b1e2-d4e2cc435613"
+    },
+    {
+      "id": "b3738509-1f14-47b2-b71a-cbdb663d3fbe",
+      "name": "Access",
+      "source": "8235154e-35bf-4edc-a041-1c55287f2bfd",
+      "target": "ceac2741-33b9-4409-b1e2-d4e2cc435613"
+    },
+    {
+      "id": "e2eac995-f723-46b2-9897-19a17f54626c",
+      "name": "Access",
+      "source": "83a7b40a-ae0c-42f0-8dd0-3b486c439381",
+      "target": "2caa0064-cdef-41a0-9788-4c1c08dfca9a"
+    },
+    {
+      "id": "b70aef09-1118-47d6-b363-1f6885f2ea07",
+      "name": "Access",
+      "source": "487bdcaf-2f73-4f7c-a7fc-8f566a24219a",
+      "target": "2caa0064-cdef-41a0-9788-4c1c08dfca9a"
+    },
+    {
+      "id": "0995dee4-5a0b-44c3-8747-6bc3e5bb96c6",
+      "name": "Access",
+      "source": "9d4613ab-a1d8-445b-a81d-3c9f790bc5cc",
+      "target": "2caa0064-cdef-41a0-9788-4c1c08dfca9a"
+    },
+    {
+      "id": "515fef15-9a16-448b-ab51-e8ec2214c229",
+      "name": "Access",
+      "source": "6ea31c72-830d-41e3-8a82-a32ec7f5c088",
+      "target": "2caa0064-cdef-41a0-9788-4c1c08dfca9a"
+    },
+    {
+      "id": "1c17fe36-8cf6-4022-9c64-4c4fd00d04b5",
+      "name": "Access",
+      "source": "6ea31c72-830d-41e3-8a82-a32ec7f5c088",
+      "target": "f6f33c2f-46be-4d7b-bcec-61d739c11fe0"
+    },
+    {
+      "id": "2e15ef97-a36e-412b-b195-10005a202404",
+      "name": "Access",
+      "source": "487bdcaf-2f73-4f7c-a7fc-8f566a24219a",
+      "target": "f6f33c2f-46be-4d7b-bcec-61d739c11fe0"
+    },
+    {
+      "id": "697c0a42-67f8-45e1-9d86-c24e49755625",
+      "name": "Access",
+      "source": "9d4613ab-a1d8-445b-a81d-3c9f790bc5cc",
+      "target": "f6f33c2f-46be-4d7b-bcec-61d739c11fe0"
+    },
+    {
+      "id": "0631d3e2-805e-4982-bbb1-5f880535b995",
+      "name": "Access",
+      "source": "487bdcaf-2f73-4f7c-a7fc-8f566a24219a",
+      "target": "b02a4723-969d-4552-a6f1-122ea76b5bdf"
+    },
+    {
+      "id": "1e43d245-cefd-49d8-909a-78a152b871fb",
+      "name": "Access",
+      "source": "9d4613ab-a1d8-445b-a81d-3c9f790bc5cc",
+      "target": "b02a4723-969d-4552-a6f1-122ea76b5bdf"
+    },
+    {
+      "id": "9511af0c-6443-4279-aeb0-2045952b6006",
+      "name": "Access",
+      "source": "6ea31c72-830d-41e3-8a82-a32ec7f5c088",
+      "target": "b02a4723-969d-4552-a6f1-122ea76b5bdf"
+    },
+    {
+      "id": "265531c7-3822-48ac-b4dd-e5d025c43952",
+      "name": "Access",
+      "source": "83a7b40a-ae0c-42f0-8dd0-3b486c439381",
+      "target": "b02a4723-969d-4552-a6f1-122ea76b5bdf"
+    },
+    {
+      "id": "138a8264-5299-4a64-bf52-38fa88b90a5c",
+      "name": "Access",
+      "source": "476dd8d8-5a67-4c50-997b-22f07e54f506",
+      "target": "2caa0064-cdef-41a0-9788-4c1c08dfca9a"
+    },
+    {
+      "id": "6b29013e-68e1-4771-a387-6a0305f061ed",
+      "name": "Access",
+      "source": "e2a6c740-f57d-4ff5-8dbe-9cb6b2795bc2",
+      "target": "2caa0064-cdef-41a0-9788-4c1c08dfca9a"
+    },
+    {
+      "id": "f3f4295d-a3c9-4a48-a7fb-a21e6484d327",
+      "name": "Access",
+      "source": "e2a6c740-f57d-4ff5-8dbe-9cb6b2795bc2",
+      "target": "f6f33c2f-46be-4d7b-bcec-61d739c11fe0"
+    },
+    {
+      "id": "ecefe973-e236-4e38-b71c-796d885ee528",
+      "name": "Access",
+      "source": "e2a6c740-f57d-4ff5-8dbe-9cb6b2795bc2",
+      "target": "b02a4723-969d-4552-a6f1-122ea76b5bdf"
+    },
+    {
+      "id": "d94d563b-39d5-493c-83dc-8d0a195b7461",
+      "name": "Access",
+      "source": "476dd8d8-5a67-4c50-997b-22f07e54f506",
+      "target": "b02a4723-969d-4552-a6f1-122ea76b5bdf"
+    },
+    {
+      "id": "dd223e1f-d452-459d-88f2-906085f5b32a",
+      "name": "Access",
+      "source": "476dd8d8-5a67-4c50-997b-22f07e54f506",
+      "target": "f6f33c2f-46be-4d7b-bcec-61d739c11fe0"
+    },
+    {
+      "id": "7a80859a-d053-4e14-ba7d-d1d974bd807f",
+      "name": "Access",
+      "source": "476dd8d8-5a67-4c50-997b-22f07e54f506",
+      "target": "39de2922-9648-4066-9538-c30398154738"
+    },
+    {
+      "id": "b84654a8-8ce4-48b4-80ba-346be88c83b4",
+      "name": "Access",
+      "source": "476dd8d8-5a67-4c50-997b-22f07e54f506",
+      "target": "f94e1820-5775-48a5-aca0-2c56a5d38dd3"
+    },
+    {
+      "id": "275aa8a5-9cc5-4ca6-b1a9-e5d01fdaa3e2",
+      "name": "Access",
+      "source": "e2a6c740-f57d-4ff5-8dbe-9cb6b2795bc2",
+      "target": "f4c89e07-e28d-44be-bd02-1496c31d4abf"
+    },
+    {
+      "id": "06ba48c3-26b2-4353-a26a-6d5d30cf48dc",
+      "name": "Access",
+      "source": "476dd8d8-5a67-4c50-997b-22f07e54f506",
+      "target": "f4c89e07-e28d-44be-bd02-1496c31d4abf"
+    },
+    {
+      "id": "983f0d2d-1eef-49ff-849c-ae41a0283a1e",
+      "name": "Access",
+      "source": "83a7b40a-ae0c-42f0-8dd0-3b486c439381",
+      "target": "39de2922-9648-4066-9538-c30398154738"
+    },
+    {
+      "id": "36d1699c-3350-499b-ae7c-10b19898d0c3",
+      "name": "Access",
+      "source": "83a7b40a-ae0c-42f0-8dd0-3b486c439381",
+      "target": "f94e1820-5775-48a5-aca0-2c56a5d38dd3"
+    },
+    {
+      "id": "08fbe64d-8d63-4160-9886-eb216d7b74b8",
+      "name": "Access",
+      "source": "487bdcaf-2f73-4f7c-a7fc-8f566a24219a",
+      "target": "ceac2741-33b9-4409-b1e2-d4e2cc435613"
+    }
+  ],
+  "generalizations": []
+}

@@ -1,0 +1,256 @@
+{
+  "model_id": "ea__izvP8MR2EeuyUouQYKpTOg",
+  "classes": [
+    {
+      "id": "_hCZsgKamEDmbD_DcHlGAYg",
+      "name": "Service"
+    },
+    {
+      "id": "_2SbfIKanEDmLYqkjc61BZw",
+      "name": "Reduzierung des MIV-Anteils"
+    },
+    {
+      "id": "_5M0MoKanEDmLYqkjc61BZw",
+      "name": "Umweltfreundliche Alternative etablieren"
+    },
+    {
+      "id": "_PNpKEKapEDmCHuqB4QK_zw",
+      "name": "Fahrradverleih"
+    },
+    {
+      "id": "_PNpKEqapEDmCHuqB4QK_zw",
+      "name": "Fahrradverleihsystem"
+    },
+    {
+      "id": "_PNpKFKapEDmCHuqB4QK_zw",
+      "name": "Technische Sharingplattform"
+    },
+    {
+      "id": "_PNpKFqapEDmCHuqB4QK_zw",
+      "name": "Ewalde-Mobi (Mobility-App)"
+    },
+    {
+      "id": "_PNpKGKapEDmCHuqB4QK_zw",
+      "name": "Standortermittlungsdienst"
+    },
+    {
+      "id": "_PNpKGqapEDmCHuqB4QK_zw",
+      "name": "Mobilit\u00e4tskarte"
+    },
+    {
+      "id": "_PNpKHKapEDmCHuqB4QK_zw",
+      "name": "Wartungsservice"
+    },
+    {
+      "id": "_PNpxIqapEDmCHuqB4QK_zw",
+      "name": "Werbeplattform"
+    },
+    {
+      "id": "_PNpxJKapEDmCHuqB4QK_zw",
+      "name": "Kommunaler Betrieb"
+    },
+    {
+      "id": "_PNpxJqapEDmCHuqB4QK_zw",
+      "name": "Zahlungsdienstleister"
+    },
+    {
+      "id": "_PNpxKKapEDmCHuqB4QK_zw",
+      "name": "5G Netz"
+    },
+    {
+      "id": "_PNpxKqapEDmCHuqB4QK_zw",
+      "name": "RFID-Chip"
+    },
+    {
+      "id": "_vgKc8KauEDmm-MTBXILTAg",
+      "name": "Zahlungsplattform (PayPal, Bankverbindung, etc)"
+    },
+    {
+      "id": "_HwC2cKaxEDmm-MTBXILTAg",
+      "name": "Datenoptimierung"
+    },
+    {
+      "id": "_v3oigKdCEDmBeMqfHFdyWw",
+      "name": "App-Anbieter"
+    },
+    {
+      "id": "_zbOlEKdCEDmBeMqfHFdyWw",
+      "name": "App-Anbieter"
+    },
+    {
+      "id": "_6l6DEKdCEDmqJb8BUfjFFw",
+      "name": "Fahrradverleihsystem"
+    },
+    {
+      "id": "_C27eEKdDEDmBeMqfHFdyWw",
+      "name": "Beitrag zum Klimaschutz"
+    },
+    {
+      "id": "_M3DfMKdDEDmBeMqfHFdyWw",
+      "name": "Lebenswerte Stadt aufbauen"
+    },
+    {
+      "id": "_TNWS4KdDEDmBeMqfHFdyWw",
+      "name": "Fu\u00df- und Radverkehr st\u00e4rken"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_PNpxLKapEDmCHuqB4QK_zw",
+      "name": "Serving",
+      "source": "_PNpxJKapEDmCHuqB4QK_zw",
+      "target": "_PNpKEKapEDmCHuqB4QK_zw"
+    },
+    {
+      "id": "_PNpxLqapEDmCHuqB4QK_zw",
+      "name": "Association",
+      "source": "_PNpKEKapEDmCHuqB4QK_zw",
+      "target": "_PNpKEqapEDmCHuqB4QK_zw"
+    },
+    {
+      "id": "_PNqYMKapEDmCHuqB4QK_zw",
+      "name": "Association",
+      "source": "_PNpKFKapEDmCHuqB4QK_zw",
+      "target": "_PNpKEKapEDmCHuqB4QK_zw"
+    },
+    {
+      "id": "_PNqYMqapEDmCHuqB4QK_zw",
+      "name": "Association",
+      "source": "_PNpKHKapEDmCHuqB4QK_zw",
+      "target": "_PNpKEKapEDmCHuqB4QK_zw"
+    },
+    {
+      "id": "_PNqYNKapEDmCHuqB4QK_zw",
+      "name": "Serving",
+      "source": "_PNpKGqapEDmCHuqB4QK_zw",
+      "target": "_PNpKEqapEDmCHuqB4QK_zw"
+    },
+    {
+      "id": "_PNqYNqapEDmCHuqB4QK_zw",
+      "name": "Serving",
+      "source": "_PNpKFqapEDmCHuqB4QK_zw",
+      "target": "_PNpKEqapEDmCHuqB4QK_zw"
+    },
+    {
+      "id": "_PNqYOKapEDmCHuqB4QK_zw",
+      "name": "Serving",
+      "source": "_PNpKEqapEDmCHuqB4QK_zw",
+      "target": "_PNpKFqapEDmCHuqB4QK_zw"
+    },
+    {
+      "id": "_PNqYOqapEDmCHuqB4QK_zw",
+      "name": "Serving",
+      "source": "_PNpKGKapEDmCHuqB4QK_zw",
+      "target": "_PNpKEqapEDmCHuqB4QK_zw"
+    },
+    {
+      "id": "_PNqYPqapEDmCHuqB4QK_zw",
+      "name": "Serving",
+      "source": "_PNpKGKapEDmCHuqB4QK_zw",
+      "target": "_PNpKFqapEDmCHuqB4QK_zw"
+    },
+    {
+      "id": "_PNqYQKapEDmCHuqB4QK_zw",
+      "name": "Serving",
+      "source": "_PNpxJKapEDmCHuqB4QK_zw",
+      "target": "_PNpKGqapEDmCHuqB4QK_zw"
+    },
+    {
+      "id": "_PNq_SaapEDmCHuqB4QK_zw",
+      "name": "Serving",
+      "source": "_PNpxJqapEDmCHuqB4QK_zw",
+      "target": "_PNpxJKapEDmCHuqB4QK_zw"
+    },
+    {
+      "id": "_Ut0OEKapEDmFc4-iBHk0QQ",
+      "name": "Realization",
+      "source": "_PNpxKqapEDmCHuqB4QK_zw",
+      "target": "_PNpKGqapEDmCHuqB4QK_zw"
+    },
+    {
+      "id": "_cFEvgKapEDmFc4-iBHk0QQ",
+      "name": "Serving",
+      "source": "_PNpxIqapEDmCHuqB4QK_zw",
+      "target": "_PNpKFqapEDmCHuqB4QK_zw"
+    },
+    {
+      "id": "_p5caIKawEDmm-MTBXILTAg",
+      "name": "Serving",
+      "source": "_vgKc8KauEDmm-MTBXILTAg",
+      "target": "_PNpxJqapEDmCHuqB4QK_zw"
+    },
+    {
+      "id": "_tt3G8KawEDmm-MTBXILTAg",
+      "name": "Serving",
+      "source": "_PNpKEqapEDmCHuqB4QK_zw",
+      "target": "_PNpKGKapEDmCHuqB4QK_zw"
+    },
+    {
+      "id": "_K8-sgKaxEDmm-MTBXILTAg",
+      "name": "Serving",
+      "source": "_PNpKFqapEDmCHuqB4QK_zw",
+      "target": "_HwC2cKaxEDmm-MTBXILTAg"
+    },
+    {
+      "id": "_mlDj4KdCEDmBeMqfHFdyWw",
+      "name": "Association",
+      "source": "_PNpKHKapEDmCHuqB4QK_zw",
+      "target": "_PNpKFKapEDmCHuqB4QK_zw"
+    },
+    {
+      "id": "_1nfBQKdCEDmBeMqfHFdyWw",
+      "name": "Serving",
+      "source": "_PNpxKKapEDmCHuqB4QK_zw",
+      "target": "_zbOlEKdCEDmBeMqfHFdyWw"
+    },
+    {
+      "id": "_22_hUKdCEDmBeMqfHFdyWw",
+      "name": "Serving",
+      "source": "_zbOlEKdCEDmBeMqfHFdyWw",
+      "target": "_PNpKFqapEDmCHuqB4QK_zw"
+    },
+    {
+      "id": "_3SRvIKdCEDmBeMqfHFdyWw",
+      "name": "Serving",
+      "source": "_PNpxJqapEDmCHuqB4QK_zw",
+      "target": "_zbOlEKdCEDmBeMqfHFdyWw"
+    },
+    {
+      "id": "_3xs2EKdCEDmBeMqfHFdyWw",
+      "name": "Serving",
+      "source": "_HwC2cKaxEDmm-MTBXILTAg",
+      "target": "_zbOlEKdCEDmBeMqfHFdyWw"
+    },
+    {
+      "id": "_7ioUkKdDEDmzUICryqLa5Q",
+      "name": "Influence",
+      "source": "_TNWS4KdDEDmBeMqfHFdyWw",
+      "target": "_5M0MoKanEDmLYqkjc61BZw"
+    },
+    {
+      "id": "_76W4EKdDEDmzUICryqLa5Q",
+      "name": "Influence",
+      "source": "_TNWS4KdDEDmBeMqfHFdyWw",
+      "target": "_6l6DEKdCEDmqJb8BUfjFFw"
+    },
+    {
+      "id": "_8fqkkKdDEDmzUICryqLa5Q",
+      "name": "Influence",
+      "source": "_C27eEKdDEDmBeMqfHFdyWw",
+      "target": "_2SbfIKanEDmLYqkjc61BZw"
+    },
+    {
+      "id": "_9L_fEKdDEDmzUICryqLa5Q",
+      "name": "Influence",
+      "source": "_M3DfMKdDEDmBeMqfHFdyWw",
+      "target": "_2SbfIKanEDmLYqkjc61BZw"
+    },
+    {
+      "id": "_9vAskKdDEDmzUICryqLa5Q",
+      "name": "Influence",
+      "source": "_2SbfIKanEDmLYqkjc61BZw",
+      "target": "_TNWS4KdDEDmBeMqfHFdyWw"
+    }
+  ],
+  "generalizations": []
+}

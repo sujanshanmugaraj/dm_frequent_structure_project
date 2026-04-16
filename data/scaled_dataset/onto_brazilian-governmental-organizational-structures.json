@@ -1,0 +1,131 @@
+{
+  "model_id": "onto_brazilian-governmental-organizational-structures",
+  "classes": [
+    {
+      "id": "NysGPn6GAqAAbww.",
+      "name": "Unnamed"
+    },
+    {
+      "id": "FuCGPn6GAqAAbwxJ",
+      "name": "Unnamed"
+    },
+    {
+      "id": "uuSGPn6GAqAAbwxU",
+      "name": "Unnamed"
+    },
+    {
+      "id": "GEKGPn6GAqAAbwxf",
+      "name": "Unnamed"
+    },
+    {
+      "id": "NQ6GPn6GAqAAbwxq",
+      "name": "Unnamed"
+    },
+    {
+      "id": "3kGGPn6GAqAAbwx1",
+      "name": "Unnamed"
+    },
+    {
+      "id": "p7OGPn6GAqAAbwyA",
+      "name": "Unnamed"
+    },
+    {
+      "id": "uEeGPn6GAqAAbwyL",
+      "name": "Unnamed"
+    },
+    {
+      "id": "8PxGPn6GAqAAbwyo",
+      "name": "Unnamed"
+    },
+    {
+      "id": "eFpGPn6GAqAAbwyz",
+      "name": "Unnamed"
+    },
+    {
+      "id": "vf5GPn6GAqAAbwy.",
+      "name": "Unnamed"
+    },
+    {
+      "id": "MlVGPn6GAqAAbwzJ",
+      "name": "Unnamed"
+    },
+    {
+      "id": "rKtGPn6GAqAAbwzU",
+      "name": "Unnamed"
+    },
+    {
+      "id": "esdGPn6GAqAAbwzf",
+      "name": "Unnamed"
+    },
+    {
+      "id": "cX9GPn6GAqAAbwzq",
+      "name": "Unnamed"
+    }
+  ],
+  "associations": [
+    {
+      "id": "YPTWPn6GAqAAbw6t",
+      "name": "composedBy",
+      "source": "3kGGPn6GAqAAbwx1",
+      "target": "NQ6GPn6GAqAAbwxq"
+    },
+    {
+      "id": "jN3WPn6GAqAAbw7l",
+      "name": "subordinatedTo",
+      "source": "GEKGPn6GAqAAbwxf",
+      "target": "GEKGPn6GAqAAbwxf"
+    },
+    {
+      "id": "c6h2Pn6GAqAAbw9D",
+      "name": "composedBy",
+      "source": "GEKGPn6GAqAAbwxf",
+      "target": "uuSGPn6GAqAAbwxU"
+    },
+    {
+      "id": "iwD2Pn6GAqAAbw9r",
+      "name": "representedBy",
+      "source": "FuCGPn6GAqAAbwxJ",
+      "target": "uuSGPn6GAqAAbwxU"
+    },
+    {
+      "id": "YO32Pn6GAqAAbw.y",
+      "name": null,
+      "source": "FuCGPn6GAqAAbwxJ",
+      "target": "8PxGPn6GAqAAbwyo"
+    },
+    {
+      "id": "IuAOPn6GAqAAbw_X",
+      "name": "subordinatedTo",
+      "source": "8PxGPn6GAqAAbwyo",
+      "target": "8PxGPn6GAqAAbwyo"
+    },
+    {
+      "id": "SgMOPn6GAqAAbxAF",
+      "name": "relatedTo",
+      "source": "uEeGPn6GAqAAbwyL",
+      "target": "8PxGPn6GAqAAbwyo"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "fbjmPn6GAqAAbw1r",
+      "parent": "eFpGPn6GAqAAbwyz",
+      "child": "MlVGPn6GAqAAbwzJ"
+    },
+    {
+      "id": "Y8TmPn6GAqAAbw1x",
+      "parent": "eFpGPn6GAqAAbwyz",
+      "child": "rKtGPn6GAqAAbwzU"
+    },
+    {
+      "id": "VgJWPn6GAqAAbw5t",
+      "parent": "3kGGPn6GAqAAbwx1",
+      "child": "GEKGPn6GAqAAbwxf"
+    },
+    {
+      "id": "0HO2Pn6GAqAAbw8l",
+      "parent": "p7OGPn6GAqAAbwyA",
+      "child": "vf5GPn6GAqAAbwy."
+    }
+  ]
+}

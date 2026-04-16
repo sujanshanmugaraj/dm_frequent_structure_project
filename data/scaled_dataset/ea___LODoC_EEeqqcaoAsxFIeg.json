@@ -1,0 +1,192 @@
+{
+  "model_id": "ea___LODoC_EEeqqcaoAsxFIeg",
+  "classes": [
+    {
+      "id": "_Uu6iYRH0EDiOysivGDxaPw",
+      "name": "Contractor"
+    },
+    {
+      "id": "_Wj9YcRH0EDiOysivGDxaPw",
+      "name": "Manufacturer"
+    },
+    {
+      "id": "_a8oo4RH0EDiOysivGDxaPw",
+      "name": "\u4fe1\u606f\u5171\u4eab\u5e73\u53f0"
+    },
+    {
+      "id": "_h1sLYBH0EDiOysivGDxaPw",
+      "name": "Dynamic resource management system"
+    },
+    {
+      "id": "_peqH4RH0EDiOysivGDxaPw",
+      "name": "Optimisation system"
+    },
+    {
+      "id": "_MYAFURH1EDiOysivGDxaPw",
+      "name": "Real-time data acquisition"
+    },
+    {
+      "id": "_SavD0RH1EDiOysivGDxaPw",
+      "name": "Real-time data acquisition"
+    },
+    {
+      "id": "_Kv2kYTXnEDiIwrAHf_IYRQ",
+      "name": "Another party"
+    },
+    {
+      "id": "_Mr--QDYFEDi-cO0O2_LO_w",
+      "name": "Contractor"
+    },
+    {
+      "id": "_Mr_lUTYFEDi-cO0O2_LO_w",
+      "name": "Manufacturer"
+    },
+    {
+      "id": "_MsAMYDYFEDi-cO0O2_LO_w",
+      "name": "Information exchange system"
+    },
+    {
+      "id": "_MsAMYjYFEDi-cO0O2_LO_w",
+      "name": "Other parties"
+    },
+    {
+      "id": "_MsAzcTYFEDi-cO0O2_LO_w",
+      "name": "Real-time data acquisition"
+    },
+    {
+      "id": "_MsAzczYFEDi-cO0O2_LO_w",
+      "name": "Optimisation system"
+    },
+    {
+      "id": "_MsCooTYFEDi-cO0O2_LO_w",
+      "name": "Dynamic resource management system"
+    },
+    {
+      "id": "_MsDPszYFEDi-cO0O2_LO_w",
+      "name": "Real-time data acquisition"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_h1sychH0EDiOysivGDxaPw",
+      "name": "Composition",
+      "source": "_Wj9YcRH0EDiOysivGDxaPw",
+      "target": "_h1sLYBH0EDiOysivGDxaPw"
+    },
+    {
+      "id": "_per9ERH0EDiOysivGDxaPw",
+      "name": "Composition",
+      "source": "_Uu6iYRH0EDiOysivGDxaPw",
+      "target": "_peqH4RH0EDiOysivGDxaPw"
+    },
+    {
+      "id": "_vOjC4BH0EDiOysivGDxaPw",
+      "name": "Flow",
+      "source": "_peqH4RH0EDiOysivGDxaPw",
+      "target": "_a8oo4RH0EDiOysivGDxaPw"
+    },
+    {
+      "id": "_wb0uUxH0EDiOysivGDxaPw",
+      "name": "Flow",
+      "source": "_a8oo4RH0EDiOysivGDxaPw",
+      "target": "_peqH4RH0EDiOysivGDxaPw"
+    },
+    {
+      "id": "_xPF-UxH0EDiOysivGDxaPw",
+      "name": "Flow",
+      "source": "_a8oo4RH0EDiOysivGDxaPw",
+      "target": "_h1sLYBH0EDiOysivGDxaPw"
+    },
+    {
+      "id": "_xzVT0xH0EDiOysivGDxaPw",
+      "name": "Flow",
+      "source": "_h1sLYBH0EDiOysivGDxaPw",
+      "target": "_a8oo4RH0EDiOysivGDxaPw"
+    },
+    {
+      "id": "_MYBTcBH1EDiOysivGDxaPw",
+      "name": "Composition",
+      "source": "_Wj9YcRH0EDiOysivGDxaPw",
+      "target": "_MYAFURH1EDiOysivGDxaPw"
+    },
+    {
+      "id": "_Rk4Z4RH1EDiOysivGDxaPw",
+      "name": "Flow",
+      "source": "_MYAFURH1EDiOysivGDxaPw",
+      "target": "_h1sLYBH0EDiOysivGDxaPw"
+    },
+    {
+      "id": "_SayuMBH1EDiOysivGDxaPw",
+      "name": "Composition",
+      "source": "_Uu6iYRH0EDiOysivGDxaPw",
+      "target": "_SavD0RH1EDiOysivGDxaPw"
+    },
+    {
+      "id": "_UP5t4BJyEDikDYsRm1nzlg",
+      "name": "Flow",
+      "source": "_SavD0RH1EDiOysivGDxaPw",
+      "target": "_peqH4RH0EDiOysivGDxaPw"
+    },
+    {
+      "id": "_Ox6roTXnEDiIwrAHf_IYRQ",
+      "name": "Flow",
+      "source": "_Kv2kYTXnEDiIwrAHf_IYRQ",
+      "target": "_a8oo4RH0EDiOysivGDxaPw"
+    },
+    {
+      "id": "_RIYzwTXnEDiIwrAHf_IYRQ",
+      "name": "Flow",
+      "source": "_a8oo4RH0EDiOysivGDxaPw",
+      "target": "_Kv2kYTXnEDiIwrAHf_IYRQ"
+    },
+    {
+      "id": "_MsAzdTYFEDi-cO0O2_LO_w",
+      "name": "Flow",
+      "source": "_MsAzczYFEDi-cO0O2_LO_w",
+      "target": "_MsAMYDYFEDi-cO0O2_LO_w"
+    },
+    {
+      "id": "_MsBagDYFEDi-cO0O2_LO_w",
+      "name": "Flow",
+      "source": "_MsAzcTYFEDi-cO0O2_LO_w",
+      "target": "_MsAzczYFEDi-cO0O2_LO_w"
+    },
+    {
+      "id": "_MsCBkDYFEDi-cO0O2_LO_w",
+      "name": "Flow",
+      "source": "_MsAMYDYFEDi-cO0O2_LO_w",
+      "target": "_MsAzczYFEDi-cO0O2_LO_w"
+    },
+    {
+      "id": "_MsCoozYFEDi-cO0O2_LO_w",
+      "name": "Flow",
+      "source": "_MsAMYDYFEDi-cO0O2_LO_w",
+      "target": "_MsCooTYFEDi-cO0O2_LO_w"
+    },
+    {
+      "id": "_MsDPsTYFEDi-cO0O2_LO_w",
+      "name": "Flow",
+      "source": "_MsCooTYFEDi-cO0O2_LO_w",
+      "target": "_MsAMYDYFEDi-cO0O2_LO_w"
+    },
+    {
+      "id": "_MsD2wDYFEDi-cO0O2_LO_w",
+      "name": "Flow",
+      "source": "_MsDPszYFEDi-cO0O2_LO_w",
+      "target": "_MsCooTYFEDi-cO0O2_LO_w"
+    },
+    {
+      "id": "_MsD2wjYFEDi-cO0O2_LO_w",
+      "name": "Flow",
+      "source": "_MsAMYDYFEDi-cO0O2_LO_w",
+      "target": "_MsAMYjYFEDi-cO0O2_LO_w"
+    },
+    {
+      "id": "_MsD2xDYFEDi-cO0O2_LO_w",
+      "name": "Flow",
+      "source": "_MsAMYjYFEDi-cO0O2_LO_w",
+      "target": "_MsAMYDYFEDi-cO0O2_LO_w"
+    }
+  ],
+  "generalizations": []
+}

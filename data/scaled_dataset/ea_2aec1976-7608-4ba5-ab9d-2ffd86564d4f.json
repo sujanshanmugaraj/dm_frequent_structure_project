@@ -1,0 +1,324 @@
+{
+  "model_id": "ea_2aec1976-7608-4ba5-ab9d-2ffd86564d4f",
+  "classes": [
+    {
+      "id": "0d22aada-483d-4512-813f-6e4b13bf3fcc",
+      "name": "User"
+    },
+    {
+      "id": "3c076ab3-49f8-4ba0-bc52-967bc8eb7aae",
+      "name": "Onix HTTP Service"
+    },
+    {
+      "id": "8c5da507-750d-4834-855b-c756e1b3379f",
+      "name": "Web Console"
+    },
+    {
+      "id": "65b2c9ac-1b0a-494d-8fef-ffbde6ddf32e",
+      "name": "Object Relational Database"
+    },
+    {
+      "id": "f97be956-45d7-4606-868b-c2a7b2737058",
+      "name": "Web API"
+    },
+    {
+      "id": "f22451ef-6859-4221-9d61-f43ccf1ce0ff",
+      "name": "Data API"
+    },
+    {
+      "id": "9f44dea0-811b-487a-98ce-78c6d61c0917",
+      "name": "Connector"
+    },
+    {
+      "id": "349472fe-6cab-44f7-a7c7-e6bcf39f802b",
+      "name": "Ansible Modules"
+    },
+    {
+      "id": "5672f518-af51-43c9-ae9a-1d0f3761af95",
+      "name": "Terraform Provider"
+    },
+    {
+      "id": "d332113d-267e-4386-9572-c8daeac4d7cd",
+      "name": "Automation Process"
+    },
+    {
+      "id": "8a34defc-9330-482f-ad48-9ddd6b3f0372",
+      "name": "Agent"
+    },
+    {
+      "id": "4680850c-39ac-4d0d-b20a-a8f215dd07e3",
+      "name": "Event Publisher"
+    },
+    {
+      "id": "8fcd2086-ea37-41b4-85dc-9c4e26a1f1ec",
+      "name": "Onix HTTP Service"
+    },
+    {
+      "id": "c8950845-8c95-4f58-9518-d5b9fa8e5d52",
+      "name": "Web Host A"
+    },
+    {
+      "id": "6332bccf-91e0-4473-83a3-f53b44afee22",
+      "name": "Onix HTTP Service"
+    },
+    {
+      "id": "1e20bf39-0eab-404d-a849-453504d4eed6",
+      "name": "Host B"
+    },
+    {
+      "id": "10c3d495-cb18-43b1-a6fb-06ef1bc56b8b",
+      "name": "Onix HTTP Service"
+    },
+    {
+      "id": "c8aee574-d13d-497c-b0b5-093d1470e7e3",
+      "name": "Host C"
+    },
+    {
+      "id": "830c2de0-7c46-4923-87c0-a11d6b0f32f9",
+      "name": "Communication Network"
+    },
+    {
+      "id": "fc4176d3-0d18-4982-9294-4e220fc4eb0f",
+      "name": "Onix UI"
+    },
+    {
+      "id": "ad434f46-036a-49b1-91ea-81e43818033a",
+      "name": "Web Host B"
+    },
+    {
+      "id": "a9faccdc-6c14-464c-8cd3-67932480d963",
+      "name": "Onix HTTP Service"
+    },
+    {
+      "id": "50ad80b1-e4ea-49d5-8a1f-24beae595135",
+      "name": "Onix UI"
+    },
+    {
+      "id": "fb133542-1c1b-4796-828b-70a1c0453cf9",
+      "name": "Web Host C"
+    },
+    {
+      "id": "b41ba353-4513-4ff2-bdb6-875102f087e0",
+      "name": "Onix HTTP Service"
+    },
+    {
+      "id": "1b05d9b6-0ffc-477d-8026-dae4afd4f9a5",
+      "name": "Onix UI"
+    },
+    {
+      "id": "a50f1a2b-c51a-4136-ae5b-a675be5efe2a",
+      "name": "DB Host"
+    },
+    {
+      "id": "c621567f-c67e-4d6a-a243-a75483e7f00d",
+      "name": "Onix HTTP Service (copy)"
+    },
+    {
+      "id": "b66a92be-2b88-4057-bb66-eac92e2d6898",
+      "name": "Onix DB Server (HOT STANDBY)"
+    },
+    {
+      "id": "6c43c138-ad21-49dc-8fb9-5a700317af04",
+      "name": "VLAN"
+    },
+    {
+      "id": "24b69dd4-b90e-4980-bb56-4efff93cdc8c",
+      "name": "DB Host"
+    },
+    {
+      "id": "ccb92878-ca06-4696-b22b-ae2ae0ab4746",
+      "name": "Onix DB Server (WARM STANDBY)"
+    },
+    {
+      "id": "62897e2b-add2-43e2-9d64-6d8e2f169d24",
+      "name": "LB Host"
+    },
+    {
+      "id": "93958541-eec8-4e38-8b56-679c34206beb",
+      "name": "HA-Proxy ACTIVE"
+    },
+    {
+      "id": "89a12855-35e2-4d82-9fd8-31e8a767399c",
+      "name": "LB Host"
+    },
+    {
+      "id": "12609907-87d2-489c-828a-d361baa9085a",
+      "name": "Ha-Proxy PASSIVE"
+    },
+    {
+      "id": "f45344c4-c8ea-4352-b9bd-90fbe122a57f",
+      "name": "VLAN"
+    }
+  ],
+  "associations": [
+    {
+      "id": "7936a3fb-71d8-4b59-bf27-f90744307a9d",
+      "name": "Association",
+      "source": "3c076ab3-49f8-4ba0-bc52-967bc8eb7aae",
+      "target": "f97be956-45d7-4606-868b-c2a7b2737058"
+    },
+    {
+      "id": "646b495c-6922-43a3-9c12-4342c96b2468",
+      "name": "Association",
+      "source": "3c076ab3-49f8-4ba0-bc52-967bc8eb7aae",
+      "target": "65b2c9ac-1b0a-494d-8fef-ffbde6ddf32e"
+    },
+    {
+      "id": "05ce1a1d-24cd-4e44-8f4c-b6c1c80882d7",
+      "name": "Association",
+      "source": "8c5da507-750d-4834-855b-c756e1b3379f",
+      "target": "f97be956-45d7-4606-868b-c2a7b2737058"
+    },
+    {
+      "id": "06ad33e2-8d41-4181-a106-3eb8640e9fa5",
+      "name": "Association",
+      "source": "3c076ab3-49f8-4ba0-bc52-967bc8eb7aae",
+      "target": "f22451ef-6859-4221-9d61-f43ccf1ce0ff"
+    },
+    {
+      "id": "e08a8863-3dbd-4892-9b62-d4df185ebb71",
+      "name": "Association",
+      "source": "f22451ef-6859-4221-9d61-f43ccf1ce0ff",
+      "target": "65b2c9ac-1b0a-494d-8fef-ffbde6ddf32e"
+    },
+    {
+      "id": "ec78a085-f611-4c45-8bf0-6a2ab7eac8c1",
+      "name": "Association",
+      "source": "9f44dea0-811b-487a-98ce-78c6d61c0917",
+      "target": "f97be956-45d7-4606-868b-c2a7b2737058"
+    },
+    {
+      "id": "53d5a80e-01e7-4465-863c-5198440e3561",
+      "name": "Association",
+      "source": "349472fe-6cab-44f7-a7c7-e6bcf39f802b",
+      "target": "f97be956-45d7-4606-868b-c2a7b2737058"
+    },
+    {
+      "id": "78981da7-8401-4e29-b444-2e786ae35f5b",
+      "name": "Association",
+      "source": "5672f518-af51-43c9-ae9a-1d0f3761af95",
+      "target": "f97be956-45d7-4606-868b-c2a7b2737058"
+    },
+    {
+      "id": "133d6e90-39c5-4a1d-8b2f-746529b67690",
+      "name": "Association",
+      "source": "0d22aada-483d-4512-813f-6e4b13bf3fcc",
+      "target": "8c5da507-750d-4834-855b-c756e1b3379f"
+    },
+    {
+      "id": "61cbc71b-20ee-474a-b4c6-987db0c7ca9b",
+      "name": "Association",
+      "source": "d332113d-267e-4386-9572-c8daeac4d7cd",
+      "target": "9f44dea0-811b-487a-98ce-78c6d61c0917"
+    },
+    {
+      "id": "3ac9248c-267c-409e-999a-496ee5555177",
+      "name": "Association",
+      "source": "8fcd2086-ea37-41b4-85dc-9c4e26a1f1ec",
+      "target": "c8950845-8c95-4f58-9518-d5b9fa8e5d52"
+    },
+    {
+      "id": "f2b5eb25-a332-4cff-8f88-1657127141db",
+      "name": "Association",
+      "source": "6332bccf-91e0-4473-83a3-f53b44afee22",
+      "target": "1e20bf39-0eab-404d-a849-453504d4eed6"
+    },
+    {
+      "id": "5d6cb60f-0d51-45e5-81d9-803a0ae3b945",
+      "name": "Association",
+      "source": "10c3d495-cb18-43b1-a6fb-06ef1bc56b8b",
+      "target": "c8aee574-d13d-497c-b0b5-093d1470e7e3"
+    },
+    {
+      "id": "f98fd2fa-4611-4da5-8543-522e2cd3a553",
+      "name": "Association",
+      "source": "a9faccdc-6c14-464c-8cd3-67932480d963",
+      "target": "ad434f46-036a-49b1-91ea-81e43818033a"
+    },
+    {
+      "id": "16388dc3-b6b0-4db8-b0eb-3374be8bb524",
+      "name": "Association",
+      "source": "b41ba353-4513-4ff2-bdb6-875102f087e0",
+      "target": "fb133542-1c1b-4796-828b-70a1c0453cf9"
+    },
+    {
+      "id": "5b25934a-bd6e-486f-944a-18db3ee100a5",
+      "name": "Association",
+      "source": "c621567f-c67e-4d6a-a243-a75483e7f00d",
+      "target": "a50f1a2b-c51a-4136-ae5b-a675be5efe2a"
+    },
+    {
+      "id": "70e38a6d-511d-4909-9220-b601c7df5eea",
+      "name": "Association",
+      "source": "c8950845-8c95-4f58-9518-d5b9fa8e5d52",
+      "target": "6c43c138-ad21-49dc-8fb9-5a700317af04"
+    },
+    {
+      "id": "48583f53-3400-4d3d-976e-97529fa0c15c",
+      "name": "Association",
+      "source": "ad434f46-036a-49b1-91ea-81e43818033a",
+      "target": "6c43c138-ad21-49dc-8fb9-5a700317af04"
+    },
+    {
+      "id": "a0a2252b-4105-4ac8-83ff-560588e29a38",
+      "name": "Association",
+      "source": "fb133542-1c1b-4796-828b-70a1c0453cf9",
+      "target": "6c43c138-ad21-49dc-8fb9-5a700317af04"
+    },
+    {
+      "id": "00eb6547-8785-4381-ac22-9fec440d734b",
+      "name": "Association",
+      "source": "6c43c138-ad21-49dc-8fb9-5a700317af04",
+      "target": "a50f1a2b-c51a-4136-ae5b-a675be5efe2a"
+    },
+    {
+      "id": "94604659-f4e3-4bf9-ad16-0de09b6b89e7",
+      "name": "Association",
+      "source": "6c43c138-ad21-49dc-8fb9-5a700317af04",
+      "target": "24b69dd4-b90e-4980-bb56-4efff93cdc8c"
+    },
+    {
+      "id": "03caf6fb-45fe-43e5-a69f-babc258e65cd",
+      "name": "Association",
+      "source": "89a12855-35e2-4d82-9fd8-31e8a767399c",
+      "target": "f45344c4-c8ea-4352-b9bd-90fbe122a57f"
+    },
+    {
+      "id": "9ce62fc5-6021-441d-90fc-49fa2fd53376",
+      "name": "Association",
+      "source": "62897e2b-add2-43e2-9d64-6d8e2f169d24",
+      "target": "f45344c4-c8ea-4352-b9bd-90fbe122a57f"
+    },
+    {
+      "id": "12e053ad-00a7-41d4-8956-63058235bdb5",
+      "name": "Association",
+      "source": "f45344c4-c8ea-4352-b9bd-90fbe122a57f",
+      "target": "ad434f46-036a-49b1-91ea-81e43818033a"
+    },
+    {
+      "id": "4ae1a3ed-54fa-40c3-b776-720fd8dc1353",
+      "name": "Association",
+      "source": "f45344c4-c8ea-4352-b9bd-90fbe122a57f",
+      "target": "c8950845-8c95-4f58-9518-d5b9fa8e5d52"
+    },
+    {
+      "id": "39fc76c6-3531-476a-92f2-f62998be2763",
+      "name": "Association",
+      "source": "f45344c4-c8ea-4352-b9bd-90fbe122a57f",
+      "target": "fb133542-1c1b-4796-828b-70a1c0453cf9"
+    },
+    {
+      "id": "7f9b054f-ee8c-4a97-bffe-f6e69dd2f43d",
+      "name": "Association",
+      "source": "8a34defc-9330-482f-ad48-9ddd6b3f0372",
+      "target": "4680850c-39ac-4d0d-b20a-a8f215dd07e3"
+    },
+    {
+      "id": "1ff31114-64b4-46e3-b0fd-41cf85cb34ee",
+      "name": "Association",
+      "source": "8a34defc-9330-482f-ad48-9ddd6b3f0372",
+      "target": "f97be956-45d7-4606-868b-c2a7b2737058"
+    }
+  ],
+  "generalizations": []
+}

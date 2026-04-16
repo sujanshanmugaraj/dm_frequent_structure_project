@@ -1,0 +1,1250 @@
+{
+  "model_id": "ea_2091dd36-7306-4f4b-81e7-80771abc4ba7",
+  "classes": [
+    {
+      "id": "37d747b4-0488-4693-acdc-0f1f72ec4b82",
+      "name": "Data Station"
+    },
+    {
+      "id": "6bc437d9-918e-426f-9672-87a4c9a90ad9",
+      "name": "PGL"
+    },
+    {
+      "id": "f59d1621-e9cb-409e-b5a6-c3bf8f54c89a",
+      "name": "Data Gateway"
+    },
+    {
+      "id": "1796baf9-1822-427c-b00d-9d9d708c77c5",
+      "name": "Metadata Provider"
+    },
+    {
+      "id": "aedb70e3-361b-4e96-8064-3afde3f4f3e7",
+      "name": "DataStation Metadata Provider"
+    },
+    {
+      "id": "fb16ddf6-d40e-483b-be9d-22081c6f2322",
+      "name": "Content Metadata Provider"
+    },
+    {
+      "id": "2c7f1059-faa2-4c7f-8192-6a80fd050334",
+      "name": "Personal Data Confirmer"
+    },
+    {
+      "id": "39b2f1ab-a449-435f-a0d1-6f963b378f7a",
+      "name": "Personal Data Locator"
+    },
+    {
+      "id": "e078a762-0b12-414b-a17c-ebbe998869fa",
+      "name": "Personal Data Location"
+    },
+    {
+      "id": "fd41248e-7d86-443d-8ee9-e057b2f9104b",
+      "name": "Authentication Function"
+    },
+    {
+      "id": "c703e840-01f2-420e-8960-510d9683c2a2",
+      "name": "Personal Data Control Provider"
+    },
+    {
+      "id": "628b68b4-594f-474b-97b7-f1ad949d1930",
+      "name": "Data Control Policy"
+    },
+    {
+      "id": "c82c289a-8200-43b5-93dc-2a0936cb50c8",
+      "name": "Personal Data Controller"
+    },
+    {
+      "id": "0130b467-6b9e-4bab-a623-6e7b478afa08",
+      "name": "Personal Data Control"
+    },
+    {
+      "id": "d321870d-c645-4ae7-803c-833670c62ce5",
+      "name": "Authorization Function"
+    },
+    {
+      "id": "000fbe1a-6a96-4318-8a9c-970ff8cfe224",
+      "name": "Train Handler"
+    },
+    {
+      "id": "5ccc56fc-090b-412d-9b5c-cc3e28463675",
+      "name": "Data"
+    },
+    {
+      "id": "f250ad4b-3a0e-40b4-b1a8-de6c4eacf250",
+      "name": "Consent Function"
+    },
+    {
+      "id": "c304a4f6-0662-4096-b4f9-3c9f8f6aff38",
+      "name": "Data Controller Service"
+    },
+    {
+      "id": "eb1c5f8f-bfd8-4654-8502-53f507c4a343",
+      "name": "Patient"
+    },
+    {
+      "id": "2818fad6-e471-4b0f-8839-b2c228cb8fed",
+      "name": "Prescriber"
+    },
+    {
+      "id": "5bb2c2a1-49d4-41fd-913e-f7671c8bd22f",
+      "name": "Toxicology analysis"
+    },
+    {
+      "id": "51180979-6341-4027-9d2a-8351197f6a24",
+      "name": "Effectiveness analysis"
+    },
+    {
+      "id": "588a5c8f-616c-4c13-9633-4d813de3224b",
+      "name": "Pharmacogenetics analysis"
+    },
+    {
+      "id": "cf4548fa-8620-4f36-8f57-430b301c161b",
+      "name": "DIagnosis"
+    },
+    {
+      "id": "fdd14cc4-9f11-4aea-88d1-cb992d117c4d",
+      "name": "Prescription"
+    },
+    {
+      "id": "d9d79ea4-da91-4af3-8f82-cd1c8ee86359",
+      "name": "Station Owner"
+    },
+    {
+      "id": "0fef08b0-e60f-4204-8679-5708ed6551e4",
+      "name": "GDPR Controller"
+    },
+    {
+      "id": "02d1e426-5b15-4f1f-97a6-a437a90b684f",
+      "name": "Data Gateway Owner"
+    },
+    {
+      "id": "ce277f99-51da-46ab-9e29-b67270ff6cc5",
+      "name": "PGL Owner"
+    },
+    {
+      "id": "6b7c2ebe-92f4-425a-9882-cb316f0d0366",
+      "name": "Train"
+    },
+    {
+      "id": "4de6d04d-91ed-4e7e-8e51-0479e8aa8dae",
+      "name": "Station Directory"
+    },
+    {
+      "id": "05330075-41d3-4e58-a029-b79bebae0581",
+      "name": "Train Owner"
+    },
+    {
+      "id": "7a48989c-176e-473f-8146-95f92179b30d",
+      "name": "Train Creator"
+    },
+    {
+      "id": "538a979d-9b09-4d81-ba9f-51b83c53c948",
+      "name": "Metadata exchange"
+    },
+    {
+      "id": "f96a87bf-abe4-47e4-baa5-c20ca61f3512",
+      "name": "Data Interaction Service"
+    },
+    {
+      "id": "08363224-1f40-4684-bfb3-82c43ef7e44a",
+      "name": "Data Interaction"
+    },
+    {
+      "id": "a77f1364-620c-4366-b712-a1ba6b3728b2",
+      "name": "Data Interaction Logging Service"
+    },
+    {
+      "id": "535b32bd-2dce-4777-935f-54a691b3b9bc",
+      "name": "Train"
+    },
+    {
+      "id": "184f0590-2bfb-4d64-9f18-c4aae7110c10",
+      "name": "Data Consumer Application (Train)"
+    },
+    {
+      "id": "821c4f3e-0a42-4e70-aa82-a48ede51106b",
+      "name": "Data Consumer"
+    },
+    {
+      "id": "0ec20625-4ce7-41ef-a21d-237e80731295",
+      "name": "Handler Manager"
+    },
+    {
+      "id": "aca28792-35e8-4539-a1a5-c0c2b2881a03",
+      "name": "Person"
+    },
+    {
+      "id": "75f2b7e6-aed8-4cac-895d-4ff977969044",
+      "name": "Organization"
+    },
+    {
+      "id": "ecaefc66-a017-41b3-8c5f-d4c098d5c2a2",
+      "name": "B2B Collaboration"
+    },
+    {
+      "id": "b1b9fe1f-ce17-40bf-90a1-4bc65b982c7a",
+      "name": "B2B Interaction"
+    },
+    {
+      "id": "15e0e2e4-5cb4-4184-b99f-b243e95698a0",
+      "name": "B2B Contract"
+    },
+    {
+      "id": "8ecf73b7-615d-4f82-b36e-4f9b4d4cb15b",
+      "name": "Train Payload"
+    },
+    {
+      "id": "3b8a1469-f141-4976-ac22-181566b6060d",
+      "name": "Train Metadata"
+    },
+    {
+      "id": "e870e9f5-7f59-4824-af30-ef8579a37343",
+      "name": "GDPR Processor"
+    },
+    {
+      "id": "5eb3d282-2e16-4b65-a8b2-a50834cd6b1e",
+      "name": "Station Metadata Discovery"
+    },
+    {
+      "id": "8ddfa174-6cb6-4a88-87fc-0251fb4f604a",
+      "name": "Train Metadata Request"
+    },
+    {
+      "id": "9dc78692-bd0c-40bf-b5b0-53f2d5393232",
+      "name": "Station Metadata"
+    },
+    {
+      "id": "f6778260-6435-4319-981d-dfdfa2987ae5",
+      "name": "Station Content Metadata"
+    },
+    {
+      "id": "5722c922-251d-49f2-9c66-9c18e337fd16",
+      "name": "Individual Consent"
+    },
+    {
+      "id": "d94b0cf1-5062-4997-874d-24543382f923",
+      "name": "Consent Store"
+    },
+    {
+      "id": "908271e2-701a-406a-bddd-c0de91fe1cf2",
+      "name": "Access Logs"
+    },
+    {
+      "id": "ee0f54dc-5e3b-450a-bf12-a4f3131644aa",
+      "name": "Contract Log"
+    },
+    {
+      "id": "fd5bc594-4b07-40ba-9f20-f1294c47dbb0",
+      "name": "Access Log"
+    },
+    {
+      "id": "id-82135a0f66b24585bcc3040bfba5a5a2",
+      "name": "DS Data Interaction Interface"
+    },
+    {
+      "id": "id-aab48841e6fb4ea0bb400e4bdfcbf2b5",
+      "name": "GetTrain"
+    },
+    {
+      "id": "id-3f409d7d86be4d3da1f15188ec336223",
+      "name": "SendAuthenticationRequirement"
+    },
+    {
+      "id": "id-05bdc16624fb46ea9771b8d73296a2ad",
+      "name": "TH Data Interaction Interface"
+    },
+    {
+      "id": "id-71854db8264c49408250e21e7eed3bad",
+      "name": "GetAuthenticationRequirement"
+    },
+    {
+      "id": "id-4331794c2dda4ce7807b3be898bc2090",
+      "name": "SendTrain"
+    },
+    {
+      "id": "id-79ff77d94588407ba977e0a44330d952",
+      "name": "GetAuthenticationRequest"
+    },
+    {
+      "id": "id-e11f3b57b8574c7db85ea3c1b69b5f21",
+      "name": "SendAuthenticationRequest"
+    },
+    {
+      "id": "id-46d43e51b60749c3bb29d292d7d57e52",
+      "name": "GetAuthenticationNotification"
+    },
+    {
+      "id": "id-f6cc7064d57245e08bbc969dd0367011",
+      "name": "GetAuthorizationNotification"
+    },
+    {
+      "id": "id-0a7894cf33dd43b685317550fbafefe0",
+      "name": "GetTrainResults"
+    },
+    {
+      "id": "id-0facf10e8bf74057a1980d28a8f807ce",
+      "name": "SendAuthenticationNotification"
+    },
+    {
+      "id": "id-7c806547f50b4b3788d155a4526517b0",
+      "name": "SendAuthorizationNotification"
+    },
+    {
+      "id": "id-c5012ca7c4a5458fa68c45568782e10d",
+      "name": "SendTrainResults"
+    },
+    {
+      "id": "3b3694ef-8abc-421e-8fdf-15a34191d965",
+      "name": "Patient genetic variant"
+    },
+    {
+      "id": "0b31b98c-c6aa-4fea-b5fb-f62539e37063",
+      "name": "Tumor genetic variant"
+    },
+    {
+      "id": "e3900c6a-7786-489b-b6ca-4bcdb271f6cf",
+      "name": "Drug prescription"
+    },
+    {
+      "id": "a7472000-b425-4833-9bf7-bd2c62d3222f",
+      "name": "Drug usage"
+    },
+    {
+      "id": "1b05973b-1ad5-41fd-8883-35c795d0f19b",
+      "name": "Variant-drug interaction"
+    },
+    {
+      "id": "f8025c43-fd41-45fd-9e4a-6adcdf2aef9f",
+      "name": "Candidate drug(s)"
+    },
+    {
+      "id": "6590f0f7-0615-454a-a7c2-5dfa7095f365",
+      "name": "Dosage advise"
+    },
+    {
+      "id": "e08f017d-f6c7-4618-8bf6-c0bbe2166a15",
+      "name": "Drug suitability"
+    },
+    {
+      "id": "3e21e223-a86d-4627-8020-b6c4ae3fdb55",
+      "name": "Diagnosis data"
+    },
+    {
+      "id": "94f9099f-15e9-485b-9771-6d8c972b515c",
+      "name": "Pharmacogenetics analysis results"
+    },
+    {
+      "id": "1b62d280-55c2-427a-8276-a577ef58a4f4",
+      "name": "Formulary"
+    },
+    {
+      "id": "9af4585b-6020-4b6a-a997-0e2bc4d45b8c",
+      "name": "Patient Health overview"
+    },
+    {
+      "id": "96a5543a-52ac-467c-8315-6c3b81bb6177",
+      "name": "Station Metadata"
+    },
+    {
+      "id": "bd9ea50f-86de-49c1-9dc8-a9a77e8a1da4",
+      "name": "Content Metadata"
+    },
+    {
+      "id": "b1571997-b2f5-4506-9913-02bfcd1b565e",
+      "name": "Data Station API"
+    },
+    {
+      "id": "d2597134-ec8d-4d98-b782-dfd38921a1a4",
+      "name": "Data Gateway API"
+    },
+    {
+      "id": "76022922-0de1-495e-8ded-e71481d680d4",
+      "name": "Train Metadata"
+    },
+    {
+      "id": "c8b62607-1c74-4e06-ada8-4794f2afb264",
+      "name": "Train Payload"
+    },
+    {
+      "id": "ee2bad1b-23ee-4ae9-9be1-8122ab874bd1",
+      "name": "Data Gateway Metadata"
+    },
+    {
+      "id": "e08fefe2-11d1-4b06-b464-33e8ba3de4f5",
+      "name": "Data Gateway Content Metadata"
+    }
+  ],
+  "associations": [
+    {
+      "id": "89461ee0-fc39-4bd7-8e65-d70214517570",
+      "name": "Composition",
+      "source": "37d747b4-0488-4693-acdc-0f1f72ec4b82",
+      "target": "1796baf9-1822-427c-b00d-9d9d708c77c5"
+    },
+    {
+      "id": "f55c913e-e489-4b8d-821a-5d194d45bec8",
+      "name": "Composition",
+      "source": "37d747b4-0488-4693-acdc-0f1f72ec4b82",
+      "target": "aedb70e3-361b-4e96-8064-3afde3f4f3e7"
+    },
+    {
+      "id": "a39be3c9-1d76-492c-976e-892438ceced1",
+      "name": "Composition",
+      "source": "37d747b4-0488-4693-acdc-0f1f72ec4b82",
+      "target": "fb16ddf6-d40e-483b-be9d-22081c6f2322"
+    },
+    {
+      "id": "3b6f74c9-0d9d-4574-b6f5-7504ab457adc",
+      "name": "Composition",
+      "source": "1796baf9-1822-427c-b00d-9d9d708c77c5",
+      "target": "aedb70e3-361b-4e96-8064-3afde3f4f3e7"
+    },
+    {
+      "id": "f07cf529-c8a8-47b5-89e9-73764957dd67",
+      "name": "Composition",
+      "source": "1796baf9-1822-427c-b00d-9d9d708c77c5",
+      "target": "fb16ddf6-d40e-483b-be9d-22081c6f2322"
+    },
+    {
+      "id": "7711e1b5-404a-4d24-83b8-62f214838d4c",
+      "name": "Composition",
+      "source": "37d747b4-0488-4693-acdc-0f1f72ec4b82",
+      "target": "2c7f1059-faa2-4c7f-8192-6a80fd050334"
+    },
+    {
+      "id": "a3470d9b-b772-4495-8296-1ead84116462",
+      "name": "Composition",
+      "source": "6bc437d9-918e-426f-9672-87a4c9a90ad9",
+      "target": "39b2f1ab-a449-435f-a0d1-6f963b378f7a"
+    },
+    {
+      "id": "28814630-8f0c-46a0-947f-a57e2fa1d948",
+      "name": "Association",
+      "source": "39b2f1ab-a449-435f-a0d1-6f963b378f7a",
+      "target": "e078a762-0b12-414b-a17c-ebbe998869fa"
+    },
+    {
+      "id": "f76530d4-e3cd-4c6e-a5b0-c728b52fb25c",
+      "name": "Association",
+      "source": "2c7f1059-faa2-4c7f-8192-6a80fd050334",
+      "target": "e078a762-0b12-414b-a17c-ebbe998869fa"
+    },
+    {
+      "id": "01a8cb21-c6c2-4be6-b4d6-2079db65e31f",
+      "name": "Realization",
+      "source": "37d747b4-0488-4693-acdc-0f1f72ec4b82",
+      "target": "fd41248e-7d86-443d-8ee9-e057b2f9104b"
+    },
+    {
+      "id": "ad24c785-254a-489b-ae76-27ff7da0b4e6",
+      "name": "Triggering",
+      "source": "2c7f1059-faa2-4c7f-8192-6a80fd050334",
+      "target": "fd41248e-7d86-443d-8ee9-e057b2f9104b"
+    },
+    {
+      "id": "d9e312c0-7389-4c96-ac1c-ad91027b2317",
+      "name": "Realization",
+      "source": "6bc437d9-918e-426f-9672-87a4c9a90ad9",
+      "target": "fd41248e-7d86-443d-8ee9-e057b2f9104b"
+    },
+    {
+      "id": "36297c91-db1d-44f7-a998-5ecce04d0754",
+      "name": "Triggering",
+      "source": "39b2f1ab-a449-435f-a0d1-6f963b378f7a",
+      "target": "fd41248e-7d86-443d-8ee9-e057b2f9104b"
+    },
+    {
+      "id": "1fc3b683-8ab9-49c1-a480-7c93b6df1dae",
+      "name": "Composition",
+      "source": "37d747b4-0488-4693-acdc-0f1f72ec4b82",
+      "target": "c703e840-01f2-420e-8960-510d9683c2a2"
+    },
+    {
+      "id": "6e66d1d5-1e61-4a6f-a804-335f21c1a0c7",
+      "name": "Composition",
+      "source": "37d747b4-0488-4693-acdc-0f1f72ec4b82",
+      "target": "628b68b4-594f-474b-97b7-f1ad949d1930"
+    },
+    {
+      "id": "79abff78-4810-4fdc-9ed4-85d029c547af",
+      "name": "Association",
+      "source": "ce277f99-51da-46ab-9e29-b67270ff6cc5",
+      "target": "6bc437d9-918e-426f-9672-87a4c9a90ad9"
+    },
+    {
+      "id": "46c04b53-e7a5-41fb-95bc-447455ac3001",
+      "name": "Composition",
+      "source": "6bc437d9-918e-426f-9672-87a4c9a90ad9",
+      "target": "c82c289a-8200-43b5-93dc-2a0936cb50c8"
+    },
+    {
+      "id": "8916614c-8e87-4073-85f8-9505cfed992e",
+      "name": "Association",
+      "source": "c82c289a-8200-43b5-93dc-2a0936cb50c8",
+      "target": "0130b467-6b9e-4bab-a623-6e7b478afa08"
+    },
+    {
+      "id": "a00e5849-86ff-422c-8dcb-988ea3e6a1e2",
+      "name": "Association",
+      "source": "c703e840-01f2-420e-8960-510d9683c2a2",
+      "target": "0130b467-6b9e-4bab-a623-6e7b478afa08"
+    },
+    {
+      "id": "5f4d5613-6902-40fe-aa10-f359d08a37b6",
+      "name": "Triggering",
+      "source": "c82c289a-8200-43b5-93dc-2a0936cb50c8",
+      "target": "fd41248e-7d86-443d-8ee9-e057b2f9104b"
+    },
+    {
+      "id": "7fbc0a8f-f67d-4b38-a654-41d030cc67d3",
+      "name": "Triggering",
+      "source": "c703e840-01f2-420e-8960-510d9683c2a2",
+      "target": "fd41248e-7d86-443d-8ee9-e057b2f9104b"
+    },
+    {
+      "id": "4a72a094-6684-4321-9110-b6678d0a74a4",
+      "name": "Realization",
+      "source": "37d747b4-0488-4693-acdc-0f1f72ec4b82",
+      "target": "d321870d-c645-4ae7-803c-833670c62ce5"
+    },
+    {
+      "id": "f23c73d7-16c4-4282-a9f6-ab81c39dc43d",
+      "name": "Triggering",
+      "source": "c703e840-01f2-420e-8960-510d9683c2a2",
+      "target": "d321870d-c645-4ae7-803c-833670c62ce5"
+    },
+    {
+      "id": "59bb2a28-60b0-4991-94e5-34f2ab157820",
+      "name": "Access",
+      "source": "d321870d-c645-4ae7-803c-833670c62ce5",
+      "target": "628b68b4-594f-474b-97b7-f1ad949d1930"
+    },
+    {
+      "id": "19dc8c99-a1ff-4db8-84e0-492f37334c78",
+      "name": "Triggering",
+      "source": "d321870d-c645-4ae7-803c-833670c62ce5",
+      "target": "fd41248e-7d86-443d-8ee9-e057b2f9104b"
+    },
+    {
+      "id": "b09570dc-61d8-44e3-98d1-9015f421d614",
+      "name": "Composition",
+      "source": "37d747b4-0488-4693-acdc-0f1f72ec4b82",
+      "target": "5ccc56fc-090b-412d-9b5c-cc3e28463675"
+    },
+    {
+      "id": "da14a637-5c19-452b-9c86-36aea5c020af",
+      "name": "Realization",
+      "source": "37d747b4-0488-4693-acdc-0f1f72ec4b82",
+      "target": "f250ad4b-3a0e-40b4-b1a8-de6c4eacf250"
+    },
+    {
+      "id": "2a3050f5-9eef-4047-af67-56cafbf2709d",
+      "name": "Association",
+      "source": "02d1e426-5b15-4f1f-97a6-a437a90b684f",
+      "target": "f59d1621-e9cb-409e-b5a6-c3bf8f54c89a"
+    },
+    {
+      "id": "bf09bb93-4b03-4bff-91e9-c92812e1977a",
+      "name": "Composition",
+      "source": "f59d1621-e9cb-409e-b5a6-c3bf8f54c89a",
+      "target": "c304a4f6-0662-4096-b4f9-3c9f8f6aff38"
+    },
+    {
+      "id": "2670f9a2-8333-4782-8529-afa17b8a5f45",
+      "name": "Association",
+      "source": "c304a4f6-0662-4096-b4f9-3c9f8f6aff38",
+      "target": "0130b467-6b9e-4bab-a623-6e7b478afa08"
+    },
+    {
+      "id": "c522ddd1-e3ee-4ad2-bac0-f99cff04eeb2",
+      "name": "Association",
+      "source": "5ccc56fc-090b-412d-9b5c-cc3e28463675",
+      "target": "628b68b4-594f-474b-97b7-f1ad949d1930"
+    },
+    {
+      "id": "fd296ce5-090f-4da7-a4d1-54f5b7411b34",
+      "name": "Association",
+      "source": "eb1c5f8f-bfd8-4654-8502-53f507c4a343",
+      "target": "3b3694ef-8abc-421e-8fdf-15a34191d965"
+    },
+    {
+      "id": "0080cdbc-6f1e-4d28-b91b-4fcffc5ecd9d",
+      "name": "Association",
+      "source": "eb1c5f8f-bfd8-4654-8502-53f507c4a343",
+      "target": "0b31b98c-c6aa-4fea-b5fb-f62539e37063"
+    },
+    {
+      "id": "f483219a-8c2c-49ce-ac28-46ef13e96bc9",
+      "name": "Association",
+      "source": "e3900c6a-7786-489b-b6ca-4bcdb271f6cf",
+      "target": "eb1c5f8f-bfd8-4654-8502-53f507c4a343"
+    },
+    {
+      "id": "a3badbe2-ad3c-474f-86a6-8b12aaadd69f",
+      "name": "Association",
+      "source": "a7472000-b425-4833-9bf7-bd2c62d3222f",
+      "target": "e3900c6a-7786-489b-b6ca-4bcdb271f6cf"
+    },
+    {
+      "id": "470ad99a-3677-49bf-9fd3-e209ae9d2db4",
+      "name": "Aggregation",
+      "source": "588a5c8f-616c-4c13-9633-4d813de3224b",
+      "target": "5bb2c2a1-49d4-41fd-913e-f7671c8bd22f"
+    },
+    {
+      "id": "99bc9e18-7bcd-4c26-84a2-c034ef3656e5",
+      "name": "Aggregation",
+      "source": "588a5c8f-616c-4c13-9633-4d813de3224b",
+      "target": "51180979-6341-4027-9d2a-8351197f6a24"
+    },
+    {
+      "id": "53478349-eb68-47d6-9d9f-56966572bc5d",
+      "name": "Triggering",
+      "source": "5bb2c2a1-49d4-41fd-913e-f7671c8bd22f",
+      "target": "51180979-6341-4027-9d2a-8351197f6a24"
+    },
+    {
+      "id": "15c25f53-7be0-4547-95aa-c8d6894396ad",
+      "name": "Association",
+      "source": "fdd14cc4-9f11-4aea-88d1-cb992d117c4d",
+      "target": "f8025c43-fd41-45fd-9e4a-6adcdf2aef9f"
+    },
+    {
+      "id": "36e6648e-d889-4065-8004-e1d8fcd5e7c3",
+      "name": "Access",
+      "source": "588a5c8f-616c-4c13-9633-4d813de3224b",
+      "target": "1b05973b-1ad5-41fd-8883-35c795d0f19b"
+    },
+    {
+      "id": "ca3b3eee-fdeb-46df-ae25-bbd233bccbe4",
+      "name": "Access",
+      "source": "5bb2c2a1-49d4-41fd-913e-f7671c8bd22f",
+      "target": "1b05973b-1ad5-41fd-8883-35c795d0f19b"
+    },
+    {
+      "id": "ec65be0e-00ba-4fb1-b584-5e5718927ae6",
+      "name": "Access",
+      "source": "51180979-6341-4027-9d2a-8351197f6a24",
+      "target": "1b05973b-1ad5-41fd-8883-35c795d0f19b"
+    },
+    {
+      "id": "b465d15b-61a8-4fde-8958-ce4eb4408ba9",
+      "name": "Access",
+      "source": "588a5c8f-616c-4c13-9633-4d813de3224b",
+      "target": "f8025c43-fd41-45fd-9e4a-6adcdf2aef9f"
+    },
+    {
+      "id": "77c247c6-ff42-4168-a869-034406f0ffe1",
+      "name": "Access",
+      "source": "588a5c8f-616c-4c13-9633-4d813de3224b",
+      "target": "3b3694ef-8abc-421e-8fdf-15a34191d965"
+    },
+    {
+      "id": "a4f14a9a-20e6-4eb7-8753-8a04f71cce74",
+      "name": "Access",
+      "source": "588a5c8f-616c-4c13-9633-4d813de3224b",
+      "target": "0b31b98c-c6aa-4fea-b5fb-f62539e37063"
+    },
+    {
+      "id": "43c27948-b04b-4b60-9f11-799c04b63a3d",
+      "name": "Triggering",
+      "source": "2818fad6-e471-4b0f-8839-b2c228cb8fed",
+      "target": "cf4548fa-8620-4f36-8f57-430b301c161b"
+    },
+    {
+      "id": "9e4a25e3-e572-4823-8c87-d0de9ddeb495",
+      "name": "Association",
+      "source": "cf4548fa-8620-4f36-8f57-430b301c161b",
+      "target": "3e21e223-a86d-4627-8020-b6c4ae3fdb55"
+    },
+    {
+      "id": "c978ac4b-f091-4d4c-ac7b-4f57558332af",
+      "name": "Triggering",
+      "source": "cf4548fa-8620-4f36-8f57-430b301c161b",
+      "target": "fdd14cc4-9f11-4aea-88d1-cb992d117c4d"
+    },
+    {
+      "id": "abb54196-c3e8-457d-b3d9-84d897a34363",
+      "name": "Association",
+      "source": "2818fad6-e471-4b0f-8839-b2c228cb8fed",
+      "target": "fdd14cc4-9f11-4aea-88d1-cb992d117c4d"
+    },
+    {
+      "id": "78c12f9f-0c1d-425c-89e8-6f18ee623e15",
+      "name": "Triggering",
+      "source": "fdd14cc4-9f11-4aea-88d1-cb992d117c4d",
+      "target": "588a5c8f-616c-4c13-9633-4d813de3224b"
+    },
+    {
+      "id": "fa57d80e-832c-4c86-8a1a-a4e628fa5f31",
+      "name": "Composition",
+      "source": "94f9099f-15e9-485b-9771-6d8c972b515c",
+      "target": "e08f017d-f6c7-4618-8bf6-c0bbe2166a15"
+    },
+    {
+      "id": "15167b67-2853-4493-96ed-e6ece524bceb",
+      "name": "Composition",
+      "source": "94f9099f-15e9-485b-9771-6d8c972b515c",
+      "target": "6590f0f7-0615-454a-a7c2-5dfa7095f365"
+    },
+    {
+      "id": "089b1dd0-5eb9-4875-8bc7-174bf0977973",
+      "name": "Access",
+      "source": "fdd14cc4-9f11-4aea-88d1-cb992d117c4d",
+      "target": "94f9099f-15e9-485b-9771-6d8c972b515c"
+    },
+    {
+      "id": "cac010be-bb7f-4044-b691-145307760286",
+      "name": "Access",
+      "source": "588a5c8f-616c-4c13-9633-4d813de3224b",
+      "target": "94f9099f-15e9-485b-9771-6d8c972b515c"
+    },
+    {
+      "id": "6ac8d8da-7b94-4220-a29f-69db8c800d8d",
+      "name": "Access",
+      "source": "5bb2c2a1-49d4-41fd-913e-f7671c8bd22f",
+      "target": "e08f017d-f6c7-4618-8bf6-c0bbe2166a15"
+    },
+    {
+      "id": "ae231397-fd13-4843-ae7f-0e4a8a7d3456",
+      "name": "Access",
+      "source": "51180979-6341-4027-9d2a-8351197f6a24",
+      "target": "6590f0f7-0615-454a-a7c2-5dfa7095f365"
+    },
+    {
+      "id": "cb76d69a-ca4e-4cb6-8654-a29f8ec280b3",
+      "name": "Access",
+      "source": "fdd14cc4-9f11-4aea-88d1-cb992d117c4d",
+      "target": "e3900c6a-7786-489b-b6ca-4bcdb271f6cf"
+    },
+    {
+      "id": "e47fd302-9604-4461-a7cf-fc5da8c24f12",
+      "name": "Access",
+      "source": "eb1c5f8f-bfd8-4654-8502-53f507c4a343",
+      "target": "a7472000-b425-4833-9bf7-bd2c62d3222f"
+    },
+    {
+      "id": "8d42548b-b940-4ed5-8228-a1cb1a4093bd",
+      "name": "Access",
+      "source": "588a5c8f-616c-4c13-9633-4d813de3224b",
+      "target": "1b62d280-55c2-427a-8276-a577ef58a4f4"
+    },
+    {
+      "id": "f7a618a6-1574-4ef2-862f-8a1201b99617",
+      "name": "Access",
+      "source": "fdd14cc4-9f11-4aea-88d1-cb992d117c4d",
+      "target": "1b62d280-55c2-427a-8276-a577ef58a4f4"
+    },
+    {
+      "id": "a8454eb8-422c-496f-ac32-c5b0aeccb174",
+      "name": "Association",
+      "source": "eb1c5f8f-bfd8-4654-8502-53f507c4a343",
+      "target": "9af4585b-6020-4b6a-a997-0e2bc4d45b8c"
+    },
+    {
+      "id": "8c0e45b4-6409-4974-826b-fd12ba489b0d",
+      "name": "Association",
+      "source": "d9d79ea4-da91-4af3-8f82-cd1c8ee86359",
+      "target": "37d747b4-0488-4693-acdc-0f1f72ec4b82"
+    },
+    {
+      "id": "3feed335-12c7-4120-8dce-a3cfc44d1d10",
+      "name": "Association",
+      "source": "f59d1621-e9cb-409e-b5a6-c3bf8f54c89a",
+      "target": "37d747b4-0488-4693-acdc-0f1f72ec4b82"
+    },
+    {
+      "id": "5cd0bac7-abc5-46f8-be65-d8e2dc969789",
+      "name": "Association",
+      "source": "535b32bd-2dce-4777-935f-54a691b3b9bc",
+      "target": "37d747b4-0488-4693-acdc-0f1f72ec4b82"
+    },
+    {
+      "id": "c07ad7c6-1afa-470c-bb39-7523df74f343",
+      "name": "Association",
+      "source": "000fbe1a-6a96-4318-8a9c-970ff8cfe224",
+      "target": "535b32bd-2dce-4777-935f-54a691b3b9bc"
+    },
+    {
+      "id": "b1defae1-dff4-4856-9deb-eed28b5a407d",
+      "name": "Association",
+      "source": "000fbe1a-6a96-4318-8a9c-970ff8cfe224",
+      "target": "4de6d04d-91ed-4e7e-8e51-0479e8aa8dae"
+    },
+    {
+      "id": "944807d9-e60b-4952-a3ca-f3b0171b3b99",
+      "name": "Association",
+      "source": "05330075-41d3-4e58-a029-b79bebae0581",
+      "target": "535b32bd-2dce-4777-935f-54a691b3b9bc"
+    },
+    {
+      "id": "fc6fa12b-fb65-493f-a1e8-8b4ec7b52c33",
+      "name": "Association",
+      "source": "05330075-41d3-4e58-a029-b79bebae0581",
+      "target": "000fbe1a-6a96-4318-8a9c-970ff8cfe224"
+    },
+    {
+      "id": "84ea845d-4796-4b83-a258-b781f44850c3",
+      "name": "Aggregation",
+      "source": "37d747b4-0488-4693-acdc-0f1f72ec4b82",
+      "target": "96a5543a-52ac-467c-8315-6c3b81bb6177"
+    },
+    {
+      "id": "abaacb73-4abf-4c89-86a6-e3143e675fb8",
+      "name": "Aggregation",
+      "source": "37d747b4-0488-4693-acdc-0f1f72ec4b82",
+      "target": "bd9ea50f-86de-49c1-9dc8-a9a77e8a1da4"
+    },
+    {
+      "id": "4b09c25d-44dd-4bd0-89cc-ab3621a4716a",
+      "name": "Realization",
+      "source": "37d747b4-0488-4693-acdc-0f1f72ec4b82",
+      "target": "b1571997-b2f5-4506-9913-02bfcd1b565e"
+    },
+    {
+      "id": "2f639215-06da-4bdc-830b-07339158b6e6",
+      "name": "Realization",
+      "source": "f59d1621-e9cb-409e-b5a6-c3bf8f54c89a",
+      "target": "d2597134-ec8d-4d98-b782-dfd38921a1a4"
+    },
+    {
+      "id": "a8d6e0a4-5d45-44f5-93a1-52927d597597",
+      "name": "Association",
+      "source": "d2597134-ec8d-4d98-b782-dfd38921a1a4",
+      "target": "b1571997-b2f5-4506-9913-02bfcd1b565e"
+    },
+    {
+      "id": "f29cdf1d-f942-4e7a-bd94-ee7dd581a171",
+      "name": "Aggregation",
+      "source": "6b7c2ebe-92f4-425a-9882-cb316f0d0366",
+      "target": "76022922-0de1-495e-8ded-e71481d680d4"
+    },
+    {
+      "id": "56e0c37b-c8cd-40b9-9a97-b69cf75bffec",
+      "name": "Composition",
+      "source": "6b7c2ebe-92f4-425a-9882-cb316f0d0366",
+      "target": "c8b62607-1c74-4e06-ada8-4794f2afb264"
+    },
+    {
+      "id": "641be46e-34e4-4371-90e2-ccc38e48207c",
+      "name": "Serving",
+      "source": "6b7c2ebe-92f4-425a-9882-cb316f0d0366",
+      "target": "b1571997-b2f5-4506-9913-02bfcd1b565e"
+    },
+    {
+      "id": "bce12f84-bc0c-4435-8d35-ccd3c55fc885",
+      "name": "Aggregation",
+      "source": "f59d1621-e9cb-409e-b5a6-c3bf8f54c89a",
+      "target": "ee2bad1b-23ee-4ae9-9be1-8122ab874bd1"
+    },
+    {
+      "id": "3e68cb1b-070d-4a76-848c-1e97fd4a2f34",
+      "name": "Aggregation",
+      "source": "f59d1621-e9cb-409e-b5a6-c3bf8f54c89a",
+      "target": "e08fefe2-11d1-4b06-b464-33e8ba3de4f5"
+    },
+    {
+      "id": "2964da42-72b5-4c39-844e-e5665ae07c6b",
+      "name": "Triggering",
+      "source": "1796baf9-1822-427c-b00d-9d9d708c77c5",
+      "target": "d321870d-c645-4ae7-803c-833670c62ce5"
+    },
+    {
+      "id": "ad2dfcef-c37c-486a-9a55-80890ea65b91",
+      "name": "Composition",
+      "source": "37d747b4-0488-4693-acdc-0f1f72ec4b82",
+      "target": "f96a87bf-abe4-47e4-baa5-c20ca61f3512"
+    },
+    {
+      "id": "6a6a1f95-5cf4-4bb7-abfe-379635658e97",
+      "name": "Access",
+      "source": "f96a87bf-abe4-47e4-baa5-c20ca61f3512",
+      "target": "5ccc56fc-090b-412d-9b5c-cc3e28463675"
+    },
+    {
+      "id": "282df2b5-2a9b-484a-8c78-a805ef5b9876",
+      "name": "Triggering",
+      "source": "f96a87bf-abe4-47e4-baa5-c20ca61f3512",
+      "target": "d321870d-c645-4ae7-803c-833670c62ce5"
+    },
+    {
+      "id": "4bb2f1e2-da67-4e79-8551-c41594bd394b",
+      "name": "Composition",
+      "source": "37d747b4-0488-4693-acdc-0f1f72ec4b82",
+      "target": "a77f1364-620c-4366-b712-a1ba6b3728b2"
+    },
+    {
+      "id": "95dfce2a-86ca-490f-ba2a-39a42e5a7fa0",
+      "name": "Triggering",
+      "source": "f96a87bf-abe4-47e4-baa5-c20ca61f3512",
+      "target": "a77f1364-620c-4366-b712-a1ba6b3728b2"
+    },
+    {
+      "id": "b9b48cf5-4b5a-4cee-b93d-53bf5a0b0e05",
+      "name": "Triggering",
+      "source": "a77f1364-620c-4366-b712-a1ba6b3728b2",
+      "target": "0130b467-6b9e-4bab-a623-6e7b478afa08"
+    },
+    {
+      "id": "075b2cfe-fa0d-4e51-8b6f-ff48f08ad186",
+      "name": "Access",
+      "source": "08363224-1f40-4684-bfb3-82c43ef7e44a",
+      "target": "184f0590-2bfb-4d64-9f18-c4aae7110c10"
+    },
+    {
+      "id": "8c908dff-03a0-4fa4-bfc5-bbbc21b8778e",
+      "name": "Association",
+      "source": "7a48989c-176e-473f-8146-95f92179b30d",
+      "target": "184f0590-2bfb-4d64-9f18-c4aae7110c10"
+    },
+    {
+      "id": "9e4773e3-c2b6-4082-b594-a6eaeb511c8c",
+      "name": "Association",
+      "source": "7a48989c-176e-473f-8146-95f92179b30d",
+      "target": "0ec20625-4ce7-41ef-a21d-237e80731295"
+    },
+    {
+      "id": "f6733f8a-4fa4-4f8d-bbcc-9938736a2b66",
+      "name": "Assignment",
+      "source": "aca28792-35e8-4539-a1a5-c0c2b2881a03",
+      "target": "7a48989c-176e-473f-8146-95f92179b30d"
+    },
+    {
+      "id": "6669d98a-4c51-42c1-a584-0a35c35fbb68",
+      "name": "Assignment",
+      "source": "75f2b7e6-aed8-4cac-895d-4ff977969044",
+      "target": "7a48989c-176e-473f-8146-95f92179b30d"
+    },
+    {
+      "id": "cccaa276-b9db-42a1-b052-7b221f97f280",
+      "name": "Realization",
+      "source": "0ec20625-4ce7-41ef-a21d-237e80731295",
+      "target": "b1b9fe1f-ce17-40bf-90a1-4bc65b982c7a"
+    },
+    {
+      "id": "ca1512ec-2188-4f91-8206-56e35ccb5728",
+      "name": "Realization",
+      "source": "000fbe1a-6a96-4318-8a9c-970ff8cfe224",
+      "target": "b1b9fe1f-ce17-40bf-90a1-4bc65b982c7a"
+    },
+    {
+      "id": "ae19d97b-8e95-45f8-896f-e1c85a786fe9",
+      "name": "Assignment",
+      "source": "ecaefc66-a017-41b3-8c5f-d4c098d5c2a2",
+      "target": "05330075-41d3-4e58-a029-b79bebae0581"
+    },
+    {
+      "id": "7ce25438-2dce-456a-8824-653f994d2bd3",
+      "name": "Assignment",
+      "source": "ecaefc66-a017-41b3-8c5f-d4c098d5c2a2",
+      "target": "7a48989c-176e-473f-8146-95f92179b30d"
+    },
+    {
+      "id": "71830a7a-044c-41e0-8595-308d29824005",
+      "name": "Triggering",
+      "source": "ecaefc66-a017-41b3-8c5f-d4c098d5c2a2",
+      "target": "b1b9fe1f-ce17-40bf-90a1-4bc65b982c7a"
+    },
+    {
+      "id": "c2cff16f-de28-4483-9627-784b7f74d2d6",
+      "name": "Access",
+      "source": "ecaefc66-a017-41b3-8c5f-d4c098d5c2a2",
+      "target": "15e0e2e4-5cb4-4184-b99f-b243e95698a0"
+    },
+    {
+      "id": "72033782-e9a1-4964-9195-35d853778385",
+      "name": "Access",
+      "source": "b1b9fe1f-ce17-40bf-90a1-4bc65b982c7a",
+      "target": "15e0e2e4-5cb4-4184-b99f-b243e95698a0"
+    },
+    {
+      "id": "69dd8fba-3397-4060-8e3c-3ea44382c2b6",
+      "name": "Composition",
+      "source": "184f0590-2bfb-4d64-9f18-c4aae7110c10",
+      "target": "8ecf73b7-615d-4f82-b36e-4f9b4d4cb15b"
+    },
+    {
+      "id": "08f40f83-82fd-46f9-9bc3-398f4d3f639a",
+      "name": "Composition",
+      "source": "184f0590-2bfb-4d64-9f18-c4aae7110c10",
+      "target": "3b8a1469-f141-4976-ac22-181566b6060d"
+    },
+    {
+      "id": "1386c5b0-1d3d-441d-88a2-b7baa02a9446",
+      "name": "Access",
+      "source": "b1b9fe1f-ce17-40bf-90a1-4bc65b982c7a",
+      "target": "3b8a1469-f141-4976-ac22-181566b6060d"
+    },
+    {
+      "id": "fdbb671c-9189-4b49-b974-bf8fdaa58a32",
+      "name": "Triggering",
+      "source": "08363224-1f40-4684-bfb3-82c43ef7e44a",
+      "target": "8ddfa174-6cb6-4a88-87fc-0251fb4f604a"
+    },
+    {
+      "id": "dc633835-0135-4858-8943-7195ab026660",
+      "name": "Composition",
+      "source": "538a979d-9b09-4d81-ba9f-51b83c53c948",
+      "target": "5eb3d282-2e16-4b65-a8b2-a50834cd6b1e"
+    },
+    {
+      "id": "0248199d-346d-458e-8c67-605075ea5891",
+      "name": "Composition",
+      "source": "538a979d-9b09-4d81-ba9f-51b83c53c948",
+      "target": "8ddfa174-6cb6-4a88-87fc-0251fb4f604a"
+    },
+    {
+      "id": "b83c1028-5241-42ce-90d8-d64b0c48cea0",
+      "name": "Serving",
+      "source": "5eb3d282-2e16-4b65-a8b2-a50834cd6b1e",
+      "target": "4de6d04d-91ed-4e7e-8e51-0479e8aa8dae"
+    },
+    {
+      "id": "a425974b-5585-428a-aa44-d9ef50da7ebf",
+      "name": "Access",
+      "source": "8ddfa174-6cb6-4a88-87fc-0251fb4f604a",
+      "target": "3b8a1469-f141-4976-ac22-181566b6060d"
+    },
+    {
+      "id": "9c9df4b1-d3cb-420b-888d-d424811bd02c",
+      "name": "Composition",
+      "source": "37d747b4-0488-4693-acdc-0f1f72ec4b82",
+      "target": "9dc78692-bd0c-40bf-b5b0-53f2d5393232"
+    },
+    {
+      "id": "4d4c93d1-8f8e-45ff-974a-8154053a6a4a",
+      "name": "Access",
+      "source": "aedb70e3-361b-4e96-8064-3afde3f4f3e7",
+      "target": "9dc78692-bd0c-40bf-b5b0-53f2d5393232"
+    },
+    {
+      "id": "5111df22-843a-4597-acd7-277556d79692",
+      "name": "Composition",
+      "source": "37d747b4-0488-4693-acdc-0f1f72ec4b82",
+      "target": "f6778260-6435-4319-981d-dfdfa2987ae5"
+    },
+    {
+      "id": "8b78d2f6-3e2f-4b6d-ac75-4bf8418758d2",
+      "name": "Access",
+      "source": "fb16ddf6-d40e-483b-be9d-22081c6f2322",
+      "target": "f6778260-6435-4319-981d-dfdfa2987ae5"
+    },
+    {
+      "id": "e5e3011c-2c9f-4e9c-8053-038f7292adee",
+      "name": "Triggering",
+      "source": "5eb3d282-2e16-4b65-a8b2-a50834cd6b1e",
+      "target": "1796baf9-1822-427c-b00d-9d9d708c77c5"
+    },
+    {
+      "id": "f3038db4-33fb-4f89-b371-4d467c5e764c",
+      "name": "Triggering",
+      "source": "000fbe1a-6a96-4318-8a9c-970ff8cfe224",
+      "target": "5eb3d282-2e16-4b65-a8b2-a50834cd6b1e"
+    },
+    {
+      "id": "7477f123-10b3-40b4-8cd9-ad6436b51193",
+      "name": "Triggering",
+      "source": "d321870d-c645-4ae7-803c-833670c62ce5",
+      "target": "8ddfa174-6cb6-4a88-87fc-0251fb4f604a"
+    },
+    {
+      "id": "ff60962f-7a0a-47c5-8010-e721ef1dc1ff",
+      "name": "Triggering",
+      "source": "8ddfa174-6cb6-4a88-87fc-0251fb4f604a",
+      "target": "000fbe1a-6a96-4318-8a9c-970ff8cfe224"
+    },
+    {
+      "id": "390ea282-0ee3-4f52-acf5-52a50b9c839f",
+      "name": "Triggering",
+      "source": "4de6d04d-91ed-4e7e-8e51-0479e8aa8dae",
+      "target": "1796baf9-1822-427c-b00d-9d9d708c77c5"
+    },
+    {
+      "id": "32f22675-9d5e-4606-bb87-6ad1e61c801e",
+      "name": "Composition",
+      "source": "6bc437d9-918e-426f-9672-87a4c9a90ad9",
+      "target": "5722c922-251d-49f2-9c66-9c18e337fd16"
+    },
+    {
+      "id": "56e0b9df-f4ac-4c1a-b170-4b1df4c80b6d",
+      "name": "Access",
+      "source": "c82c289a-8200-43b5-93dc-2a0936cb50c8",
+      "target": "5722c922-251d-49f2-9c66-9c18e337fd16"
+    },
+    {
+      "id": "47e3a178-8f68-4155-9caf-e14a05515371",
+      "name": "Composition",
+      "source": "37d747b4-0488-4693-acdc-0f1f72ec4b82",
+      "target": "d94b0cf1-5062-4997-874d-24543382f923"
+    },
+    {
+      "id": "a03ffd85-3805-4bb0-b8f5-7d9d1f32eac3",
+      "name": "Access",
+      "source": "f250ad4b-3a0e-40b4-b1a8-de6c4eacf250",
+      "target": "d94b0cf1-5062-4997-874d-24543382f923"
+    },
+    {
+      "id": "045a7f4a-432a-44fe-acad-ba4208890d86",
+      "name": "Access",
+      "source": "d321870d-c645-4ae7-803c-833670c62ce5",
+      "target": "d94b0cf1-5062-4997-874d-24543382f923"
+    },
+    {
+      "id": "5e23059f-2c07-4951-9056-d0621a6e9ba1",
+      "name": "Composition",
+      "source": "000fbe1a-6a96-4318-8a9c-970ff8cfe224",
+      "target": "908271e2-701a-406a-bddd-c0de91fe1cf2"
+    },
+    {
+      "id": "c028ff06-5a73-48b7-bd8f-248a181c4425",
+      "name": "Composition",
+      "source": "000fbe1a-6a96-4318-8a9c-970ff8cfe224",
+      "target": "ee0f54dc-5e3b-450a-bf12-a4f3131644aa"
+    },
+    {
+      "id": "10999709-aee0-4415-b0b6-00d83a5f7686",
+      "name": "Composition",
+      "source": "37d747b4-0488-4693-acdc-0f1f72ec4b82",
+      "target": "fd5bc594-4b07-40ba-9f20-f1294c47dbb0"
+    },
+    {
+      "id": "d18efca5-f38a-4cbb-97ff-79f166efaae0",
+      "name": "Access",
+      "source": "f96a87bf-abe4-47e4-baa5-c20ca61f3512",
+      "target": "fd5bc594-4b07-40ba-9f20-f1294c47dbb0"
+    },
+    {
+      "id": "id-bebbc64b18194c9b9241beff0b0a39a3",
+      "name": "Realization",
+      "source": "37d747b4-0488-4693-acdc-0f1f72ec4b82",
+      "target": "id-82135a0f66b24585bcc3040bfba5a5a2"
+    },
+    {
+      "id": "id-4417096b117348179c87b53c8a7444d6",
+      "name": "Serving",
+      "source": "id-82135a0f66b24585bcc3040bfba5a5a2",
+      "target": "08363224-1f40-4684-bfb3-82c43ef7e44a"
+    },
+    {
+      "id": "id-b02ccf7a4ec94ab7abaf64fd07b338c1",
+      "name": "Composition",
+      "source": "id-82135a0f66b24585bcc3040bfba5a5a2",
+      "target": "id-aab48841e6fb4ea0bb400e4bdfcbf2b5"
+    },
+    {
+      "id": "id-67465cfc789742e1aacff83fe9c4763e",
+      "name": "Composition",
+      "source": "id-82135a0f66b24585bcc3040bfba5a5a2",
+      "target": "id-3f409d7d86be4d3da1f15188ec336223"
+    },
+    {
+      "id": "id-4d82b1f420d2427ebae2d2c016a6e536",
+      "name": "Realization",
+      "source": "000fbe1a-6a96-4318-8a9c-970ff8cfe224",
+      "target": "id-05bdc16624fb46ea9771b8d73296a2ad"
+    },
+    {
+      "id": "id-ac292e389be74e46a82c41cc1856b0b0",
+      "name": "Serving",
+      "source": "id-05bdc16624fb46ea9771b8d73296a2ad",
+      "target": "08363224-1f40-4684-bfb3-82c43ef7e44a"
+    },
+    {
+      "id": "id-85f6e1cf12df4d06977103568a461fac",
+      "name": "Composition",
+      "source": "id-05bdc16624fb46ea9771b8d73296a2ad",
+      "target": "id-71854db8264c49408250e21e7eed3bad"
+    },
+    {
+      "id": "id-3716ff5ee429497bb3133a9f89f0d1cb",
+      "name": "Composition",
+      "source": "id-05bdc16624fb46ea9771b8d73296a2ad",
+      "target": "id-4331794c2dda4ce7807b3be898bc2090"
+    },
+    {
+      "id": "id-804d3e58229f484eae3f7f4f3688fdc6",
+      "name": "Composition",
+      "source": "id-82135a0f66b24585bcc3040bfba5a5a2",
+      "target": "id-79ff77d94588407ba977e0a44330d952"
+    },
+    {
+      "id": "id-2fffa4bb57f24cfda2c1112678718d0f",
+      "name": "Composition",
+      "source": "id-05bdc16624fb46ea9771b8d73296a2ad",
+      "target": "id-e11f3b57b8574c7db85ea3c1b69b5f21"
+    },
+    {
+      "id": "id-5431a18c0ef049459220275455b7395b",
+      "name": "Composition",
+      "source": "id-05bdc16624fb46ea9771b8d73296a2ad",
+      "target": "id-46d43e51b60749c3bb29d292d7d57e52"
+    },
+    {
+      "id": "id-475222b1c8144ffaa06037b7544931b5",
+      "name": "Composition",
+      "source": "id-05bdc16624fb46ea9771b8d73296a2ad",
+      "target": "id-f6cc7064d57245e08bbc969dd0367011"
+    },
+    {
+      "id": "id-28d81e6293a44c1a8ef05f690ff2f91a",
+      "name": "Composition",
+      "source": "id-05bdc16624fb46ea9771b8d73296a2ad",
+      "target": "id-0a7894cf33dd43b685317550fbafefe0"
+    },
+    {
+      "id": "id-d50a242fb3d3451a9dd5c4ae65caa0ea",
+      "name": "Composition",
+      "source": "id-82135a0f66b24585bcc3040bfba5a5a2",
+      "target": "id-0facf10e8bf74057a1980d28a8f807ce"
+    },
+    {
+      "id": "id-304adaa943a54bd8aa51a4cd084d186b",
+      "name": "Composition",
+      "source": "id-82135a0f66b24585bcc3040bfba5a5a2",
+      "target": "id-7c806547f50b4b3788d155a4526517b0"
+    },
+    {
+      "id": "id-b37a94cbadd84143b1378f45a1cfc71b",
+      "name": "Composition",
+      "source": "id-82135a0f66b24585bcc3040bfba5a5a2",
+      "target": "id-c5012ca7c4a5458fa68c45568782e10d"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "59767a3e-95a3-475f-a41b-7eb4479b3c3c",
+      "child": "6bc437d9-918e-426f-9672-87a4c9a90ad9",
+      "parent": "f59d1621-e9cb-409e-b5a6-c3bf8f54c89a"
+    },
+    {
+      "id": "4c5c8e7c-c6b7-4b71-a581-e179b40876aa",
+      "child": "f250ad4b-3a0e-40b4-b1a8-de6c4eacf250",
+      "parent": "d321870d-c645-4ae7-803c-833670c62ce5"
+    },
+    {
+      "id": "866175b6-d90e-4ca3-a9e0-7256e67a874e",
+      "child": "f59d1621-e9cb-409e-b5a6-c3bf8f54c89a",
+      "parent": "37d747b4-0488-4693-acdc-0f1f72ec4b82"
+    },
+    {
+      "id": "da41c560-914a-4788-af88-ca8ec5ca9aaf",
+      "child": "02d1e426-5b15-4f1f-97a6-a437a90b684f",
+      "parent": "0fef08b0-e60f-4204-8679-5708ed6551e4"
+    },
+    {
+      "id": "b12e3ea8-f750-4ecf-b98f-54230304a7f4",
+      "child": "ce277f99-51da-46ab-9e29-b67270ff6cc5",
+      "parent": "02d1e426-5b15-4f1f-97a6-a437a90b684f"
+    },
+    {
+      "id": "c230a596-9cfa-4d6f-b756-0e2d82dd1997",
+      "child": "05330075-41d3-4e58-a029-b79bebae0581",
+      "parent": "821c4f3e-0a42-4e70-aa82-a48ede51106b"
+    },
+    {
+      "id": "9b7da3b1-33bd-43a0-93a4-982de951ab09",
+      "child": "d9d79ea4-da91-4af3-8f82-cd1c8ee86359",
+      "parent": "e870e9f5-7f59-4824-af30-ef8579a37343"
+    }
+  ]
+}

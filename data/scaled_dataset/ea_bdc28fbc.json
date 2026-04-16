@@ -1,0 +1,418 @@
+{
+  "model_id": "ea_bdc28fbc",
+  "classes": [
+    {
+      "id": "id-7fe75443",
+      "name": "domain models"
+    },
+    {
+      "id": "ccfdbe8e",
+      "name": "diagram"
+    },
+    {
+      "id": "id-402a2aac",
+      "name": "Dictionary"
+    },
+    {
+      "id": "id-968fa584",
+      "name": "UML diagramm"
+    },
+    {
+      "id": "id-879565e5",
+      "name": "Domain specialist"
+    },
+    {
+      "id": "id-7021aa79",
+      "name": "Program developer"
+    },
+    {
+      "id": "b31396c9",
+      "name": "To create a common language for interaction between programmers and specialists in the subject area"
+    },
+    {
+      "id": "cf9acdf1",
+      "name": "Business Collaboration"
+    },
+    {
+      "id": "id-2de80534",
+      "name": "entities names"
+    },
+    {
+      "id": "fd0e4fa2",
+      "name": "operations names"
+    },
+    {
+      "id": "f5548fc6",
+      "name": "rules"
+    },
+    {
+      "id": "id-483b5aca",
+      "name": "DDD terms"
+    },
+    {
+      "id": "id-1901bc1c",
+      "name": "business patterns names"
+    },
+    {
+      "id": "id-329cffb8",
+      "name": "Representation"
+    },
+    {
+      "id": "id-704a5b7a",
+      "name": "names of bounded contexts"
+    },
+    {
+      "id": "id-383d1bab",
+      "name": "entity 2"
+    },
+    {
+      "id": "id-8c66934d",
+      "name": "entity 1"
+    },
+    {
+      "id": "id-62dfec70",
+      "name": "entity 3"
+    },
+    {
+      "id": "id-8ec19a70",
+      "name": "entity 4"
+    },
+    {
+      "id": "id-5055779b",
+      "name": "Unambiguous interpretation of concepts and terms"
+    },
+    {
+      "id": "dd6c2a25",
+      "name": "The concepts should not contradict each other"
+    },
+    {
+      "id": "id-4e9dd03b",
+      "name": "Terms cover all the phenomena of the domain associated with the program being implemented"
+    },
+    {
+      "id": "id-4a1138e1",
+      "name": "A shared language removes the need to translate from business speak into technical language and vice versa.  Without a shared language, you cannot create a shared model."
+    },
+    {
+      "id": "f461e93a",
+      "name": "ubiquitous language"
+    },
+    {
+      "id": "id-73a1f396",
+      "name": "Language of technical specialists"
+    },
+    {
+      "id": "id-675f32c7",
+      "name": "Language of specialists in the subject area"
+    },
+    {
+      "id": "id-2251aca1",
+      "name": "model 1"
+    },
+    {
+      "id": "id-539fe0d1",
+      "name": "aggregate 2"
+    },
+    {
+      "id": "feda2a85",
+      "name": "aggregate 1"
+    },
+    {
+      "id": "id-223ca0c4",
+      "name": "aggregate 3"
+    },
+    {
+      "id": "e811a5a1",
+      "name": "service 1"
+    }
+  ],
+  "associations": [
+    {
+      "id": "id-17876c9e",
+      "name": "Realization",
+      "source": "ccfdbe8e",
+      "target": "id-7fe75443"
+    },
+    {
+      "id": "id-1021e67b",
+      "name": "Realization",
+      "source": "id-402a2aac",
+      "target": "id-7fe75443"
+    },
+    {
+      "id": "abb7cde6",
+      "name": "Aggregation",
+      "source": "cf9acdf1",
+      "target": "id-879565e5"
+    },
+    {
+      "id": "id-0b09012d",
+      "name": "Aggregation",
+      "source": "cf9acdf1",
+      "target": "id-7021aa79"
+    },
+    {
+      "id": "id-15d35c7a",
+      "name": "Assignment",
+      "source": "cf9acdf1",
+      "target": "b31396c9"
+    },
+    {
+      "id": "id-3933572a",
+      "name": "Assignment",
+      "source": "b31396c9",
+      "target": "f461e93a"
+    },
+    {
+      "id": "ea8f0347",
+      "name": "Composition",
+      "source": "f461e93a",
+      "target": "ccfdbe8e"
+    },
+    {
+      "id": "id-831cccaa",
+      "name": "Composition",
+      "source": "f461e93a",
+      "target": "id-968fa584"
+    },
+    {
+      "id": "id-5a98404b",
+      "name": "Composition",
+      "source": "f461e93a",
+      "target": "id-402a2aac"
+    },
+    {
+      "id": "f1a4ffe3",
+      "name": "Composition",
+      "source": "f461e93a",
+      "target": "id-2de80534"
+    },
+    {
+      "id": "d698e6b8",
+      "name": "Composition",
+      "source": "f461e93a",
+      "target": "fd0e4fa2"
+    },
+    {
+      "id": "id-42c88d37",
+      "name": "Composition",
+      "source": "f461e93a",
+      "target": "f5548fc6"
+    },
+    {
+      "id": "c0d88106",
+      "name": "Composition",
+      "source": "f461e93a",
+      "target": "id-483b5aca"
+    },
+    {
+      "id": "ef41f2e7",
+      "name": "Composition",
+      "source": "f461e93a",
+      "target": "id-1901bc1c"
+    },
+    {
+      "id": "id-3ddd0f89",
+      "name": "Realization",
+      "source": "id-402a2aac",
+      "target": "id-2de80534"
+    },
+    {
+      "id": "c303a8e9",
+      "name": "Realization",
+      "source": "id-402a2aac",
+      "target": "fd0e4fa2"
+    },
+    {
+      "id": "d7795b71",
+      "name": "Realization",
+      "source": "id-402a2aac",
+      "target": "f5548fc6"
+    },
+    {
+      "id": "c8cbb195",
+      "name": "Realization",
+      "source": "id-402a2aac",
+      "target": "id-483b5aca"
+    },
+    {
+      "id": "id-60e306fc",
+      "name": "Realization",
+      "source": "id-402a2aac",
+      "target": "id-1901bc1c"
+    },
+    {
+      "id": "e73be9b6",
+      "name": "Association",
+      "source": "f461e93a",
+      "target": "id-5055779b"
+    },
+    {
+      "id": "id-78ac350f",
+      "name": "Association",
+      "source": "dd6c2a25",
+      "target": "f461e93a"
+    },
+    {
+      "id": "f2d20183",
+      "name": "Association",
+      "source": "f461e93a",
+      "target": "id-4e9dd03b"
+    },
+    {
+      "id": "id-1b5fe184",
+      "name": "Realization",
+      "source": "id-402a2aac",
+      "target": "id-704a5b7a"
+    },
+    {
+      "id": "id-040febb9",
+      "name": "Association",
+      "source": "id-383d1bab",
+      "target": "id-539fe0d1"
+    },
+    {
+      "id": "id-8f80b387",
+      "name": "Association",
+      "source": "id-383d1bab",
+      "target": "id-8c66934d"
+    },
+    {
+      "id": "id-0a46bab9",
+      "name": "Association",
+      "source": "id-8ec19a70",
+      "target": "id-223ca0c4"
+    },
+    {
+      "id": "id-227ca927",
+      "name": "Association",
+      "source": "id-62dfec70",
+      "target": "id-8ec19a70"
+    },
+    {
+      "id": "ac9a37b8",
+      "name": "Association",
+      "source": "id-8c66934d",
+      "target": "feda2a85"
+    },
+    {
+      "id": "id-9d1da9eb",
+      "name": "Composition",
+      "source": "id-2251aca1",
+      "target": "id-62dfec70"
+    },
+    {
+      "id": "id-3c069043",
+      "name": "Composition",
+      "source": "id-2251aca1",
+      "target": "id-8ec19a70"
+    },
+    {
+      "id": "id-84891797",
+      "name": "Composition",
+      "source": "id-2251aca1",
+      "target": "id-539fe0d1"
+    },
+    {
+      "id": "id-949dc019",
+      "name": "Association",
+      "source": "id-539fe0d1",
+      "target": "feda2a85"
+    },
+    {
+      "id": "f6b76a83",
+      "name": "Association",
+      "source": "id-223ca0c4",
+      "target": "e811a5a1"
+    },
+    {
+      "id": "a7550e2a",
+      "name": "Composition",
+      "source": "id-2251aca1",
+      "target": "id-223ca0c4"
+    },
+    {
+      "id": "fed79884",
+      "name": "Composition",
+      "source": "id-2251aca1",
+      "target": "id-8c66934d"
+    },
+    {
+      "id": "f56154ff",
+      "name": "Association",
+      "source": "id-8c66934d",
+      "target": "id-62dfec70"
+    },
+    {
+      "id": "b0c7bfa9",
+      "name": "Association",
+      "source": "id-62dfec70",
+      "target": "id-223ca0c4"
+    },
+    {
+      "id": "id-360a07e3",
+      "name": "Association",
+      "source": "feda2a85",
+      "target": "e811a5a1"
+    },
+    {
+      "id": "c2e875f6",
+      "name": "Association",
+      "source": "id-62dfec70",
+      "target": "id-383d1bab"
+    },
+    {
+      "id": "id-692052ae",
+      "name": "Composition",
+      "source": "id-2251aca1",
+      "target": "id-383d1bab"
+    },
+    {
+      "id": "id-6c68d2a1",
+      "name": "Composition",
+      "source": "id-2251aca1",
+      "target": "feda2a85"
+    },
+    {
+      "id": "bc451e41",
+      "name": "Association",
+      "source": "id-223ca0c4",
+      "target": "id-539fe0d1"
+    },
+    {
+      "id": "id-0f5b21d9",
+      "name": "Composition",
+      "source": "id-2251aca1",
+      "target": "e811a5a1"
+    },
+    {
+      "id": "aab51810",
+      "name": "Association",
+      "source": "feda2a85",
+      "target": "id-223ca0c4"
+    },
+    {
+      "id": "dca6a8d3",
+      "name": "Realization",
+      "source": "b31396c9",
+      "target": "id-4a1138e1"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "id-76518add",
+      "child": "id-968fa584",
+      "parent": "ccfdbe8e"
+    },
+    {
+      "id": "id-990c5235",
+      "child": "f461e93a",
+      "parent": "id-73a1f396"
+    },
+    {
+      "id": "e8387827",
+      "child": "f461e93a",
+      "parent": "id-675f32c7"
+    }
+  ]
+}

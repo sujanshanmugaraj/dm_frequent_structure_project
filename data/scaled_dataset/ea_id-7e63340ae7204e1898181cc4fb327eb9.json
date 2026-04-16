@@ -1,0 +1,114 @@
+{
+  "model_id": "ea_id-7e63340ae7204e1898181cc4fb327eb9",
+  "classes": [
+    {
+      "id": "id-5b7f0f7e99364ecaa94e43f44dcbd329",
+      "name": "RDF file(s)"
+    },
+    {
+      "id": "id-c70fc6f008b145ff9dcacb9b842123ac",
+      "name": "MD file"
+    },
+    {
+      "id": "id-5de771b4e4124e99bec17e3084119264",
+      "name": "Configuration"
+    },
+    {
+      "id": "id-261dd4220a234e0caa3923ae1fa8949f",
+      "name": "Template"
+    },
+    {
+      "id": "id-776615c4ca0e4eeabe45c912eb761101",
+      "name": "RDF import"
+    },
+    {
+      "id": "id-9a84c7b5652945b3989db6285f7fc55d",
+      "name": "Templating"
+    },
+    {
+      "id": "id-ebb4fbbc786145f4a42b86d3f0f5bf7c",
+      "name": "MD Export"
+    },
+    {
+      "id": "id-404b76457d904f2d8a84475576b6313b",
+      "name": "Query"
+    },
+    {
+      "id": "id-eb4db57ea67b4898991a54ab6edef138",
+      "name": "In memory RDF store"
+    },
+    {
+      "id": "id-cbb1e0a6b91a427dbca263c6320afaea",
+      "name": "Content table"
+    }
+  ],
+  "associations": [
+    {
+      "id": "id-b6db4c41cadb419387ae36cf27145b63",
+      "name": "Access",
+      "source": "id-776615c4ca0e4eeabe45c912eb761101",
+      "target": "id-5b7f0f7e99364ecaa94e43f44dcbd329"
+    },
+    {
+      "id": "id-4daa352bb63c4666999ecef45604e1b3",
+      "name": "Flow",
+      "source": "id-776615c4ca0e4eeabe45c912eb761101",
+      "target": "id-404b76457d904f2d8a84475576b6313b"
+    },
+    {
+      "id": "id-5a10c8c67b404c199f2398425f8d82d8",
+      "name": "Flow",
+      "source": "id-404b76457d904f2d8a84475576b6313b",
+      "target": "id-9a84c7b5652945b3989db6285f7fc55d"
+    },
+    {
+      "id": "id-a5c72b1e759a45b2815712b0d1211183",
+      "name": "Flow",
+      "source": "id-9a84c7b5652945b3989db6285f7fc55d",
+      "target": "id-ebb4fbbc786145f4a42b86d3f0f5bf7c"
+    },
+    {
+      "id": "id-dc11100e5e7a494ab0fbf62269192832",
+      "name": "Access",
+      "source": "id-ebb4fbbc786145f4a42b86d3f0f5bf7c",
+      "target": "id-c70fc6f008b145ff9dcacb9b842123ac"
+    },
+    {
+      "id": "id-137c6b6962624a72bca59bc2783070c8",
+      "name": "Access",
+      "source": "id-776615c4ca0e4eeabe45c912eb761101",
+      "target": "id-eb4db57ea67b4898991a54ab6edef138"
+    },
+    {
+      "id": "id-570e974c26b54876a1e28c1228459398",
+      "name": "Access",
+      "source": "id-404b76457d904f2d8a84475576b6313b",
+      "target": "id-eb4db57ea67b4898991a54ab6edef138"
+    },
+    {
+      "id": "id-1c9873edce2c47c69e73bf256f076597",
+      "name": "Access",
+      "source": "id-404b76457d904f2d8a84475576b6313b",
+      "target": "id-cbb1e0a6b91a427dbca263c6320afaea"
+    },
+    {
+      "id": "id-29b7d23517f942c9b12dcb06e49f1185",
+      "name": "Access",
+      "source": "id-9a84c7b5652945b3989db6285f7fc55d",
+      "target": "id-cbb1e0a6b91a427dbca263c6320afaea"
+    },
+    {
+      "id": "id-43ae6c062da24aa797eaf1f025ccd5c0",
+      "name": "Access",
+      "source": "id-404b76457d904f2d8a84475576b6313b",
+      "target": "id-5de771b4e4124e99bec17e3084119264"
+    },
+    {
+      "id": "id-d7766cb200c84ed883f7fbfa9da2179d",
+      "name": "Access",
+      "source": "id-9a84c7b5652945b3989db6285f7fc55d",
+      "target": "id-261dd4220a234e0caa3923ae1fa8949f"
+    }
+  ],
+  "generalizations": []
+}

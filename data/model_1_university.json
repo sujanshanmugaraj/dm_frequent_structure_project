@@ -1,22 +1,30 @@
 {
-  "model_id": "complex_university",
+  "model_id": "complex_university_ecosystem",
   "classes": [
     {"id": "C1", "name": "Person"},
     {"id": "C2", "name": "Student"},
     {"id": "C3", "name": "Professor"},
-    {"id": "C4", "name": "Course"},
-    {"id": "C5", "name": "Department"},
+    {"id": "C4", "name": "Department"},
+    {"id": "C5", "name": "Course"},
     {"id": "C6", "name": "Exam"},
     {"id": "C7", "name": "Grade"},
-    {"id": "C8", "name": "Library"}
+    {"id": "C8", "name": "Library"},
+    {"id": "C9", "name": "Book"},
+    {"id": "C10", "name": "ResearchProject"},
+    {"id": "C11", "name": "Laboratory"}
   ],
   "associations": [
-    {"id": "A1", "name": "enrolls", "source": "C2", "target": "C4"},
-    {"id": "A2", "name": "teaches", "source": "C3", "target": "C4"},
-    {"id": "A3", "name": "belongs_to", "source": "C3", "target": "C5"},
+    {"id": "A1", "name": "enrolls_in", "source": "C2", "target": "C5"},
+    {"id": "A2", "name": "teaches", "source": "C3", "target": "C5"},
+    {"id": "A3", "name": "belongs_to", "source": "C3", "target": "C4"},
     {"id": "A4", "name": "writes", "source": "C2", "target": "C6"},
-    {"id": "A5", "name": "gets", "source": "C2", "target": "C7"},
-    {"id": "A6", "name": "issues", "source": "C8", "target": "C2"}
+    {"id": "A5", "name": "receives", "source": "C2", "target": "C7"},
+    {"id": "A6", "name": "issues", "source": "C8", "target": "C2"},
+    {"id": "A7", "name": "stores", "source": "C8", "target": "C9"},
+    {"id": "A8", "name": "uses", "source": "C2", "target": "C11"},
+    {"id": "A9", "name": "supervises", "source": "C3", "target": "C10"},
+    {"id": "A10", "name": "conducts", "source": "C11", "target": "C10"},
+    {"id": "A11", "name": "managed_by", "source": "C11", "target": "C4"}
   ],
   "generalizations": [
     {"id": "G1", "parent": "C1", "child": "C2"},

@@ -1,0 +1,178 @@
+{
+  "model_id": "ea_4b36f2f0-ceba-4e98-8a63-105a80e358f2",
+  "classes": [
+    {
+      "id": "66fd5012-9743-4490-a3a7-c40d00298098",
+      "name": "Begrepsforvalter"
+    },
+    {
+      "id": "7de56174-8c41-4a8a-bd09-73dae705f597",
+      "name": "Begrepsforvaltningsapplikasjon"
+    },
+    {
+      "id": "c2d57868-c803-4a32-a2d3-f6c5913be5f6",
+      "name": "Felles Begrepskatalog"
+    },
+    {
+      "id": "a2942cee-df73-4537-beb1-d6ecf9f86300",
+      "name": "Publiserings-API"
+    },
+    {
+      "id": "5391fd29-9518-419f-8f24-7e3c1f457dbe",
+      "name": "ETL-applikasjon"
+    },
+    {
+      "id": "e0be2da9-bca2-4bcc-b0e2-81c356ae28bd",
+      "name": "Lokal begrepskatalog"
+    },
+    {
+      "id": "4274dcdf-ab82-44ff-9ea5-cc18bf8fbc5b",
+      "name": "Jira"
+    },
+    {
+      "id": "071f8126-7cfa-42a5-9e41-8e128be846f4",
+      "name": "Fellesdatakatalog"
+    },
+    {
+      "id": "6786f1f4-7d22-4b97-a764-937c021505f5",
+      "name": "Begrepspubliserer"
+    },
+    {
+      "id": "dc443d49-f7fa-46c0-b3d1-93a742b96dd3",
+      "name": "Br\u00f8nn\u00f8ysundregistrene"
+    },
+    {
+      "id": "7fb0fd13-b9e7-449e-af89-c84f72bf9390",
+      "name": "Location"
+    },
+    {
+      "id": "27100e0f-0a7d-40b0-9628-7b360359dc92",
+      "name": "Openshift"
+    },
+    {
+      "id": "81c39986-7c3d-48dc-806d-28d324076e2f",
+      "name": "Nasjonalt"
+    },
+    {
+      "id": "cddb368b-7876-4d01-b95c-90d275b2bba2",
+      "name": "Jira runtimemilj\u00f8"
+    }
+  ],
+  "associations": [
+    {
+      "id": "8a2bcef1-cdce-43c5-8809-67cd9b2ba00e",
+      "name": "Serving",
+      "source": "e0be2da9-bca2-4bcc-b0e2-81c356ae28bd",
+      "target": "66fd5012-9743-4490-a3a7-c40d00298098"
+    },
+    {
+      "id": "8f93fff3-8a05-42b4-a6a1-b66d6f469e02",
+      "name": "Composition",
+      "source": "dc443d49-f7fa-46c0-b3d1-93a742b96dd3",
+      "target": "cddb368b-7876-4d01-b95c-90d275b2bba2"
+    },
+    {
+      "id": "d988e75a-829b-47a2-a5b6-ac7edc78a9a4",
+      "name": "Composition",
+      "source": "e0be2da9-bca2-4bcc-b0e2-81c356ae28bd",
+      "target": "7de56174-8c41-4a8a-bd09-73dae705f597"
+    },
+    {
+      "id": "59390900-242a-4a6b-9945-2969bc4d05f1",
+      "name": "Serving",
+      "source": "e0be2da9-bca2-4bcc-b0e2-81c356ae28bd",
+      "target": "c2d57868-c803-4a32-a2d3-f6c5913be5f6"
+    },
+    {
+      "id": "16b00b9f-8405-4b57-a6d4-b93374d70ef3",
+      "name": "Composition",
+      "source": "dc443d49-f7fa-46c0-b3d1-93a742b96dd3",
+      "target": "27100e0f-0a7d-40b0-9628-7b360359dc92"
+    },
+    {
+      "id": "b8a369a0-f70c-440a-bee8-ea3051acbaaa",
+      "name": "Realization",
+      "source": "5391fd29-9518-419f-8f24-7e3c1f457dbe",
+      "target": "a2942cee-df73-4537-beb1-d6ecf9f86300"
+    },
+    {
+      "id": "7e92080f-b42e-4f35-9e25-9f5cc04ee72f",
+      "name": "Composition",
+      "source": "81c39986-7c3d-48dc-806d-28d324076e2f",
+      "target": "7fb0fd13-b9e7-449e-af89-c84f72bf9390"
+    },
+    {
+      "id": "42dafd2e-989e-472c-ad71-cd635ed470e1",
+      "name": "Composition",
+      "source": "cddb368b-7876-4d01-b95c-90d275b2bba2",
+      "target": "4274dcdf-ab82-44ff-9ea5-cc18bf8fbc5b"
+    },
+    {
+      "id": "201ec5c4-675e-470a-9f7e-1251aa076e85",
+      "name": "Composition",
+      "source": "e0be2da9-bca2-4bcc-b0e2-81c356ae28bd",
+      "target": "a2942cee-df73-4537-beb1-d6ecf9f86300"
+    },
+    {
+      "id": "c6ebd309-7f3d-4306-af7d-27b207e3c2b9",
+      "name": "Composition",
+      "source": "27100e0f-0a7d-40b0-9628-7b360359dc92",
+      "target": "6786f1f4-7d22-4b97-a764-937c021505f5"
+    },
+    {
+      "id": "d5e0c6b7-1470-48d2-85b4-fa47bf235f09",
+      "name": "Composition",
+      "source": "81c39986-7c3d-48dc-806d-28d324076e2f",
+      "target": "c2d57868-c803-4a32-a2d3-f6c5913be5f6"
+    },
+    {
+      "id": "d5a5dbd2-a9a9-4e6d-8709-8413b0cfef16",
+      "name": "Composition",
+      "source": "7fb0fd13-b9e7-449e-af89-c84f72bf9390",
+      "target": "071f8126-7cfa-42a5-9e41-8e128be846f4"
+    },
+    {
+      "id": "f876868f-181b-403b-b914-1d5395a906f8",
+      "name": "Composition",
+      "source": "dc443d49-f7fa-46c0-b3d1-93a742b96dd3",
+      "target": "66fd5012-9743-4490-a3a7-c40d00298098"
+    },
+    {
+      "id": "10347790-29ec-45c3-b180-13d4e99bfcef",
+      "name": "Composition",
+      "source": "dc443d49-f7fa-46c0-b3d1-93a742b96dd3",
+      "target": "e0be2da9-bca2-4bcc-b0e2-81c356ae28bd"
+    },
+    {
+      "id": "e7d3fe1c-a215-463d-8612-941514b0b4e6",
+      "name": "Serving",
+      "source": "7de56174-8c41-4a8a-bd09-73dae705f597",
+      "target": "5391fd29-9518-419f-8f24-7e3c1f457dbe"
+    },
+    {
+      "id": "0d2d45c8-883e-41f1-95b2-2340e97f4c56",
+      "name": "Association",
+      "source": "e0be2da9-bca2-4bcc-b0e2-81c356ae28bd",
+      "target": "c2d57868-c803-4a32-a2d3-f6c5913be5f6"
+    },
+    {
+      "id": "1be5d197-a82a-4f23-922c-91bbd3ada63e",
+      "name": "Flow",
+      "source": "6786f1f4-7d22-4b97-a764-937c021505f5",
+      "target": "071f8126-7cfa-42a5-9e41-8e128be846f4"
+    },
+    {
+      "id": "d66ac935-e554-4797-b7cd-c104bfb87e7a",
+      "name": "Flow",
+      "source": "4274dcdf-ab82-44ff-9ea5-cc18bf8fbc5b",
+      "target": "6786f1f4-7d22-4b97-a764-937c021505f5"
+    },
+    {
+      "id": "b2f6f61e-7f25-4a71-91ec-c119246c4db0",
+      "name": "Composition",
+      "source": "e0be2da9-bca2-4bcc-b0e2-81c356ae28bd",
+      "target": "5391fd29-9518-419f-8f24-7e3c1f457dbe"
+    }
+  ],
+  "generalizations": []
+}

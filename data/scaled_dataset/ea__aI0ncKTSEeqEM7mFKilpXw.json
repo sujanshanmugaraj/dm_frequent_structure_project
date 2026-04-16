@@ -1,0 +1,108 @@
+{
+  "model_id": "ea__aI0ncKTSEeqEM7mFKilpXw",
+  "classes": [
+    {
+      "id": "_aI113aTSEeqEM7mFKilpXw",
+      "name": "Contractor"
+    },
+    {
+      "id": "_aI1136TSEeqEM7mFKilpXw",
+      "name": "Manufacturer"
+    },
+    {
+      "id": "_aI2coaTSEeqEM7mFKilpXw",
+      "name": "Information exchange system"
+    },
+    {
+      "id": "_aI2co6TSEeqEM7mFKilpXw",
+      "name": "Other parties"
+    },
+    {
+      "id": "_aI2cpaTSEeqEM7mFKilpXw",
+      "name": "Real-time data acquisition"
+    },
+    {
+      "id": "_aI2cp6TSEeqEM7mFKilpXw",
+      "name": "Optimisation system"
+    },
+    {
+      "id": "_aI2cqaTSEeqEM7mFKilpXw",
+      "name": "Dynamic resource management system"
+    },
+    {
+      "id": "_aI2cq6TSEeqEM7mFKilpXw",
+      "name": "Real-time data acquisition"
+    },
+    {
+      "id": "_JBKvYIcEEDiK2pY1O6iI4g",
+      "name": "Goal"
+    },
+    {
+      "id": "_KBarcIcEEDiK2pY1O6iI4g",
+      "name": "Interaction"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_aI2craTSEeqEM7mFKilpXw",
+      "name": "Flow",
+      "source": "_aI2cp6TSEeqEM7mFKilpXw",
+      "target": "_aI2coaTSEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_aI2cr6TSEeqEM7mFKilpXw",
+      "name": "Flow",
+      "source": "_aI2cpaTSEeqEM7mFKilpXw",
+      "target": "_aI2cp6TSEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_aI2csaTSEeqEM7mFKilpXw",
+      "name": "Flow",
+      "source": "_aI2coaTSEeqEM7mFKilpXw",
+      "target": "_aI2cp6TSEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_aI2cs6TSEeqEM7mFKilpXw",
+      "name": "Flow",
+      "source": "_aI2coaTSEeqEM7mFKilpXw",
+      "target": "_aI2cqaTSEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_aI2ctaTSEeqEM7mFKilpXw",
+      "name": "Flow",
+      "source": "_aI2cqaTSEeqEM7mFKilpXw",
+      "target": "_aI2coaTSEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_aI2ct6TSEeqEM7mFKilpXw",
+      "name": "Flow",
+      "source": "_aI2cq6TSEeqEM7mFKilpXw",
+      "target": "_aI2cqaTSEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_aI2cuaTSEeqEM7mFKilpXw",
+      "name": "Flow",
+      "source": "_aI2coaTSEeqEM7mFKilpXw",
+      "target": "_aI2co6TSEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_aI2cu6TSEeqEM7mFKilpXw",
+      "name": "Flow",
+      "source": "_aI2co6TSEeqEM7mFKilpXw",
+      "target": "_aI2coaTSEeqEM7mFKilpXw"
+    },
+    {
+      "id": "_K1o9sIcEEDiK2pY1O6iI4g",
+      "name": "Realization",
+      "source": "_KBarcIcEEDiK2pY1O6iI4g",
+      "target": "_JBKvYIcEEDiK2pY1O6iI4g"
+    },
+    {
+      "id": "_LzE2UIcEEDiK2pY1O6iI4g",
+      "name": "Association",
+      "source": "_KBarcIcEEDiK2pY1O6iI4g",
+      "target": "_JBKvYIcEEDiK2pY1O6iI4g"
+    }
+  ],
+  "generalizations": []
+}

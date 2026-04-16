@@ -1,0 +1,399 @@
+{
+  "model_id": "onto_aires2022valuenetworks-geo",
+  "classes": [
+    {
+      "id": "dtfebf6GAqACB3vp",
+      "name": "Unnamed"
+    },
+    {
+      "id": "u._ebf6GAqACB3v0",
+      "name": "Unnamed"
+    },
+    {
+      "id": "I9_ebf6GAqACB3v_",
+      "name": "Unnamed"
+    },
+    {
+      "id": "c__ebf6GAqACB3wK",
+      "name": "Unnamed"
+    },
+    {
+      "id": "BMA.bf6GAqACB3wV",
+      "name": "Unnamed"
+    },
+    {
+      "id": "feA.bf6GAqACB3wg",
+      "name": "Unnamed"
+    },
+    {
+      "id": "Owg.bf6GAqACB3wr",
+      "name": "Unnamed"
+    },
+    {
+      "id": "iLw.bf6GAqACB3w.",
+      "name": "Unnamed"
+    },
+    {
+      "id": "vDI.bf6GAqACB3xJ",
+      "name": "Unnamed"
+    },
+    {
+      "id": "wso.bf6GAqACB3xU",
+      "name": "Unnamed"
+    },
+    {
+      "id": "t9o.bf6GAqACB3xf",
+      "name": "Unnamed"
+    },
+    {
+      "id": "Tfo.bf6GAqACB3xq",
+      "name": "Unnamed"
+    },
+    {
+      "id": "ZmY.bf6GAqACB3x1",
+      "name": "Unnamed"
+    },
+    {
+      "id": "X8zrbf6GAqACB4uX",
+      "name": "Unnamed"
+    },
+    {
+      "id": "fIrrbf6GAqACB4un",
+      "name": "Unnamed"
+    },
+    {
+      "id": "Km7rbf6GAqACB4u8",
+      "name": "Unnamed"
+    },
+    {
+      "id": "8ZXrbf6GAqACB4vN",
+      "name": "Unnamed"
+    },
+    {
+      "id": "uwPrbf6GAqACB4ve",
+      "name": "Unnamed"
+    },
+    {
+      "id": "_yvrbf6GAqACB4vw",
+      "name": "Unnamed"
+    },
+    {
+      "id": "Px_rbf6GAqACB4wD",
+      "name": "Unnamed"
+    },
+    {
+      "id": "KQwbbf6GAqACB4wU",
+      "name": "Unnamed"
+    },
+    {
+      "id": "pkKbbf6GAqACB4xu",
+      "name": "Unnamed"
+    }
+  ],
+  "associations": [
+    {
+      "id": "5UE.bf6GAqACB3yA",
+      "name": "isDeclaredBy",
+      "source": "dtfebf6GAqACB3vp",
+      "target": "u._ebf6GAqACB3v0"
+    },
+    {
+      "id": "Kzk.bf6GAqACB3yU",
+      "name": "hasDeclaredValue",
+      "source": "feA.bf6GAqACB3wg",
+      "target": "dtfebf6GAqACB3vp"
+    },
+    {
+      "id": "BxU.bf6GAqACB3ye",
+      "name": "isDeclaredBy",
+      "source": "feA.bf6GAqACB3wg",
+      "target": "u._ebf6GAqACB3v0"
+    },
+    {
+      "id": "PaM.bf6GAqACB3y0",
+      "name": "isDemandedBy",
+      "source": "BMA.bf6GAqACB3wV",
+      "target": "u._ebf6GAqACB3v0"
+    },
+    {
+      "id": "4Is.bf6GAqACB3zA",
+      "name": null,
+      "source": "c__ebf6GAqACB3wK",
+      "target": "BMA.bf6GAqACB3wV"
+    },
+    {
+      "id": "4Os.bf6GAqACB3zK",
+      "name": null,
+      "source": "c__ebf6GAqACB3wK",
+      "target": "u._ebf6GAqACB3v0"
+    },
+    {
+      "id": "OUc.bf6GAqACB3zU",
+      "name": "hasResponsibility",
+      "source": "I9_ebf6GAqACB3v_",
+      "target": "Owg.bf6GAqACB3wr"
+    },
+    {
+      "id": "9eS.bf6GAqACB3z3",
+      "name": "isSubjectiveValueOf",
+      "source": "feA.bf6GAqACB3wg",
+      "target": "iLw.bf6GAqACB3w."
+    },
+    {
+      "id": "zHy.bf6GAqACB30D",
+      "name": "satisfies",
+      "source": "iLw.bf6GAqACB3w.",
+      "target": "BMA.bf6GAqACB3wV"
+    },
+    {
+      "id": "IWq.bf6GAqACB30T",
+      "name": "hasObjectiveValue",
+      "source": "Tfo.bf6GAqACB3xq",
+      "target": "vDI.bf6GAqACB3xJ"
+    },
+    {
+      "id": "WJa.bf6GAqACB30n",
+      "name": "hasObjectiveValue",
+      "source": "t9o.bf6GAqACB3xf",
+      "target": "wso.bf6GAqACB3xU"
+    },
+    {
+      "id": "PeW.bf6GAqACB31k",
+      "name": "transforms",
+      "source": "Owg.bf6GAqACB3wr",
+      "target": "ZmY.bf6GAqACB3x1"
+    },
+    {
+      "id": "mk2.bf6GAqACB31u",
+      "name": "satisfies",
+      "source": "t9o.bf6GAqACB3xf",
+      "target": "BMA.bf6GAqACB3wV"
+    },
+    {
+      "id": "itGhbf6GAqACB38D",
+      "name": "hasObjectiveValue",
+      "source": "t9o.bf6GAqACB3xf",
+      "target": "iLw.bf6GAqACB3w."
+    },
+    {
+      "id": "CiDhbf6GAqACB3.D",
+      "name": "hasObjectiveValue",
+      "source": "Tfo.bf6GAqACB3xq",
+      "target": "wso.bf6GAqACB3xU"
+    },
+    {
+      "id": "9nHhbf6GAqACB3_A",
+      "name": null,
+      "source": "Tfo.bf6GAqACB3xq",
+      "target": "t9o.bf6GAqACB3xf"
+    },
+    {
+      "id": "kvRbbf6GAqACB4y1",
+      "name": "",
+      "source": "I9_ebf6GAqACB3v_",
+      "target": "pkKbbf6GAqACB4xu"
+    },
+    {
+      "id": "0Spbbf6GAqACB4zH",
+      "name": null,
+      "source": "Owg.bf6GAqACB3wr",
+      "target": "pkKbbf6GAqACB4xu"
+    },
+    {
+      "id": "E1Zbbf6GAqACB4zV",
+      "name": null,
+      "source": "ZmY.bf6GAqACB3x1",
+      "target": "pkKbbf6GAqACB4xu"
+    },
+    {
+      "id": "IV0Hbf6GAqACB45F",
+      "name": "manages",
+      "source": "fIrrbf6GAqACB4un",
+      "target": "Tfo.bf6GAqACB3xq"
+    },
+    {
+      "id": "D4MHbf6GAqACB45P",
+      "name": "bundles",
+      "source": "fIrrbf6GAqACB4un",
+      "target": "Tfo.bf6GAqACB3xq"
+    },
+    {
+      "id": "wHcHbf6GAqACB45f",
+      "name": "manages",
+      "source": "fIrrbf6GAqACB4un",
+      "target": "t9o.bf6GAqACB3xf"
+    },
+    {
+      "id": "0X8Hbf6GAqACB45t",
+      "name": "provides",
+      "source": "fIrrbf6GAqACB4un",
+      "target": "t9o.bf6GAqACB3xf"
+    },
+    {
+      "id": "t8yHbf6GAqACB459",
+      "name": "consumes",
+      "source": "u._ebf6GAqACB3v0",
+      "target": "t9o.bf6GAqACB3xf"
+    },
+    {
+      "id": "0aBHbf6GAqACB468",
+      "name": "consumes",
+      "source": "X8zrbf6GAqACB4uX",
+      "target": "Tfo.bf6GAqACB3xq"
+    },
+    {
+      "id": "wwxHbf6GAqACB47M",
+      "name": "produces",
+      "source": "X8zrbf6GAqACB4uX",
+      "target": "t9o.bf6GAqACB3xf"
+    },
+    {
+      "id": "WU_Hbf6GAqACB49N",
+      "name": "stockFlow",
+      "source": "t9o.bf6GAqACB3xf",
+      "target": "KQwbbf6GAqACB4wU"
+    },
+    {
+      "id": "97anbf6GAqACB4_i",
+      "name": null,
+      "source": "X8zrbf6GAqACB4uX",
+      "target": "fIrrbf6GAqACB4un"
+    },
+    {
+      "id": "LIvnbf6GAqACB5CW",
+      "name": "hasObjectiveValue",
+      "source": "Tfo.bf6GAqACB3xq",
+      "target": "iLw.bf6GAqACB3w."
+    },
+    {
+      "id": "VvEXbf6GAqACB5Da",
+      "name": "provides",
+      "source": "uwPrbf6GAqACB4ve",
+      "target": "Tfo.bf6GAqACB3xq"
+    },
+    {
+      "id": "E.yXbf6GAqACB5ET",
+      "name": "stockFlow",
+      "source": "Tfo.bf6GAqACB3xq",
+      "target": "Km7rbf6GAqACB4u8"
+    },
+    {
+      "id": ".XqXbf6GAqACB5Ej",
+      "name": null,
+      "source": "Km7rbf6GAqACB4u8",
+      "target": "uwPrbf6GAqACB4ve"
+    },
+    {
+      "id": "eZGXbf6GAqACB5Ez",
+      "name": null,
+      "source": "8ZXrbf6GAqACB4vN",
+      "target": "uwPrbf6GAqACB4ve"
+    },
+    {
+      "id": "N7WXbf6GAqACB5FL",
+      "name": "stockFlow",
+      "source": "_yvrbf6GAqACB4vw",
+      "target": "8ZXrbf6GAqACB4vN"
+    },
+    {
+      "id": "gFeXbf6GAqACB5Fl",
+      "name": "consumes",
+      "source": "uwPrbf6GAqACB4ve",
+      "target": "_yvrbf6GAqACB4vw"
+    },
+    {
+      "id": "SwRXbf6GAqACB5GF",
+      "name": "delivers",
+      "source": "fIrrbf6GAqACB4un",
+      "target": "_yvrbf6GAqACB4vw"
+    },
+    {
+      "id": "cQ1Xbf6GAqACB5HA",
+      "name": null,
+      "source": "Km7rbf6GAqACB4u8",
+      "target": "fIrrbf6GAqACB4un"
+    },
+    {
+      "id": "UrTXbf6GAqACB5Hu",
+      "name": "bundles",
+      "source": "fIrrbf6GAqACB4un",
+      "target": "_yvrbf6GAqACB4vw"
+    },
+    {
+      "id": "fAnXbf6GAqACB5IM",
+      "name": null,
+      "source": "Px_rbf6GAqACB4wD",
+      "target": "fIrrbf6GAqACB4un"
+    },
+    {
+      "id": "o0fXbf6GAqACB5Ii",
+      "name": "duality",
+      "source": "KQwbbf6GAqACB4wU",
+      "target": "Px_rbf6GAqACB4wD"
+    },
+    {
+      "id": "NrA3bf6GAqACB5Iy",
+      "name": null,
+      "source": "KQwbbf6GAqACB4wU",
+      "target": "fIrrbf6GAqACB4un"
+    },
+    {
+      "id": "jby3bf6GAqACB5KR",
+      "name": "stockFlow",
+      "source": "_yvrbf6GAqACB4vw",
+      "target": "Px_rbf6GAqACB4wD"
+    },
+    {
+      "id": "P563bf6GAqACB5Kl",
+      "name": "delivers",
+      "source": "u._ebf6GAqACB3v0",
+      "target": "_yvrbf6GAqACB4vw"
+    },
+    {
+      "id": "NIL3bf6GAqACB5NF",
+      "name": null,
+      "source": "KQwbbf6GAqACB4wU",
+      "target": "u._ebf6GAqACB3v0"
+    },
+    {
+      "id": "wc_3bf6GAqACB5OH",
+      "name": null,
+      "source": "Px_rbf6GAqACB4wD",
+      "target": "u._ebf6GAqACB3v0"
+    },
+    {
+      "id": "iUtvbf6GAqACB5S8",
+      "name": "duality",
+      "source": "Km7rbf6GAqACB4u8",
+      "target": "8ZXrbf6GAqACB4vN"
+    },
+    {
+      "id": "eQkfbf6GAqACB5U_",
+      "name": null,
+      "source": "fIrrbf6GAqACB4un",
+      "target": "8ZXrbf6GAqACB4vN"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "5O0.bf6GAqACB3ys",
+      "parent": "I9_ebf6GAqACB3v_",
+      "child": "u._ebf6GAqACB3v0"
+    },
+    {
+      "id": "roh7bf6GAqACB42Q",
+      "parent": "I9_ebf6GAqACB3v_",
+      "child": "fIrrbf6GAqACB4un"
+    },
+    {
+      "id": "vlt7bf6GAqACB42.",
+      "parent": "I9_ebf6GAqACB3v_",
+      "child": "uwPrbf6GAqACB4ve"
+    },
+    {
+      "id": "94D7bf6GAqACB43O",
+      "parent": "ZmY.bf6GAqACB3x1",
+      "child": "_yvrbf6GAqACB4vw"
+    }
+  ]
+}

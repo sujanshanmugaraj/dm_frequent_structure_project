@@ -1,0 +1,284 @@
+{
+  "model_id": "ea_6a1178b4",
+  "classes": [
+    {
+      "id": "202fec56",
+      "name": "Actor 1"
+    },
+    {
+      "id": "987339b7",
+      "name": "Actor 2"
+    },
+    {
+      "id": "4eb1e8cf",
+      "name": "Actor 1 "
+    },
+    {
+      "id": "386562d2",
+      "name": "Actor 2 "
+    },
+    {
+      "id": "912eabdc",
+      "name": "business transaction 1"
+    },
+    {
+      "id": "4e26333d",
+      "name": "business transaction 2"
+    },
+    {
+      "id": "f76cbe57",
+      "name": "distributed transaction"
+    },
+    {
+      "id": "cda25434",
+      "name": "distributed transaction (copy)"
+    },
+    {
+      "id": "dd09a709",
+      "name": "attempt to access system 1"
+    },
+    {
+      "id": "8d412c37",
+      "name": "attempt to access system 2"
+    },
+    {
+      "id": "b132b432",
+      "name": "Retry attempts to access the system"
+    },
+    {
+      "id": "4d0c95a9",
+      "name": "Retry attempts to access the system"
+    },
+    {
+      "id": "c8b3d8c7",
+      "name": "Retry attempts to commit distributed transaction"
+    },
+    {
+      "id": "f1affb1f",
+      "name": "attempt to access system 1 (copy)"
+    },
+    {
+      "id": "28b23906",
+      "name": "system 1 task"
+    },
+    {
+      "id": "2d239603",
+      "name": "system 2 task"
+    },
+    {
+      "id": "18879795",
+      "name": "system 1 task "
+    },
+    {
+      "id": "8498b088",
+      "name": "system 2 task "
+    },
+    {
+      "id": "c23d308b",
+      "name": "Meaning"
+    },
+    {
+      "id": "7fbf1dbb",
+      "name": " smaller aggregates"
+    },
+    {
+      "id": "44b6ebf8",
+      "name": "reduce transactional locking"
+    },
+    {
+      "id": "ba1281cb",
+      "name": "reduce consistency complexities"
+    },
+    {
+      "id": "84f4d64c",
+      "name": "system 1"
+    },
+    {
+      "id": "b8e0c309",
+      "name": "system 2"
+    },
+    {
+      "id": "52b275fd",
+      "name": "system 1"
+    },
+    {
+      "id": "9fa2f0b3",
+      "name": "system 2"
+    },
+    {
+      "id": "85609849",
+      "name": "Transactional Boundary"
+    },
+    {
+      "id": "19e695af",
+      "name": "Transactional Boundary "
+    },
+    {
+      "id": "a4c8b471",
+      "name": "Transaction 1 boundary"
+    },
+    {
+      "id": "4f27e0a1",
+      "name": "Transaction 2 boundary"
+    }
+  ],
+  "associations": [
+    {
+      "id": "cec93f91",
+      "name": "Composition",
+      "source": "f76cbe57",
+      "target": "912eabdc"
+    },
+    {
+      "id": "ee38f297",
+      "name": "Composition",
+      "source": "f76cbe57",
+      "target": "4e26333d"
+    },
+    {
+      "id": "ff47e1bf",
+      "name": "Triggering",
+      "source": "912eabdc",
+      "target": "84f4d64c"
+    },
+    {
+      "id": "ac3c16f5",
+      "name": "Triggering",
+      "source": "84f4d64c",
+      "target": "912eabdc"
+    },
+    {
+      "id": "88357bdb",
+      "name": "Triggering",
+      "source": "4e26333d",
+      "target": "b8e0c309"
+    },
+    {
+      "id": "e7ede966",
+      "name": "Triggering",
+      "source": "b8e0c309",
+      "target": "4e26333d"
+    },
+    {
+      "id": "506e7559",
+      "name": "Composition",
+      "source": "cda25434",
+      "target": "8d412c37"
+    },
+    {
+      "id": "250df832",
+      "name": "Composition",
+      "source": "cda25434",
+      "target": "dd09a709"
+    },
+    {
+      "id": "e7bd9544",
+      "name": "Triggering",
+      "source": "52b275fd",
+      "target": "dd09a709"
+    },
+    {
+      "id": "ef47368c",
+      "name": "Triggering",
+      "source": "dd09a709",
+      "target": "52b275fd"
+    },
+    {
+      "id": "9701f2e8",
+      "name": "Triggering",
+      "source": "8d412c37",
+      "target": "9fa2f0b3"
+    },
+    {
+      "id": "da862877",
+      "name": "Triggering",
+      "source": "9fa2f0b3",
+      "target": "8d412c37"
+    },
+    {
+      "id": "8357ebbf",
+      "name": "Composition",
+      "source": "85609849",
+      "target": "28b23906"
+    },
+    {
+      "id": "9925b26f",
+      "name": "Composition",
+      "source": "85609849",
+      "target": "2d239603"
+    },
+    {
+      "id": "7ad13f7f",
+      "name": "Association",
+      "source": "987339b7",
+      "target": "2d239603"
+    },
+    {
+      "id": "55b50be4",
+      "name": "Association",
+      "source": "202fec56",
+      "target": "85609849"
+    },
+    {
+      "id": "116b2186",
+      "name": "Association",
+      "source": "4eb1e8cf",
+      "target": "19e695af"
+    },
+    {
+      "id": "bb4325a4",
+      "name": "Composition",
+      "source": "19e695af",
+      "target": "18879795"
+    },
+    {
+      "id": "2f6c7e3c",
+      "name": "Composition",
+      "source": "19e695af",
+      "target": "8498b088"
+    },
+    {
+      "id": "89e6b0c0",
+      "name": "Association",
+      "source": "386562d2",
+      "target": "4f27e0a1"
+    },
+    {
+      "id": "3348ebbd",
+      "name": "Composition",
+      "source": "a4c8b471",
+      "target": "18879795"
+    },
+    {
+      "id": "3ea037d1",
+      "name": "Composition",
+      "source": "4f27e0a1",
+      "target": "8498b088"
+    },
+    {
+      "id": "4b215b8d",
+      "name": "Association",
+      "source": "4eb1e8cf",
+      "target": "a4c8b471"
+    },
+    {
+      "id": "54dc436c",
+      "name": "Association",
+      "source": "4eb1e8cf",
+      "target": "4f27e0a1"
+    },
+    {
+      "id": "86e8bfbc",
+      "name": "Influence",
+      "source": "7fbf1dbb",
+      "target": "44b6ebf8"
+    },
+    {
+      "id": "5a841013",
+      "name": "Influence",
+      "source": "7fbf1dbb",
+      "target": "ba1281cb"
+    }
+  ],
+  "generalizations": []
+}

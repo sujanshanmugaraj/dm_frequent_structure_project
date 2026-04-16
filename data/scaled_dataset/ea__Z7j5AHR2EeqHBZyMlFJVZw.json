@@ -1,0 +1,394 @@
+{
+  "model_id": "ea__Z7j5AHR2EeqHBZyMlFJVZw",
+  "classes": [
+    {
+      "id": "_mVUNMVakEDi_hsGQ96hLLA",
+      "name": "ESRI Geoprocessing service"
+    },
+    {
+      "id": "_ncWGsFakEDi_hsGQ96hLLA",
+      "name": "Cheetah Server: Drone location, pickup and delivery locations"
+    },
+    {
+      "id": "_JFeZcValEDi_hsGQ96hLLA",
+      "name": "AirMap UTM Service"
+    },
+    {
+      "id": "_sczTYValEDi_hsGQ96hLLA",
+      "name": "Delivery Drone"
+    },
+    {
+      "id": "_QPc3YFamEDi_hsGQ96hLLA",
+      "name": "Digital Terrain Model layer"
+    },
+    {
+      "id": "_jrCGUFamEDi_hsGQ96hLLA",
+      "name": "Wind direction and speed"
+    },
+    {
+      "id": "_jv5YMFamEDi_hsGQ96hLLA",
+      "name": "Local regulatory barriers layer"
+    },
+    {
+      "id": "_j4ghoFamEDi_hsGQ96hLLA",
+      "name": "Part 107 Airspace rulesets layer"
+    },
+    {
+      "id": "_Nct_IFaoEDi_hsGQ96hLLA",
+      "name": "Aircraft Data:"
+    },
+    {
+      "id": "_Ogg-cFaoEDi_hsGQ96hLLA",
+      "name": "Part 107 Airspace Rulesets:"
+    },
+    {
+      "id": "_On1HYFaoEDi_hsGQ96hLLA",
+      "name": "Pilot Data:"
+    },
+    {
+      "id": "_OuyrAFaoEDi_hsGQ96hLLA",
+      "name": "VFRs:"
+    },
+    {
+      "id": "_OzlEYFaoEDi_hsGQ96hLLA",
+      "name": "Traffic Alerts"
+    },
+    {
+      "id": "_O3FrYFaoEDi_hsGQ96hLLA",
+      "name": "Flight Planning"
+    },
+    {
+      "id": "_O6j2IFaoEDi_hsGQ96hLLA",
+      "name": "Flight Briefing"
+    },
+    {
+      "id": "_AqosYFarEDi_hsGQ96hLLA",
+      "name": "Aircraft Performance"
+    },
+    {
+      "id": "_AksnAVasEDi_hsGQ96hLLA",
+      "name": "Service"
+    },
+    {
+      "id": "_GGRZMFasEDi_hsGQ96hLLA",
+      "name": "FAA Reporting"
+    },
+    {
+      "id": "_hBQjgFatEDi_hsGQ96hLLA",
+      "name": "Delivery Customer"
+    },
+    {
+      "id": "_qPQkIFatEDi_hsGQ96hLLA",
+      "name": "Delivery Drone"
+    },
+    {
+      "id": "_rHsoAFatEDi_hsGQ96hLLA",
+      "name": "Delivery Drone"
+    },
+    {
+      "id": "_und6gFatEDi_hsGQ96hLLA",
+      "name": "Delivery Drone"
+    },
+    {
+      "id": "_9vgQoVatEDi_hsGQ96hLLA",
+      "name": "Location"
+    },
+    {
+      "id": "_UqJncVauEDi_hsGQ96hLLA",
+      "name": "Cheetah Phone App"
+    },
+    {
+      "id": "_gDgsYFauEDi_hsGQ96hLLA",
+      "name": "Pilot / Dispatcher"
+    },
+    {
+      "id": "_gDgsYlauEDi_hsGQ96hLLA",
+      "name": "Web Editor"
+    },
+    {
+      "id": "_3Kf2EVauEDi_hsGQ96hLLA",
+      "name": "Flight Path"
+    },
+    {
+      "id": "_rEJS0FavEDi_hsGQ96hLLA",
+      "name": "Location"
+    },
+    {
+      "id": "_rPAfAFavEDi_hsGQ96hLLA",
+      "name": "Location"
+    },
+    {
+      "id": "_rRRv4FavEDi_hsGQ96hLLA",
+      "name": "Location"
+    },
+    {
+      "id": "_bOVJUFayEDi_hsGQ96hLLA",
+      "name": "Customer Order"
+    },
+    {
+      "id": "_bOVwYVayEDi_hsGQ96hLLA",
+      "name": "Cheetah Now"
+    },
+    {
+      "id": "_40qVAFayEDi_hsGQ96hLLA",
+      "name": "Pickup Customer"
+    },
+    {
+      "id": "_40qVAlayEDi_hsGQ96hLLA",
+      "name": "Cheetah Phone App"
+    },
+    {
+      "id": "_nvc1oVa0EDi_hsGQ96hLLA",
+      "name": "Geoprocessing Model"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_shie41akEDi_hsGQ96hLLA",
+      "name": "Triggering",
+      "source": "_ncWGsFakEDi_hsGQ96hLLA",
+      "target": "_mVUNMVakEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_29K60ValEDi_hsGQ96hLLA",
+      "name": "Flow",
+      "source": "_mVUNMVakEDi_hsGQ96hLLA",
+      "target": "_ncWGsFakEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_AFi0k1amEDi_hsGQ96hLLA",
+      "name": "Triggering",
+      "source": "_ncWGsFakEDi_hsGQ96hLLA",
+      "target": "_JFeZcValEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_FHkkA1amEDi_hsGQ96hLLA",
+      "name": "Flow",
+      "source": "_JFeZcValEDi_hsGQ96hLLA",
+      "target": "_ncWGsFakEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_TDczkFanEDi_hsGQ96hLLA",
+      "name": "Flow",
+      "source": "_sczTYValEDi_hsGQ96hLLA",
+      "target": "_ncWGsFakEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_j0IiglanEDi_hsGQ96hLLA",
+      "name": "Triggering",
+      "source": "_ncWGsFakEDi_hsGQ96hLLA",
+      "target": "_sczTYValEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_5rAvMFanEDi_hsGQ96hLLA",
+      "name": "Flow",
+      "source": "_sczTYValEDi_hsGQ96hLLA",
+      "target": "_JFeZcValEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_K6LUcVapEDi_hsGQ96hLLA",
+      "name": "Flow",
+      "source": "_JFeZcValEDi_hsGQ96hLLA",
+      "target": "_jrCGUFamEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_YG27slaqEDi_hsGQ96hLLA",
+      "name": "Flow",
+      "source": "_JFeZcValEDi_hsGQ96hLLA",
+      "target": "_j4ghoFamEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_mXesM1arEDi_hsGQ96hLLA",
+      "name": "Assignment",
+      "source": "_On1HYFaoEDi_hsGQ96hLLA",
+      "target": "_JFeZcValEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_vfG_ElarEDi_hsGQ96hLLA",
+      "name": "Assignment",
+      "source": "_Nct_IFaoEDi_hsGQ96hLLA",
+      "target": "_JFeZcValEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_wd2fQFarEDi_hsGQ96hLLA",
+      "name": "Flow",
+      "source": "_Ogg-cFaoEDi_hsGQ96hLLA",
+      "target": "_JFeZcValEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_xcjjMlarEDi_hsGQ96hLLA",
+      "name": "Flow",
+      "source": "_OuyrAFaoEDi_hsGQ96hLLA",
+      "target": "_JFeZcValEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_yUeps1arEDi_hsGQ96hLLA",
+      "name": "Flow",
+      "source": "_OzlEYFaoEDi_hsGQ96hLLA",
+      "target": "_JFeZcValEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_zaDxslarEDi_hsGQ96hLLA",
+      "name": "Flow",
+      "source": "_O3FrYFaoEDi_hsGQ96hLLA",
+      "target": "_JFeZcValEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_0e4Es1arEDi_hsGQ96hLLA",
+      "name": "Flow",
+      "source": "_O6j2IFaoEDi_hsGQ96hLLA",
+      "target": "_JFeZcValEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_JIkFgFasEDi_hsGQ96hLLA",
+      "name": "Triggering",
+      "source": "_JFeZcValEDi_hsGQ96hLLA",
+      "target": "_GGRZMFasEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_Wm_uoFauEDi_hsGQ96hLLA",
+      "name": "Association",
+      "source": "_hBQjgFatEDi_hsGQ96hLLA",
+      "target": "_UqJncVauEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_Zw9wQVauEDi_hsGQ96hLLA",
+      "name": "Flow",
+      "source": "_UqJncVauEDi_hsGQ96hLLA",
+      "target": "_ncWGsFakEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_gDgsZFauEDi_hsGQ96hLLA",
+      "name": "Association",
+      "source": "_gDgsYFauEDi_hsGQ96hLLA",
+      "target": "_gDgsYlauEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_iPSAY1auEDi_hsGQ96hLLA",
+      "name": "Flow",
+      "source": "_gDgsYlauEDi_hsGQ96hLLA",
+      "target": "_ncWGsFakEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_CZs5cVavEDi_hsGQ96hLLA",
+      "name": "Flow",
+      "source": "_3Kf2EVauEDi_hsGQ96hLLA",
+      "target": "_mVUNMVakEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_x3fO4lavEDi_hsGQ96hLLA",
+      "name": "Association",
+      "source": "_rRRv4FavEDi_hsGQ96hLLA",
+      "target": "_rHsoAFatEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_0Hydk1avEDi_hsGQ96hLLA",
+      "name": "Association",
+      "source": "_9vgQoVatEDi_hsGQ96hLLA",
+      "target": "_sczTYValEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_19aic1avEDi_hsGQ96hLLA",
+      "name": "Association",
+      "source": "_rPAfAFavEDi_hsGQ96hLLA",
+      "target": "_qPQkIFatEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_2phag1avEDi_hsGQ96hLLA",
+      "name": "Association",
+      "source": "_rEJS0FavEDi_hsGQ96hLLA",
+      "target": "_und6gFatEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_Mx4Yw1awEDi_hsGQ96hLLA",
+      "name": "Triggering",
+      "source": "_ncWGsFakEDi_hsGQ96hLLA",
+      "target": "_rHsoAFatEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_N6u3MlawEDi_hsGQ96hLLA",
+      "name": "Triggering",
+      "source": "_ncWGsFakEDi_hsGQ96hLLA",
+      "target": "_qPQkIFatEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_PHtAo1awEDi_hsGQ96hLLA",
+      "name": "Triggering",
+      "source": "_ncWGsFakEDi_hsGQ96hLLA",
+      "target": "_und6gFatEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_S4-S0VawEDi_hsGQ96hLLA",
+      "name": "Flow",
+      "source": "_rHsoAFatEDi_hsGQ96hLLA",
+      "target": "_ncWGsFakEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_YH7rA1awEDi_hsGQ96hLLA",
+      "name": "Flow",
+      "source": "_qPQkIFatEDi_hsGQ96hLLA",
+      "target": "_ncWGsFakEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_ZYMZAlawEDi_hsGQ96hLLA",
+      "name": "Flow",
+      "source": "_und6gFatEDi_hsGQ96hLLA",
+      "target": "_ncWGsFakEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_hgVIU1axEDi_hsGQ96hLLA",
+      "name": "Triggering",
+      "source": "_ncWGsFakEDi_hsGQ96hLLA",
+      "target": "_gDgsYlauEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_jtx3UVaxEDi_hsGQ96hLLA",
+      "name": "Triggering",
+      "source": "_ncWGsFakEDi_hsGQ96hLLA",
+      "target": "_UqJncVauEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_bOVwY1ayEDi_hsGQ96hLLA",
+      "name": "Association",
+      "source": "_bOVJUFayEDi_hsGQ96hLLA",
+      "target": "_bOVwYVayEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_jJykAVayEDi_hsGQ96hLLA",
+      "name": "Triggering",
+      "source": "_bOVwYVayEDi_hsGQ96hLLA",
+      "target": "_ncWGsFakEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_40qVBFayEDi_hsGQ96hLLA",
+      "name": "Association",
+      "source": "_40qVAFayEDi_hsGQ96hLLA",
+      "target": "_40qVAlayEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_-XpcclayEDi_hsGQ96hLLA",
+      "name": "Flow",
+      "source": "_40qVAlayEDi_hsGQ96hLLA",
+      "target": "_ncWGsFakEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "__o_vkVayEDi_hsGQ96hLLA",
+      "name": "Triggering",
+      "source": "_ncWGsFakEDi_hsGQ96hLLA",
+      "target": "_40qVAlayEDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_IOEdE1a1EDi_hsGQ96hLLA",
+      "name": "Association",
+      "source": "_mVUNMVakEDi_hsGQ96hLLA",
+      "target": "_nvc1oVa0EDi_hsGQ96hLLA"
+    },
+    {
+      "id": "_M-W8QVa1EDi_hsGQ96hLLA",
+      "name": "Triggering",
+      "source": "_nvc1oVa0EDi_hsGQ96hLLA",
+      "target": "_3Kf2EVauEDi_hsGQ96hLLA"
+    }
+  ],
+  "generalizations": []
+}

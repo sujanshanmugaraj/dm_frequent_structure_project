@@ -1,0 +1,154 @@
+{
+  "model_id": "ea_c63cdd5e",
+  "classes": [
+    {
+      "id": "f155dd2d",
+      "name": ""
+    },
+    {
+      "id": "id-948b5ec9",
+      "name": "Dom0 (host driver)"
+    },
+    {
+      "id": "id-93091242",
+      "name": "Dom1 Guest-01"
+    },
+    {
+      "id": "bbf89d99",
+      "name": "ISP"
+    },
+    {
+      "id": "cc676790",
+      "name": "Infrastructure Service"
+    },
+    {
+      "id": "id-2fd9610d",
+      "name": "router.studlab.os3.nl"
+    },
+    {
+      "id": "id-2ec15ce1",
+      "name": "NIC"
+    },
+    {
+      "id": "c7c363a9",
+      "name": "NIC2"
+    },
+    {
+      "id": "c3d6f378",
+      "name": "Grenoble (host)"
+    },
+    {
+      "id": "id-283abcd2",
+      "name": "eno1 145.100.104.111"
+    },
+    {
+      "id": "f83d1773",
+      "name": "NIC-2 145.100.104.96"
+    },
+    {
+      "id": "id-8b288e1a",
+      "name": "NIC-1"
+    },
+    {
+      "id": "id-5ae1b353",
+      "name": "gw"
+    },
+    {
+      "id": "d5ec0668",
+      "name": "Virtual bridge"
+    },
+    {
+      "id": "id-507d5de4",
+      "name": "xenbr0 145.100.110.161"
+    },
+    {
+      "id": "fe9ff755",
+      "name": "Virtual (copy)"
+    },
+    {
+      "id": "id-2dac21dd",
+      "name": "eth0 145.100.110.162"
+    },
+    {
+      "id": "id-3a6d0cdd",
+      "name": "xenbr0 (copy)"
+    },
+    {
+      "id": "bba99a5f",
+      "name": "virt4.0"
+    },
+    {
+      "id": "cc2bf537",
+      "name": "Internet"
+    }
+  ],
+  "associations": [
+    {
+      "id": "id-00e8f0ae",
+      "name": "Composition",
+      "source": "c3d6f378",
+      "target": "id-283abcd2"
+    },
+    {
+      "id": "f0dafd6b",
+      "name": "Composition",
+      "source": "id-2fd9610d",
+      "target": "id-8b288e1a"
+    },
+    {
+      "id": "id-4232a63f",
+      "name": "Composition",
+      "source": "id-2fd9610d",
+      "target": "f83d1773"
+    },
+    {
+      "id": "d52335f3",
+      "name": "Association",
+      "source": "id-8b288e1a",
+      "target": "bbf89d99"
+    },
+    {
+      "id": "id-56bd28f5",
+      "name": "Triggering",
+      "source": "id-8b288e1a",
+      "target": "id-5ae1b353"
+    },
+    {
+      "id": "id-85f9fe50",
+      "name": "Triggering",
+      "source": "id-283abcd2",
+      "target": "f83d1773"
+    },
+    {
+      "id": "c8ff964e",
+      "name": "Triggering",
+      "source": "id-283abcd2",
+      "target": "id-507d5de4"
+    },
+    {
+      "id": "a0ae2b15",
+      "name": "Aggregation",
+      "source": "id-507d5de4",
+      "target": "id-283abcd2"
+    },
+    {
+      "id": "id-23aa08e1",
+      "name": "Aggregation",
+      "source": "id-3a6d0cdd",
+      "target": "id-2dac21dd"
+    },
+    {
+      "id": "e8c6afe5",
+      "name": "Aggregation",
+      "source": "id-507d5de4",
+      "target": "bba99a5f"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "id-684e1fcb",
+      "child": "id-2dac21dd",
+      "parent": "bba99a5f"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "model_id": "onto_garcia2022human-genome-events",
+  "classes": [
+    {
+      "id": "L539xT6GAqACNQk0",
+      "name": "Unnamed"
+    },
+    {
+      "id": "UL9VxT6GAqACNQBZ",
+      "name": "string"
+    },
+    {
+      "id": "sUezxT6GAqACNQwT",
+      "name": "Unnamed"
+    },
+    {
+      "id": "vnlLxT6GAqACNQ0d",
+      "name": "Unnamed"
+    },
+    {
+      "id": ".1dLxT6GAqACNQ09",
+      "name": "Unnamed"
+    },
+    {
+      "id": "9cjLxT6GAqACNQ1V",
+      "name": "Unnamed"
+    },
+    {
+      "id": "4sQrxT6GAqACNQ2g",
+      "name": "Unnamed"
+    },
+    {
+      "id": "eX6rxT6GAqACNQ3f",
+      "name": "Unnamed"
+    },
+    {
+      "id": "EL9VxT6GAqACNQBV",
+      "name": "int"
+    },
+    {
+      "id": "HDWrxT6GAqACNQ3q",
+      "name": "Unnamed"
+    },
+    {
+      "id": "V2kHxT6GAqACNQ90",
+      "name": "Unnamed"
+    },
+    {
+      "id": "dHAQFT6AUB2yDgpD",
+      "name": "Unnamed"
+    },
+    {
+      "id": "Pcd.6r6EifjQiRAt",
+      "name": "Unnamed"
+    },
+    {
+      "id": "xIgB6r6EifjQiRBg",
+      "name": "Unnamed"
+    },
+    {
+      "id": "UBY.6r6EifjQiQ8R",
+      "name": "Unnamed"
+    }
+  ],
+  "associations": [
+    {
+      "id": "7RTrxT6GAqACNQ5B",
+      "name": null,
+      "source": "eX6rxT6GAqACNQ3f",
+      "target": "eX6rxT6GAqACNQ3f"
+    },
+    {
+      "id": "5caQFT6AUB2yDgpr",
+      "name": null,
+      "source": "V2kHxT6GAqACNQ90",
+      "target": "4sQrxT6GAqACNQ2g"
+    },
+    {
+      "id": "Xjk7FT6AUB2yDgwg",
+      "name": null,
+      "source": "dHAQFT6AUB2yDgpD",
+      "target": "4sQrxT6GAqACNQ2g"
+    },
+    {
+      "id": "NVkxSr6EifjQiQps",
+      "name": "",
+      "source": "HDWrxT6GAqACNQ3q",
+      "target": "eX6rxT6GAqACNQ3f"
+    },
+    {
+      "id": "EZtB6r6EifjQiRDg",
+      "name": null,
+      "source": "sUezxT6GAqACNQwT",
+      "target": "xIgB6r6EifjQiRBg"
+    },
+    {
+      "id": "DJwh6r6EifjQiREu",
+      "name": null,
+      "source": "xIgB6r6EifjQiRBg",
+      "target": "4sQrxT6GAqACNQ2g"
+    },
+    {
+      "id": "Y7uB6r6EifjQiRCp",
+      "name": null,
+      "source": "sUezxT6GAqACNQwT",
+      "target": "UBY.6r6EifjQiQ8R"
+    },
+    {
+      "id": "pJrB6r6EifjQiRED",
+      "name": null,
+      "source": "xIgB6r6EifjQiRBg",
+      "target": "UBY.6r6EifjQiQ8R"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "GpFzxT6GAqACNQwl",
+      "parent": "L539xT6GAqACNQk0",
+      "child": "sUezxT6GAqACNQwT"
+    },
+    {
+      "id": ".FNLxT6GAqACNQ0s",
+      "parent": "sUezxT6GAqACNQwT",
+      "child": "vnlLxT6GAqACNQ0d"
+    },
+    {
+      "id": "ea3LxT6GAqACNQ2A",
+      "parent": "sUezxT6GAqACNQwT",
+      "child": ".1dLxT6GAqACNQ09"
+    },
+    {
+      "id": "O_3LxT6GAqACNQ2G",
+      "parent": "sUezxT6GAqACNQwT",
+      "child": "9cjLxT6GAqACNQ1V"
+    },
+    {
+      "id": "yGerxT6GAqACNQ31",
+      "parent": "eX6rxT6GAqACNQ3f",
+      "child": "4sQrxT6GAqACNQ2g"
+    },
+    {
+      "id": "0g.rxT6GAqACNQ37",
+      "parent": "eX6rxT6GAqACNQ3f",
+      "child": "HDWrxT6GAqACNQ3q"
+    },
+    {
+      "id": "yESHxT6GAqACNQ.W",
+      "parent": "L539xT6GAqACNQk0",
+      "child": "V2kHxT6GAqACNQ90"
+    },
+    {
+      "id": "9qYQFT6AUB2yDgpV",
+      "parent": "L539xT6GAqACNQk0",
+      "child": "dHAQFT6AUB2yDgpD"
+    },
+    {
+      "id": "Yg.h6r6EifjQiRGA",
+      "parent": "Pcd.6r6EifjQiRAt",
+      "child": "xIgB6r6EifjQiRBg"
+    },
+    {
+      "id": "h_.h6r6EifjQiRGG",
+      "parent": "Pcd.6r6EifjQiRAt",
+      "child": "eX6rxT6GAqACNQ3f"
+    }
+  ]
+}

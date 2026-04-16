@@ -1,0 +1,212 @@
+{
+  "model_id": "ea_c53153b5",
+  "classes": [
+    {
+      "id": "e0fa49dc",
+      "name": "Product"
+    },
+    {
+      "id": "id-93117ebf",
+      "name": "Application Component"
+    },
+    {
+      "id": "id-1ff0b45c",
+      "name": "class 1"
+    },
+    {
+      "id": "id-2c5a490f",
+      "name": "method 1"
+    },
+    {
+      "id": "id-7bb2a064",
+      "name": "step1"
+    },
+    {
+      "id": "id-0c0ad6e0",
+      "name": "step 2"
+    },
+    {
+      "id": "id-3811ec32",
+      "name": "method 2"
+    },
+    {
+      "id": "id-8edfcd4b",
+      "name": "step1"
+    },
+    {
+      "id": "id-2c1e4ce2",
+      "name": "step 2"
+    },
+    {
+      "id": "id-89c76c15",
+      "name": "Data Object"
+    },
+    {
+      "id": "f2fdeb3f",
+      "name": "properties"
+    },
+    {
+      "id": "id-1de5692e",
+      "name": "class 2"
+    },
+    {
+      "id": "a37ea53a",
+      "name": "entity 1"
+    },
+    {
+      "id": "c45ce7f7",
+      "name": "entity 2"
+    },
+    {
+      "id": "e4869358",
+      "name": "entity 3"
+    },
+    {
+      "id": "fa4956d4",
+      "name": "entity 4"
+    },
+    {
+      "id": "id-4d10fec9",
+      "name": "entity 5"
+    },
+    {
+      "id": "id-77834b42",
+      "name": "entity 6"
+    },
+    {
+      "id": "id-59114e7c",
+      "name": "Artifact"
+    },
+    {
+      "id": "id-1ce3fc40",
+      "name": "class 1"
+    },
+    {
+      "id": "d307c2d1",
+      "name": "class 2"
+    }
+  ],
+  "associations": [
+    {
+      "id": "id-86689a0d",
+      "name": "Composition",
+      "source": "id-1ce3fc40",
+      "target": "id-1ff0b45c"
+    },
+    {
+      "id": "id-5eaa75f9",
+      "name": "Composition",
+      "source": "id-1ce3fc40",
+      "target": "id-2c5a490f"
+    },
+    {
+      "id": "id-33584b2d",
+      "name": "Composition",
+      "source": "id-2c5a490f",
+      "target": "id-7bb2a064"
+    },
+    {
+      "id": "id-7c7d3f54",
+      "name": "Composition",
+      "source": "id-2c5a490f",
+      "target": "id-0c0ad6e0"
+    },
+    {
+      "id": "db03f4b9",
+      "name": "Flow",
+      "source": "id-7bb2a064",
+      "target": "id-0c0ad6e0"
+    },
+    {
+      "id": "id-13c13666",
+      "name": "Assignment",
+      "source": "id-1ff0b45c",
+      "target": "id-2c5a490f"
+    },
+    {
+      "id": "id-5f9b2f9e",
+      "name": "Composition",
+      "source": "id-3811ec32",
+      "target": "id-8edfcd4b"
+    },
+    {
+      "id": "e7b5609a",
+      "name": "Composition",
+      "source": "id-3811ec32",
+      "target": "id-2c1e4ce2"
+    },
+    {
+      "id": "cb7df162",
+      "name": "Flow",
+      "source": "id-8edfcd4b",
+      "target": "id-2c1e4ce2"
+    },
+    {
+      "id": "id-49803806",
+      "name": "Composition",
+      "source": "id-1ce3fc40",
+      "target": "id-3811ec32"
+    },
+    {
+      "id": "id-64846733",
+      "name": "Assignment",
+      "source": "id-1ff0b45c",
+      "target": "id-3811ec32"
+    },
+    {
+      "id": "id-1bfef952",
+      "name": "Access",
+      "source": "id-1ff0b45c",
+      "target": "f2fdeb3f"
+    },
+    {
+      "id": "e37959cf",
+      "name": "Association",
+      "source": "a37ea53a",
+      "target": "c45ce7f7"
+    },
+    {
+      "id": "d472b764",
+      "name": "Association",
+      "source": "c45ce7f7",
+      "target": "e4869358"
+    },
+    {
+      "id": "id-539065c3",
+      "name": "Association",
+      "source": "a37ea53a",
+      "target": "id-77834b42"
+    },
+    {
+      "id": "fb40163e",
+      "name": "Association",
+      "source": "id-77834b42",
+      "target": "id-4d10fec9"
+    },
+    {
+      "id": "id-0273d3d2",
+      "name": "Association",
+      "source": "id-4d10fec9",
+      "target": "fa4956d4"
+    },
+    {
+      "id": "ca142443",
+      "name": "Association",
+      "source": "fa4956d4",
+      "target": "e4869358"
+    },
+    {
+      "id": "id-6d23c229",
+      "name": "Association",
+      "source": "a37ea53a",
+      "target": "fa4956d4"
+    },
+    {
+      "id": "id-3914d21d",
+      "name": "Association",
+      "source": "id-77834b42",
+      "target": "e4869358"
+    }
+  ],
+  "generalizations": []
+}

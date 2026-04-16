@@ -1,0 +1,156 @@
+{
+  "model_id": "ea_id-f459d3cdd80c46e3a3494d1298f75583",
+  "classes": [
+    {
+      "id": "id-7d66fc092102452aad99c94a09aad3f3",
+      "name": "Verkoper pod"
+    },
+    {
+      "id": "id-9664a549d5eb4f299c9c090794e57c61",
+      "name": "Koper pod"
+    },
+    {
+      "id": "id-68167f64cd0846f395a2537ec8bc31b4",
+      "name": "Koop app"
+    },
+    {
+      "id": "id-11f5d981acb44ae5979bc2e621b7baa8",
+      "name": "LD interface"
+    },
+    {
+      "id": "id-67464c3d09aa4d71a210161aca605610",
+      "name": "Samenvoeg service"
+    },
+    {
+      "id": "id-8c89445141e1431393b3049699696991",
+      "name": "Data2doc"
+    },
+    {
+      "id": "id-f708d7fe72b3485cabe7298ffe367c9a",
+      "name": "Kadaster"
+    },
+    {
+      "id": "id-cbd90c907fd348068760f71ec70f7191",
+      "name": "Doc2Data"
+    },
+    {
+      "id": "id-5aa201f964414014bd6ad2b0bbacb354",
+      "name": "Solid interface"
+    },
+    {
+      "id": "id-fd201fec76404b6686c41da3fa4933e2",
+      "name": "Solid pod"
+    },
+    {
+      "id": "id-18ccbd7fb9e34d6daf96a695703afaf3",
+      "name": "totale-koop.xml"
+    },
+    {
+      "id": "id-00431916c2b24b0b9d3a20f1613e4f56",
+      "name": "koopovereenkomst.xhtml"
+    },
+    {
+      "id": "id-e809c1c7c70743eabefc9b4dc59f88de",
+      "name": "koopovereenkomst.pdf"
+    },
+    {
+      "id": "id-e29e8603763b43df98486d02213cbb10",
+      "name": "verkoper.xml"
+    },
+    {
+      "id": "id-aa6fb008658b45d783c3581dc7bce88c",
+      "name": "koper.xml"
+    },
+    {
+      "id": "id-c340b5124d884d18887788dd5e7db10a",
+      "name": "koop.xml"
+    },
+    {
+      "id": "id-f7d48c6f13f84ac4a87a7a742933c4a4",
+      "name": "koop.xml"
+    },
+    {
+      "id": "id-b27b2d2da4d9442b9fd17f8575a46884",
+      "name": "perceel.xml"
+    }
+  ],
+  "associations": [
+    {
+      "id": "id-18fe4ec4b66841c485d583b23f9e3ba3",
+      "name": "Aggregation",
+      "source": "id-7d66fc092102452aad99c94a09aad3f3",
+      "target": "id-11f5d981acb44ae5979bc2e621b7baa8"
+    },
+    {
+      "id": "id-c5db1a1345cb4cb18a3f122d41c7d728",
+      "name": "Aggregation",
+      "source": "id-9664a549d5eb4f299c9c090794e57c61",
+      "target": "id-11f5d981acb44ae5979bc2e621b7baa8"
+    },
+    {
+      "id": "id-f88618f8beac44d0b2408f15afe4e5a9",
+      "name": "Aggregation",
+      "source": "id-68167f64cd0846f395a2537ec8bc31b4",
+      "target": "id-11f5d981acb44ae5979bc2e621b7baa8"
+    },
+    {
+      "id": "id-0cddca3e7fb147ecac7e5142a3a2237c",
+      "name": "Flow",
+      "source": "id-11f5d981acb44ae5979bc2e621b7baa8",
+      "target": "id-67464c3d09aa4d71a210161aca605610"
+    },
+    {
+      "id": "id-673400994d6048d68f6150bdca2b84d3",
+      "name": "Flow",
+      "source": "id-67464c3d09aa4d71a210161aca605610",
+      "target": "id-8c89445141e1431393b3049699696991"
+    },
+    {
+      "id": "id-f7d173ee8a2840769608bf936b28607a",
+      "name": "Access",
+      "source": "id-8c89445141e1431393b3049699696991",
+      "target": "id-00431916c2b24b0b9d3a20f1613e4f56"
+    },
+    {
+      "id": "id-671501ed529e42709213b152916db380",
+      "name": "Access",
+      "source": "id-8c89445141e1431393b3049699696991",
+      "target": "id-e809c1c7c70743eabefc9b4dc59f88de"
+    },
+    {
+      "id": "id-b12c788c5a8f4104ba9e10b2d1ab175f",
+      "name": "Access",
+      "source": "id-cbd90c907fd348068760f71ec70f7191",
+      "target": "id-00431916c2b24b0b9d3a20f1613e4f56"
+    },
+    {
+      "id": "id-10e7579e140e46baa0cbaeb47acafe9a",
+      "name": "Access",
+      "source": "id-cbd90c907fd348068760f71ec70f7191",
+      "target": "id-f7d48c6f13f84ac4a87a7a742933c4a4"
+    },
+    {
+      "id": "id-ff9bd446bce641a6bc7772dd34c31569",
+      "name": "Aggregation",
+      "source": "id-f708d7fe72b3485cabe7298ffe367c9a",
+      "target": "id-11f5d981acb44ae5979bc2e621b7baa8"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "id-de9f150086c44f8e9b8cfa14fb7c3e2e",
+      "child": "id-5aa201f964414014bd6ad2b0bbacb354",
+      "parent": "id-11f5d981acb44ae5979bc2e621b7baa8"
+    },
+    {
+      "id": "id-c84a5760aba94931a36aa00886ad9dc2",
+      "child": "id-7d66fc092102452aad99c94a09aad3f3",
+      "parent": "id-fd201fec76404b6686c41da3fa4933e2"
+    },
+    {
+      "id": "id-8f44f19d0d704ae3bcf7dc1b8d429c89",
+      "child": "id-9664a549d5eb4f299c9c090794e57c61",
+      "parent": "id-fd201fec76404b6686c41da3fa4933e2"
+    }
+  ]
+}

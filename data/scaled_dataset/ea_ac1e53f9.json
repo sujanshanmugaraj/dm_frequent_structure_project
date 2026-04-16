@@ -1,0 +1,336 @@
+{
+  "model_id": "ea_ac1e53f9",
+  "classes": [
+    {
+      "id": "id-6b1551ed",
+      "name": "class client"
+    },
+    {
+      "id": "id-5cb8e3f7",
+      "name": "construct algoritm"
+    },
+    {
+      "id": "c3247177",
+      "name": "step on new instance"
+    },
+    {
+      "id": "ced4f51d",
+      "name": "step on new instance"
+    },
+    {
+      "id": "f6de25aa",
+      "name": "method 1"
+    },
+    {
+      "id": "id-84157b13",
+      "name": "method 3"
+    },
+    {
+      "id": "id-224f06ec",
+      "name": "method 2"
+    },
+    {
+      "id": "id-681e1d4a",
+      "name": "subclass prototype  A"
+    },
+    {
+      "id": "id-6cbbffb7",
+      "name": "clone"
+    },
+    {
+      "id": "dfeeaa4e",
+      "name": "interface prototype"
+    },
+    {
+      "id": "id-1bb3f943",
+      "name": "method 1"
+    },
+    {
+      "id": "ee71516d",
+      "name": "method 2"
+    },
+    {
+      "id": "id-1945430d",
+      "name": "method 3"
+    },
+    {
+      "id": "id-6f19ce2a",
+      "name": "instance A"
+    },
+    {
+      "id": "e5e10160",
+      "name": "create client"
+    },
+    {
+      "id": "id-7588f090",
+      "name": "create subclass proto"
+    },
+    {
+      "id": "id-6d95b895",
+      "name": "get specific result A"
+    },
+    {
+      "id": "e86f5cae",
+      "name": "construct some object"
+    },
+    {
+      "id": "id-74c1ec14",
+      "name": "method 1"
+    },
+    {
+      "id": "id-6739f04a",
+      "name": "method 3"
+    },
+    {
+      "id": "cc7d8c17",
+      "name": "method 2"
+    },
+    {
+      "id": "id-37c7c8eb",
+      "name": "subclass prototype B"
+    },
+    {
+      "id": "id-261091c1",
+      "name": "clone"
+    },
+    {
+      "id": "b6d0d2b7",
+      "name": "clone"
+    },
+    {
+      "id": "fd32b628",
+      "name": "clone instance"
+    }
+  ],
+  "associations": [
+    {
+      "id": "id-7915c111",
+      "name": "Serving",
+      "source": "id-5cb8e3f7",
+      "target": "e86f5cae"
+    },
+    {
+      "id": "id-5200eb37",
+      "name": "Assignment",
+      "source": "id-681e1d4a",
+      "target": "id-6cbbffb7"
+    },
+    {
+      "id": "id-8f871477",
+      "name": "Realization",
+      "source": "id-37c7c8eb",
+      "target": "dfeeaa4e"
+    },
+    {
+      "id": "fc864c06",
+      "name": "Flow",
+      "source": "e5e10160",
+      "target": "e86f5cae"
+    },
+    {
+      "id": "e17e4c8d",
+      "name": "Realization",
+      "source": "id-5cb8e3f7",
+      "target": "c3247177"
+    },
+    {
+      "id": "id-2719e758",
+      "name": "Flow",
+      "source": "c3247177",
+      "target": "ced4f51d"
+    },
+    {
+      "id": "baaaf840",
+      "name": "Realization",
+      "source": "id-5cb8e3f7",
+      "target": "ced4f51d"
+    },
+    {
+      "id": "id-4f18a5a6",
+      "name": "Realization",
+      "source": "id-681e1d4a",
+      "target": "dfeeaa4e"
+    },
+    {
+      "id": "b0b462e6",
+      "name": "Assignment",
+      "source": "id-6b1551ed",
+      "target": "id-5cb8e3f7"
+    },
+    {
+      "id": "id-942dd5f4",
+      "name": "Association",
+      "source": "dfeeaa4e",
+      "target": "id-1945430d"
+    },
+    {
+      "id": "a8c40b57",
+      "name": "Assignment",
+      "source": "id-681e1d4a",
+      "target": "id-84157b13"
+    },
+    {
+      "id": "d14796c9",
+      "name": "Association",
+      "source": "id-6f19ce2a",
+      "target": "id-681e1d4a"
+    },
+    {
+      "id": "id-8dd164e9",
+      "name": "Association",
+      "source": "dfeeaa4e",
+      "target": "ee71516d"
+    },
+    {
+      "id": "ed3422b5",
+      "name": "Assignment",
+      "source": "id-681e1d4a",
+      "target": "f6de25aa"
+    },
+    {
+      "id": "id-3acc3bce",
+      "name": "Access",
+      "source": "id-7588f090",
+      "target": "id-6f19ce2a"
+    },
+    {
+      "id": "f5804088",
+      "name": "Flow",
+      "source": "id-7588f090",
+      "target": "e5e10160"
+    },
+    {
+      "id": "a41d8bcc",
+      "name": "Assignment",
+      "source": "id-37c7c8eb",
+      "target": "cc7d8c17"
+    },
+    {
+      "id": "id-2fd4c6cd",
+      "name": "Serving",
+      "source": "id-6b1551ed",
+      "target": "e5e10160"
+    },
+    {
+      "id": "id-8ede7aba",
+      "name": "Serving",
+      "source": "id-1945430d",
+      "target": "c3247177"
+    },
+    {
+      "id": "e1b03aaa",
+      "name": "Serving",
+      "source": "ee71516d",
+      "target": "ced4f51d"
+    },
+    {
+      "id": "id-938f8007",
+      "name": "Assignment",
+      "source": "id-37c7c8eb",
+      "target": "id-261091c1"
+    },
+    {
+      "id": "b829dda9",
+      "name": "Assignment",
+      "source": "id-37c7c8eb",
+      "target": "id-74c1ec14"
+    },
+    {
+      "id": "id-809d5215",
+      "name": "Association",
+      "source": "dfeeaa4e",
+      "target": "id-1bb3f943"
+    },
+    {
+      "id": "d76dd2b4",
+      "name": "Serving",
+      "source": "id-6cbbffb7",
+      "target": "id-6d95b895"
+    },
+    {
+      "id": "id-6340543a",
+      "name": "Assignment",
+      "source": "id-37c7c8eb",
+      "target": "id-6739f04a"
+    },
+    {
+      "id": "id-9939cc9a",
+      "name": "Assignment",
+      "source": "id-681e1d4a",
+      "target": "id-224f06ec"
+    },
+    {
+      "id": "id-12653b6e",
+      "name": "Flow",
+      "source": "e86f5cae",
+      "target": "id-6d95b895"
+    },
+    {
+      "id": "id-39f2399e",
+      "name": "Association",
+      "source": "dfeeaa4e",
+      "target": "b6d0d2b7"
+    },
+    {
+      "id": "d57ea1ae",
+      "name": "Composition",
+      "source": "id-5cb8e3f7",
+      "target": "fd32b628"
+    },
+    {
+      "id": "fd177622",
+      "name": "Flow",
+      "source": "fd32b628",
+      "target": "c3247177"
+    },
+    {
+      "id": "id-0054c1fd",
+      "name": "Serving",
+      "source": "b6d0d2b7",
+      "target": "fd32b628"
+    },
+    {
+      "id": "f6183288",
+      "name": "Serving",
+      "source": "dfeeaa4e",
+      "target": "id-6b1551ed"
+    },
+    {
+      "id": "id-5a2d3510",
+      "name": "Flow",
+      "source": "fd32b628",
+      "target": "b6d0d2b7"
+    },
+    {
+      "id": "id-9f02338c",
+      "name": "Flow",
+      "source": "c3247177",
+      "target": "id-1945430d"
+    },
+    {
+      "id": "id-1a5ceb10",
+      "name": "Flow",
+      "source": "ced4f51d",
+      "target": "ee71516d"
+    },
+    {
+      "id": "beb3fa3e",
+      "name": "Flow",
+      "source": "b6d0d2b7",
+      "target": "id-6cbbffb7"
+    },
+    {
+      "id": "db39bf0f",
+      "name": "Flow",
+      "source": "ee71516d",
+      "target": "id-224f06ec"
+    },
+    {
+      "id": "id-4f93cfc5",
+      "name": "Flow",
+      "source": "id-1945430d",
+      "target": "id-84157b13"
+    }
+  ],
+  "generalizations": []
+}

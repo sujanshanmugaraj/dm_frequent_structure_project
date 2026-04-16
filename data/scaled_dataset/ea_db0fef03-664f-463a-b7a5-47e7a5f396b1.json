@@ -1,0 +1,1174 @@
+{
+  "model_id": "ea_db0fef03-664f-463a-b7a5-47e7a5f396b1",
+  "classes": [
+    {
+      "id": "1f9ae3ae-d313-4d82-97ff-563b7365a2b4",
+      "name": "Define Specification"
+    },
+    {
+      "id": "50433dbf-a75c-420c-b0dd-b8b5887725ad",
+      "name": "Worker Specification"
+    },
+    {
+      "id": "2cd122ba-e3fc-4d94-8af5-a0d0e62f0d86",
+      "name": "Manager Specification"
+    },
+    {
+      "id": "82972150-360d-41fc-a5ec-8324fe985d0a",
+      "name": "Docker Manager"
+    },
+    {
+      "id": "af8452fe-d02e-4123-823c-77f063f9ae05",
+      "name": "Network Management"
+    },
+    {
+      "id": "bd1442d7-bb27-4b4d-891e-1c4b0ba8c5d0",
+      "name": "NetBoot"
+    },
+    {
+      "id": "27b8bbcb-098e-4449-9c38-3cc1d9d09707",
+      "name": ""
+    },
+    {
+      "id": "57500f78-5f9d-4847-9332-7497987b2ea6",
+      "name": "Application Component"
+    },
+    {
+      "id": "d57d72b4-d20f-46ab-a136-e69c1ea16b13",
+      "name": "Storage Distribution"
+    },
+    {
+      "id": "0c2c88c0-f0cc-4adb-9a5a-b66433cca34b",
+      "name": "Docker Swarm"
+    },
+    {
+      "id": "9976ba85-9746-484c-9bd1-ef2c11c1ec3d",
+      "name": "Container Build"
+    },
+    {
+      "id": "ad6c2174-af7d-4ef0-8470-00a197f0f603",
+      "name": "Image Respository"
+    },
+    {
+      "id": "ac9c9104-8106-45a9-b7c5-1423c6abe4ff",
+      "name": "Docker Image Repository"
+    },
+    {
+      "id": "dfe7779f-c6af-445a-a608-484cfcdfe0fa",
+      "name": "Container Specification Repository"
+    },
+    {
+      "id": "6f82fbd7-8d1d-43d3-9f01-d3694b64d4f1",
+      "name": "Build Bootable Spec"
+    },
+    {
+      "id": "cc2bc8aa-b27b-43ad-be34-1a24e429fbe9",
+      "name": "Kickstart Profile"
+    },
+    {
+      "id": "d9e019cf-50b6-49e4-ae69-324f4803780c",
+      "name": "Configuration"
+    },
+    {
+      "id": "1e79ac6c-cd8e-446f-9e7f-4491792a540e",
+      "name": "Packages"
+    },
+    {
+      "id": "20ef4c91-e973-4750-9cf2-e100046225a0",
+      "name": "Base OS Image"
+    },
+    {
+      "id": "308553f0-bc31-44d0-b084-c8235b4c92b0",
+      "name": "Worker Profile"
+    },
+    {
+      "id": "c0d29a04-3e2e-4f0e-8c54-a53f7aa65d66",
+      "name": "Worker Packages"
+    },
+    {
+      "id": "54215488-57a7-4fb9-9dd7-c26d1ffe37a2",
+      "name": "Worker Config"
+    },
+    {
+      "id": "f29797b3-f957-44e9-8092-78c08e1fe86e",
+      "name": "Quorum Notification"
+    },
+    {
+      "id": "944eb7c5-adb9-4f20-bb89-6eeea04dd569",
+      "name": "Manager Profile"
+    },
+    {
+      "id": "3aeeefda-c6fc-490d-9f95-271f0666351d",
+      "name": "Manager Packages"
+    },
+    {
+      "id": "9995a60f-c4e7-4d96-bbee-985a20c2ba19",
+      "name": "Manager Config"
+    },
+    {
+      "id": "82f58056-1030-42a2-89f4-b0e0d336a217",
+      "name": "PXE Files"
+    },
+    {
+      "id": "35acb5c4-33d1-4638-a32a-af1b162f5eaa",
+      "name": "Cluster Management Webapp"
+    },
+    {
+      "id": "75720a59-5723-4dce-8109-8f824543df8d",
+      "name": "Container Spec Upload"
+    },
+    {
+      "id": "3f5a36cd-baef-4a26-92bc-e6919808e200",
+      "name": "Cluster Deploy Manager"
+    },
+    {
+      "id": "dfd9077d-2ee0-4041-bb1e-f175c799dea0",
+      "name": "Cluster Status"
+    },
+    {
+      "id": "483889d7-c79b-40ce-ad59-81cc6148ef78",
+      "name": "Kubernetes"
+    },
+    {
+      "id": "a5d89929-2f5c-4368-ac29-40e92ea724df",
+      "name": "Worker Instance"
+    },
+    {
+      "id": "ba0ecb05-ce6a-41b6-a410-a422c4f02080",
+      "name": "Manager Instance"
+    },
+    {
+      "id": "69b72195-b834-4444-a329-addfc22b123f",
+      "name": "PXE Service"
+    },
+    {
+      "id": "ab5d931a-0491-43f8-9faf-317c3aa5327d",
+      "name": "Gluster"
+    },
+    {
+      "id": "63c8e450-3d6f-45ce-9910-4ddaf6e483ef",
+      "name": "DHCP"
+    },
+    {
+      "id": "bcbd5ca0-7ee3-4215-bdfb-84168de43151",
+      "name": "DNS"
+    },
+    {
+      "id": "f96c05af-f662-48dc-b23d-d2e1415eb483",
+      "name": "Docker Network"
+    },
+    {
+      "id": "9b99c84e-54e6-4776-938b-f39a88978d3c",
+      "name": "Worker Boot Image"
+    },
+    {
+      "id": "b4342019-003b-4b6c-a9f5-be9782ae02da",
+      "name": "Git"
+    },
+    {
+      "id": "698d7db0-343b-4c30-b75e-165b7b60070b",
+      "name": "Docker Worker"
+    },
+    {
+      "id": "aad0936a-8f21-4a17-9ced-056d0aa1948c",
+      "name": "CENTOS 7"
+    },
+    {
+      "id": "f22e90b2-9992-45e4-99ee-c9452903ad83",
+      "name": "Startup Script"
+    },
+    {
+      "id": "0ecacc83-1c84-48ee-b88d-75cd76e32f0c",
+      "name": "Docker manager"
+    },
+    {
+      "id": "67204a13-dc90-4fe1-b862-ece343645fb3",
+      "name": "Syslinux"
+    },
+    {
+      "id": "1f19fb81-19f1-484e-b944-eadc48690e58",
+      "name": "DNSMasq"
+    },
+    {
+      "id": "8cedaa02-8f81-4fc0-a75b-6f5b58d75eab",
+      "name": "vsftpd"
+    },
+    {
+      "id": "85fa6e16-2f88-4315-800f-28a35ccd8b87",
+      "name": "kickstart files"
+    },
+    {
+      "id": "9f4a9553-5d9c-4626-b0e6-0f1a0bcc24ef",
+      "name": "DNSMasq Config"
+    },
+    {
+      "id": "6134b68b-cbbc-4d74-b4a0-546cf88f2878",
+      "name": "vsftpd Config"
+    },
+    {
+      "id": "d1f96a38-d5e7-4d23-be91-84c5aebcaf00",
+      "name": "Docker Config"
+    },
+    {
+      "id": "d13b20b7-ada5-4264-a5f5-7337590c9a8f",
+      "name": "Docker Worker Config"
+    },
+    {
+      "id": "9984a65d-1e35-4290-9964-3ddabd1faf2d",
+      "name": "Gluster Config"
+    },
+    {
+      "id": "3544f5c4-9ead-40f3-a9a1-fcc9e143ff9e",
+      "name": "Phoenix"
+    },
+    {
+      "id": "b3497a63-5a83-430f-ad26-1bafd8a70171",
+      "name": "CMA"
+    },
+    {
+      "id": "3edc4bb3-7191-4ef9-bce5-40b0fa316f37",
+      "name": "Elixir"
+    },
+    {
+      "id": "20c99a43-1422-464c-bc7e-8b9a0ad1e70b",
+      "name": "Manager Boot Image"
+    },
+    {
+      "id": "e8c24625-67b7-4e3a-af01-d925b343d707",
+      "name": "Cobbler"
+    },
+    {
+      "id": "581b9c42-35ae-4868-88b0-74ce99e7f664",
+      "name": "Cobbler Config"
+    },
+    {
+      "id": "d3b7f680-bc8f-41ff-a649-a62333080dad",
+      "name": "GPIO Pin 21"
+    },
+    {
+      "id": "fe22c87c-acfe-45b9-b400-c9e05c116c4c",
+      "name": "Status LED"
+    },
+    {
+      "id": "267f312f-9c4a-4982-947e-e24510cd398c",
+      "name": "GND"
+    },
+    {
+      "id": "face9c24-b76c-4b15-af66-9fc6876952f5",
+      "name": "Start docker worker"
+    },
+    {
+      "id": "fd05b393-eb59-4af2-9c96-01dfb27a131d",
+      "name": "Service start"
+    },
+    {
+      "id": "7d6ba0bf-0c2f-467a-bda9-02c1d1d4c0ab",
+      "name": "Set GPIO High"
+    },
+    {
+      "id": "336fffa7-f911-42a2-9475-1fb0f0fcce04",
+      "name": "Set GPIO Low"
+    },
+    {
+      "id": "588f8c6c-ab26-4c7f-9cf8-f8b2b52f732b",
+      "name": "Start / status Gluster"
+    },
+    {
+      "id": "9d65086d-280f-4fb0-8ed5-94760686a5b8",
+      "name": "Kubernetes"
+    },
+    {
+      "id": "ee839f97-8185-4e90-9d13-941a1b125e9a",
+      "name": "Kubernetes client"
+    },
+    {
+      "id": "7137233d-79db-431b-ba67-ca24becc96a7",
+      "name": "distributed system development support"
+    },
+    {
+      "id": "e642f5ff-bec4-41b5-b322-b2631701e755",
+      "name": "interface for container and application management"
+    },
+    {
+      "id": "2aa0dafd-acd9-4586-a261-ae5f00814d38",
+      "name": "scaling of storage and compute across nodes"
+    },
+    {
+      "id": "534af649-88c0-4d27-ad06-8bfaf0b3b5c7",
+      "name": "hot swappable SD card support"
+    },
+    {
+      "id": "2e801b1e-6195-4c23-8ccd-fb1cd00ce9bb",
+      "name": "ARM architecture"
+    },
+    {
+      "id": "9f73d180-5156-4c10-90e4-c1de399d879b",
+      "name": "Support on-demand building of applications"
+    },
+    {
+      "id": "c996ad21-2f82-41e4-9d09-e09224e01caa",
+      "name": "Phase 1 - POC"
+    },
+    {
+      "id": "6b33ba96-b005-41a0-9e95-95d9006f2827",
+      "name": "SD Image for Manager"
+    },
+    {
+      "id": "85571af4-0754-4a94-8525-d334ba6a119e",
+      "name": "SD Image for Worker"
+    },
+    {
+      "id": "5d03a94d-a6e1-46d2-9523-2bf494048395",
+      "name": "Successful POC"
+    },
+    {
+      "id": "e000ebfa-a440-48d5-98d3-5cb055cd6b5a",
+      "name": "Phase 2 - Conversion of static images to specifications"
+    },
+    {
+      "id": "730bffb2-858c-4995-bd81-57e03080ffb7",
+      "name": "Manager Specification"
+    },
+    {
+      "id": "185e8d11-fda8-4ff7-8905-e908398def8e",
+      "name": "Worker Specification"
+    },
+    {
+      "id": "b663aa28-dab5-4d17-9b75-377696d8df00",
+      "name": "Phase 3 - Clean build of worker from specification (automated)"
+    },
+    {
+      "id": "3c0ab7de-4866-4b7e-94b1-a4accff480df",
+      "name": "Provisioned worker"
+    },
+    {
+      "id": "fd8d9602-df0d-42ff-9e77-a85c5a805551",
+      "name": "Phase 2a - Creation of worker join scripts / services"
+    },
+    {
+      "id": "61a86fea-e5a1-41fb-87be-8878573eb68a",
+      "name": "Automation of worker joining"
+    },
+    {
+      "id": "38de848b-0a71-4ef9-ae88-f407b0436178",
+      "name": "Successful provisioning of worker nodes"
+    },
+    {
+      "id": "fe0a82ee-2aa6-4eca-b5a9-6c418b822ce9",
+      "name": "Phase 4 - Build of multiple workers / dynamic cluster provisioning"
+    },
+    {
+      "id": "7b37b16d-58c7-4953-8380-8ff097091867",
+      "name": "Phase Final - Documentation"
+    },
+    {
+      "id": "f04014fc-7903-41c0-89bd-8e5cff988b77",
+      "name": "Documenation vs Impl Lessons Learned"
+    },
+    {
+      "id": "048d42a5-0284-4083-928e-5c33838f6b87",
+      "name": "Junction"
+    }
+  ],
+  "associations": [
+    {
+      "id": "7aa825c2-5503-43d6-8e1d-188b6d007612",
+      "name": "Realization",
+      "source": "a5d89929-2f5c-4368-ac29-40e92ea724df",
+      "target": "50433dbf-a75c-420c-b0dd-b8b5887725ad"
+    },
+    {
+      "id": "056afe0e-c816-48ac-b667-4cf2cc41c8c6",
+      "name": "Realization",
+      "source": "ba0ecb05-ce6a-41b6-a410-a422c4f02080",
+      "target": "2cd122ba-e3fc-4d94-8af5-a0d0e62f0d86"
+    },
+    {
+      "id": "be2b3a47-f046-4b07-95a7-52d911c2c953",
+      "name": "Serving",
+      "source": "bd1442d7-bb27-4b4d-891e-1c4b0ba8c5d0",
+      "target": "69b72195-b834-4444-a329-addfc22b123f"
+    },
+    {
+      "id": "e079b30c-0895-4877-a237-19b48d4ed74a",
+      "name": "Realization",
+      "source": "ab5d931a-0491-43f8-9faf-317c3aa5327d",
+      "target": "d57d72b4-d20f-46ab-a136-e69c1ea16b13"
+    },
+    {
+      "id": "775407a5-a5f7-43e7-9dee-50381e17cb16",
+      "name": "Composition",
+      "source": "50433dbf-a75c-420c-b0dd-b8b5887725ad",
+      "target": "0c2c88c0-f0cc-4adb-9a5a-b66433cca34b"
+    },
+    {
+      "id": "95352371-3f8b-486f-82e9-d4be2b5d175b",
+      "name": "Composition",
+      "source": "50433dbf-a75c-420c-b0dd-b8b5887725ad",
+      "target": "d57d72b4-d20f-46ab-a136-e69c1ea16b13"
+    },
+    {
+      "id": "acec616e-eafd-45e0-9cbb-e0ac6cfa7f31",
+      "name": "Composition",
+      "source": "2cd122ba-e3fc-4d94-8af5-a0d0e62f0d86",
+      "target": "82972150-360d-41fc-a5ec-8324fe985d0a"
+    },
+    {
+      "id": "6b4c13a4-3785-4c89-be6e-25ad40e87344",
+      "name": "Composition",
+      "source": "2cd122ba-e3fc-4d94-8af5-a0d0e62f0d86",
+      "target": "af8452fe-d02e-4123-823c-77f063f9ae05"
+    },
+    {
+      "id": "449c6d4e-3302-45c0-bcab-3c41bce30cbd",
+      "name": "Composition",
+      "source": "2cd122ba-e3fc-4d94-8af5-a0d0e62f0d86",
+      "target": "bd1442d7-bb27-4b4d-891e-1c4b0ba8c5d0"
+    },
+    {
+      "id": "788f6570-e956-4d33-a991-b230115afc7e",
+      "name": "Serving",
+      "source": "af8452fe-d02e-4123-823c-77f063f9ae05",
+      "target": "63c8e450-3d6f-45ce-9910-4ddaf6e483ef"
+    },
+    {
+      "id": "a83ac7ae-0e6b-4e75-9207-f1c9ef0d61d2",
+      "name": "Serving",
+      "source": "af8452fe-d02e-4123-823c-77f063f9ae05",
+      "target": "bcbd5ca0-7ee3-4215-bdfb-84168de43151"
+    },
+    {
+      "id": "d0367ee6-1cce-4092-859b-9897be6f7b1c",
+      "name": "Composition",
+      "source": "82972150-360d-41fc-a5ec-8324fe985d0a",
+      "target": "9976ba85-9746-484c-9bd1-ef2c11c1ec3d"
+    },
+    {
+      "id": "bf27e4a7-5fa9-45b9-9517-e03b09ca5407",
+      "name": "Association",
+      "source": "af8452fe-d02e-4123-823c-77f063f9ae05",
+      "target": "f96c05af-f662-48dc-b23d-d2e1415eb483"
+    },
+    {
+      "id": "e436d18c-8e30-45c9-af06-0e09b2efd8c5",
+      "name": "Realization",
+      "source": "9b99c84e-54e6-4776-938b-f39a88978d3c",
+      "target": "50433dbf-a75c-420c-b0dd-b8b5887725ad"
+    },
+    {
+      "id": "10617bb9-9f14-474c-9a63-9b6848f43438",
+      "name": "Realization",
+      "source": "9b99c84e-54e6-4776-938b-f39a88978d3c",
+      "target": "d57d72b4-d20f-46ab-a136-e69c1ea16b13"
+    },
+    {
+      "id": "d36c388c-284d-4b99-8ad0-de4cafad124d",
+      "name": "Realization",
+      "source": "9b99c84e-54e6-4776-938b-f39a88978d3c",
+      "target": "0c2c88c0-f0cc-4adb-9a5a-b66433cca34b"
+    },
+    {
+      "id": "30d237d0-3021-4fe4-8d96-490000b8eb6c",
+      "name": "Composition",
+      "source": "9b99c84e-54e6-4776-938b-f39a88978d3c",
+      "target": "ab5d931a-0491-43f8-9faf-317c3aa5327d"
+    },
+    {
+      "id": "582d09fe-f984-47fe-90f2-7aea6047947c",
+      "name": "Serving",
+      "source": "69b72195-b834-4444-a329-addfc22b123f",
+      "target": "9b99c84e-54e6-4776-938b-f39a88978d3c"
+    },
+    {
+      "id": "3adf2485-02e3-4956-883d-794939366461",
+      "name": "Association",
+      "source": "ad6c2174-af7d-4ef0-8470-00a197f0f603",
+      "target": "9b99c84e-54e6-4776-938b-f39a88978d3c"
+    },
+    {
+      "id": "9aae301c-0094-498d-b118-f5323707d42a",
+      "name": "Serving",
+      "source": "b4342019-003b-4b6c-a9f5-be9782ae02da",
+      "target": "dfe7779f-c6af-445a-a608-484cfcdfe0fa"
+    },
+    {
+      "id": "d814abe9-cf29-429f-a281-69d66df75577",
+      "name": "Flow",
+      "source": "ac9c9104-8106-45a9-b7c5-1423c6abe4ff",
+      "target": "82972150-360d-41fc-a5ec-8324fe985d0a"
+    },
+    {
+      "id": "70fad714-42c1-49b2-ba12-f15828e9e993",
+      "name": "Composition",
+      "source": "9b99c84e-54e6-4776-938b-f39a88978d3c",
+      "target": "698d7db0-343b-4c30-b75e-165b7b60070b"
+    },
+    {
+      "id": "c9604c93-87d2-41ab-bad8-3efcf610a90d",
+      "name": "Realization",
+      "source": "698d7db0-343b-4c30-b75e-165b7b60070b",
+      "target": "0c2c88c0-f0cc-4adb-9a5a-b66433cca34b"
+    },
+    {
+      "id": "6de53258-ed35-4ca3-aed4-513d723e3ca4",
+      "name": "Association",
+      "source": "f96c05af-f662-48dc-b23d-d2e1415eb483",
+      "target": "bcbd5ca0-7ee3-4215-bdfb-84168de43151"
+    },
+    {
+      "id": "269e8a30-84c8-4ddd-97f9-d8e7dca2e9dd",
+      "name": "Association",
+      "source": "63c8e450-3d6f-45ce-9910-4ddaf6e483ef",
+      "target": "f96c05af-f662-48dc-b23d-d2e1415eb483"
+    },
+    {
+      "id": "f08f3c2b-e000-4da3-a36a-247d823a8ec9",
+      "name": "Composition",
+      "source": "cc2bc8aa-b27b-43ad-be34-1a24e429fbe9",
+      "target": "1e79ac6c-cd8e-446f-9e7f-4491792a540e"
+    },
+    {
+      "id": "6c23316e-fb42-4046-814e-441d0b040499",
+      "name": "Composition",
+      "source": "cc2bc8aa-b27b-43ad-be34-1a24e429fbe9",
+      "target": "d9e019cf-50b6-49e4-ae69-324f4803780c"
+    },
+    {
+      "id": "b397563d-8ab9-4dcb-8ecb-329fb33aca5c",
+      "name": "Association",
+      "source": "d9e019cf-50b6-49e4-ae69-324f4803780c",
+      "target": "1e79ac6c-cd8e-446f-9e7f-4491792a540e"
+    },
+    {
+      "id": "6e7bd90c-094d-4678-baab-98228833b9b5",
+      "name": "Composition",
+      "source": "cc2bc8aa-b27b-43ad-be34-1a24e429fbe9",
+      "target": "20ef4c91-e973-4750-9cf2-e100046225a0"
+    },
+    {
+      "id": "4c9dca0f-cde3-4d3c-9974-6f32eacc09ec",
+      "name": "Association",
+      "source": "1e79ac6c-cd8e-446f-9e7f-4491792a540e",
+      "target": "20ef4c91-e973-4750-9cf2-e100046225a0"
+    },
+    {
+      "id": "086c29d9-be9b-4363-89d7-0c4cb5cfd896",
+      "name": "Association",
+      "source": "aad0936a-8f21-4a17-9ced-056d0aa1948c",
+      "target": "20ef4c91-e973-4750-9cf2-e100046225a0"
+    },
+    {
+      "id": "03ed4829-7c3f-4037-9b24-746026d41371",
+      "name": "Association",
+      "source": "cc2bc8aa-b27b-43ad-be34-1a24e429fbe9",
+      "target": "6f82fbd7-8d1d-43d3-9f01-d3694b64d4f1"
+    },
+    {
+      "id": "ffc7e148-85b8-48ce-a460-c6b3d7d25372",
+      "name": "Association",
+      "source": "6f82fbd7-8d1d-43d3-9f01-d3694b64d4f1",
+      "target": "9b99c84e-54e6-4776-938b-f39a88978d3c"
+    },
+    {
+      "id": "a54002e7-42cb-481c-b0d8-1a1b027f488d",
+      "name": "Triggering",
+      "source": "1f9ae3ae-d313-4d82-97ff-563b7365a2b4",
+      "target": "6f82fbd7-8d1d-43d3-9f01-d3694b64d4f1"
+    },
+    {
+      "id": "bb89e1c1-d46b-48cf-b089-0cf33806db84",
+      "name": "Association",
+      "source": "1f9ae3ae-d313-4d82-97ff-563b7365a2b4",
+      "target": "cc2bc8aa-b27b-43ad-be34-1a24e429fbe9"
+    },
+    {
+      "id": "6360f89b-2fb5-411a-ab1c-15374bcd5aa8",
+      "name": "Composition",
+      "source": "308553f0-bc31-44d0-b084-c8235b4c92b0",
+      "target": "c0d29a04-3e2e-4f0e-8c54-a53f7aa65d66"
+    },
+    {
+      "id": "21439dad-eab0-4e2a-be66-86aedba8fa51",
+      "name": "Association",
+      "source": "ab5d931a-0491-43f8-9faf-317c3aa5327d",
+      "target": "c0d29a04-3e2e-4f0e-8c54-a53f7aa65d66"
+    },
+    {
+      "id": "8333a11f-80f6-4b02-ae78-6afe9c26ac6c",
+      "name": "Association",
+      "source": "698d7db0-343b-4c30-b75e-165b7b60070b",
+      "target": "c0d29a04-3e2e-4f0e-8c54-a53f7aa65d66"
+    },
+    {
+      "id": "541320e5-d64a-4bc4-bd1a-8d721bd31943",
+      "name": "Composition",
+      "source": "308553f0-bc31-44d0-b084-c8235b4c92b0",
+      "target": "54215488-57a7-4fb9-9dd7-c26d1ffe37a2"
+    },
+    {
+      "id": "4b8df47c-94b9-4cce-956d-a3c9db7b7eb8",
+      "name": "Composition",
+      "source": "54215488-57a7-4fb9-9dd7-c26d1ffe37a2",
+      "target": "f29797b3-f957-44e9-8092-78c08e1fe86e"
+    },
+    {
+      "id": "16725b76-d25d-4ce2-8a41-6b3dce40a13f",
+      "name": "Realization",
+      "source": "f22e90b2-9992-45e4-99ee-c9452903ad83",
+      "target": "f29797b3-f957-44e9-8092-78c08e1fe86e"
+    },
+    {
+      "id": "d846247f-5d0c-4b47-9c7a-302f67a424c3",
+      "name": "Composition",
+      "source": "944eb7c5-adb9-4f20-bb89-6eeea04dd569",
+      "target": "3aeeefda-c6fc-490d-9f95-271f0666351d"
+    },
+    {
+      "id": "a4d85f8f-d169-430a-82d6-84d792b37842",
+      "name": "Composition",
+      "source": "944eb7c5-adb9-4f20-bb89-6eeea04dd569",
+      "target": "9995a60f-c4e7-4d96-bbee-985a20c2ba19"
+    },
+    {
+      "id": "ef9ed85a-1c7d-4ea4-bf69-eb5144a9a4f2",
+      "name": "Association",
+      "source": "0ecacc83-1c84-48ee-b88d-75cd76e32f0c",
+      "target": "3aeeefda-c6fc-490d-9f95-271f0666351d"
+    },
+    {
+      "id": "9140c62e-f273-423f-ab11-8ebafb2aa89b",
+      "name": "Association",
+      "source": "6134b68b-cbbc-4d74-b4a0-546cf88f2878",
+      "target": "8cedaa02-8f81-4fc0-a75b-6f5b58d75eab"
+    },
+    {
+      "id": "eafcd023-9fae-4703-8a89-9830bbb28322",
+      "name": "Association",
+      "source": "9f4a9553-5d9c-4626-b0e6-0f1a0bcc24ef",
+      "target": "1f19fb81-19f1-484e-b944-eadc48690e58"
+    },
+    {
+      "id": "f20b58c8-0781-4889-9bae-a103b9db690a",
+      "name": "Realization",
+      "source": "9f4a9553-5d9c-4626-b0e6-0f1a0bcc24ef",
+      "target": "9995a60f-c4e7-4d96-bbee-985a20c2ba19"
+    },
+    {
+      "id": "ccd720d0-b484-4cd8-8c5b-5f0e46907989",
+      "name": "Realization",
+      "source": "6134b68b-cbbc-4d74-b4a0-546cf88f2878",
+      "target": "9995a60f-c4e7-4d96-bbee-985a20c2ba19"
+    },
+    {
+      "id": "70bca779-c7e5-41a7-a279-7430b684bb7c",
+      "name": "Realization",
+      "source": "d1f96a38-d5e7-4d23-be91-84c5aebcaf00",
+      "target": "9995a60f-c4e7-4d96-bbee-985a20c2ba19"
+    },
+    {
+      "id": "60006a18-0640-4638-8bef-4813d5f37d1c",
+      "name": "Association",
+      "source": "0ecacc83-1c84-48ee-b88d-75cd76e32f0c",
+      "target": "d1f96a38-d5e7-4d23-be91-84c5aebcaf00"
+    },
+    {
+      "id": "be748c60-dabb-4e3f-86d3-094636279f73",
+      "name": "Composition",
+      "source": "9995a60f-c4e7-4d96-bbee-985a20c2ba19",
+      "target": "82f58056-1030-42a2-89f4-b0e0d336a217"
+    },
+    {
+      "id": "4b9aeb86-41dc-4f02-994d-0f6170e2cef2",
+      "name": "Realization",
+      "source": "d13b20b7-ada5-4264-a5f5-7337590c9a8f",
+      "target": "54215488-57a7-4fb9-9dd7-c26d1ffe37a2"
+    },
+    {
+      "id": "5ec11bed-c011-4383-9756-fc5e5346b8e8",
+      "name": "Realization",
+      "source": "9984a65d-1e35-4290-9964-3ddabd1faf2d",
+      "target": "54215488-57a7-4fb9-9dd7-c26d1ffe37a2"
+    },
+    {
+      "id": "891fae52-f98d-43c9-a955-790ef4c9bed7",
+      "name": "Association",
+      "source": "ab5d931a-0491-43f8-9faf-317c3aa5327d",
+      "target": "9984a65d-1e35-4290-9964-3ddabd1faf2d"
+    },
+    {
+      "id": "e5461856-6fd3-48d2-b9b5-1f52ef195af8",
+      "name": "Association",
+      "source": "698d7db0-343b-4c30-b75e-165b7b60070b",
+      "target": "d13b20b7-ada5-4264-a5f5-7337590c9a8f"
+    },
+    {
+      "id": "b1be83f2-4bd2-47d0-a795-dd37c11b09e1",
+      "name": "Association",
+      "source": "308553f0-bc31-44d0-b084-c8235b4c92b0",
+      "target": "50433dbf-a75c-420c-b0dd-b8b5887725ad"
+    },
+    {
+      "id": "36185b41-f770-46db-997e-3a2da695b74c",
+      "name": "Association",
+      "source": "944eb7c5-adb9-4f20-bb89-6eeea04dd569",
+      "target": "2cd122ba-e3fc-4d94-8af5-a0d0e62f0d86"
+    },
+    {
+      "id": "998cb0d1-f54f-4ba0-9b11-fb7ce2211918",
+      "name": "Triggering",
+      "source": "35acb5c4-33d1-4638-a32a-af1b162f5eaa",
+      "target": "9976ba85-9746-484c-9bd1-ef2c11c1ec3d"
+    },
+    {
+      "id": "39c034af-33ca-4bc2-879d-9b51f34e5100",
+      "name": "Realization",
+      "source": "b3497a63-5a83-430f-ad26-1bafd8a70171",
+      "target": "35acb5c4-33d1-4638-a32a-af1b162f5eaa"
+    },
+    {
+      "id": "62614c19-8614-4ff2-a61d-6ba7810917ff",
+      "name": "Association",
+      "source": "3544f5c4-9ead-40f3-a9a1-fcc9e143ff9e",
+      "target": "3aeeefda-c6fc-490d-9f95-271f0666351d"
+    },
+    {
+      "id": "c70c172c-ad8f-4320-9c43-87bd6d2979cc",
+      "name": "Association",
+      "source": "3edc4bb3-7191-4ef9-bce5-40b0fa316f37",
+      "target": "3aeeefda-c6fc-490d-9f95-271f0666351d"
+    },
+    {
+      "id": "5c74466b-495c-40d8-9469-83436a9c3f19",
+      "name": "Realization",
+      "source": "b3497a63-5a83-430f-ad26-1bafd8a70171",
+      "target": "75720a59-5723-4dce-8109-8f824543df8d"
+    },
+    {
+      "id": "7e0b9787-de61-4617-b178-6972a9fd5574",
+      "name": "Realization",
+      "source": "b3497a63-5a83-430f-ad26-1bafd8a70171",
+      "target": "3f5a36cd-baef-4a26-92bc-e6919808e200"
+    },
+    {
+      "id": "8a2f3d09-b5f8-4df8-b01e-b293c8b1048c",
+      "name": "Realization",
+      "source": "b3497a63-5a83-430f-ad26-1bafd8a70171",
+      "target": "dfd9077d-2ee0-4041-bb1e-f175c799dea0"
+    },
+    {
+      "id": "44fde147-e8a5-464d-a227-56329c8bdb0a",
+      "name": "Association",
+      "source": "b3497a63-5a83-430f-ad26-1bafd8a70171",
+      "target": "dfe7779f-c6af-445a-a608-484cfcdfe0fa"
+    },
+    {
+      "id": "745358ae-8c14-4b00-bce6-5c33abcdf1ec",
+      "name": "Association",
+      "source": "b3497a63-5a83-430f-ad26-1bafd8a70171",
+      "target": "ac9c9104-8106-45a9-b7c5-1423c6abe4ff"
+    },
+    {
+      "id": "67d6c337-ee36-4f78-becb-38b5a7a04136",
+      "name": "Realization",
+      "source": "1f19fb81-19f1-484e-b944-eadc48690e58",
+      "target": "bcbd5ca0-7ee3-4215-bdfb-84168de43151"
+    },
+    {
+      "id": "cef95bf0-a312-434d-b206-83ddc6d01725",
+      "name": "Realization",
+      "source": "1f19fb81-19f1-484e-b944-eadc48690e58",
+      "target": "63c8e450-3d6f-45ce-9910-4ddaf6e483ef"
+    },
+    {
+      "id": "49b9ff61-4a37-4b56-99d9-07e2433c981f",
+      "name": "Realization",
+      "source": "8cedaa02-8f81-4fc0-a75b-6f5b58d75eab",
+      "target": "69b72195-b834-4444-a329-addfc22b123f"
+    },
+    {
+      "id": "0b53277a-87d1-4182-a0ce-101b285a69a4",
+      "name": "Association",
+      "source": "20c99a43-1422-464c-bc7e-8b9a0ad1e70b",
+      "target": "944eb7c5-adb9-4f20-bb89-6eeea04dd569"
+    },
+    {
+      "id": "a201f8d6-738b-4ef9-8430-66cfdd8874b2",
+      "name": "Serving",
+      "source": "69b72195-b834-4444-a329-addfc22b123f",
+      "target": "20c99a43-1422-464c-bc7e-8b9a0ad1e70b"
+    },
+    {
+      "id": "9e93618a-897d-4616-b689-ab2b12c45c93",
+      "name": "Realization",
+      "source": "20c99a43-1422-464c-bc7e-8b9a0ad1e70b",
+      "target": "ba0ecb05-ce6a-41b6-a410-a422c4f02080"
+    },
+    {
+      "id": "83e88fe9-386b-4854-9c6e-ef6aa7b864e9",
+      "name": "Realization",
+      "source": "9b99c84e-54e6-4776-938b-f39a88978d3c",
+      "target": "a5d89929-2f5c-4368-ac29-40e92ea724df"
+    },
+    {
+      "id": "7600e326-4e61-46d1-bffa-938137ebf972",
+      "name": "Association",
+      "source": "ad6c2174-af7d-4ef0-8470-00a197f0f603",
+      "target": "20c99a43-1422-464c-bc7e-8b9a0ad1e70b"
+    },
+    {
+      "id": "4bf1ede4-980d-496a-86ce-cf23f26148b4",
+      "name": "Realization",
+      "source": "e8c24625-67b7-4e3a-af01-d925b343d707",
+      "target": "69b72195-b834-4444-a329-addfc22b123f"
+    },
+    {
+      "id": "27dcf1fc-f0c1-4a0e-b6b7-ab2de02dcd46",
+      "name": "Realization",
+      "source": "581b9c42-35ae-4868-88b0-74ce99e7f664",
+      "target": "9995a60f-c4e7-4d96-bbee-985a20c2ba19"
+    },
+    {
+      "id": "0bc87b9c-7d5d-4c6c-879c-7774c6184013",
+      "name": "Association",
+      "source": "e8c24625-67b7-4e3a-af01-d925b343d707",
+      "target": "581b9c42-35ae-4868-88b0-74ce99e7f664"
+    },
+    {
+      "id": "4980f5a4-76a9-4c51-ade3-7c9c9202f07f",
+      "name": "Association",
+      "source": "d3b7f680-bc8f-41ff-a649-a62333080dad",
+      "target": "fe22c87c-acfe-45b9-b400-c9e05c116c4c"
+    },
+    {
+      "id": "ab044163-9166-4cdb-a88d-b4ebfe20e681",
+      "name": "Association",
+      "source": "fe22c87c-acfe-45b9-b400-c9e05c116c4c",
+      "target": "267f312f-9c4a-4982-947e-e24510cd398c"
+    },
+    {
+      "id": "1613c251-e517-4670-a490-905fe2dc5f60",
+      "name": "Association",
+      "source": "d3b7f680-bc8f-41ff-a649-a62333080dad",
+      "target": "a5d89929-2f5c-4368-ac29-40e92ea724df"
+    },
+    {
+      "id": "5f191178-0a11-49cb-9d5b-1685d12ea49a",
+      "name": "Association",
+      "source": "267f312f-9c4a-4982-947e-e24510cd398c",
+      "target": "a5d89929-2f5c-4368-ac29-40e92ea724df"
+    },
+    {
+      "id": "a27f302b-8da6-46e5-8cea-03ca75543349",
+      "name": "Association",
+      "source": "f22e90b2-9992-45e4-99ee-c9452903ad83",
+      "target": "a5d89929-2f5c-4368-ac29-40e92ea724df"
+    },
+    {
+      "id": "dcc1ffbd-c864-4fc5-b23c-d9e6a732793f",
+      "name": "Flow",
+      "source": "face9c24-b76c-4b15-af66-9fc6876952f5",
+      "target": "fd05b393-eb59-4af2-9c96-01dfb27a131d"
+    },
+    {
+      "id": "c94270dc-d0fc-4cbb-b3df-47c1f7d36026",
+      "name": "Flow",
+      "source": "fd05b393-eb59-4af2-9c96-01dfb27a131d",
+      "target": "7d6ba0bf-0c2f-467a-bda9-02c1d1d4c0ab"
+    },
+    {
+      "id": "ca87d275-e3c9-431f-ab25-f7213e6173e3",
+      "name": "Flow",
+      "source": "336fffa7-f911-42a2-9475-1fb0f0fcce04",
+      "target": "588f8c6c-ab26-4c7f-9cf8-f8b2b52f732b"
+    },
+    {
+      "id": "5a729498-4273-40e6-9794-60ee0df86081",
+      "name": "Realization",
+      "source": "f22e90b2-9992-45e4-99ee-c9452903ad83",
+      "target": "fd05b393-eb59-4af2-9c96-01dfb27a131d"
+    },
+    {
+      "id": "18343d42-8a26-4a56-9444-297350160f80",
+      "name": "Realization",
+      "source": "f22e90b2-9992-45e4-99ee-c9452903ad83",
+      "target": "7d6ba0bf-0c2f-467a-bda9-02c1d1d4c0ab"
+    },
+    {
+      "id": "abb6350a-1654-43db-9907-0d37d6a04e65",
+      "name": "Realization",
+      "source": "f22e90b2-9992-45e4-99ee-c9452903ad83",
+      "target": "336fffa7-f911-42a2-9475-1fb0f0fcce04"
+    },
+    {
+      "id": "1650c5d9-1dad-4a1e-82a3-0131511642fb",
+      "name": "Realization",
+      "source": "f22e90b2-9992-45e4-99ee-c9452903ad83",
+      "target": "face9c24-b76c-4b15-af66-9fc6876952f5"
+    },
+    {
+      "id": "b3b8d221-bdfc-476a-9674-3ee0ef17c0b0",
+      "name": "Realization",
+      "source": "f22e90b2-9992-45e4-99ee-c9452903ad83",
+      "target": "588f8c6c-ab26-4c7f-9cf8-f8b2b52f732b"
+    },
+    {
+      "id": "02500626-4cb1-4c11-933c-187271be9e59",
+      "name": "Flow",
+      "source": "588f8c6c-ab26-4c7f-9cf8-f8b2b52f732b",
+      "target": "face9c24-b76c-4b15-af66-9fc6876952f5"
+    },
+    {
+      "id": "3456b5ef-31da-4b52-a3b6-6c631e4b8922",
+      "name": "Composition",
+      "source": "2cd122ba-e3fc-4d94-8af5-a0d0e62f0d86",
+      "target": "483889d7-c79b-40ce-ad59-81cc6148ef78"
+    },
+    {
+      "id": "162fc00d-0025-400c-8620-791c38a242f0",
+      "name": "Composition",
+      "source": "82972150-360d-41fc-a5ec-8324fe985d0a",
+      "target": "483889d7-c79b-40ce-ad59-81cc6148ef78"
+    },
+    {
+      "id": "96cdeebc-f177-42fc-abea-da02f290d16f",
+      "name": "Realization",
+      "source": "9d65086d-280f-4fb0-8ed5-94760686a5b8",
+      "target": "82972150-360d-41fc-a5ec-8324fe985d0a"
+    },
+    {
+      "id": "a226ae3e-b61a-4f5b-9eec-93de5def1c7d",
+      "name": "Association",
+      "source": "3aeeefda-c6fc-490d-9f95-271f0666351d",
+      "target": "9d65086d-280f-4fb0-8ed5-94760686a5b8"
+    },
+    {
+      "id": "d16d4113-6d07-46ef-9cc2-592a11cdd5c7",
+      "name": "Association",
+      "source": "ee839f97-8185-4e90-9d13-941a1b125e9a",
+      "target": "c0d29a04-3e2e-4f0e-8c54-a53f7aa65d66"
+    },
+    {
+      "id": "ee8c32b1-3ac5-4679-96fe-529f5848b6b8",
+      "name": "Realization",
+      "source": "9d65086d-280f-4fb0-8ed5-94760686a5b8",
+      "target": "35acb5c4-33d1-4638-a32a-af1b162f5eaa"
+    },
+    {
+      "id": "51c784fb-39cf-433e-88f9-65039737cc3a",
+      "name": "Composition",
+      "source": "2aa0dafd-acd9-4586-a261-ae5f00814d38",
+      "target": "534af649-88c0-4d27-ad06-8bfaf0b3b5c7"
+    },
+    {
+      "id": "840a76e3-d70a-4322-866c-7fd46be88552",
+      "name": "Association",
+      "source": "9f73d180-5156-4c10-90e4-c1de399d879b",
+      "target": "2e801b1e-6195-4c23-8ccd-fb1cd00ce9bb"
+    },
+    {
+      "id": "90efa9bb-4557-4771-a034-4f56dfdd3a29",
+      "name": "Realization",
+      "source": "9d65086d-280f-4fb0-8ed5-94760686a5b8",
+      "target": "e642f5ff-bec4-41b5-b322-b2631701e755"
+    },
+    {
+      "id": "b5e99238-64fe-434a-8826-22fd589a3a88",
+      "name": "Realization",
+      "source": "ab5d931a-0491-43f8-9faf-317c3aa5327d",
+      "target": "2aa0dafd-acd9-4586-a261-ae5f00814d38"
+    },
+    {
+      "id": "323cdb55-09e2-459e-8187-981125e64073",
+      "name": "Realization",
+      "source": "3edc4bb3-7191-4ef9-bce5-40b0fa316f37",
+      "target": "7137233d-79db-431b-ba67-ca24becc96a7"
+    },
+    {
+      "id": "7c09abe6-e892-41a0-add1-838208308982",
+      "name": "Realization",
+      "source": "9976ba85-9746-484c-9bd1-ef2c11c1ec3d",
+      "target": "9f73d180-5156-4c10-90e4-c1de399d879b"
+    },
+    {
+      "id": "8cec6c20-9035-43f9-a30a-d64b928a375e",
+      "name": "Realization",
+      "source": "ac9c9104-8106-45a9-b7c5-1423c6abe4ff",
+      "target": "9f73d180-5156-4c10-90e4-c1de399d879b"
+    },
+    {
+      "id": "e98c1da7-7793-4723-a5e7-70f3c7da0661",
+      "name": "Realization",
+      "source": "c996ad21-2f82-41e4-9d09-e09224e01caa",
+      "target": "6b33ba96-b005-41a0-9e95-95d9006f2827"
+    },
+    {
+      "id": "0028bf1e-f379-4d99-a2b0-b032e5821482",
+      "name": "Realization",
+      "source": "c996ad21-2f82-41e4-9d09-e09224e01caa",
+      "target": "85571af4-0754-4a94-8525-d334ba6a119e"
+    },
+    {
+      "id": "6e0993de-5efa-4aac-b8d4-7af7de1f6cb7",
+      "name": "Triggering",
+      "source": "c996ad21-2f82-41e4-9d09-e09224e01caa",
+      "target": "5d03a94d-a6e1-46d2-9523-2bf494048395"
+    },
+    {
+      "id": "96638846-3293-4b0f-8450-e4882d83dcfc",
+      "name": "Realization",
+      "source": "e000ebfa-a440-48d5-98d3-5cb055cd6b5a",
+      "target": "730bffb2-858c-4995-bd81-57e03080ffb7"
+    },
+    {
+      "id": "4da35564-6cad-46ff-bd96-d7fbd6cbc3b7",
+      "name": "Realization",
+      "source": "e000ebfa-a440-48d5-98d3-5cb055cd6b5a",
+      "target": "185e8d11-fda8-4ff7-8905-e908398def8e"
+    },
+    {
+      "id": "9dd2f0ba-a6f0-4555-b5de-ce43669a8c5c",
+      "name": "Realization",
+      "source": "b663aa28-dab5-4d17-9b75-377696d8df00",
+      "target": "3c0ab7de-4866-4b7e-94b1-a4accff480df"
+    },
+    {
+      "id": "9b802048-f2d1-4c3c-90b7-bb0ac3e53e1d",
+      "name": "Triggering",
+      "source": "5d03a94d-a6e1-46d2-9523-2bf494048395",
+      "target": "e000ebfa-a440-48d5-98d3-5cb055cd6b5a"
+    },
+    {
+      "id": "05026875-ae07-4463-9667-ed06a2a4dd7d",
+      "name": "Flow",
+      "source": "e000ebfa-a440-48d5-98d3-5cb055cd6b5a",
+      "target": "b663aa28-dab5-4d17-9b75-377696d8df00"
+    },
+    {
+      "id": "618d7cda-6a0c-4a81-bc7d-a559d0e6d85c",
+      "name": "Realization",
+      "source": "fd8d9602-df0d-42ff-9e77-a85c5a805551",
+      "target": "61a86fea-e5a1-41fb-87be-8878573eb68a"
+    },
+    {
+      "id": "1a40a05e-6c2e-41fc-a681-534b199e8756",
+      "name": "Flow",
+      "source": "e000ebfa-a440-48d5-98d3-5cb055cd6b5a",
+      "target": "fd8d9602-df0d-42ff-9e77-a85c5a805551"
+    },
+    {
+      "id": "fe25f6e5-e487-4e09-95c0-e0a73d87797e",
+      "name": "Flow",
+      "source": "fd8d9602-df0d-42ff-9e77-a85c5a805551",
+      "target": "b663aa28-dab5-4d17-9b75-377696d8df00"
+    },
+    {
+      "id": "fc5c29f6-57e4-44dd-bdba-c66a9dfadbd8",
+      "name": "Triggering",
+      "source": "b663aa28-dab5-4d17-9b75-377696d8df00",
+      "target": "38de848b-0a71-4ef9-ae88-f407b0436178"
+    },
+    {
+      "id": "345417be-2e39-46ce-bb9a-dc35ccd67508",
+      "name": "Triggering",
+      "source": "38de848b-0a71-4ef9-ae88-f407b0436178",
+      "target": "fe0a82ee-2aa6-4eca-b5a9-6c418b822ce9"
+    },
+    {
+      "id": "044fb000-81f8-4472-9ed6-5aed3442f966",
+      "name": "Flow",
+      "source": "b663aa28-dab5-4d17-9b75-377696d8df00",
+      "target": "38de848b-0a71-4ef9-ae88-f407b0436178"
+    },
+    {
+      "id": "62eaa58d-90e6-4af5-b6f7-e3d80ebb7b85",
+      "name": "Triggering",
+      "source": "e000ebfa-a440-48d5-98d3-5cb055cd6b5a",
+      "target": "fd8d9602-df0d-42ff-9e77-a85c5a805551"
+    },
+    {
+      "id": "5db21fb6-954f-4e64-9276-f764ba803890",
+      "name": "Triggering",
+      "source": "fd8d9602-df0d-42ff-9e77-a85c5a805551",
+      "target": "b663aa28-dab5-4d17-9b75-377696d8df00"
+    },
+    {
+      "id": "b80cd0b4-f146-44c6-90d8-47752a17e485",
+      "name": "Flow",
+      "source": "fe0a82ee-2aa6-4eca-b5a9-6c418b822ce9",
+      "target": "7b37b16d-58c7-4953-8380-8ff097091867"
+    },
+    {
+      "id": "cff5af49-ee40-49c4-b449-5caca1b9c5ae",
+      "name": "Association",
+      "source": "e000ebfa-a440-48d5-98d3-5cb055cd6b5a",
+      "target": "f04014fc-7903-41c0-89bd-8e5cff988b77"
+    },
+    {
+      "id": "e26f7aaa-d164-4c80-a955-f12ccb8500fa",
+      "name": "Association",
+      "source": "fd8d9602-df0d-42ff-9e77-a85c5a805551",
+      "target": "f04014fc-7903-41c0-89bd-8e5cff988b77"
+    },
+    {
+      "id": "f5a2e65d-e024-4870-b85c-a562b42463c4",
+      "name": "Association",
+      "source": "b663aa28-dab5-4d17-9b75-377696d8df00",
+      "target": "f04014fc-7903-41c0-89bd-8e5cff988b77"
+    },
+    {
+      "id": "c0b011d9-6def-4a1a-9a49-94c8f6af43ea",
+      "name": "Association",
+      "source": "fe0a82ee-2aa6-4eca-b5a9-6c418b822ce9",
+      "target": "f04014fc-7903-41c0-89bd-8e5cff988b77"
+    },
+    {
+      "id": "fc94935b-4864-4b5e-862e-a17a6458d632",
+      "name": "Association",
+      "source": "7b37b16d-58c7-4953-8380-8ff097091867",
+      "target": "f04014fc-7903-41c0-89bd-8e5cff988b77"
+    },
+    {
+      "id": "15ae6921-29d5-4cdc-a3a5-9c9a3e4e5176",
+      "name": "Association",
+      "source": "c996ad21-2f82-41e4-9d09-e09224e01caa",
+      "target": "f04014fc-7903-41c0-89bd-8e5cff988b77"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "7b5c7a55-6625-4a97-b5f5-1d46118430ab",
+      "child": "ac9c9104-8106-45a9-b7c5-1423c6abe4ff",
+      "parent": "ad6c2174-af7d-4ef0-8470-00a197f0f603"
+    },
+    {
+      "id": "1a399e39-8f89-4d25-a55b-84ddea2e65a1",
+      "child": "dfe7779f-c6af-445a-a608-484cfcdfe0fa",
+      "parent": "ad6c2174-af7d-4ef0-8470-00a197f0f603"
+    },
+    {
+      "id": "ed332b0e-aaef-425f-b1a4-0781e2e1d255",
+      "child": "308553f0-bc31-44d0-b084-c8235b4c92b0",
+      "parent": "cc2bc8aa-b27b-43ad-be34-1a24e429fbe9"
+    },
+    {
+      "id": "b35d0b6b-68a8-4cc5-a0fb-c9764a7cfbc8",
+      "child": "944eb7c5-adb9-4f20-bb89-6eeea04dd569",
+      "parent": "cc2bc8aa-b27b-43ad-be34-1a24e429fbe9"
+    },
+    {
+      "id": "df4be2e9-aca5-42f5-8bd2-ecf047642a27",
+      "child": "35acb5c4-33d1-4638-a32a-af1b162f5eaa",
+      "parent": "82972150-360d-41fc-a5ec-8324fe985d0a"
+    },
+    {
+      "id": "59d18918-c5b4-4499-b739-9986d0b1b200",
+      "child": "b3497a63-5a83-430f-ad26-1bafd8a70171",
+      "parent": "3544f5c4-9ead-40f3-a9a1-fcc9e143ff9e"
+    },
+    {
+      "id": "f7c005a9-c147-47b8-a3fd-c04d7e45cb85",
+      "child": "3544f5c4-9ead-40f3-a9a1-fcc9e143ff9e",
+      "parent": "3edc4bb3-7191-4ef9-bce5-40b0fa316f37"
+    }
+  ]
+}

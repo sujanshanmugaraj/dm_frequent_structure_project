@@ -1,0 +1,136 @@
+{
+  "model_id": "onto_chartered-service",
+  "classes": [
+    {
+      "id": "i4FZ2X6GAqACAxi2",
+      "name": "Unnamed"
+    },
+    {
+      "id": "aV1Z2X6GAqACAxjC",
+      "name": "Unnamed"
+    },
+    {
+      "id": "VofZ2X6GAqACAxkJ",
+      "name": "Unnamed"
+    },
+    {
+      "id": "j7S52X6GAqACAxkg",
+      "name": "Unnamed"
+    },
+    {
+      "id": "6ea52X6GAqACAxkv",
+      "name": "Unnamed"
+    },
+    {
+      "id": "3gR52X6GAqACAxlm",
+      "name": "Unnamed"
+    },
+    {
+      "id": "Oi352X6GAqACAxnA",
+      "name": "Unnamed"
+    },
+    {
+      "id": "_qgl2X6GAqACAxok",
+      "name": "Unnamed"
+    },
+    {
+      "id": "nYOl2X6GAqACAxpc",
+      "name": "Unnamed"
+    },
+    {
+      "id": "MXmV2X6GAqACAxrw",
+      "name": "Unnamed"
+    },
+    {
+      "id": "IGJV2X6GAqACAxsJ",
+      "name": "Unnamed"
+    }
+  ],
+  "associations": [
+    {
+      "id": "pfXZ2X6GAqACAxjs",
+      "name": null,
+      "source": "aV1Z2X6GAqACAxjC",
+      "target": "i4FZ2X6GAqACAxi2"
+    },
+    {
+      "id": "AA252X6GAqACAxlD",
+      "name": "produces",
+      "source": "j7S52X6GAqACAxkg",
+      "target": "6ea52X6GAqACAxkv"
+    },
+    {
+      "id": "SEl52X6GAqACAxl_",
+      "name": "describes",
+      "source": "VofZ2X6GAqACAxkJ",
+      "target": "3gR52X6GAqACAxlm"
+    },
+    {
+      "id": "2PD52X6GAqACAxmd",
+      "name": "regulates",
+      "source": "j7S52X6GAqACAxkg",
+      "target": "3gR52X6GAqACAxlm"
+    },
+    {
+      "id": "rxAF2X6GAqACAxnW",
+      "name": null,
+      "source": "i4FZ2X6GAqACAxi2",
+      "target": "Oi352X6GAqACAxnA"
+    },
+    {
+      "id": "pxXF2X6GAqACAxoB",
+      "name": "provides",
+      "source": "Oi352X6GAqACAxnA",
+      "target": "3gR52X6GAqACAxlm"
+    },
+    {
+      "id": "R.0l2X6GAqACAxo7",
+      "name": "inheres in",
+      "source": "_qgl2X6GAqACAxok",
+      "target": "Oi352X6GAqACAxnA"
+    },
+    {
+      "id": "5H5l2X6GAqACAxpt",
+      "name": null,
+      "source": "_qgl2X6GAqACAxok",
+      "target": "3gR52X6GAqACAxlm"
+    },
+    {
+      "id": "P0Nl2X6GAqACAxp_",
+      "name": null,
+      "source": "3gR52X6GAqACAxlm",
+      "target": "nYOl2X6GAqACAxpc"
+    },
+    {
+      "id": "doMV2X6GAqACAxrH",
+      "name": "externaly dependent in",
+      "source": "nYOl2X6GAqACAxpc",
+      "target": "Oi352X6GAqACAxnA"
+    },
+    {
+      "id": "89NV2X6GAqACAxsm",
+      "name": "offered to",
+      "source": "3gR52X6GAqACAxlm",
+      "target": "MXmV2X6GAqACAxrw"
+    },
+    {
+      "id": "XZHV2X6GAqACAxtJ",
+      "name": null,
+      "source": "IGJV2X6GAqACAxsJ",
+      "target": "MXmV2X6GAqACAxrw"
+    },
+    {
+      "id": "anw12X6GAqACAxt.",
+      "name": "external dependent in",
+      "source": "_qgl2X6GAqACAxok",
+      "target": "MXmV2X6GAqACAxrw"
+    },
+    {
+      "id": "o4q12X6GAqACAxum",
+      "name": "inheres in",
+      "source": "nYOl2X6GAqACAxpc",
+      "target": "MXmV2X6GAqACAxrw"
+    }
+  ],
+  "generalizations": []
+}

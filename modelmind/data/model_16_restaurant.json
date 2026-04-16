@@ -1,0 +1,65 @@
+{
+  "id": "model_16_restaurant",
+  "domain": "restaurant",
+  "quality": "bad",
+  "classes": [
+    {
+      "id": "c1",
+      "name": "Entity",
+      "stereotype": "Class"
+    },
+    {
+      "id": "c2",
+      "name": "SubEntity",
+      "stereotype": "Class"
+    },
+    {
+      "id": "c3",
+      "name": "RelatedEntity",
+      "stereotype": "Class"
+    },
+    {
+      "id": "c4",
+      "name": "Association",
+      "stereotype": "Class"
+    },
+    {
+      "id": "c5",
+      "name": "Property",
+      "stereotype": "Class"
+    }
+  ],
+  "associations": [
+    {
+      "id": "a1",
+      "name": "relatesTo",
+      "source": "c1",
+      "target": "c3",
+      "sourceCardinality": "1",
+      "targetCardinality": "*"
+    },
+    {
+      "id": "a2",
+      "name": "links",
+      "source": "c3",
+      "target": "c4",
+      "sourceCardinality": "1",
+      "targetCardinality": "*"
+    },
+    {
+      "id": "a3",
+      "name": "has",
+      "source": "c4",
+      "target": "c5",
+      "sourceCardinality": "1",
+      "targetCardinality": "*"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "g1",
+      "general": "c1",
+      "specific": "c2"
+    }
+  ]
+}

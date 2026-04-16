@@ -1,0 +1,357 @@
+{
+  "model_id": "ea__3m4IMGGQEeumrfA0zwK5rg",
+  "classes": [
+    {
+      "id": "_20zUQEO-EDmtpqy9eOF1DQ",
+      "name": "GAIA-X Service Provider"
+    },
+    {
+      "id": "_61NOoEO-EDmtpqy9eOF1DQ",
+      "name": "GAIA-X Service Instance Provider"
+    },
+    {
+      "id": "_-_Z-MEO-EDmtpqy9eOF1DQ",
+      "name": "GAIA-X Node Provider"
+    },
+    {
+      "id": "_HgUPUEO_EDmtpqy9eOF1DQ",
+      "name": "GAIA-X Node"
+    },
+    {
+      "id": "_SV9jMEO_EDmtpqy9eOF1DQ",
+      "name": "GAIA-X Service"
+    },
+    {
+      "id": "_jwti0EO_EDmtpqy9eOF1DQ",
+      "name": "GAIA-X Service Instance"
+    },
+    {
+      "id": "_8MhKYEO_EDmtpqy9eOF1DQ",
+      "name": "Data Object"
+    },
+    {
+      "id": "_C4qSQEPAEDmtpqy9eOF1DQ",
+      "name": "Device"
+    },
+    {
+      "id": "_G4pV4EPAEDmtpqy9eOF1DQ",
+      "name": "GAIA-X Service Consumer"
+    },
+    {
+      "id": "_Isi8cEPAEDmtpqy9eOF1DQ",
+      "name": "GAIA-X Data Owner"
+    },
+    {
+      "id": "_lwOHAEPAEDmtpqy9eOF1DQ",
+      "name": "Mobility Platform Provider"
+    },
+    {
+      "id": "_rDf-gEPAEDmtpqy9eOF1DQ",
+      "name": "Verkehrs-unternehmen"
+    },
+    {
+      "id": "_ucZ0AEPAEDmtpqy9eOF1DQ",
+      "name": "Flottenbetreiber"
+    },
+    {
+      "id": "_L8uycEPOEDmtpqy9eOF1DQ",
+      "name": "Verkehrsteilnehmer*in"
+    },
+    {
+      "id": "_2a9doEPOEDmtpqy9eOF1DQ",
+      "name": "Unternehmen Wartung"
+    },
+    {
+      "id": "_DgphgEPPEDmtpqy9eOF1DQ",
+      "name": "Fahrzeughersteller "
+    },
+    {
+      "id": "_qZxHMEPPEDmtpqy9eOF1DQ",
+      "name": "End Unser Device"
+    },
+    {
+      "id": "_V5mZUEPQEDmtpqy9eOF1DQ",
+      "name": "Arbeitspl\u00e4tze Betrieb n Fz"
+    },
+    {
+      "id": "_aSdP8EPQEDmtpqy9eOF1DQ",
+      "name": "Infrastrukturoperator"
+    },
+    {
+      "id": "_gOOq0EPQEDmtpqy9eOF1DQ",
+      "name": "Arbeitspl\u00e4tze Betrieb Infrastruktur"
+    },
+    {
+      "id": "_EQ1WYEPREDmtpqy9eOF1DQ",
+      "name": "GAIA-X Service Consumer Betreiber"
+    },
+    {
+      "id": "_ElIX8EYtEDmWbNdZmVTJtQ",
+      "name": "Arbeitspl\u00e4tze"
+    },
+    {
+      "id": "_M0togEYtEDmWbNdZmVTJtQ",
+      "name": "Optimierung Flottenbetrieb"
+    },
+    {
+      "id": "_gKVZYEYtEDmWbNdZmVTJtQ",
+      "name": "Effizienter Fahrzeugeinsatz"
+    },
+    {
+      "id": "_lPtXwEYtEDmWbNdZmVTJtQ",
+      "name": "Intermodale nachhaltige Mobilit\u00e4t"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_o6xz8EO_EDmtpqy9eOF1DQ",
+      "name": "Association",
+      "source": "_61NOoEO-EDmtpqy9eOF1DQ",
+      "target": "_jwti0EO_EDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_pzXo0EO_EDmtpqy9eOF1DQ",
+      "name": "Association",
+      "source": "_-_Z-MEO-EDmtpqy9eOF1DQ",
+      "target": "_HgUPUEO_EDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_uU6hYEO_EDmtpqy9eOF1DQ",
+      "name": "Triggering",
+      "source": "_SV9jMEO_EDmtpqy9eOF1DQ",
+      "target": "_jwti0EO_EDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_ve1W0EO_EDmtpqy9eOF1DQ",
+      "name": "Association",
+      "source": "_20zUQEO-EDmtpqy9eOF1DQ",
+      "target": "_SV9jMEO_EDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_-t9MYEO_EDmtpqy9eOF1DQ",
+      "name": "Association",
+      "source": "_HgUPUEO_EDmtpqy9eOF1DQ",
+      "target": "_8MhKYEO_EDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_ALzDYEPAEDmtpqy9eOF1DQ",
+      "name": "Access",
+      "source": "_jwti0EO_EDmtpqy9eOF1DQ",
+      "target": "_8MhKYEO_EDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_Ff6oYEPAEDmtpqy9eOF1DQ",
+      "name": "Serving",
+      "source": "_jwti0EO_EDmtpqy9eOF1DQ",
+      "target": "_C4qSQEPAEDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_HxykYEPAEDmtpqy9eOF1DQ",
+      "name": "Association",
+      "source": "_G4pV4EPAEDmtpqy9eOF1DQ",
+      "target": "_C4qSQEPAEDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_Kfb2YEPAEDmtpqy9eOF1DQ",
+      "name": "Association",
+      "source": "_Isi8cEPAEDmtpqy9eOF1DQ",
+      "target": "_8MhKYEO_EDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_NZInYEPAEDmtpqy9eOF1DQ",
+      "name": "Triggering",
+      "source": "_61NOoEO-EDmtpqy9eOF1DQ",
+      "target": "_HgUPUEO_EDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_O-vTQEPAEDmtpqy9eOF1DQ",
+      "name": "Triggering",
+      "source": "_61NOoEO-EDmtpqy9eOF1DQ",
+      "target": "_SV9jMEO_EDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_ROlO8EPAEDmtpqy9eOF1DQ",
+      "name": "Realization",
+      "source": "_HgUPUEO_EDmtpqy9eOF1DQ",
+      "target": "_jwti0EO_EDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_qLCsgEPAEDmtpqy9eOF1DQ",
+      "name": "Assignment",
+      "source": "_lwOHAEPAEDmtpqy9eOF1DQ",
+      "target": "_Isi8cEPAEDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_sA73IEPAEDmtpqy9eOF1DQ",
+      "name": "Assignment",
+      "source": "_rDf-gEPAEDmtpqy9eOF1DQ",
+      "target": "_Isi8cEPAEDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_vO_HgEPAEDmtpqy9eOF1DQ",
+      "name": "Assignment",
+      "source": "_ucZ0AEPAEDmtpqy9eOF1DQ",
+      "target": "_Isi8cEPAEDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_MwACcEPOEDmtpqy9eOF1DQ",
+      "name": "Assignment",
+      "source": "_L8uycEPOEDmtpqy9eOF1DQ",
+      "target": "_G4pV4EPAEDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_NpsDgEPOEDmtpqy9eOF1DQ",
+      "name": "Assignment",
+      "source": "_L8uycEPOEDmtpqy9eOF1DQ",
+      "target": "_Isi8cEPAEDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_VJWTAEPOEDmtpqy9eOF1DQ",
+      "name": "Association",
+      "source": "_L8uycEPOEDmtpqy9eOF1DQ",
+      "target": "_lwOHAEPAEDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_Wpny8EPOEDmtpqy9eOF1DQ",
+      "name": "Association",
+      "source": "_L8uycEPOEDmtpqy9eOF1DQ",
+      "target": "_rDf-gEPAEDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_ihXdAEPOEDmtpqy9eOF1DQ",
+      "name": "Association",
+      "source": "_rDf-gEPAEDmtpqy9eOF1DQ",
+      "target": "_ucZ0AEPAEDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_5UyxgEPOEDmtpqy9eOF1DQ",
+      "name": "Assignment",
+      "source": "_2a9doEPOEDmtpqy9eOF1DQ",
+      "target": "_Isi8cEPAEDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_7zj6AEPOEDmtpqy9eOF1DQ",
+      "name": "Association",
+      "source": "_ucZ0AEPAEDmtpqy9eOF1DQ",
+      "target": "_2a9doEPOEDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_Guk2EEPPEDmtpqy9eOF1DQ",
+      "name": "Association",
+      "source": "_2a9doEPOEDmtpqy9eOF1DQ",
+      "target": "_DgphgEPPEDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_Hn31kEPPEDmtpqy9eOF1DQ",
+      "name": "Assignment",
+      "source": "_DgphgEPPEDmtpqy9eOF1DQ",
+      "target": "_Isi8cEPAEDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_tv2SMEPPEDmtpqy9eOF1DQ",
+      "name": "Flow",
+      "source": "_qZxHMEPPEDmtpqy9eOF1DQ",
+      "target": "_L8uycEPOEDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_dKJ10EPQEDmtpqy9eOF1DQ",
+      "name": "Assignment",
+      "source": "_aSdP8EPQEDmtpqy9eOF1DQ",
+      "target": "_G4pV4EPAEDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_lgXS0EPQEDmtpqy9eOF1DQ",
+      "name": "Flow",
+      "source": "_gOOq0EPQEDmtpqy9eOF1DQ",
+      "target": "_aSdP8EPQEDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_A4AZYEPREDmtpqy9eOF1DQ",
+      "name": "Assignment",
+      "source": "_aSdP8EPQEDmtpqy9eOF1DQ",
+      "target": "_Isi8cEPAEDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_LX2cYEPREDmtpqy9eOF1DQ",
+      "name": "Assignment",
+      "source": "_lwOHAEPAEDmtpqy9eOF1DQ",
+      "target": "_EQ1WYEPREDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_MEop4EPREDmtpqy9eOF1DQ",
+      "name": "Assignment",
+      "source": "_rDf-gEPAEDmtpqy9eOF1DQ",
+      "target": "_EQ1WYEPREDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_M2Oe4EPREDmtpqy9eOF1DQ",
+      "name": "Assignment",
+      "source": "_ucZ0AEPAEDmtpqy9eOF1DQ",
+      "target": "_EQ1WYEPREDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_Nkdd4EPREDmtpqy9eOF1DQ",
+      "name": "Assignment",
+      "source": "_2a9doEPOEDmtpqy9eOF1DQ",
+      "target": "_EQ1WYEPREDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_OPfX4EPREDmtpqy9eOF1DQ",
+      "name": "Assignment",
+      "source": "_DgphgEPPEDmtpqy9eOF1DQ",
+      "target": "_EQ1WYEPREDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_P3rDMEYtEDmWbNdZmVTJtQ",
+      "name": "Realization",
+      "source": "_ElIX8EYtEDmWbNdZmVTJtQ",
+      "target": "_SV9jMEO_EDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_RzczYEYtEDmWbNdZmVTJtQ",
+      "name": "Association",
+      "source": "_ElIX8EYtEDmWbNdZmVTJtQ",
+      "target": "_M0togEYtEDmWbNdZmVTJtQ"
+    },
+    {
+      "id": "_SlKkMEYtEDmWbNdZmVTJtQ",
+      "name": "Realization",
+      "source": "_M0togEYtEDmWbNdZmVTJtQ",
+      "target": "_SV9jMEO_EDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_kLkaMEYtEDmWbNdZmVTJtQ",
+      "name": "Association",
+      "source": "_gKVZYEYtEDmWbNdZmVTJtQ",
+      "target": "_G4pV4EPAEDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_mOzdQEYtEDmWbNdZmVTJtQ",
+      "name": "Association",
+      "source": "_lPtXwEYtEDmWbNdZmVTJtQ",
+      "target": "_G4pV4EPAEDmtpqy9eOF1DQ"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "_slZRQEPPEDmtpqy9eOF1DQ",
+      "child": "_qZxHMEPPEDmtpqy9eOF1DQ",
+      "parent": "_C4qSQEPAEDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_YdBYUEPQEDmtpqy9eOF1DQ",
+      "child": "_V5mZUEPQEDmtpqy9eOF1DQ",
+      "parent": "_C4qSQEPAEDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_jRTaQEPQEDmtpqy9eOF1DQ",
+      "child": "_gOOq0EPQEDmtpqy9eOF1DQ",
+      "parent": "_C4qSQEPAEDmtpqy9eOF1DQ"
+    },
+    {
+      "id": "_ROT5cEPREDmtpqy9eOF1DQ",
+      "child": "_EQ1WYEPREDmtpqy9eOF1DQ",
+      "parent": "_G4pV4EPAEDmtpqy9eOF1DQ"
+    }
+  ]
+}

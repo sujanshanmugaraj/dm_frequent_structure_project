@@ -1,0 +1,120 @@
+{
+  "model_id": "ea__B0T8gLOWEeuARqq-icHx7Q",
+  "classes": [
+    {
+      "id": "_MCXUgJXMEDmGlYyPE4tM1g",
+      "name": "Firebase"
+    },
+    {
+      "id": "_yplKgJXPEDmGlYyPE4tM1g",
+      "name": "Authentication"
+    },
+    {
+      "id": "_aYvnYJXQEDmGlYyPE4tM1g",
+      "name": "UserHandler"
+    },
+    {
+      "id": "_sGhQsJXQEDmGlYyPE4tM1g",
+      "name": "LeaseHanlder"
+    },
+    {
+      "id": "_vIM5AJXQEDmGlYyPE4tM1g",
+      "name": "UI Components"
+    },
+    {
+      "id": "_K1SOoJXSEDmGlYyPE4tM1g",
+      "name": "UserService"
+    },
+    {
+      "id": "_LL3ioJXSEDmGlYyPE4tM1g",
+      "name": "LeaseService"
+    },
+    {
+      "id": "_hU7EcJXSEDmGlYyPE4tM1g",
+      "name": "RentopolisServices"
+    },
+    {
+      "id": "_NXWGQJXTEDmGlYyPE4tM1g",
+      "name": "Rentopolis Storage"
+    },
+    {
+      "id": "_sV2l0JXTEDmGlYyPE4tM1g",
+      "name": "MongoDB Atlas"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_1ZY_sJXPEDmGlYyPE4tM1g",
+      "name": "Aggregation",
+      "source": "_MCXUgJXMEDmGlYyPE4tM1g",
+      "target": "_yplKgJXPEDmGlYyPE4tM1g"
+    },
+    {
+      "id": "_MuUCQJXREDmGlYyPE4tM1g",
+      "name": "Serving",
+      "source": "_aYvnYJXQEDmGlYyPE4tM1g",
+      "target": "_vIM5AJXQEDmGlYyPE4tM1g"
+    },
+    {
+      "id": "_No2-8JXREDmGlYyPE4tM1g",
+      "name": "Serving",
+      "source": "_sGhQsJXQEDmGlYyPE4tM1g",
+      "target": "_vIM5AJXQEDmGlYyPE4tM1g"
+    },
+    {
+      "id": "_XzVO4JXREDmGlYyPE4tM1g",
+      "name": "Composition",
+      "source": "_aYvnYJXQEDmGlYyPE4tM1g",
+      "target": "_MCXUgJXMEDmGlYyPE4tM1g"
+    },
+    {
+      "id": "_A8TlEJXXEDmGlYyPE4tM1g",
+      "name": "Flow",
+      "source": "_NXWGQJXTEDmGlYyPE4tM1g",
+      "target": "_sV2l0JXTEDmGlYyPE4tM1g"
+    },
+    {
+      "id": "_HAiYYJXXEDmGlYyPE4tM1g",
+      "name": "Flow",
+      "source": "_aYvnYJXQEDmGlYyPE4tM1g",
+      "target": "_hU7EcJXSEDmGlYyPE4tM1g"
+    },
+    {
+      "id": "_K9bEsJXXEDmGlYyPE4tM1g",
+      "name": "Flow",
+      "source": "_sGhQsJXQEDmGlYyPE4tM1g",
+      "target": "_hU7EcJXSEDmGlYyPE4tM1g"
+    },
+    {
+      "id": "_SP83IJXXEDmGlYyPE4tM1g",
+      "name": "Composition",
+      "source": "_hU7EcJXSEDmGlYyPE4tM1g",
+      "target": "_hU7EcJXSEDmGlYyPE4tM1g"
+    },
+    {
+      "id": "_ZznAYJXYEDmGlYyPE4tM1g",
+      "name": "Triggering",
+      "source": "_K1SOoJXSEDmGlYyPE4tM1g",
+      "target": "_hU7EcJXSEDmGlYyPE4tM1g"
+    },
+    {
+      "id": "_aQslAJXYEDmGlYyPE4tM1g",
+      "name": "Triggering",
+      "source": "_LL3ioJXSEDmGlYyPE4tM1g",
+      "target": "_hU7EcJXSEDmGlYyPE4tM1g"
+    },
+    {
+      "id": "_PpvQkJXcEDmGlYyPE4tM1g",
+      "name": "Serving",
+      "source": "_NXWGQJXTEDmGlYyPE4tM1g",
+      "target": "_K1SOoJXSEDmGlYyPE4tM1g"
+    },
+    {
+      "id": "_R4Ae8JXcEDmGlYyPE4tM1g",
+      "name": "Serving",
+      "source": "_NXWGQJXTEDmGlYyPE4tM1g",
+      "target": "_LL3ioJXSEDmGlYyPE4tM1g"
+    }
+  ],
+  "generalizations": []
+}

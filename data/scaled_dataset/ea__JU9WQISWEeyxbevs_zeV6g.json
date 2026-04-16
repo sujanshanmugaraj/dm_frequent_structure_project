@@ -1,0 +1,174 @@
+{
+  "model_id": "ea__JU9WQISWEeyxbevs_zeV6g",
+  "classes": [
+    {
+      "id": "_-r-5MGbEEDqUVd8Go8ELFg",
+      "name": "IGO Creator"
+    },
+    {
+      "id": "_FBDk4GbFEDqUVd8Go8ELFg",
+      "name": "IGO Create portfolio"
+    },
+    {
+      "id": "_PFgsYGbFEDqUVd8Go8ELFg",
+      "name": "NEKoin Vesting Tool"
+    },
+    {
+      "id": "_SDHF8GbFEDqUVd8Go8ELFg",
+      "name": "NEKoin Staking (POS) Tool"
+    },
+    {
+      "id": "_bNtNQGbFEDqUVd8Go8ELFg",
+      "name": "Token Generator Tool"
+    },
+    {
+      "id": "_dn9pMGbFEDqUVd8Go8ELFg",
+      "name": "NFT Generator Tool"
+    },
+    {
+      "id": "__xy1QGbFEDqUVd8Go8ELFg",
+      "name": "Creator should fill out their Profile"
+    },
+    {
+      "id": "_CSURQGbGEDqUVd8Go8ELFg",
+      "name": "creator must have enough NEKoin in their wallet."
+    },
+    {
+      "id": "_ZMu-kGbGEDqUVd8Go8ELFg",
+      "name": "Creator should fillout the details of their project."
+    },
+    {
+      "id": "_f6M8IGbGEDqUVd8Go8ELFg",
+      "name": "then Creator may build up their portfolio."
+    },
+    {
+      "id": "_ndw0MGbGEDqUVd8Go8ELFg",
+      "name": "NEKoin IGO Creator"
+    },
+    {
+      "id": "_85PeUGbGEDqUVd8Go8ELFg",
+      "name": "QUT token holder"
+    },
+    {
+      "id": "_ezL0QGbHEDqUVd8Go8ELFg",
+      "name": "Creators may set what token to use as Staking rewards and it's distribution amount."
+    },
+    {
+      "id": "_va-s8GbHEDqUVd8Go8ELFg",
+      "name": "Yield Farming Tools"
+    },
+    {
+      "id": "_8c9VgGbHEDqUVd8Go8ELFg",
+      "name": "Creators may set what token to use as token rewards and it's annual percentage yield."
+    },
+    {
+      "id": "_H_tnAGbIEDqUVd8Go8ELFg",
+      "name": "token is minted under Creator's sets of requirements."
+    }
+  ],
+  "associations": [
+    {
+      "id": "_H8olMGbFEDqUVd8Go8ELFg",
+      "name": "Flow",
+      "source": "_-r-5MGbEEDqUVd8Go8ELFg",
+      "target": "_FBDk4GbFEDqUVd8Go8ELFg"
+    },
+    {
+      "id": "_Pw1r4GbGEDqUVd8Go8ELFg",
+      "name": "Access",
+      "source": "_FBDk4GbFEDqUVd8Go8ELFg",
+      "target": "_CSURQGbGEDqUVd8Go8ELFg"
+    },
+    {
+      "id": "_RlKJMGbGEDqUVd8Go8ELFg",
+      "name": "Association",
+      "source": "_CSURQGbGEDqUVd8Go8ELFg",
+      "target": "__xy1QGbFEDqUVd8Go8ELFg"
+    },
+    {
+      "id": "_eqXE4GbGEDqUVd8Go8ELFg",
+      "name": "Flow",
+      "source": "__xy1QGbFEDqUVd8Go8ELFg",
+      "target": "_ZMu-kGbGEDqUVd8Go8ELFg"
+    },
+    {
+      "id": "_kyCNwGbGEDqUVd8Go8ELFg",
+      "name": "Flow",
+      "source": "_ZMu-kGbGEDqUVd8Go8ELFg",
+      "target": "_f6M8IGbGEDqUVd8Go8ELFg"
+    },
+    {
+      "id": "_t-adwGbGEDqUVd8Go8ELFg",
+      "name": "Serving",
+      "source": "_f6M8IGbGEDqUVd8Go8ELFg",
+      "target": "_ndw0MGbGEDqUVd8Go8ELFg"
+    },
+    {
+      "id": "_BHCUcGbHEDqUVd8Go8ELFg",
+      "name": "Serving",
+      "source": "_85PeUGbGEDqUVd8Go8ELFg",
+      "target": "_PFgsYGbFEDqUVd8Go8ELFg"
+    },
+    {
+      "id": "_CJi6UGbHEDqUVd8Go8ELFg",
+      "name": "Flow",
+      "source": "_PFgsYGbFEDqUVd8Go8ELFg",
+      "target": "_-r-5MGbEEDqUVd8Go8ELFg"
+    },
+    {
+      "id": "_CnHnIGbHEDqUVd8Go8ELFg",
+      "name": "Flow",
+      "source": "_PFgsYGbFEDqUVd8Go8ELFg",
+      "target": "_ndw0MGbGEDqUVd8Go8ELFg"
+    },
+    {
+      "id": "_YdYv0GbHEDqUVd8Go8ELFg",
+      "name": "Flow",
+      "source": "_ndw0MGbGEDqUVd8Go8ELFg",
+      "target": "_bNtNQGbFEDqUVd8Go8ELFg"
+    },
+    {
+      "id": "_Y0dMAGbHEDqUVd8Go8ELFg",
+      "name": "Flow",
+      "source": "_ndw0MGbGEDqUVd8Go8ELFg",
+      "target": "_dn9pMGbFEDqUVd8Go8ELFg"
+    },
+    {
+      "id": "_ZlbV8GbHEDqUVd8Go8ELFg",
+      "name": "Flow",
+      "source": "_ndw0MGbGEDqUVd8Go8ELFg",
+      "target": "_SDHF8GbFEDqUVd8Go8ELFg"
+    },
+    {
+      "id": "_mzLwsGbHEDqUVd8Go8ELFg",
+      "name": "Association",
+      "source": "_SDHF8GbFEDqUVd8Go8ELFg",
+      "target": "_ezL0QGbHEDqUVd8Go8ELFg"
+    },
+    {
+      "id": "_3eOxsGbHEDqUVd8Go8ELFg",
+      "name": "Flow",
+      "source": "_ndw0MGbGEDqUVd8Go8ELFg",
+      "target": "_va-s8GbHEDqUVd8Go8ELFg"
+    },
+    {
+      "id": "_DKEtwGbIEDqUVd8Go8ELFg",
+      "name": "Association",
+      "source": "_va-s8GbHEDqUVd8Go8ELFg",
+      "target": "_8c9VgGbHEDqUVd8Go8ELFg"
+    },
+    {
+      "id": "_SYgm0GbIEDqUVd8Go8ELFg",
+      "name": "Triggering",
+      "source": "_bNtNQGbFEDqUVd8Go8ELFg",
+      "target": "_H_tnAGbIEDqUVd8Go8ELFg"
+    },
+    {
+      "id": "_WmmX4GbIEDqUVd8Go8ELFg",
+      "name": "Triggering",
+      "source": "_dn9pMGbFEDqUVd8Go8ELFg",
+      "target": "_H_tnAGbIEDqUVd8Go8ELFg"
+    }
+  ],
+  "generalizations": []
+}

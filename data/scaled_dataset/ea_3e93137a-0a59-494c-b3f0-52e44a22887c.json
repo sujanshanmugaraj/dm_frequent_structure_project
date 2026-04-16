@@ -1,0 +1,985 @@
+{
+  "model_id": "ea_3e93137a-0a59-494c-b3f0-52e44a22887c",
+  "classes": [
+    {
+      "id": "7ded9807-79b5-4890-bdd1-f6226a6da5eb",
+      "name": "Secrets Capability"
+    },
+    {
+      "id": "e98dfbde-bf74-4877-b7ca-bf49393e75f9",
+      "name": "NodePorts Capability"
+    },
+    {
+      "id": "e6ef715c-db32-49d8-b6fe-5cc328715992",
+      "name": "Container Network Interface Enablement"
+    },
+    {
+      "id": "cba7bec9-9b85-439b-80f0-419cba1946c8",
+      "name": "Ingress Capability"
+    },
+    {
+      "id": "044896cb-3bed-495b-82f1-300ea15665a8",
+      "name": "Domain Name Service Capability"
+    },
+    {
+      "id": "6815e32a-4ca8-4266-82d9-af463c5c8e7d",
+      "name": "ConfigMaps Capability"
+    },
+    {
+      "id": "bd5d7ec6-ec05-4036-90d9-4e9bc85ab5f3",
+      "name": "Container Runtime Support Capability"
+    },
+    {
+      "id": "c2f709d6-d8c7-4bce-bb2b-632c3f948d3a",
+      "name": "Dashboards Capability"
+    },
+    {
+      "id": "4f9cdc44-c8f7-4dc6-90c4-d4ac9dae1786",
+      "name": "Product Test Role"
+    },
+    {
+      "id": "7088caaf-ce11-43fd-9296-9bee423e74f5",
+      "name": "Test Data Management Process"
+    },
+    {
+      "id": "1def33d3-5e65-4b00-9501-8f8653661169",
+      "name": "Test Plan"
+    },
+    {
+      "id": "8a8cb581-349d-4ebd-abf3-e01c15433e56",
+      "name": "Business Role"
+    },
+    {
+      "id": "5e0ca3ad-8466-474f-a067-f350a9c98053",
+      "name": "Product Testing Process"
+    },
+    {
+      "id": "15b7bf00-146e-425f-853a-f41b506f4904",
+      "name": "Istio-Auth"
+    },
+    {
+      "id": "a5202132-cc21-4c0b-acd5-8a671dad3ee9",
+      "name": "Namespace"
+    },
+    {
+      "id": "19b2ae6a-f4fb-4813-ab56-98db319130db",
+      "name": "Application Component Failure Event"
+    },
+    {
+      "id": "6a108cee-9e76-47e1-bae5-e8c2676286e1",
+      "name": "Application Performance Failure Event"
+    },
+    {
+      "id": "ea992429-ae3c-443a-8c8d-b79eb7c969bf",
+      "name": "Test Run Schedule"
+    },
+    {
+      "id": "a474af59-4a6d-47ac-858b-944f50621844",
+      "name": "Performance Test Interaction"
+    },
+    {
+      "id": "4d83f067-4744-49ff-bdef-f8300705a4c9",
+      "name": "Duration"
+    },
+    {
+      "id": "c0be0677-24a8-4906-8c70-c62e9b9183ef",
+      "name": "Minikube"
+    },
+    {
+      "id": "eb9eaa7b-1163-47f7-a204-67105ace70f8",
+      "name": "Application Load Capacity Metric"
+    },
+    {
+      "id": "53d9ac19-51d4-46dd-b9d9-6c6c67613e35",
+      "name": "Capacity Test Interaction"
+    },
+    {
+      "id": "3f43c788-226d-448e-bbcf-799f0141c1cf",
+      "name": "Pilot"
+    },
+    {
+      "id": "949b4e0f-27f6-4495-a668-31577041aa49",
+      "name": "Stress Test Interaction"
+    },
+    {
+      "id": "1e14a4df-859c-4ce1-8d25-cc489899c088",
+      "name": "Testing Service"
+    },
+    {
+      "id": "f4de20d1-0073-473d-96b9-49b96388abce",
+      "name": "Pod"
+    },
+    {
+      "id": "ec15fc3f-e908-4c16-b830-b7b42188e1e6",
+      "name": "Run Phase Event"
+    },
+    {
+      "id": "bb9e4a0b-2691-4aad-b20e-893e289bf44e",
+      "name": "Soak Test Interaction"
+    },
+    {
+      "id": "a9b25839-b65d-437d-a9bf-1d38cab3bfa7",
+      "name": ""
+    },
+    {
+      "id": "50fd214b-abb7-42b4-a0fa-325bc19c6f3b",
+      "name": "Smoke Test Interaction"
+    },
+    {
+      "id": "bc404a3d-ab2e-416b-b238-6aee6b442951",
+      "name": "Application Service"
+    },
+    {
+      "id": "97b0aee5-65f7-457b-81e3-0bc586c06c9e",
+      "name": "Type Object"
+    },
+    {
+      "id": "87d22894-7113-47fd-8f49-9b16ddaca39e",
+      "name": "Automated Build Event"
+    },
+    {
+      "id": "bcb35008-8aeb-42a0-8624-2e904944ff9a",
+      "name": "Start Phase Event"
+    },
+    {
+      "id": "839fee18-2d0e-4920-ac42-19b73282b708",
+      "name": "Controller Manager Component"
+    },
+    {
+      "id": "47c9f435-4656-4f48-861a-7c1f1ec7b92b",
+      "name": "Control Plane API"
+    },
+    {
+      "id": "91634cce-5fd1-430c-abbf-ad8f44e650a5",
+      "name": "kubectl service"
+    },
+    {
+      "id": "9693759d-971d-40f4-a9d1-604292988f28",
+      "name": ""
+    },
+    {
+      "id": "e7a4186b-6d24-46d8-9e07-ec7fed208b01",
+      "name": "Kubelet Service"
+    },
+    {
+      "id": "229932b6-6d36-494e-9234-6807781faa68",
+      "name": "Kubernetes Workload Service"
+    },
+    {
+      "id": "834fcf04-5b16-4638-b74e-f2aeb0bfd30e",
+      "name": "localkube component"
+    },
+    {
+      "id": "9b9a8e64-7e6e-495a-a666-b6480aa6b283",
+      "name": "Component Test Interaction"
+    },
+    {
+      "id": "73c4c4a0-8fd4-4822-8ce6-6750511de6c3",
+      "name": "API Server Interface"
+    },
+    {
+      "id": "7d5c6221-f0ca-4879-b840-3da2f9f7b25d",
+      "name": "Kubernetes Master Service"
+    },
+    {
+      "id": "eda32638-1a78-46dc-ac13-6fac8a9d51a5",
+      "name": "Configurator Function"
+    },
+    {
+      "id": "8916789a-e67b-45a2-99b0-ad824830bb91",
+      "name": ""
+    },
+    {
+      "id": "8f864148-207e-4992-a191-223d190a3d4c",
+      "name": "Test Run Process"
+    },
+    {
+      "id": "e7fc4f60-1ae9-41b8-a44b-30f7032bc811",
+      "name": "Mixer"
+    },
+    {
+      "id": "cc2ae1ff-774c-48b4-baa7-e9f7239dc32d",
+      "name": "Stop Phase Event"
+    },
+    {
+      "id": "3284fc87-6728-4143-8d51-bf4566a36cce",
+      "name": "Test Data Management Service"
+    },
+    {
+      "id": "00665246-2388-4453-918a-fd191b39ffd3",
+      "name": "User Pod Component"
+    },
+    {
+      "id": "feda4dd7-2a61-4508-9698-1823228e9557",
+      "name": "Client Service Caller Component"
+    },
+    {
+      "id": "56fb9552-5509-4732-975c-0241820b6659",
+      "name": "libmachine component"
+    },
+    {
+      "id": "c74e506d-a886-4e00-a2fa-6388aa83826a",
+      "name": ""
+    },
+    {
+      "id": "84405330-01d5-4d8a-bef2-7366263e3309",
+      "name": "Microservice B"
+    },
+    {
+      "id": "57018ee1-147c-4c4a-8403-62afc5493f8c",
+      "name": "Initialize Phase Event"
+    },
+    {
+      "id": "fa0209d6-a4fd-4237-91ae-60db9a8960d2",
+      "name": ""
+    },
+    {
+      "id": "59857103-12be-48f1-8724-9ec85cc54def",
+      "name": "Scheduler Component"
+    },
+    {
+      "id": "ac78b10f-ff91-4562-a9c3-2c0d082ecc4f",
+      "name": "etcd service"
+    },
+    {
+      "id": "537ee0a2-16a1-4af7-be4c-4b5866bffad3",
+      "name": "Load Test Interaction"
+    },
+    {
+      "id": "5cf02fc0-eccb-4ac2-b13f-b9691b7d0d14",
+      "name": "Istio Envoy"
+    },
+    {
+      "id": "83c87c13-593a-4e14-9c9a-44870c77f989",
+      "name": "Cleanup Phase Event"
+    },
+    {
+      "id": "23865d3e-7106-49b1-bc01-66e743296eeb",
+      "name": ""
+    },
+    {
+      "id": "dedcd1b1-d542-465b-9bf9-c85f225d978e",
+      "name": "Docker Container"
+    },
+    {
+      "id": "1efe5e31-a425-4b70-9752-c6a9995a8047",
+      "name": "ip command"
+    },
+    {
+      "id": "f79d020e-66db-4fb0-a351-17862e07fa18",
+      "name": "get-k8s-versions command"
+    },
+    {
+      "id": "a7697e1b-ae1d-4978-b8ae-69c36438c0ac",
+      "name": "get pods command"
+    },
+    {
+      "id": "18d4ea45-ed45-49b0-8f9b-24a47e8941b0",
+      "name": "get service command"
+    },
+    {
+      "id": "68b3009c-41c3-4438-9003-188504a6d992",
+      "name": "--kubernetes-version"
+    },
+    {
+      "id": "1b2371b0-446e-46ac-a1b0-508cc082afe6",
+      "name": "--vm-driver"
+    },
+    {
+      "id": "b4473d85-72aa-4481-9812-705596596453",
+      "name": "Test File"
+    },
+    {
+      "id": "ca2f0942-8e2f-4587-8e12-1c34e089b2e5",
+      "name": "config command"
+    },
+    {
+      "id": "e7e91012-7bfd-401d-862f-90c0822ce0e2",
+      "name": "configuration data"
+    },
+    {
+      "id": "4cc24c97-cb8b-4863-9444-7e15636c5cc8",
+      "name": "Kubernetes Master Node"
+    },
+    {
+      "id": "166862ab-518f-4e26-8ea3-fda1570707a6",
+      "name": "stop command"
+    },
+    {
+      "id": "45f4e2d0-6e41-4f4c-9d2c-8bf20054e164",
+      "name": "Testing Network"
+    },
+    {
+      "id": "c919e687-4211-4d29-ab32-74fb778d9b1e",
+      "name": "start command"
+    },
+    {
+      "id": "f681040a-5299-4773-951a-8ccf48d4a18a",
+      "name": "Kubernetes Worker Node"
+    },
+    {
+      "id": "78117bf3-5c60-437a-994c-288e9f3fda7a",
+      "name": "Confirm that Performance Meets Requirements"
+    },
+    {
+      "id": "b35bc93a-9fa3-49b9-9e2c-745c1759a4f7",
+      "name": "Reset the TPS qualification for other testing"
+    },
+    {
+      "id": "89e907f4-a1e5-456b-95a2-8ce80d2bd808",
+      "name": "Identify Memory Leaks"
+    },
+    {
+      "id": "5fef412d-f71c-4953-b318-8f2d68d04b0b",
+      "name": "Identify Performance Changes Between Releases"
+    },
+    {
+      "id": "fb04a534-d72d-4f46-8c08-58ac4acdc390",
+      "name": "Identify which component will fail the first"
+    },
+    {
+      "id": "fc35922b-f7d7-4f21-9ca9-0d8c95b48d7f",
+      "name": "Establish Resource Utilization to TPS Ratios"
+    },
+    {
+      "id": "c58d76ab-e64d-4e9b-9ff3-33950253c9fe",
+      "name": "Prevent Old Defects from Returning"
+    },
+    {
+      "id": "dfd53013-09ea-4ea5-802d-2403b465441e",
+      "name": "Establish Thresholds for Alerts and Monitoring"
+    },
+    {
+      "id": "48b23124-3e56-441c-85e1-51f940ffd1db",
+      "name": "Confirm that all features are working"
+    },
+    {
+      "id": "b29d1231-123e-4914-a851-2b5de80de74b",
+      "name": "Validate a Components Performance"
+    },
+    {
+      "id": "96314533-b813-4b4a-858a-7caa7e78edfa",
+      "name": "Client Interfaces"
+    },
+    {
+      "id": "34937a2d-624d-47c0-b3a3-77951203c8aa",
+      "name": "Microservice A"
+    },
+    {
+      "id": "40649464-04fd-4825-90fd-5dcd9847880d",
+      "name": "Systems of Record"
+    },
+    {
+      "id": "d8aec4ee-5f50-4cf6-b7ee-14844186ada4",
+      "name": "End User"
+    },
+    {
+      "id": "0a3c7599-74ce-44fe-8df0-b9dca1bcd18f",
+      "name": "Services"
+    },
+    {
+      "id": "5aa79cff-1218-4fa6-9aa0-b24545077c91",
+      "name": "Integration"
+    },
+    {
+      "id": "f5475326-25b5-4d6b-85d2-ea2a643c1b21",
+      "name": "Kubernetes Features"
+    },
+    {
+      "id": "595e5d75-ca0d-4aec-ab8c-8ab1027557b2",
+      "name": "Persistance"
+    }
+  ],
+  "associations": [
+    {
+      "id": "2ab8b420-ae08-4da7-95fa-0692118bd26c",
+      "name": "Access",
+      "source": "91634cce-5fd1-430c-abbf-ad8f44e650a5",
+      "target": "a7697e1b-ae1d-4978-b8ae-69c36438c0ac"
+    },
+    {
+      "id": "899c2bb4-6b31-4832-899a-59ffa88492b2",
+      "name": "Realization",
+      "source": "5e0ca3ad-8466-474f-a067-f350a9c98053",
+      "target": "89e907f4-a1e5-456b-95a2-8ce80d2bd808"
+    },
+    {
+      "id": "82d4711f-1a78-45c5-ba7f-ec0b276b216f",
+      "name": "Access",
+      "source": "c0be0677-24a8-4906-8c70-c62e9b9183ef",
+      "target": "166862ab-518f-4e26-8ea3-fda1570707a6"
+    },
+    {
+      "id": "7f114360-f20b-4aff-a642-eaf1a315089f",
+      "name": "Access",
+      "source": "5e0ca3ad-8466-474f-a067-f350a9c98053",
+      "target": "1def33d3-5e65-4b00-9501-8f8653661169"
+    },
+    {
+      "id": "27ef85df-53c7-4cbb-82f1-f47e99ca6932",
+      "name": "Composition",
+      "source": "595e5d75-ca0d-4aec-ab8c-8ab1027557b2",
+      "target": "23865d3e-7106-49b1-bc01-66e743296eeb"
+    },
+    {
+      "id": "46c61062-0f47-453b-b756-fd193acfb1a5",
+      "name": "Realization",
+      "source": "a474af59-4a6d-47ac-858b-944f50621844",
+      "target": "78117bf3-5c60-437a-994c-288e9f3fda7a"
+    },
+    {
+      "id": "30d87586-6624-43c0-88a7-5bede3b92141",
+      "name": "Composition",
+      "source": "f5475326-25b5-4d6b-85d2-ea2a643c1b21",
+      "target": "cba7bec9-9b85-439b-80f0-419cba1946c8"
+    },
+    {
+      "id": "51aefaab-5b4f-4a65-b00b-bc9d9e1182da",
+      "name": "Access",
+      "source": "1e14a4df-859c-4ce1-8d25-cc489899c088",
+      "target": "ea992429-ae3c-443a-8c8d-b79eb7c969bf"
+    },
+    {
+      "id": "1dfda32b-7596-46d6-acec-fe153ee1c300",
+      "name": "Composition",
+      "source": "d8aec4ee-5f50-4cf6-b7ee-14844186ada4",
+      "target": "8a8cb581-349d-4ebd-abf3-e01c15433e56"
+    },
+    {
+      "id": "d18d3f4f-f735-40c2-9346-221b18f68c4c",
+      "name": "Composition",
+      "source": "40649464-04fd-4825-90fd-5dcd9847880d",
+      "target": "fa0209d6-a4fd-4237-91ae-60db9a8960d2"
+    },
+    {
+      "id": "846e7448-309f-4a17-90be-fad4de7552ff",
+      "name": "Flow",
+      "source": "3284fc87-6728-4143-8d51-bf4566a36cce",
+      "target": "45f4e2d0-6e41-4f4c-9d2c-8bf20054e164"
+    },
+    {
+      "id": "27455bf7-9d0e-40e9-aa98-1bdbb91d2bb7",
+      "name": "Access",
+      "source": "91634cce-5fd1-430c-abbf-ad8f44e650a5",
+      "target": "18d4ea45-ed45-49b0-8f9b-24a47e8941b0"
+    },
+    {
+      "id": "e9f52869-b3c8-4672-94f5-a020c73458c0",
+      "name": "Serving",
+      "source": "bc404a3d-ab2e-416b-b238-6aee6b442951",
+      "target": "5cf02fc0-eccb-4ac2-b13f-b9691b7d0d14"
+    },
+    {
+      "id": "70bd8dd5-f9d8-4f0e-aefb-e570c9c664b8",
+      "name": "Serving",
+      "source": "7088caaf-ce11-43fd-9296-9bee423e74f5",
+      "target": "5e0ca3ad-8466-474f-a067-f350a9c98053"
+    },
+    {
+      "id": "d075fad5-0d63-490e-931a-a2dcfd6fa01c",
+      "name": "Composition",
+      "source": "f5475326-25b5-4d6b-85d2-ea2a643c1b21",
+      "target": "7ded9807-79b5-4890-bdd1-f6226a6da5eb"
+    },
+    {
+      "id": "579887be-78ca-4e71-af6d-7c951b9155a6",
+      "name": "Composition",
+      "source": "f5475326-25b5-4d6b-85d2-ea2a643c1b21",
+      "target": "c2f709d6-d8c7-4bce-bb2b-632c3f948d3a"
+    },
+    {
+      "id": "20e2da80-b43b-4112-a1a1-4c66dc82cf3b",
+      "name": "Realization",
+      "source": "5e0ca3ad-8466-474f-a067-f350a9c98053",
+      "target": "fc35922b-f7d7-4f21-9ca9-0d8c95b48d7f"
+    },
+    {
+      "id": "b1643a52-7568-431e-8df6-681290815606",
+      "name": "Access",
+      "source": "1e14a4df-859c-4ce1-8d25-cc489899c088",
+      "target": "4d83f067-4744-49ff-bdef-f8300705a4c9"
+    },
+    {
+      "id": "526b2c07-d648-4daa-9d74-49d54e596635",
+      "name": "Realization",
+      "source": "5e0ca3ad-8466-474f-a067-f350a9c98053",
+      "target": "b35bc93a-9fa3-49b9-9e2c-745c1759a4f7"
+    },
+    {
+      "id": "1d2903e9-7a3d-4cd4-a3f0-2e0d82e9b426",
+      "name": "Access",
+      "source": "3284fc87-6728-4143-8d51-bf4566a36cce",
+      "target": "a5202132-cc21-4c0b-acd5-8a671dad3ee9"
+    },
+    {
+      "id": "fdd84cad-5e32-410f-a1d4-8b67fe942e63",
+      "name": "Realization",
+      "source": "f681040a-5299-4773-951a-8ccf48d4a18a",
+      "target": "e7a4186b-6d24-46d8-9e07-ec7fed208b01"
+    },
+    {
+      "id": "1b3722d7-05aa-4ef1-86bc-4813c7355391",
+      "name": "Serving",
+      "source": "5cf02fc0-eccb-4ac2-b13f-b9691b7d0d14",
+      "target": "e7fc4f60-1ae9-41b8-a44b-30f7032bc811"
+    },
+    {
+      "id": "475de358-ac3a-4f00-bdd3-b50c67863adf",
+      "name": "Realization",
+      "source": "5e0ca3ad-8466-474f-a067-f350a9c98053",
+      "target": "b29d1231-123e-4914-a851-2b5de80de74b"
+    },
+    {
+      "id": "db00b5f5-c43b-4c81-aa4e-e0b9407fad9a",
+      "name": "Access",
+      "source": "00665246-2388-4453-918a-fd191b39ffd3",
+      "target": "dedcd1b1-d542-465b-9bf9-c85f225d978e"
+    },
+    {
+      "id": "6328362b-8a5f-40bd-b0cc-b62c87efbd68",
+      "name": "Realization",
+      "source": "50fd214b-abb7-42b4-a0fa-325bc19c6f3b",
+      "target": "c58d76ab-e64d-4e9b-9ff3-33950253c9fe"
+    },
+    {
+      "id": "621a0e1e-afc8-4adc-89ef-acaf5218c62a",
+      "name": "Realization",
+      "source": "f681040a-5299-4773-951a-8ccf48d4a18a",
+      "target": "229932b6-6d36-494e-9234-6807781faa68"
+    },
+    {
+      "id": "2ec6e4ac-bbe1-46c0-bb66-0f1b2a4a4da4",
+      "name": "Access",
+      "source": "bb9e4a0b-2691-4aad-b20e-893e289bf44e",
+      "target": "4d83f067-4744-49ff-bdef-f8300705a4c9"
+    },
+    {
+      "id": "dd2bcee9-9092-48db-8e32-8f071eadf45f",
+      "name": "Realization",
+      "source": "949b4e0f-27f6-4495-a668-31577041aa49",
+      "target": "fb04a534-d72d-4f46-8c08-58ac4acdc390"
+    },
+    {
+      "id": "48b5a437-b997-4f5b-884a-7cbd1d7dbf8c",
+      "name": "Flow",
+      "source": "e7a4186b-6d24-46d8-9e07-ec7fed208b01",
+      "target": "00665246-2388-4453-918a-fd191b39ffd3"
+    },
+    {
+      "id": "89cfa3c2-2c9a-46c2-86e4-ec98a79d8114",
+      "name": "Aggregation",
+      "source": "34937a2d-624d-47c0-b3a3-77951203c8aa",
+      "target": "f4de20d1-0073-473d-96b9-49b96388abce"
+    },
+    {
+      "id": "03c49196-46ba-41d5-826b-f1167a22165a",
+      "name": "Serving",
+      "source": "ac78b10f-ff91-4562-a9c3-2c0d082ecc4f",
+      "target": "73c4c4a0-8fd4-4822-8ce6-6750511de6c3"
+    },
+    {
+      "id": "7917f29f-9a24-4cd5-a0e3-9308102b8def",
+      "name": "Access",
+      "source": "c0be0677-24a8-4906-8c70-c62e9b9183ef",
+      "target": "c919e687-4211-4d29-ab32-74fb778d9b1e"
+    },
+    {
+      "id": "5e1c4819-5a9d-46c7-aada-828c8127f0e5",
+      "name": "Composition",
+      "source": "5aa79cff-1218-4fa6-9aa0-b24545077c91",
+      "target": "a9b25839-b65d-437d-a9bf-1d38cab3bfa7"
+    },
+    {
+      "id": "3bb96366-176f-4efd-822b-f7da9719d850",
+      "name": "Realization",
+      "source": "4cc24c97-cb8b-4863-9444-7e15636c5cc8",
+      "target": "ac78b10f-ff91-4562-a9c3-2c0d082ecc4f"
+    },
+    {
+      "id": "d8ec7b79-3055-400b-9141-7a23c17b6183",
+      "name": "Association",
+      "source": "50fd214b-abb7-42b4-a0fa-325bc19c6f3b",
+      "target": "97b0aee5-65f7-457b-81e3-0bc586c06c9e"
+    },
+    {
+      "id": "a81d3173-8d70-4be4-9fa9-a44247ca7060",
+      "name": "Realization",
+      "source": "5e0ca3ad-8466-474f-a067-f350a9c98053",
+      "target": "c58d76ab-e64d-4e9b-9ff3-33950253c9fe"
+    },
+    {
+      "id": "cbe5e6d2-6be7-4f44-9403-3a37afed0ddd",
+      "name": "Flow",
+      "source": "73c4c4a0-8fd4-4822-8ce6-6750511de6c3",
+      "target": "e7a4186b-6d24-46d8-9e07-ec7fed208b01"
+    },
+    {
+      "id": "5df054f8-e50c-4dde-a576-88a7a20a6898",
+      "name": "Flow",
+      "source": "3f43c788-226d-448e-bbcf-799f0141c1cf",
+      "target": "5cf02fc0-eccb-4ac2-b13f-b9691b7d0d14"
+    },
+    {
+      "id": "31764bf9-793c-4896-88d2-7ea222ef499d",
+      "name": "Association",
+      "source": "73c4c4a0-8fd4-4822-8ce6-6750511de6c3",
+      "target": "839fee18-2d0e-4920-ac42-19b73282b708"
+    },
+    {
+      "id": "b98f22cf-b052-41d6-a8e4-94ad108c3aa7",
+      "name": "Flow",
+      "source": "53d9ac19-51d4-46dd-b9d9-6c6c67613e35",
+      "target": "9b9a8e64-7e6e-495a-a666-b6480aa6b283"
+    },
+    {
+      "id": "33d00eb5-234a-43e3-89d7-4361ea68514d",
+      "name": "Composition",
+      "source": "0a3c7599-74ce-44fe-8df0-b9dca1bcd18f",
+      "target": "8916789a-e67b-45a2-99b0-ad824830bb91"
+    },
+    {
+      "id": "15ccd102-aef8-4f1e-988b-09b9fec6bd78",
+      "name": "Flow",
+      "source": "949b4e0f-27f6-4495-a668-31577041aa49",
+      "target": "19b2ae6a-f4fb-4813-ab56-98db319130db"
+    },
+    {
+      "id": "f492cffe-7474-4e8e-b9c3-66ce5f8ef662",
+      "name": "Flow",
+      "source": "15b7bf00-146e-425f-853a-f41b506f4904",
+      "target": "84405330-01d5-4d8a-bef2-7366263e3309"
+    },
+    {
+      "id": "d17d6d57-1c41-4a50-9458-f000eb13a740",
+      "name": "Assignment",
+      "source": "47c9f435-4656-4f48-861a-7c1f1ec7b92b",
+      "target": "e7fc4f60-1ae9-41b8-a44b-30f7032bc811"
+    },
+    {
+      "id": "9801ca94-e6db-42ac-88e5-4917e2884f0c",
+      "name": "Realization",
+      "source": "537ee0a2-16a1-4af7-be4c-4b5866bffad3",
+      "target": "b35bc93a-9fa3-49b9-9e2c-745c1759a4f7"
+    },
+    {
+      "id": "572a52e0-cc4a-43d5-ba7d-68a3c677b904",
+      "name": "Access",
+      "source": "537ee0a2-16a1-4af7-be4c-4b5866bffad3",
+      "target": "4d83f067-4744-49ff-bdef-f8300705a4c9"
+    },
+    {
+      "id": "5ac430d2-d328-4b3d-aae8-e85bcd17e70e",
+      "name": "Flow",
+      "source": "feda4dd7-2a61-4508-9698-1823228e9557",
+      "target": "5cf02fc0-eccb-4ac2-b13f-b9691b7d0d14"
+    },
+    {
+      "id": "a9abf790-f44f-43c8-9e33-fea97ad7f14d",
+      "name": "Composition",
+      "source": "f5475326-25b5-4d6b-85d2-ea2a643c1b21",
+      "target": "e6ef715c-db32-49d8-b6fe-5cc328715992"
+    },
+    {
+      "id": "b5e41a70-3677-4c4e-9c46-bfaf3a44d39e",
+      "name": "Composition",
+      "source": "c0be0677-24a8-4906-8c70-c62e9b9183ef",
+      "target": "91634cce-5fd1-430c-abbf-ad8f44e650a5"
+    },
+    {
+      "id": "c173b827-a567-4cc1-bac7-e25c88049770",
+      "name": "Flow",
+      "source": "3f43c788-226d-448e-bbcf-799f0141c1cf",
+      "target": "84405330-01d5-4d8a-bef2-7366263e3309"
+    },
+    {
+      "id": "c20ebcd2-3578-4aeb-8615-246d05436b4f",
+      "name": "Composition",
+      "source": "f5475326-25b5-4d6b-85d2-ea2a643c1b21",
+      "target": "044896cb-3bed-495b-82f1-300ea15665a8"
+    },
+    {
+      "id": "b0b7c963-e59b-428d-b3f4-5f8d7bb1ea4a",
+      "name": "Access",
+      "source": "1e14a4df-859c-4ce1-8d25-cc489899c088",
+      "target": "eb9eaa7b-1163-47f7-a204-67105ace70f8"
+    },
+    {
+      "id": "46e43f13-4f1a-46c7-84e2-53b8ed5f3f6e",
+      "name": "Association",
+      "source": "537ee0a2-16a1-4af7-be4c-4b5866bffad3",
+      "target": "eb9eaa7b-1163-47f7-a204-67105ace70f8"
+    },
+    {
+      "id": "c80e139e-362c-41a7-8309-02f83e67b795",
+      "name": "Access",
+      "source": "c0be0677-24a8-4906-8c70-c62e9b9183ef",
+      "target": "1efe5e31-a425-4b70-9752-c6a9995a8047"
+    },
+    {
+      "id": "9f76a8e7-4a68-491c-ab88-9cc35eb5035f",
+      "name": "Assignment",
+      "source": "47c9f435-4656-4f48-861a-7c1f1ec7b92b",
+      "target": "15b7bf00-146e-425f-853a-f41b506f4904"
+    },
+    {
+      "id": "bc664971-6d64-4d94-bc26-933fe7b1861e",
+      "name": "Composition",
+      "source": "f5475326-25b5-4d6b-85d2-ea2a643c1b21",
+      "target": "6815e32a-4ca8-4266-82d9-af463c5c8e7d"
+    },
+    {
+      "id": "86267ea7-18c6-45fc-91fb-ef85e9d6e509",
+      "name": "Access",
+      "source": "1e14a4df-859c-4ce1-8d25-cc489899c088",
+      "target": "97b0aee5-65f7-457b-81e3-0bc586c06c9e"
+    },
+    {
+      "id": "1b052ad4-58b1-4012-939c-12f9673c911c",
+      "name": "Composition",
+      "source": "0a3c7599-74ce-44fe-8df0-b9dca1bcd18f",
+      "target": "c74e506d-a886-4e00-a2fa-6388aa83826a"
+    },
+    {
+      "id": "f242951b-469e-4179-9c8c-e1817ecfc15e",
+      "name": "Realization",
+      "source": "f4de20d1-0073-473d-96b9-49b96388abce",
+      "target": "5cf02fc0-eccb-4ac2-b13f-b9691b7d0d14"
+    },
+    {
+      "id": "dfff1358-3f3e-4d77-a4d7-5a42db2a79d7",
+      "name": "Access",
+      "source": "ac78b10f-ff91-4562-a9c3-2c0d082ecc4f",
+      "target": "e7e91012-7bfd-401d-862f-90c0822ce0e2"
+    },
+    {
+      "id": "79c5d1c0-b0be-4c76-8ece-16bde8e3cd8e",
+      "name": "Access",
+      "source": "4f9cdc44-c8f7-4dc6-90c4-d4ac9dae1786",
+      "target": "1def33d3-5e65-4b00-9501-8f8653661169"
+    },
+    {
+      "id": "4cda90ec-5869-452d-bf5a-bd077db31b44",
+      "name": "Flow",
+      "source": "53d9ac19-51d4-46dd-b9d9-6c6c67613e35",
+      "target": "6a108cee-9e76-47e1-bae5-e8c2676286e1"
+    },
+    {
+      "id": "ff117b31-f9fd-448d-a214-7601fbe7f0e5",
+      "name": "Realization",
+      "source": "f4de20d1-0073-473d-96b9-49b96388abce",
+      "target": "bc404a3d-ab2e-416b-b238-6aee6b442951"
+    },
+    {
+      "id": "b9d88767-56d3-4225-92b9-e0e00901dccf",
+      "name": "Realization",
+      "source": "a474af59-4a6d-47ac-858b-944f50621844",
+      "target": "5fef412d-f71c-4953-b318-8f2d68d04b0b"
+    },
+    {
+      "id": "685ad32e-8720-4d53-9b2c-4e56a323c401",
+      "name": "Realization",
+      "source": "c0be0677-24a8-4906-8c70-c62e9b9183ef",
+      "target": "f5475326-25b5-4d6b-85d2-ea2a643c1b21"
+    },
+    {
+      "id": "a0083cb0-4611-42ae-abb3-bd1f9da2a459",
+      "name": "Realization",
+      "source": "5e0ca3ad-8466-474f-a067-f350a9c98053",
+      "target": "dfd53013-09ea-4ea5-802d-2403b465441e"
+    },
+    {
+      "id": "84e784fe-150e-4de2-a9d5-a609db6e02fc",
+      "name": "Assignment",
+      "source": "47c9f435-4656-4f48-861a-7c1f1ec7b92b",
+      "target": "3f43c788-226d-448e-bbcf-799f0141c1cf"
+    },
+    {
+      "id": "7f6fadcd-8d97-44ce-8885-ec6e5290b0ab",
+      "name": "Access",
+      "source": "a474af59-4a6d-47ac-858b-944f50621844",
+      "target": "eb9eaa7b-1163-47f7-a204-67105ace70f8"
+    },
+    {
+      "id": "c2ae2922-1a7f-41e7-bb3c-be200b774013",
+      "name": "Composition",
+      "source": "96314533-b813-4b4a-858a-7caa7e78edfa",
+      "target": "9693759d-971d-40f4-a9d1-604292988f28"
+    },
+    {
+      "id": "f968cd88-86a1-4fd9-871f-475c485b0065",
+      "name": "Composition",
+      "source": "f5475326-25b5-4d6b-85d2-ea2a643c1b21",
+      "target": "e98dfbde-bf74-4877-b7ca-bf49393e75f9"
+    },
+    {
+      "id": "8ee9485a-4b4d-4f41-a17e-f343ae74dab5",
+      "name": "Realization",
+      "source": "50fd214b-abb7-42b4-a0fa-325bc19c6f3b",
+      "target": "48b23124-3e56-441c-85e1-51f940ffd1db"
+    },
+    {
+      "id": "e988bc7a-480c-4e95-92c4-ef7a743131db",
+      "name": "Flow",
+      "source": "8f864148-207e-4992-a191-223d190a3d4c",
+      "target": "45f4e2d0-6e41-4f4c-9d2c-8bf20054e164"
+    },
+    {
+      "id": "e38aad25-58e5-4b4b-9a3c-7eeb0f130389",
+      "name": "Realization",
+      "source": "53d9ac19-51d4-46dd-b9d9-6c6c67613e35",
+      "target": "dfd53013-09ea-4ea5-802d-2403b465441e"
+    },
+    {
+      "id": "93bba506-db1d-439c-ae65-ede01d5313a5",
+      "name": "Triggering",
+      "source": "5cf02fc0-eccb-4ac2-b13f-b9691b7d0d14",
+      "target": "84405330-01d5-4d8a-bef2-7366263e3309"
+    },
+    {
+      "id": "fb403f23-6c03-4e9e-b8ae-8f0f41dd31a3",
+      "name": "Access",
+      "source": "91634cce-5fd1-430c-abbf-ad8f44e650a5",
+      "target": "ca2f0942-8e2f-4587-8e12-1c34e089b2e5"
+    },
+    {
+      "id": "4480a64f-b844-4333-8bfc-3737c8765051",
+      "name": "Access",
+      "source": "c0be0677-24a8-4906-8c70-c62e9b9183ef",
+      "target": "f79d020e-66db-4fb0-a351-17862e07fa18"
+    },
+    {
+      "id": "8a315daa-5b3d-482b-b59f-da6021918a86",
+      "name": "Association",
+      "source": "59857103-12be-48f1-8724-9ec85cc54def",
+      "target": "73c4c4a0-8fd4-4822-8ce6-6750511de6c3"
+    },
+    {
+      "id": "8dc4e388-a042-4d05-b089-733469862c00",
+      "name": "Realization",
+      "source": "5e0ca3ad-8466-474f-a067-f350a9c98053",
+      "target": "5fef412d-f71c-4953-b318-8f2d68d04b0b"
+    },
+    {
+      "id": "fcbb9228-b69d-45bf-bf44-1445229c9fd6",
+      "name": "Composition",
+      "source": "f5475326-25b5-4d6b-85d2-ea2a643c1b21",
+      "target": "bd5d7ec6-ec05-4036-90d9-4e9bc85ab5f3"
+    },
+    {
+      "id": "4c126627-7f27-4bae-8ecd-88dabc528057",
+      "name": "Realization",
+      "source": "5e0ca3ad-8466-474f-a067-f350a9c98053",
+      "target": "78117bf3-5c60-437a-994c-288e9f3fda7a"
+    },
+    {
+      "id": "04a406ab-96d2-4769-82fe-85c9743315b1",
+      "name": "Access",
+      "source": "5e0ca3ad-8466-474f-a067-f350a9c98053",
+      "target": "b4473d85-72aa-4481-9812-705596596453"
+    },
+    {
+      "id": "9418b23f-7a3f-46e8-a079-c20a3ba469d0",
+      "name": "Flow",
+      "source": "15b7bf00-146e-425f-853a-f41b506f4904",
+      "target": "5cf02fc0-eccb-4ac2-b13f-b9691b7d0d14"
+    },
+    {
+      "id": "07e8676c-b8a9-4928-b50a-72244680b435",
+      "name": "Triggering",
+      "source": "50fd214b-abb7-42b4-a0fa-325bc19c6f3b",
+      "target": "8f864148-207e-4992-a191-223d190a3d4c"
+    },
+    {
+      "id": "14330f42-ebcc-438d-b582-e95e89b5d917",
+      "name": "Realization",
+      "source": "a474af59-4a6d-47ac-858b-944f50621844",
+      "target": "fc35922b-f7d7-4f21-9ca9-0d8c95b48d7f"
+    },
+    {
+      "id": "5677ed5e-3aa6-411b-9042-c98e55a7cbbe",
+      "name": "Access",
+      "source": "c0be0677-24a8-4906-8c70-c62e9b9183ef",
+      "target": "68b3009c-41c3-4438-9003-188504a6d992"
+    },
+    {
+      "id": "c09a3234-40af-42f4-9c83-fc04ea08678c",
+      "name": "Realization",
+      "source": "bb9e4a0b-2691-4aad-b20e-893e289bf44e",
+      "target": "89e907f4-a1e5-456b-95a2-8ce80d2bd808"
+    },
+    {
+      "id": "5d04baf3-3180-4534-8ace-39341488a909",
+      "name": "Realization",
+      "source": "4cc24c97-cb8b-4863-9444-7e15636c5cc8",
+      "target": "7d5c6221-f0ca-4879-b840-3da2f9f7b25d"
+    },
+    {
+      "id": "6c14f23a-395a-4938-9d12-5deeede4a025",
+      "name": "Realization",
+      "source": "5e0ca3ad-8466-474f-a067-f350a9c98053",
+      "target": "fb04a534-d72d-4f46-8c08-58ac4acdc390"
+    },
+    {
+      "id": "7d0d8f18-a468-4104-960e-ae1fdb9c861f",
+      "name": "Flow",
+      "source": "949b4e0f-27f6-4495-a668-31577041aa49",
+      "target": "50fd214b-abb7-42b4-a0fa-325bc19c6f3b"
+    },
+    {
+      "id": "53338a55-7a21-4f83-9817-2bee49b930e6",
+      "name": "Realization",
+      "source": "5e0ca3ad-8466-474f-a067-f350a9c98053",
+      "target": "48b23124-3e56-441c-85e1-51f940ffd1db"
+    },
+    {
+      "id": "fc0e01ed-651b-4f5f-bbf0-c2462b38ea6b",
+      "name": "Serving",
+      "source": "84405330-01d5-4d8a-bef2-7366263e3309",
+      "target": "e7fc4f60-1ae9-41b8-a44b-30f7032bc811"
+    },
+    {
+      "id": "3f2abbab-4a8c-41be-ad0c-4503f4b7c817",
+      "name": "Access",
+      "source": "c0be0677-24a8-4906-8c70-c62e9b9183ef",
+      "target": "1b2371b0-446e-46ac-a1b0-508cc082afe6"
+    },
+    {
+      "id": "9ffbf441-f3e9-4ff6-9577-e9518ea5da82",
+      "name": "Realization",
+      "source": "9b9a8e64-7e6e-495a-a666-b6480aa6b283",
+      "target": "b29d1231-123e-4914-a851-2b5de80de74b"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "714e3e26-5125-454c-bc14-58b30a9a250e",
+      "child": "bb9e4a0b-2691-4aad-b20e-893e289bf44e",
+      "parent": "50fd214b-abb7-42b4-a0fa-325bc19c6f3b"
+    },
+    {
+      "id": "ff6869ce-4405-49af-b9fd-b61cb6c59e19",
+      "child": "537ee0a2-16a1-4af7-be4c-4b5866bffad3",
+      "parent": "50fd214b-abb7-42b4-a0fa-325bc19c6f3b"
+    },
+    {
+      "id": "a68836d5-8f6c-4ff4-9bb9-42a62af90d0f",
+      "child": "53d9ac19-51d4-46dd-b9d9-6c6c67613e35",
+      "parent": "537ee0a2-16a1-4af7-be4c-4b5866bffad3"
+    },
+    {
+      "id": "42c86b08-2435-456e-8280-c8d97fa4efa6",
+      "child": "4cc24c97-cb8b-4863-9444-7e15636c5cc8",
+      "parent": "f681040a-5299-4773-951a-8ccf48d4a18a"
+    },
+    {
+      "id": "a7a6632d-46d3-4d6d-a288-67a1da481d1c",
+      "child": "949b4e0f-27f6-4495-a668-31577041aa49",
+      "parent": "53d9ac19-51d4-46dd-b9d9-6c6c67613e35"
+    },
+    {
+      "id": "293f8cce-5172-41a1-9182-643eadc8f8ec",
+      "child": "a474af59-4a6d-47ac-858b-944f50621844",
+      "parent": "50fd214b-abb7-42b4-a0fa-325bc19c6f3b"
+    }
+  ]
+}

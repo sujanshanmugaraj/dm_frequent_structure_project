@@ -1,0 +1,72 @@
+{
+  "model_id": "ea_id-6f4836dec251418693177ccd3022d194",
+  "classes": [
+    {
+      "id": "id-d1dfe42ee1bd4433bb1b02b35ec1b2a5",
+      "name": "Product A"
+    },
+    {
+      "id": "id-83ade5e1ecbc41d9a94e87aa1ff60c4d",
+      "name": "Product B"
+    },
+    {
+      "id": "id-96657fcab3c74a1f8fc7bf842d159ac1",
+      "name": "Product C"
+    },
+    {
+      "id": "id-51eb25ade8af4bc1b1a6611c1cabbd3a",
+      "name": "Product D"
+    },
+    {
+      "id": "id-12dd51ea442c408a8debd067431a4e5c",
+      "name": "Product E"
+    },
+    {
+      "id": "id-e38c7b6ee18a4d35a5771b9c75b468de",
+      "name": "Product F"
+    },
+    {
+      "id": "id-584a6d714feb4ef0b4d9589f9e7f37c5",
+      "name": "Business Area a"
+    },
+    {
+      "id": "id-c69b36b9e10f4577912088803a1b035f",
+      "name": "Business Area b"
+    },
+    {
+      "id": "id-6115a875fcbb4c30a46ac86882e17221",
+      "name": "Bsuiness Area c"
+    },
+    {
+      "id": "id-b25559f4ab564f088b12ffa10e064fae",
+      "name": "Business Area d"
+    },
+    {
+      "id": "id-c197f4595d6e4f5c8618a0f2c7b39bcf",
+      "name": "Market 1"
+    },
+    {
+      "id": "id-2e14cf214cff46b9918e3015bc40899b",
+      "name": "Market 2"
+    },
+    {
+      "id": "id-a8045808d73743fba0fbd911a37b834f",
+      "name": "Market 3"
+    }
+  ],
+  "associations": [
+    {
+      "id": "id-80a324fa2baf44549a18a543629b4f9a",
+      "name": "Serving",
+      "source": "id-584a6d714feb4ef0b4d9589f9e7f37c5",
+      "target": "id-c197f4595d6e4f5c8618a0f2c7b39bcf"
+    },
+    {
+      "id": "id-484f632dc15c46698d1139902b932438",
+      "name": "Serving",
+      "source": "id-c69b36b9e10f4577912088803a1b035f",
+      "target": "id-c197f4595d6e4f5c8618a0f2c7b39bcf"
+    }
+  ],
+  "generalizations": []
+}

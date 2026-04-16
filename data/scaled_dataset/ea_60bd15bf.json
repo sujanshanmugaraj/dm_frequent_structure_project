@@ -1,0 +1,148 @@
+{
+  "model_id": "ea_60bd15bf",
+  "classes": [
+    {
+      "id": "208c7762",
+      "name": "VetContext1.TestWinForms1.exe"
+    },
+    {
+      "id": "7a213639",
+      "name": "VetContextHelper.dll"
+    },
+    {
+      "id": "899c17c6",
+      "name": "VetContext1.Helpers"
+    },
+    {
+      "id": "23804f16",
+      "name": "VetContext1.TestWinForms1.MainForm1"
+    },
+    {
+      "id": "bf6ec06a",
+      "name": "VetContext1.TestWinForms1.NewPatientForm"
+    },
+    {
+      "id": "3026ff95",
+      "name": "VetContext1.TestWinForms1.Program"
+    },
+    {
+      "id": "619c352e",
+      "name": "System.Data.Entity.Utilities.ByteExtensions"
+    },
+    {
+      "id": "cb4c73fc",
+      "name": "EntityFramework.dll"
+    },
+    {
+      "id": "cd247a08",
+      "name": "mscorlib.dll"
+    },
+    {
+      "id": "c6109bf3",
+      "name": "EntityFramework.dll"
+    },
+    {
+      "id": "6bb4e7ef",
+      "name": "mscorlib.dll"
+    },
+    {
+      "id": "bf5a75bb",
+      "name": "VetContext1.TestWinForms1.exe"
+    },
+    {
+      "id": "6a431902",
+      "name": "VetContextHelper.dll"
+    },
+    {
+      "id": "9c88897c",
+      "name": "System.Data.dll"
+    }
+  ],
+  "associations": [
+    {
+      "id": "6db01ebf",
+      "name": "Serving",
+      "source": "619c352e",
+      "target": "cb4c73fc"
+    },
+    {
+      "id": "5c0b4cad",
+      "name": "Serving",
+      "source": "619c352e",
+      "target": "bf6ec06a"
+    },
+    {
+      "id": "2a3f207f",
+      "name": "Serving",
+      "source": "23804f16",
+      "target": "208c7762"
+    },
+    {
+      "id": "67712dd2",
+      "name": "Serving",
+      "source": "3026ff95",
+      "target": "208c7762"
+    },
+    {
+      "id": "f2c54739",
+      "name": "Serving",
+      "source": "bf6ec06a",
+      "target": "208c7762"
+    },
+    {
+      "id": "55349e38",
+      "name": "Serving",
+      "source": "899c17c6",
+      "target": "7a213639"
+    },
+    {
+      "id": "283c5f09",
+      "name": "Serving",
+      "source": "cb4c73fc",
+      "target": "208c7762"
+    },
+    {
+      "id": "b8850043",
+      "name": "Serving",
+      "source": "7a213639",
+      "target": "208c7762"
+    },
+    {
+      "id": "ed158ea0",
+      "name": "Serving",
+      "source": "cd247a08",
+      "target": "cb4c73fc"
+    },
+    {
+      "id": "461df286",
+      "name": "Realization",
+      "source": "c6109bf3",
+      "target": "cb4c73fc"
+    },
+    {
+      "id": "34ee475a",
+      "name": "Realization",
+      "source": "6bb4e7ef",
+      "target": "cd247a08"
+    },
+    {
+      "id": "ad353354",
+      "name": "Realization",
+      "source": "bf5a75bb",
+      "target": "208c7762"
+    },
+    {
+      "id": "496136cb",
+      "name": "Realization",
+      "source": "6a431902",
+      "target": "7a213639"
+    },
+    {
+      "id": "1a928853",
+      "name": "Realization",
+      "source": "9c88897c",
+      "target": "619c352e"
+    }
+  ],
+  "generalizations": []
+}

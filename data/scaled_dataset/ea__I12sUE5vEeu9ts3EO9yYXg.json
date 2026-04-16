@@ -1,0 +1,174 @@
+{
+  "model_id": "ea__I12sUE5vEeu9ts3EO9yYXg",
+  "classes": [
+    {
+      "id": "_Jd330DCdEDmlC-d5E76qgg",
+      "name": "Radiation Monitoring System (RMS)"
+    },
+    {
+      "id": "_B8Z1ADCeEDmlC-d5E76qgg",
+      "name": "Hardware"
+    },
+    {
+      "id": "_Dc3iMDCeEDmlC-d5E76qgg",
+      "name": "Software"
+    },
+    {
+      "id": "_GiyKQDCeEDmlC-d5E76qgg",
+      "name": "RMS subsystems"
+    },
+    {
+      "id": "_2YcCkDCdEDmlC-d5E76qgg",
+      "name": "PRMS"
+    },
+    {
+      "id": "_3UvSwDCdEDmlC-d5E76qgg",
+      "name": "ISRMS"
+    },
+    {
+      "id": "_4Ei_EDCdEDmlC-d5E76qgg",
+      "name": "CMS"
+    },
+    {
+      "id": "_45PycDCdEDmlC-d5E76qgg",
+      "name": "PEMS"
+    },
+    {
+      "id": "_-UUUADCdEDmlC-d5E76qgg",
+      "name": "UL SHC"
+    },
+    {
+      "id": "_3yUmQDemEDmBXc85b1rOaA",
+      "name": "External stakeholder"
+    },
+    {
+      "id": "_SdbW8DenEDmBXc85b1rOaA",
+      "name": "Requirement \u2116 X"
+    },
+    {
+      "id": "_3yqIADenEDmBXc85b1rOaA",
+      "name": "Requirements manager"
+    },
+    {
+      "id": "_GiNFoDeoEDmBXc85b1rOaA",
+      "name": "\"Sieve\" process"
+    },
+    {
+      "id": "_U7vzgDenEDmBXc85b1rOaA",
+      "name": "Identification"
+    },
+    {
+      "id": "_shtYMDenEDmBXc85b1rOaA",
+      "name": "Analysis"
+    },
+    {
+      "id": "_txPGYDenEDmBXc85b1rOaA",
+      "name": "Assignment of \"belonging tags\""
+    }
+  ],
+  "associations": [
+    {
+      "id": "_6sTrgDCdEDmlC-d5E76qgg",
+      "name": "Composition",
+      "source": "_Jd330DCdEDmlC-d5E76qgg",
+      "target": "_2YcCkDCdEDmlC-d5E76qgg"
+    },
+    {
+      "id": "_7EFSUDCdEDmlC-d5E76qgg",
+      "name": "Composition",
+      "source": "_Jd330DCdEDmlC-d5E76qgg",
+      "target": "_3UvSwDCdEDmlC-d5E76qgg"
+    },
+    {
+      "id": "_7cNecDCdEDmlC-d5E76qgg",
+      "name": "Composition",
+      "source": "_Jd330DCdEDmlC-d5E76qgg",
+      "target": "_4Ei_EDCdEDmlC-d5E76qgg"
+    },
+    {
+      "id": "_74P6MDCdEDmlC-d5E76qgg",
+      "name": "Composition",
+      "source": "_Jd330DCdEDmlC-d5E76qgg",
+      "target": "_45PycDCdEDmlC-d5E76qgg"
+    },
+    {
+      "id": "_AZlXYDCeEDmlC-d5E76qgg",
+      "name": "Composition",
+      "source": "_Jd330DCdEDmlC-d5E76qgg",
+      "target": "_-UUUADCdEDmlC-d5E76qgg"
+    },
+    {
+      "id": "_MWFloDCeEDmlC-d5E76qgg",
+      "name": "Composition",
+      "source": "_GiyKQDCeEDmlC-d5E76qgg",
+      "target": "_B8Z1ADCeEDmlC-d5E76qgg"
+    },
+    {
+      "id": "_MuTRUDCeEDmlC-d5E76qgg",
+      "name": "Composition",
+      "source": "_GiyKQDCeEDmlC-d5E76qgg",
+      "target": "_Dc3iMDCeEDmlC-d5E76qgg"
+    },
+    {
+      "id": "_NWqR0DCeEDmlC-d5E76qgg",
+      "name": "Composition",
+      "source": "_B8Z1ADCeEDmlC-d5E76qgg",
+      "target": "_Dc3iMDCeEDmlC-d5E76qgg"
+    },
+    {
+      "id": "_UGpXgDenEDmBXc85b1rOaA",
+      "name": "Association",
+      "source": "_3yUmQDemEDmBXc85b1rOaA",
+      "target": "_SdbW8DenEDmBXc85b1rOaA"
+    },
+    {
+      "id": "_WUOCUDenEDmBXc85b1rOaA",
+      "name": "Association",
+      "source": "_SdbW8DenEDmBXc85b1rOaA",
+      "target": "_U7vzgDenEDmBXc85b1rOaA"
+    },
+    {
+      "id": "_29jsADenEDmBXc85b1rOaA",
+      "name": "Triggering",
+      "source": "_U7vzgDenEDmBXc85b1rOaA",
+      "target": "_shtYMDenEDmBXc85b1rOaA"
+    },
+    {
+      "id": "_3VUEsDenEDmBXc85b1rOaA",
+      "name": "Triggering",
+      "source": "_shtYMDenEDmBXc85b1rOaA",
+      "target": "_txPGYDenEDmBXc85b1rOaA"
+    },
+    {
+      "id": "_59aIUDenEDmBXc85b1rOaA",
+      "name": "Association",
+      "source": "_U7vzgDenEDmBXc85b1rOaA",
+      "target": "_3yqIADenEDmBXc85b1rOaA"
+    },
+    {
+      "id": "_6U5bQDenEDmBXc85b1rOaA",
+      "name": "Association",
+      "source": "_3yqIADenEDmBXc85b1rOaA",
+      "target": "_shtYMDenEDmBXc85b1rOaA"
+    },
+    {
+      "id": "_6r60IDenEDmBXc85b1rOaA",
+      "name": "Association",
+      "source": "_3yqIADenEDmBXc85b1rOaA",
+      "target": "_txPGYDenEDmBXc85b1rOaA"
+    },
+    {
+      "id": "_6FjiQDeoEDmBXc85b1rOaA",
+      "name": "Association",
+      "source": "_SdbW8DenEDmBXc85b1rOaA",
+      "target": "_2YcCkDCdEDmlC-d5E76qgg"
+    },
+    {
+      "id": "_668SIDeoEDmBXc85b1rOaA",
+      "name": "Association",
+      "source": "_SdbW8DenEDmBXc85b1rOaA",
+      "target": "_B8Z1ADCeEDmlC-d5E76qgg"
+    }
+  ],
+  "generalizations": []
+}

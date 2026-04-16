@@ -1,0 +1,396 @@
+{
+  "model_id": "ea_8fd1f70c",
+  "classes": [
+    {
+      "id": "5375d082",
+      "name": "Create SQL Database Schema & Databases"
+    },
+    {
+      "id": "10990403",
+      "name": "ModelMate XSD Schema"
+    },
+    {
+      "id": "63322e58",
+      "name": "ModelMate SQL Server Repository"
+    },
+    {
+      "id": "02e6c3a7",
+      "name": "xsd2db.exe"
+    },
+    {
+      "id": "cc75ec48",
+      "name": "Visual Studio 2015"
+    },
+    {
+      "id": "7fe46cfb",
+      "name": "Database First: Create Code Classes"
+    },
+    {
+      "id": "93f6148f",
+      "name": "ModelMateModel DAL"
+    },
+    {
+      "id": "c1e79a62",
+      "name": "ModelMateModel C# Classes"
+    },
+    {
+      "id": "feb6b557",
+      "name": "ModelMateLib C# Classes"
+    },
+    {
+      "id": "13115aba",
+      "name": "ModelMateLib"
+    },
+    {
+      "id": "9191c80b",
+      "name": "ModelMate API"
+    },
+    {
+      "id": "cd916a9f",
+      "name": "ModelMate API Testing"
+    },
+    {
+      "id": "a622afcd",
+      "name": "ModelMate Test Console Application"
+    },
+    {
+      "id": "71250942",
+      "name": "ModelMate Test Program.cs"
+    },
+    {
+      "id": "2279239e",
+      "name": "ModelMate Test Console Application"
+    },
+    {
+      "id": "a0813460",
+      "name": "SQL Server Management Studio"
+    },
+    {
+      "id": "3d44b6b9",
+      "name": "Database Engine"
+    },
+    {
+      "id": "e257ab38",
+      "name": "Low Level Entity Management"
+    },
+    {
+      "id": "a49117ac",
+      "name": "High Level Entity Management"
+    },
+    {
+      "id": "3ddf85b3",
+      "name": "Edit-Build-Debug"
+    },
+    {
+      "id": "64924c8e",
+      "name": "Editing"
+    },
+    {
+      "id": "4d89fb5a",
+      "name": "Debugging"
+    },
+    {
+      "id": "7033d10c",
+      "name": "SQL Server"
+    },
+    {
+      "id": "e4ff63f3",
+      "name": "Database Query & Management"
+    },
+    {
+      "id": "6cd44e83",
+      "name": "PowerApps"
+    },
+    {
+      "id": "cfefdbca",
+      "name": "ModelMate HoloLens"
+    },
+    {
+      "id": "6800f5fc",
+      "name": "ModelMate REST API (OData)"
+    },
+    {
+      "id": "ff2b4d0f",
+      "name": "ModelMate PowerShell Cmdlets"
+    },
+    {
+      "id": "5765cd62",
+      "name": "Set-ModelMatePath"
+    },
+    {
+      "id": "dc32d19a",
+      "name": "Read-ModelMateObject"
+    },
+    {
+      "id": "fafaa7d7",
+      "name": "Get-ModelMateObject"
+    },
+    {
+      "id": "776c8ada",
+      "name": "Rename-ModelMateObject"
+    },
+    {
+      "id": "8c3a8118",
+      "name": "ArchiMate EFF File"
+    },
+    {
+      "id": "a91e66b3",
+      "name": "ModelMate Object"
+    },
+    {
+      "id": "8b2867a6",
+      "name": "ModelMate Repo"
+    },
+    {
+      "id": "32af1011",
+      "name": "ModelMate Path"
+    },
+    {
+      "id": "7d0dc1df",
+      "name": "Write-ModelMateObject"
+    },
+    {
+      "id": "2d844033",
+      "name": "New-ModelMateObject"
+    },
+    {
+      "id": "fb2a6e02",
+      "name": "Add-ModelMateObject"
+    },
+    {
+      "id": "8cb450f2",
+      "name": "Remove-ModelMateObject"
+    },
+    {
+      "id": "bdfb2850",
+      "name": "Copy-ModelMateObject"
+    },
+    {
+      "id": "c15de8c4",
+      "name": "Find-ModelMateObject"
+    },
+    {
+      "id": "c79a48c3",
+      "name": "Join-ModelMateObject"
+    },
+    {
+      "id": "ce6ca546",
+      "name": "Lock-ModelMateObject"
+    },
+    {
+      "id": "018e0899",
+      "name": "Unlock-ModelMateObject"
+    },
+    {
+      "id": "965b9ef8",
+      "name": "Open-ModelMateRepo"
+    },
+    {
+      "id": "e592bec0",
+      "name": "Close-ModelMateRepo"
+    },
+    {
+      "id": "b457e346",
+      "name": "Start-ModelMateProcess"
+    },
+    {
+      "id": "614dd760",
+      "name": "Format-ModelMateObject"
+    }
+  ],
+  "associations": [
+    {
+      "id": "a6c04c98",
+      "name": "Access",
+      "source": "5375d082",
+      "target": "10990403"
+    },
+    {
+      "id": "813ea02e",
+      "name": "Access",
+      "source": "3d44b6b9",
+      "target": "63322e58"
+    },
+    {
+      "id": "ac8af67c",
+      "name": "Serving",
+      "source": "02e6c3a7",
+      "target": "5375d082"
+    },
+    {
+      "id": "a9f997e7",
+      "name": "Serving",
+      "source": "cc75ec48",
+      "target": "7fe46cfb"
+    },
+    {
+      "id": "327eb59b",
+      "name": "Association",
+      "source": "c1e79a62",
+      "target": "93f6148f"
+    },
+    {
+      "id": "dc66fec4",
+      "name": "Access",
+      "source": "7fe46cfb",
+      "target": "c1e79a62"
+    },
+    {
+      "id": "2be9ce19",
+      "name": "Serving",
+      "source": "93f6148f",
+      "target": "e257ab38"
+    },
+    {
+      "id": "02f8b185",
+      "name": "Serving",
+      "source": "13115aba",
+      "target": "a49117ac"
+    },
+    {
+      "id": "604399ca",
+      "name": "Association",
+      "source": "feb6b557",
+      "target": "13115aba"
+    },
+    {
+      "id": "6eb15a5c",
+      "name": "Serving",
+      "source": "93f6148f",
+      "target": "13115aba"
+    },
+    {
+      "id": "ed74789e",
+      "name": "Association",
+      "source": "71250942",
+      "target": "a622afcd"
+    },
+    {
+      "id": "704d9f10",
+      "name": "Serving",
+      "source": "a622afcd",
+      "target": "cd916a9f"
+    },
+    {
+      "id": "9be70816",
+      "name": "Serving",
+      "source": "9191c80b",
+      "target": "a622afcd"
+    },
+    {
+      "id": "18940b5b",
+      "name": "Serving",
+      "source": "cd916a9f",
+      "target": "2279239e"
+    },
+    {
+      "id": "12521c31",
+      "name": "Serving",
+      "source": "3d44b6b9",
+      "target": "5375d082"
+    },
+    {
+      "id": "d81dd9aa",
+      "name": "Serving",
+      "source": "3d44b6b9",
+      "target": "7fe46cfb"
+    },
+    {
+      "id": "94b7a791",
+      "name": "Serving",
+      "source": "3d44b6b9",
+      "target": "93f6148f"
+    },
+    {
+      "id": "eccdfefd",
+      "name": "Serving",
+      "source": "e257ab38",
+      "target": "9191c80b"
+    },
+    {
+      "id": "886707fb",
+      "name": "Serving",
+      "source": "a49117ac",
+      "target": "9191c80b"
+    },
+    {
+      "id": "547f1e03",
+      "name": "Serving",
+      "source": "cc75ec48",
+      "target": "3ddf85b3"
+    },
+    {
+      "id": "6a58d12a",
+      "name": "Access",
+      "source": "3ddf85b3",
+      "target": "c1e79a62"
+    },
+    {
+      "id": "3e0e64e4",
+      "name": "Access",
+      "source": "3ddf85b3",
+      "target": "feb6b557"
+    },
+    {
+      "id": "8f9d62fe",
+      "name": "Access",
+      "source": "3ddf85b3",
+      "target": "71250942"
+    },
+    {
+      "id": "bea3b5cb",
+      "name": "Serving",
+      "source": "3ddf85b3",
+      "target": "64924c8e"
+    },
+    {
+      "id": "f93a5f92",
+      "name": "Serving",
+      "source": "3ddf85b3",
+      "target": "4d89fb5a"
+    },
+    {
+      "id": "172f24d5",
+      "name": "Serving",
+      "source": "7033d10c",
+      "target": "3d44b6b9"
+    },
+    {
+      "id": "332e92eb",
+      "name": "Serving",
+      "source": "3d44b6b9",
+      "target": "a0813460"
+    },
+    {
+      "id": "1f7e95bd",
+      "name": "Serving",
+      "source": "a0813460",
+      "target": "e4ff63f3"
+    },
+    {
+      "id": "307d3a01",
+      "name": "Serving",
+      "source": "3d44b6b9",
+      "target": "6cd44e83"
+    },
+    {
+      "id": "3f67ed50",
+      "name": "Serving",
+      "source": "9191c80b",
+      "target": "cfefdbca"
+    },
+    {
+      "id": "62cbc2d7",
+      "name": "Serving",
+      "source": "9191c80b",
+      "target": "6800f5fc"
+    },
+    {
+      "id": "06296065",
+      "name": "Serving",
+      "source": "9191c80b",
+      "target": "ff2b4d0f"
+    }
+  ],
+  "generalizations": []
+}

@@ -1,0 +1,223 @@
+{
+  "model_id": "onto_bank-account2013",
+  "classes": [
+    {
+      "id": "MH9APOGFS_j2pNyN",
+      "name": "Unnamed"
+    },
+    {
+      "id": "MH9APOGFS_j2pNyP",
+      "name": "Unnamed"
+    },
+    {
+      "id": "2H9APOGFS_j2pNyR",
+      "name": "Unnamed"
+    },
+    {
+      "id": "2H9APOGFS_j2pNyT",
+      "name": "Unnamed"
+    },
+    {
+      "id": "2H9APOGFS_j2pNyU",
+      "name": "Unnamed"
+    },
+    {
+      "id": "2H9APOGFS_j2pNyV",
+      "name": "Unnamed"
+    },
+    {
+      "id": "2H9APOGFS_j2pNyW",
+      "name": "Unnamed"
+    },
+    {
+      "id": "1H9APOGFS_j2pNyY",
+      "name": "Unnamed"
+    },
+    {
+      "id": "1H9APOGFS_j2pNyZ",
+      "name": "Unnamed"
+    },
+    {
+      "id": "1H9APOGFS_j2pNya",
+      "name": "Unnamed"
+    },
+    {
+      "id": "1H9APOGFS_j2pNyc",
+      "name": "Unnamed"
+    },
+    {
+      "id": "1H9APOGFS_j2pNyd",
+      "name": "Unnamed"
+    },
+    {
+      "id": "1H9APOGFS_j2pNye",
+      "name": "Unnamed"
+    },
+    {
+      "id": "1H9APOGFS_j2pNyg",
+      "name": "Unnamed"
+    },
+    {
+      "id": "1H9APOGFS_j2pNyh",
+      "name": "Unnamed"
+    },
+    {
+      "id": "1H9APOGFS_j2pNyi",
+      "name": "Unnamed"
+    },
+    {
+      "id": "1H9APOGFS_j2pNyj",
+      "name": "Unnamed"
+    },
+    {
+      "id": "1H9APOGFS_j2pNyk",
+      "name": "Unnamed"
+    }
+  ],
+  "associations": [
+    {
+      "id": "XH9APOGFS_j2pNys",
+      "name": "realiza",
+      "source": "1H9APOGFS_j2pNyk",
+      "target": "1H9APOGFS_j2pNyj"
+    },
+    {
+      "id": "XH9APOGFS_j2pNy2",
+      "name": "realiza",
+      "source": "1H9APOGFS_j2pNyd",
+      "target": "1H9APOGFS_j2pNyi"
+    },
+    {
+      "id": "XH9APOGFS_j2pNy8",
+      "name": "emite",
+      "source": "1H9APOGFS_j2pNye",
+      "target": "1H9APOGFS_j2pNya"
+    },
+    {
+      "id": "XH9APOGFS_j2pNzB",
+      "name": "realiza",
+      "source": "1H9APOGFS_j2pNya",
+      "target": "1H9APOGFS_j2pNyZ"
+    },
+    {
+      "id": "Un9APOGFS_j2pNzG",
+      "name": "emite",
+      "source": "1H9APOGFS_j2pNye",
+      "target": "1H9APOGFS_j2pNyZ"
+    },
+    {
+      "id": "Un9APOGFS_j2pNzO",
+      "name": "transfere+de",
+      "source": "2H9APOGFS_j2pNyV",
+      "target": "1H9APOGFS_j2pNyk"
+    },
+    {
+      "id": "Un9APOGFS_j2pNzT",
+      "name": "saca+de",
+      "source": "2H9APOGFS_j2pNyV",
+      "target": "1H9APOGFS_j2pNyg"
+    },
+    {
+      "id": "Un9APOGFS_j2pNzZ",
+      "name": "deposita+em",
+      "source": "2H9APOGFS_j2pNyU",
+      "target": "2H9APOGFS_j2pNyW"
+    },
+    {
+      "id": "Un9APOGFS_j2pNze",
+      "name": "transfere+para",
+      "source": "2H9APOGFS_j2pNyU",
+      "target": "1H9APOGFS_j2pNyk"
+    },
+    {
+      "id": "Un9APOGFS_j2pNzm",
+      "name": "possui",
+      "source": "MH9APOGFS_j2pNyP",
+      "target": "1H9APOGFS_j2pNyd"
+    },
+    {
+      "id": "Wn9APOGFS_j2pNzs",
+      "name": "solicita",
+      "source": "MH9APOGFS_j2pNyN",
+      "target": "1H9APOGFS_j2pNya"
+    },
+    {
+      "id": "Wn9APOGFS_j2pNzx",
+      "name": "recebe",
+      "source": "MH9APOGFS_j2pNyN",
+      "target": "1H9APOGFS_j2pNye"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "XH9APOGFS_j2pNyr",
+      "parent": "1H9APOGFS_j2pNya",
+      "child": "1H9APOGFS_j2pNyk"
+    },
+    {
+      "id": "XH9APOGFS_j2pNyy",
+      "parent": "1H9APOGFS_j2pNyg",
+      "child": "1H9APOGFS_j2pNyj"
+    },
+    {
+      "id": "XH9APOGFS_j2pNyz",
+      "parent": "1H9APOGFS_j2pNyg",
+      "child": "1H9APOGFS_j2pNyi"
+    },
+    {
+      "id": "XH9APOGFS_j2pNy0",
+      "parent": "1H9APOGFS_j2pNyg",
+      "child": "1H9APOGFS_j2pNyh"
+    },
+    {
+      "id": "XH9APOGFS_j2pNy1",
+      "parent": "1H9APOGFS_j2pNya",
+      "child": "1H9APOGFS_j2pNyg"
+    },
+    {
+      "id": "XH9APOGFS_j2pNy7",
+      "parent": "1H9APOGFS_j2pNyc",
+      "child": "1H9APOGFS_j2pNyd"
+    },
+    {
+      "id": "Un9APOGFS_j2pNzL",
+      "parent": "1H9APOGFS_j2pNyY",
+      "child": "1H9APOGFS_j2pNyZ"
+    },
+    {
+      "id": "Un9APOGFS_j2pNzM",
+      "parent": "1H9APOGFS_j2pNyd",
+      "child": "1H9APOGFS_j2pNyY"
+    },
+    {
+      "id": "Un9APOGFS_j2pNzN",
+      "parent": "1H9APOGFS_j2pNya",
+      "child": "2H9APOGFS_j2pNyW"
+    },
+    {
+      "id": "Un9APOGFS_j2pNzY",
+      "parent": "MH9APOGFS_j2pNyP",
+      "child": "2H9APOGFS_j2pNyV"
+    },
+    {
+      "id": "Un9APOGFS_j2pNzj",
+      "parent": "MH9APOGFS_j2pNyP",
+      "child": "2H9APOGFS_j2pNyU"
+    },
+    {
+      "id": "Un9APOGFS_j2pNzk",
+      "parent": "MH9APOGFS_j2pNyP",
+      "child": "2H9APOGFS_j2pNyT"
+    },
+    {
+      "id": "Un9APOGFS_j2pNzl",
+      "parent": "MH9APOGFS_j2pNyP",
+      "child": "2H9APOGFS_j2pNyR"
+    },
+    {
+      "id": "Wn9APOGFS_j2pNz2",
+      "parent": "1H9APOGFS_j2pNyc",
+      "child": "MH9APOGFS_j2pNyN"
+    }
+  ]
+}

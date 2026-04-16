@@ -1,0 +1,330 @@
+{
+  "model_id": "ea_0dc4bc77",
+  "classes": [
+    {
+      "id": "9c4f6114",
+      "name": "user"
+    },
+    {
+      "id": "f82c2338",
+      "name": "Docker Engine"
+    },
+    {
+      "id": "8b99f9ad",
+      "name": "Swarm worker"
+    },
+    {
+      "id": "aa5c1756",
+      "name": "Swarm manager"
+    },
+    {
+      "id": "3c3e0ec8",
+      "name": "go-demo-db"
+    },
+    {
+      "id": "d34e395a",
+      "name": "go-demo"
+    },
+    {
+      "id": "8ec8b15c",
+      "name": "proxy"
+    },
+    {
+      "id": "e00657d7",
+      "name": "Consul"
+    },
+    {
+      "id": "6e19fc1e",
+      "name": "go-demo v1.0"
+    },
+    {
+      "id": "9af5e9bb",
+      "name": "go-demo 1.1"
+    },
+    {
+      "id": "b4a67d5f",
+      "name": "load balancer"
+    },
+    {
+      "id": "5419f061",
+      "name": "service registry"
+    },
+    {
+      "id": "f7ebac08",
+      "name": "Consul"
+    },
+    {
+      "id": "d208dd2f",
+      "name": "Registry"
+    },
+    {
+      "id": "cef4175f",
+      "name": "Host volume"
+    },
+    {
+      "id": "6496bcd6",
+      "name": "unit"
+    },
+    {
+      "id": "f5365ca8",
+      "name": "staging"
+    },
+    {
+      "id": "a366cc66",
+      "name": "prod-like t."
+    },
+    {
+      "id": "d689ac8e",
+      "name": "prod t."
+    },
+    {
+      "id": "fe6ffb89",
+      "name": "build"
+    },
+    {
+      "id": "0b27c892",
+      "name": "jenkins"
+    },
+    {
+      "id": "5dc99db1",
+      "name": "jenkins-agent"
+    },
+    {
+      "id": "b0246926",
+      "name": "node-1"
+    },
+    {
+      "id": "735efd92",
+      "name": "node-2"
+    },
+    {
+      "id": "d5482b71",
+      "name": "node-3"
+    },
+    {
+      "id": "56954d1b",
+      "name": "go-demo SDN"
+    },
+    {
+      "id": "67bbe7c5",
+      "name": "proxy SDN"
+    },
+    {
+      "id": "9a432693",
+      "name": "swarm-cluster"
+    },
+    {
+      "id": "78118e80",
+      "name": "DNS"
+    },
+    {
+      "id": "b6f5b014",
+      "name": "routing mesh"
+    },
+    {
+      "id": "5a3065de",
+      "name": "cd cluster"
+    },
+    {
+      "id": "625cd187",
+      "name": "production cluster"
+    },
+    {
+      "id": "aa2e299e",
+      "name": "prod-like nodes"
+    },
+    {
+      "id": "284a5b64",
+      "name": "jenkins-agent nodes"
+    }
+  ],
+  "associations": [
+    {
+      "id": "be70df76",
+      "name": "Association",
+      "source": "d34e395a",
+      "target": "56954d1b"
+    },
+    {
+      "id": "7deb02dc",
+      "name": "Association",
+      "source": "3c3e0ec8",
+      "target": "56954d1b"
+    },
+    {
+      "id": "4a9e6089",
+      "name": "Association",
+      "source": "d34e395a",
+      "target": "67bbe7c5"
+    },
+    {
+      "id": "4679cb06",
+      "name": "Association",
+      "source": "8ec8b15c",
+      "target": "67bbe7c5"
+    },
+    {
+      "id": "3ac69d33",
+      "name": "Association",
+      "source": "9c4f6114",
+      "target": "8ec8b15c"
+    },
+    {
+      "id": "16f5f664",
+      "name": "Triggering",
+      "source": "8ec8b15c",
+      "target": "8ec8b15c"
+    },
+    {
+      "id": "0ea3ad8d",
+      "name": "Serving",
+      "source": "e00657d7",
+      "target": "8ec8b15c"
+    },
+    {
+      "id": "516e5962",
+      "name": "Association",
+      "source": "9c4f6114",
+      "target": "78118e80"
+    },
+    {
+      "id": "97fe71a4",
+      "name": "Association",
+      "source": "78118e80",
+      "target": "b6f5b014"
+    },
+    {
+      "id": "9bfbc5c1",
+      "name": "Association",
+      "source": "b6f5b014",
+      "target": "8ec8b15c"
+    },
+    {
+      "id": "cfca5ad1",
+      "name": "Association",
+      "source": "8ec8b15c",
+      "target": "67bbe7c5"
+    },
+    {
+      "id": "8cd892d3",
+      "name": "Association",
+      "source": "67bbe7c5",
+      "target": "b6f5b014"
+    },
+    {
+      "id": "38200a8c",
+      "name": "Association",
+      "source": "67bbe7c5",
+      "target": "d34e395a"
+    },
+    {
+      "id": "767eceab",
+      "name": "Flow",
+      "source": "b4a67d5f",
+      "target": "8ec8b15c"
+    },
+    {
+      "id": "bb0742e3",
+      "name": "Flow",
+      "source": "8ec8b15c",
+      "target": "b4a67d5f"
+    },
+    {
+      "id": "2f05fc06",
+      "name": "Flow",
+      "source": "b4a67d5f",
+      "target": "d34e395a"
+    },
+    {
+      "id": "bdc6f794",
+      "name": "Flow",
+      "source": "d34e395a",
+      "target": "3c3e0ec8"
+    },
+    {
+      "id": "d0297d2b",
+      "name": "Association",
+      "source": "9c4f6114",
+      "target": "aa5c1756"
+    },
+    {
+      "id": "7ce730c5",
+      "name": "Triggering",
+      "source": "aa5c1756",
+      "target": "aa5c1756"
+    },
+    {
+      "id": "34dd51aa",
+      "name": "Triggering",
+      "source": "aa5c1756",
+      "target": "8b99f9ad"
+    },
+    {
+      "id": "d8afaa57",
+      "name": "Flow",
+      "source": "8b99f9ad",
+      "target": "f82c2338"
+    },
+    {
+      "id": "a104f414",
+      "name": "Flow",
+      "source": "aa5c1756",
+      "target": "f82c2338"
+    },
+    {
+      "id": "22925512",
+      "name": "Flow",
+      "source": "f82c2338",
+      "target": "d34e395a"
+    },
+    {
+      "id": "5c4eb80c",
+      "name": "Flow",
+      "source": "f82c2338",
+      "target": "3c3e0ec8"
+    },
+    {
+      "id": "b9a01432",
+      "name": "Access",
+      "source": "aa5c1756",
+      "target": "5419f061"
+    },
+    {
+      "id": "8794a5f8",
+      "name": "Access",
+      "source": "8ec8b15c",
+      "target": "f7ebac08"
+    },
+    {
+      "id": "fad95ea6",
+      "name": "Association",
+      "source": "f7ebac08",
+      "target": "f7ebac08"
+    },
+    {
+      "id": "cdc0bea2",
+      "name": "Association",
+      "source": "9c4f6114",
+      "target": "b6f5b014"
+    },
+    {
+      "id": "6ec5fbb2",
+      "name": "Flow",
+      "source": "8ec8b15c",
+      "target": "8ec8b15c"
+    },
+    {
+      "id": "4a3e60d7",
+      "name": "Association",
+      "source": "d208dd2f",
+      "target": "cef4175f"
+    },
+    {
+      "id": "5a4e0a22",
+      "name": "Access",
+      "source": "8b99f9ad",
+      "target": "5419f061"
+    }
+  ],
+  "generalizations": []
+}

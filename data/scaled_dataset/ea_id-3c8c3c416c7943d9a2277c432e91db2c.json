@@ -1,0 +1,746 @@
+{
+  "model_id": "ea_id-3c8c3c416c7943d9a2277c432e91db2c",
+  "classes": [
+    {
+      "id": "id-9437a29a1210482e87e86f3991f0ef39",
+      "name": "Asset Gegevens Beheer"
+    },
+    {
+      "id": "id-27638fc3113a41c3bdb992f6a18bfb04",
+      "name": "Asset Management"
+    },
+    {
+      "id": "id-ee109e33e21e464d8b6a695b2976aad8",
+      "name": "Asset Onderhoud"
+    },
+    {
+      "id": "id-b91ce725a20948178d0f3336db2ab269",
+      "name": "Asset Creatie"
+    },
+    {
+      "id": "id-0d791f1d35764ee49abaff13da1e29b1",
+      "name": "Asset Monitoring"
+    },
+    {
+      "id": "id-dc0cf419e8464329abf3a3d06fb69247",
+      "name": "Zaak Management"
+    },
+    {
+      "id": "id-029cb065e0bf45e9b371b7dac2682f49",
+      "name": "Zaak Creatie"
+    },
+    {
+      "id": "id-39d380f91041454a97157ed6acd9918c",
+      "name": "Zaak Afhandeling"
+    },
+    {
+      "id": "id-b549b09e2be74602985218a3bb9e1396",
+      "name": "Relatie Management"
+    },
+    {
+      "id": "id-900994e6ec5b4f71b74cac0217556068",
+      "name": "Contract Management"
+    },
+    {
+      "id": "id-3817818d39584a16883f93acec0dcd31",
+      "name": "Personeels Management"
+    },
+    {
+      "id": "id-bb50ab0c7bcf40bd848acb9bb4becca9",
+      "name": "Finance"
+    },
+    {
+      "id": "id-1b62b5e88b014bceb124ad87e087e86b",
+      "name": "Waterveiligheid Management"
+    },
+    {
+      "id": "id-c85f1311bc3943908a21b3b00c3a131c",
+      "name": "Watersysteem Management"
+    },
+    {
+      "id": "id-c0e3e07a999241119f6b5c396d2121a6",
+      "name": "Waterketen Management"
+    },
+    {
+      "id": "id-f81527e38fa4437b8670d9323b8b7b10",
+      "name": "Gegevens Management"
+    },
+    {
+      "id": "id-e65baa002172417bbfc70d99dddb5721",
+      "name": "Gegevens Inzameling"
+    },
+    {
+      "id": "id-50901b0a0f6c406db65713d5878691ae",
+      "name": "Gegevens Ontsluiting"
+    },
+    {
+      "id": "id-eb3ff22e65524f1388c27e3a6360332c",
+      "name": "Gegevens Analyse"
+    },
+    {
+      "id": "id-897a5df84d2743a8899d4e27ecc9a844",
+      "name": "Ruimtelijke Gegevens Analyse"
+    },
+    {
+      "id": "id-36b84b5ba4db4b7c9281ddde248215dd",
+      "name": "Gegevens Analyse"
+    },
+    {
+      "id": "id-2377e820dea54a52813a16f78654596c",
+      "name": "Trend Analyse"
+    },
+    {
+      "id": "id-6c30c6e59c524feabea2d4f0bc3af6a5",
+      "name": "Gegevens Metadatering"
+    },
+    {
+      "id": "id-6039c8b1d74b4fafb341f354fee3740c",
+      "name": "Gegevens Opslag"
+    },
+    {
+      "id": "id-e9ac92363dae4321a0bb0f80da8c4551",
+      "name": "Inkoop"
+    },
+    {
+      "id": "id-38724daad6ef425bac7ea2af65635cd5",
+      "name": "Leveranciers Management"
+    },
+    {
+      "id": "id-00248518a7d34e78895825e8c24e6ce0",
+      "name": "Contract Beheer"
+    },
+    {
+      "id": "id-f153667a83b3474aa6dfd76f08d0dbc5",
+      "name": "Procurement"
+    },
+    {
+      "id": "id-b45e425fbbc94bb1ad57f16714eddfee",
+      "name": "Contacten Beheer"
+    },
+    {
+      "id": "id-272614941ea048a3a186ac6652d2691b",
+      "name": "Relatie Beheer"
+    },
+    {
+      "id": "id-002b3db75c27497eb716eca48843dcc3",
+      "name": "Medewerker Beheer"
+    },
+    {
+      "id": "id-a4d10eb6b6c3410e89f0101637cd6c91",
+      "name": "Urenregistratie"
+    },
+    {
+      "id": "id-a8d3946e73bd408a8b6e95a21911293a",
+      "name": "Email functie"
+    },
+    {
+      "id": "id-10813de9198543c393a3661b57b97b1a",
+      "name": "Agenda Beheer"
+    },
+    {
+      "id": "id-c41289b8159f41a4ae4a907df8f145cc",
+      "name": "Document Bewerking"
+    },
+    {
+      "id": "id-cd391c8b0319440096cb5156e53a2eca",
+      "name": "Samenwerking Functie"
+    },
+    {
+      "id": "id-e1132d51848b4cc39f4e32ea18b92e41",
+      "name": "Document Beheer"
+    },
+    {
+      "id": "id-270df2509cdb4b10a08e618fb0286379",
+      "name": "Web Content Management"
+    },
+    {
+      "id": "id-28937242d9e544d299c880cd5ef2482f",
+      "name": "Peilbesluit management"
+    },
+    {
+      "id": "id-158df143c44b4fd28068f5a72b9d3364",
+      "name": "Projectmanagement"
+    },
+    {
+      "id": "id-4e6988f8f2b5421ea91ae3d0c665ade9",
+      "name": "Tijdregistratie"
+    },
+    {
+      "id": "id-8522f720379d4e8a9008a5ec5f70f5ba",
+      "name": "Enterprise Architectuur"
+    },
+    {
+      "id": "id-1e7b3118c4f14cac8f0aa8b880c7ad48",
+      "name": "Architectuur Beheer"
+    },
+    {
+      "id": "id-0a28858389f14a59bb2d8e596f6c23f3",
+      "name": "Architectuur Ontsluiting"
+    },
+    {
+      "id": "id-fcb6496e75d045d8b2523a93a9710cb5",
+      "name": "Control en Verantwoording"
+    },
+    {
+      "id": "id-a5fba93a5b954b638efb8139b418e5ac",
+      "name": "Kennismanagement"
+    },
+    {
+      "id": "id-11b764372f5d4497a2d5b3a46e02d38b",
+      "name": "Kennis Beheer"
+    },
+    {
+      "id": "id-3e10ac047a854182bbdcaf290aac1557",
+      "name": "Kennis Ontsluiting"
+    },
+    {
+      "id": "id-e364b3917a014e02ba1ec65e116c52e7",
+      "name": "Thessaurus Beheer"
+    },
+    {
+      "id": "id-98a4106fb5744c4d89ef95fa3967cb9a",
+      "name": "Thessaurus Ontsluiting"
+    },
+    {
+      "id": "id-bc7520cdd0db4a0c93bc0164686b6b2a",
+      "name": "Rapportage"
+    },
+    {
+      "id": "id-c419388b89c54b9e999631210ea9706d",
+      "name": "Reporting"
+    },
+    {
+      "id": "id-ef87b4beb89a4e9fb93f1e2351af38fa",
+      "name": "Dashboarding"
+    },
+    {
+      "id": "id-69fda8ac3e0f4e82963a5820f3bd11d7",
+      "name": "Ruimtelijke  Gegevens Beheer"
+    },
+    {
+      "id": "id-e4899ba2f7e249889441bce4bcf85866",
+      "name": "Zaak Monitoring"
+    },
+    {
+      "id": "id-dd146eda8fa64aa29441137837e27ed8",
+      "name": "Zaak Type Beheer"
+    },
+    {
+      "id": "id-39f965ff6dec4f1da71b218899fc3fbf",
+      "name": "Gegevens Transformatie"
+    },
+    {
+      "id": "id-492d456ccbba4bd496178095eee9d110",
+      "name": "Gegevens Integratie"
+    },
+    {
+      "id": "id-abacfcd6e7a247beb3a79a0771050e2a",
+      "name": "Big Data Analyse"
+    },
+    {
+      "id": "id-fa77550a014d4e3683b6a8ff88088658",
+      "name": "Kanaal Presentatie"
+    },
+    {
+      "id": "id-ac3e61f15f6145969c350d38d66a5bf0",
+      "name": "Vergunning, Toezicht & Handhaving"
+    },
+    {
+      "id": "id-7abb9796404d440a8aede59ff297f1fa",
+      "name": "Huisvesting"
+    },
+    {
+      "id": "id-f03db618c5844d44b370071a6c587298",
+      "name": "Print Management"
+    },
+    {
+      "id": "id-ca4878bc36f24aec9d73439bd5693e9b",
+      "name": "Template Beheer"
+    },
+    {
+      "id": "id-4f87477f025a46018ebfd5519294ffc4",
+      "name": "Telefonie Functie"
+    },
+    {
+      "id": "id-ad051e1a2a9e419f9a230cb8c3b4dc8c",
+      "name": "Document Archivering"
+    },
+    {
+      "id": "id-66f677a948574f248650fb5ff720d2b2",
+      "name": "Aanbesteding"
+    },
+    {
+      "id": "id-c00f8103cb8c4a20a2bdfe68ceca5f3b",
+      "name": "Identity & Access"
+    },
+    {
+      "id": "id-89f163c3034e49a88cc526997975eca2",
+      "name": "IT Management"
+    },
+    {
+      "id": "id-f7f48cacfc6c44ea8dd1c5771e638abe",
+      "name": "Bedrijfsvoering"
+    },
+    {
+      "id": "id-da64bbde962f4a75b2deb13d59527b86",
+      "name": "Waterschap Primaire Functies"
+    },
+    {
+      "id": "id-924108353ecc4ddd9d8bef86231df3e7",
+      "name": "Algemene Primaire Functies"
+    },
+    {
+      "id": "id-821292ee7be34b82aa87c95967e918c8",
+      "name": "Generiek"
+    },
+    {
+      "id": "id-d5248616b60a4ed9a11fae0381db20c3",
+      "name": "Sturende functies"
+    },
+    {
+      "id": "id-2d719af3773948fc8f8d6688ea9cf7b9",
+      "name": "Business Intelligence"
+    }
+  ],
+  "associations": [
+    {
+      "id": "id-0d3d033956564ebfa70b6dc6b7a52bd9",
+      "name": "Aggregation",
+      "source": "id-27638fc3113a41c3bdb992f6a18bfb04",
+      "target": "id-9437a29a1210482e87e86f3991f0ef39"
+    },
+    {
+      "id": "id-76d1584e8b984dc39ba06dc3e2a74b03",
+      "name": "Aggregation",
+      "source": "id-27638fc3113a41c3bdb992f6a18bfb04",
+      "target": "id-b91ce725a20948178d0f3336db2ab269"
+    },
+    {
+      "id": "id-eed6f540163440d1b22d15dff9bf8bd4",
+      "name": "Aggregation",
+      "source": "id-27638fc3113a41c3bdb992f6a18bfb04",
+      "target": "id-ee109e33e21e464d8b6a695b2976aad8"
+    },
+    {
+      "id": "id-c3f082aa5c4944f993b70e1370e123af",
+      "name": "Aggregation",
+      "source": "id-27638fc3113a41c3bdb992f6a18bfb04",
+      "target": "id-0d791f1d35764ee49abaff13da1e29b1"
+    },
+    {
+      "id": "id-66f34cc5a7ea4a82ab1b26e3e5504b66",
+      "name": "Aggregation",
+      "source": "id-dc0cf419e8464329abf3a3d06fb69247",
+      "target": "id-029cb065e0bf45e9b371b7dac2682f49"
+    },
+    {
+      "id": "id-d337c744a5c6487684ba0096d622666b",
+      "name": "Aggregation",
+      "source": "id-dc0cf419e8464329abf3a3d06fb69247",
+      "target": "id-39d380f91041454a97157ed6acd9918c"
+    },
+    {
+      "id": "id-20970d7a490a4d9e96d33bb4b1c7033d",
+      "name": "Aggregation",
+      "source": "id-f81527e38fa4437b8670d9323b8b7b10",
+      "target": "id-e65baa002172417bbfc70d99dddb5721"
+    },
+    {
+      "id": "id-908582b558ec42eeb2ec6f4fa60b095e",
+      "name": "Aggregation",
+      "source": "id-f81527e38fa4437b8670d9323b8b7b10",
+      "target": "id-50901b0a0f6c406db65713d5878691ae"
+    },
+    {
+      "id": "id-260dc3630704443a9fbef78a3802183c",
+      "name": "Aggregation",
+      "source": "id-eb3ff22e65524f1388c27e3a6360332c",
+      "target": "id-897a5df84d2743a8899d4e27ecc9a844"
+    },
+    {
+      "id": "id-5895218e1344425ba2e57cdca871ff05",
+      "name": "Aggregation",
+      "source": "id-eb3ff22e65524f1388c27e3a6360332c",
+      "target": "id-36b84b5ba4db4b7c9281ddde248215dd"
+    },
+    {
+      "id": "id-12a40c09488a4a979668ebcfedfc381a",
+      "name": "Aggregation",
+      "source": "id-eb3ff22e65524f1388c27e3a6360332c",
+      "target": "id-2377e820dea54a52813a16f78654596c"
+    },
+    {
+      "id": "id-2af8098a1d3b41de828513d99640caaf",
+      "name": "Aggregation",
+      "source": "id-f81527e38fa4437b8670d9323b8b7b10",
+      "target": "id-6c30c6e59c524feabea2d4f0bc3af6a5"
+    },
+    {
+      "id": "id-b7017b1ba6bf4f9c827f4fde41ddf50b",
+      "name": "Aggregation",
+      "source": "id-f81527e38fa4437b8670d9323b8b7b10",
+      "target": "id-6039c8b1d74b4fafb341f354fee3740c"
+    },
+    {
+      "id": "id-601a3efe387c429099521287d7ebc7c0",
+      "name": "Aggregation",
+      "source": "id-924108353ecc4ddd9d8bef86231df3e7",
+      "target": "id-f81527e38fa4437b8670d9323b8b7b10"
+    },
+    {
+      "id": "id-b36769e9aef14ce28e171e790146936b",
+      "name": "Aggregation",
+      "source": "id-924108353ecc4ddd9d8bef86231df3e7",
+      "target": "id-eb3ff22e65524f1388c27e3a6360332c"
+    },
+    {
+      "id": "id-c63f543be372488182f3e8885a39a043",
+      "name": "Aggregation",
+      "source": "id-924108353ecc4ddd9d8bef86231df3e7",
+      "target": "id-b549b09e2be74602985218a3bb9e1396"
+    },
+    {
+      "id": "id-0e3c9b2a610a46538a566a4193564d0b",
+      "name": "Aggregation",
+      "source": "id-f7f48cacfc6c44ea8dd1c5771e638abe",
+      "target": "id-3817818d39584a16883f93acec0dcd31"
+    },
+    {
+      "id": "id-b7577c860d474e5db7e432b3ea7d72b8",
+      "name": "Aggregation",
+      "source": "id-f7f48cacfc6c44ea8dd1c5771e638abe",
+      "target": "id-900994e6ec5b4f71b74cac0217556068"
+    },
+    {
+      "id": "id-5a73a1c8ee8141c88f859dc46bcd1db2",
+      "name": "Aggregation",
+      "source": "id-f7f48cacfc6c44ea8dd1c5771e638abe",
+      "target": "id-bb50ab0c7bcf40bd848acb9bb4becca9"
+    },
+    {
+      "id": "id-a363099a5ae24950801c894d19ea075e",
+      "name": "Aggregation",
+      "source": "id-da64bbde962f4a75b2deb13d59527b86",
+      "target": "id-1b62b5e88b014bceb124ad87e087e86b"
+    },
+    {
+      "id": "id-303e48a9e89f4950a638160e1f244209",
+      "name": "Aggregation",
+      "source": "id-da64bbde962f4a75b2deb13d59527b86",
+      "target": "id-c85f1311bc3943908a21b3b00c3a131c"
+    },
+    {
+      "id": "id-781d8614a7c444ba90a2a54ff0ab301f",
+      "name": "Aggregation",
+      "source": "id-da64bbde962f4a75b2deb13d59527b86",
+      "target": "id-c0e3e07a999241119f6b5c396d2121a6"
+    },
+    {
+      "id": "id-88de8924b3fc462eb159d3c90762a017",
+      "name": "Aggregation",
+      "source": "id-f7f48cacfc6c44ea8dd1c5771e638abe",
+      "target": "id-e9ac92363dae4321a0bb0f80da8c4551"
+    },
+    {
+      "id": "id-1a27e41de2524781a88b62d8a1e49d2e",
+      "name": "Aggregation",
+      "source": "id-e9ac92363dae4321a0bb0f80da8c4551",
+      "target": "id-38724daad6ef425bac7ea2af65635cd5"
+    },
+    {
+      "id": "id-2b75e6ea2d16472e8deb81e33c7d5be6",
+      "name": "Aggregation",
+      "source": "id-e9ac92363dae4321a0bb0f80da8c4551",
+      "target": "id-00248518a7d34e78895825e8c24e6ce0"
+    },
+    {
+      "id": "id-a17dc1260bcf44ee892826e4df21cd67",
+      "name": "Aggregation",
+      "source": "id-e9ac92363dae4321a0bb0f80da8c4551",
+      "target": "id-f153667a83b3474aa6dfd76f08d0dbc5"
+    },
+    {
+      "id": "id-07c90ac372354013a2ce5d5f36004b83",
+      "name": "Aggregation",
+      "source": "id-b549b09e2be74602985218a3bb9e1396",
+      "target": "id-b45e425fbbc94bb1ad57f16714eddfee"
+    },
+    {
+      "id": "id-fb4a359a90cd45f496fd69defad437c7",
+      "name": "Aggregation",
+      "source": "id-b549b09e2be74602985218a3bb9e1396",
+      "target": "id-272614941ea048a3a186ac6652d2691b"
+    },
+    {
+      "id": "id-8eab0cb7bb214301b4c9a90d772fa7d4",
+      "name": "Aggregation",
+      "source": "id-3817818d39584a16883f93acec0dcd31",
+      "target": "id-002b3db75c27497eb716eca48843dcc3"
+    },
+    {
+      "id": "id-44d8833bff5941daab6e88ad59cc4066",
+      "name": "Aggregation",
+      "source": "id-3817818d39584a16883f93acec0dcd31",
+      "target": "id-a4d10eb6b6c3410e89f0101637cd6c91"
+    },
+    {
+      "id": "id-dbc962b6fc004caf938edd62fc38cc2d",
+      "name": "Aggregation",
+      "source": "id-821292ee7be34b82aa87c95967e918c8",
+      "target": "id-a8d3946e73bd408a8b6e95a21911293a"
+    },
+    {
+      "id": "id-bdbb1518f6d145d08a0c49b82f024980",
+      "name": "Aggregation",
+      "source": "id-821292ee7be34b82aa87c95967e918c8",
+      "target": "id-10813de9198543c393a3661b57b97b1a"
+    },
+    {
+      "id": "id-4a4b1979d3274182bad990bca708f0b4",
+      "name": "Aggregation",
+      "source": "id-821292ee7be34b82aa87c95967e918c8",
+      "target": "id-c41289b8159f41a4ae4a907df8f145cc"
+    },
+    {
+      "id": "id-bfe78d0829c44eb8996359f0849efba9",
+      "name": "Aggregation",
+      "source": "id-821292ee7be34b82aa87c95967e918c8",
+      "target": "id-cd391c8b0319440096cb5156e53a2eca"
+    },
+    {
+      "id": "id-a4f6dce47b454aecad12390e3f3d1417",
+      "name": "Aggregation",
+      "source": "id-821292ee7be34b82aa87c95967e918c8",
+      "target": "id-e1132d51848b4cc39f4e32ea18b92e41"
+    },
+    {
+      "id": "id-c23435e3e85e4f558fd3d5d6e264f7e5",
+      "name": "Aggregation",
+      "source": "id-821292ee7be34b82aa87c95967e918c8",
+      "target": "id-270df2509cdb4b10a08e618fb0286379"
+    },
+    {
+      "id": "id-5b99fa45448242ca9cb546c11581059a",
+      "name": "Aggregation",
+      "source": "id-c85f1311bc3943908a21b3b00c3a131c",
+      "target": "id-28937242d9e544d299c880cd5ef2482f"
+    },
+    {
+      "id": "id-1f93030a4e024534bc95ebe3dce853fc",
+      "name": "Aggregation",
+      "source": "id-d5248616b60a4ed9a11fae0381db20c3",
+      "target": "id-158df143c44b4fd28068f5a72b9d3364"
+    },
+    {
+      "id": "id-e09c8ad59af14274acda1acb7043894b",
+      "name": "Aggregation",
+      "source": "id-158df143c44b4fd28068f5a72b9d3364",
+      "target": "id-4e6988f8f2b5421ea91ae3d0c665ade9"
+    },
+    {
+      "id": "id-e477738382774cb49e64e5a233c01528",
+      "name": "Aggregation",
+      "source": "id-d5248616b60a4ed9a11fae0381db20c3",
+      "target": "id-8522f720379d4e8a9008a5ec5f70f5ba"
+    },
+    {
+      "id": "id-5a4678321eaa4fc7861756e2ff30a16a",
+      "name": "Aggregation",
+      "source": "id-8522f720379d4e8a9008a5ec5f70f5ba",
+      "target": "id-1e7b3118c4f14cac8f0aa8b880c7ad48"
+    },
+    {
+      "id": "id-92110117171b456095bc4cc3f0f1ab11",
+      "name": "Aggregation",
+      "source": "id-8522f720379d4e8a9008a5ec5f70f5ba",
+      "target": "id-0a28858389f14a59bb2d8e596f6c23f3"
+    },
+    {
+      "id": "id-30049e41d5e64b6db12be020c5473ec1",
+      "name": "Aggregation",
+      "source": "id-d5248616b60a4ed9a11fae0381db20c3",
+      "target": "id-fcb6496e75d045d8b2523a93a9710cb5"
+    },
+    {
+      "id": "id-cbc0bd1df52b4f6a8e11d834449fe586",
+      "name": "Aggregation",
+      "source": "id-d5248616b60a4ed9a11fae0381db20c3",
+      "target": "id-a5fba93a5b954b638efb8139b418e5ac"
+    },
+    {
+      "id": "id-c4bdeee4f9e744248be29a33d504186a",
+      "name": "Aggregation",
+      "source": "id-a5fba93a5b954b638efb8139b418e5ac",
+      "target": "id-11b764372f5d4497a2d5b3a46e02d38b"
+    },
+    {
+      "id": "id-a7e66ea84ad94accb020ee02927ea41c",
+      "name": "Aggregation",
+      "source": "id-a5fba93a5b954b638efb8139b418e5ac",
+      "target": "id-3e10ac047a854182bbdcaf290aac1557"
+    },
+    {
+      "id": "id-572d2132aeaf466ebdd452cfe62d0b5d",
+      "name": "Aggregation",
+      "source": "id-a5fba93a5b954b638efb8139b418e5ac",
+      "target": "id-e364b3917a014e02ba1ec65e116c52e7"
+    },
+    {
+      "id": "id-71d7dac112cf491fa982d34949b3b3c1",
+      "name": "Aggregation",
+      "source": "id-a5fba93a5b954b638efb8139b418e5ac",
+      "target": "id-98a4106fb5744c4d89ef95fa3967cb9a"
+    },
+    {
+      "id": "id-1e8968e8880547b18d6969f282a78cba",
+      "name": "Aggregation",
+      "source": "id-bc7520cdd0db4a0c93bc0164686b6b2a",
+      "target": "id-c419388b89c54b9e999631210ea9706d"
+    },
+    {
+      "id": "id-14a659c0c0254c60ab8a48faeeeef0af",
+      "name": "Aggregation",
+      "source": "id-bc7520cdd0db4a0c93bc0164686b6b2a",
+      "target": "id-ef87b4beb89a4e9fb93f1e2351af38fa"
+    },
+    {
+      "id": "id-3dcb16c5d873415691a0c9c27279e75c",
+      "name": "Aggregation",
+      "source": "id-924108353ecc4ddd9d8bef86231df3e7",
+      "target": "id-27638fc3113a41c3bdb992f6a18bfb04"
+    },
+    {
+      "id": "id-c204c43314a74ab799c819a1f0a706e1",
+      "name": "Aggregation",
+      "source": "id-924108353ecc4ddd9d8bef86231df3e7",
+      "target": "id-dc0cf419e8464329abf3a3d06fb69247"
+    },
+    {
+      "id": "id-d44cd90350ea4c4a820b0c8817bcf3a2",
+      "name": "Aggregation",
+      "source": "id-27638fc3113a41c3bdb992f6a18bfb04",
+      "target": "id-69fda8ac3e0f4e82963a5820f3bd11d7"
+    },
+    {
+      "id": "id-be9567bfe8a540b38069c93e683c1d26",
+      "name": "Aggregation",
+      "source": "id-dc0cf419e8464329abf3a3d06fb69247",
+      "target": "id-e4899ba2f7e249889441bce4bcf85866"
+    },
+    {
+      "id": "id-56d4a8857961484099bb8d36db0503f0",
+      "name": "Aggregation",
+      "source": "id-dc0cf419e8464329abf3a3d06fb69247",
+      "target": "id-dd146eda8fa64aa29441137837e27ed8"
+    },
+    {
+      "id": "id-54e9e4a87985421b84c366e1824a0bca",
+      "name": "Aggregation",
+      "source": "id-f81527e38fa4437b8670d9323b8b7b10",
+      "target": "id-39f965ff6dec4f1da71b218899fc3fbf"
+    },
+    {
+      "id": "id-8433ff10108e45d8b7ec84685f2932f2",
+      "name": "Aggregation",
+      "source": "id-f81527e38fa4437b8670d9323b8b7b10",
+      "target": "id-492d456ccbba4bd496178095eee9d110"
+    },
+    {
+      "id": "id-081292ceae1f416aae51d0b1b576ad54",
+      "name": "Aggregation",
+      "source": "id-eb3ff22e65524f1388c27e3a6360332c",
+      "target": "id-abacfcd6e7a247beb3a79a0771050e2a"
+    },
+    {
+      "id": "id-27d13e500d634f54a08c8869f8bf8dc0",
+      "name": "Aggregation",
+      "source": "id-924108353ecc4ddd9d8bef86231df3e7",
+      "target": "id-fa77550a014d4e3683b6a8ff88088658"
+    },
+    {
+      "id": "id-f51d42eb73b148f7aa07ff10980c9df1",
+      "name": "Aggregation",
+      "source": "id-924108353ecc4ddd9d8bef86231df3e7",
+      "target": "id-ac3e61f15f6145969c350d38d66a5bf0"
+    },
+    {
+      "id": "id-bf453857e09b47c49b7382caac8abac5",
+      "name": "Aggregation",
+      "source": "id-f7f48cacfc6c44ea8dd1c5771e638abe",
+      "target": "id-7abb9796404d440a8aede59ff297f1fa"
+    },
+    {
+      "id": "id-abecba09a79e4919b1d7e66f780ef0fb",
+      "name": "Aggregation",
+      "source": "id-821292ee7be34b82aa87c95967e918c8",
+      "target": "id-f03db618c5844d44b370071a6c587298"
+    },
+    {
+      "id": "id-b95efb28871e47b7b8494a5d598604d1",
+      "name": "Aggregation",
+      "source": "id-821292ee7be34b82aa87c95967e918c8",
+      "target": "id-ca4878bc36f24aec9d73439bd5693e9b"
+    },
+    {
+      "id": "id-e1315d95b85c4786906c3e10c62f8cd6",
+      "name": "Aggregation",
+      "source": "id-821292ee7be34b82aa87c95967e918c8",
+      "target": "id-4f87477f025a46018ebfd5519294ffc4"
+    },
+    {
+      "id": "id-99897e9eb62041818e3e0737ea64365e",
+      "name": "Aggregation",
+      "source": "id-821292ee7be34b82aa87c95967e918c8",
+      "target": "id-ad051e1a2a9e419f9a230cb8c3b4dc8c"
+    },
+    {
+      "id": "id-499981edf2e541758d6f2899c7cdc07b",
+      "name": "Aggregation",
+      "source": "id-f7f48cacfc6c44ea8dd1c5771e638abe",
+      "target": "id-66f677a948574f248650fb5ff720d2b2"
+    },
+    {
+      "id": "id-f4c6fb3c66d0497193796e2d374b8c25",
+      "name": "Aggregation",
+      "source": "id-f7f48cacfc6c44ea8dd1c5771e638abe",
+      "target": "id-c00f8103cb8c4a20a2bdfe68ceca5f3b"
+    },
+    {
+      "id": "id-0af9a6bdccd641079062d2b2a4fb5fb4",
+      "name": "Aggregation",
+      "source": "id-f7f48cacfc6c44ea8dd1c5771e638abe",
+      "target": "id-89f163c3034e49a88cc526997975eca2"
+    },
+    {
+      "id": "id-c4f7ee11396d4680842d60554efe5592",
+      "name": "Aggregation",
+      "source": "id-924108353ecc4ddd9d8bef86231df3e7",
+      "target": "id-bc7520cdd0db4a0c93bc0164686b6b2a"
+    },
+    {
+      "id": "id-0345da95dbea45e49f4f2cc76d1dd0b4",
+      "name": "Aggregation",
+      "source": "id-924108353ecc4ddd9d8bef86231df3e7",
+      "target": "id-2d719af3773948fc8f8d6688ea9cf7b9"
+    },
+    {
+      "id": "id-fe50b65430be4594b8e3232054fca1c3",
+      "name": "Aggregation",
+      "source": "id-2d719af3773948fc8f8d6688ea9cf7b9",
+      "target": "id-f81527e38fa4437b8670d9323b8b7b10"
+    },
+    {
+      "id": "id-a1cfc13779844e7a997f1ad013d8c83d",
+      "name": "Aggregation",
+      "source": "id-2d719af3773948fc8f8d6688ea9cf7b9",
+      "target": "id-eb3ff22e65524f1388c27e3a6360332c"
+    },
+    {
+      "id": "id-ed7453953dc84aaf8229e381b9e97521",
+      "name": "Aggregation",
+      "source": "id-2d719af3773948fc8f8d6688ea9cf7b9",
+      "target": "id-bc7520cdd0db4a0c93bc0164686b6b2a"
+    }
+  ],
+  "generalizations": []
+}

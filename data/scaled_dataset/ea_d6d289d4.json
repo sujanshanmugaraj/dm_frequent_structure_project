@@ -1,0 +1,640 @@
+{
+  "model_id": "ea_d6d289d4",
+  "classes": [
+    {
+      "id": "ca1767e0",
+      "name": ""
+    },
+    {
+      "id": "adf3e99a",
+      "name": "Business Role"
+    },
+    {
+      "id": "id-7525db05",
+      "name": "Gestionar semanas"
+    },
+    {
+      "id": "id-12a702c7",
+      "name": "Gestionar semanas"
+    },
+    {
+      "id": "bbbc0e66",
+      "name": "Gestionar docentes"
+    },
+    {
+      "id": "f61e419f",
+      "name": "Asignar tiempo docentes"
+    },
+    {
+      "id": "id-68ae2da9",
+      "name": "Coordinador"
+    },
+    {
+      "id": "id-95dee497",
+      "name": "Docente"
+    },
+    {
+      "id": "id-04919056",
+      "name": "Gestionar actividades"
+    },
+    {
+      "id": "id-5243f08d",
+      "name": "Gestionar productos"
+    },
+    {
+      "id": "f1723033",
+      "name": "Gestionar horario"
+    },
+    {
+      "id": "id-919d2d02",
+      "name": "Editar perfil"
+    },
+    {
+      "id": "ea9378b3",
+      "name": "Interfaz l\u00f3gica"
+    },
+    {
+      "id": "id-9bd7e95c",
+      "name": "Interfaz L\u00f3gica"
+    },
+    {
+      "id": "ae66ee79",
+      "name": ""
+    },
+    {
+      "id": "id-75fa50e7",
+      "name": "Gesti\u00f3n del plan de trabajo de los docentes de las Unidades Tecnol\u00f3gicas de Santander"
+    },
+    {
+      "id": "id-3dfe8db6",
+      "name": "Motor de base de datos postgresql"
+    },
+    {
+      "id": "b110ab4f",
+      "name": "Modulo semanas"
+    },
+    {
+      "id": "fdb30b4e",
+      "name": "Interfaz Logica"
+    },
+    {
+      "id": "id-7a0b1662",
+      "name": "Modulo docentes"
+    },
+    {
+      "id": "ca947b1a",
+      "name": "Modulo tiempo docentes"
+    },
+    {
+      "id": "id-81b80e76",
+      "name": "Gestionar Actividades"
+    },
+    {
+      "id": "cad4ea53",
+      "name": "Gestionar Productos"
+    },
+    {
+      "id": "f8511eec",
+      "name": "Gestionar Horario"
+    },
+    {
+      "id": "id-294213ec",
+      "name": "Gestionar Perfil"
+    },
+    {
+      "id": "daa7e11f",
+      "name": "Interfaz coordinador"
+    },
+    {
+      "id": "id-8d5a5dcd",
+      "name": "Interfaz docente"
+    },
+    {
+      "id": "id-0b414741",
+      "name": "Interfaz logica"
+    },
+    {
+      "id": "cc6a3c82",
+      "name": "Sevicios logica"
+    },
+    {
+      "id": "dbf9b182",
+      "name": "Application Collaboration"
+    },
+    {
+      "id": "id-0360ce03",
+      "name": ""
+    },
+    {
+      "id": "id-87ecf9d6",
+      "name": "Gestionar Semanas"
+    },
+    {
+      "id": "id-0bcc43e6",
+      "name": "Gestionar Docentes"
+    },
+    {
+      "id": "a226c12b",
+      "name": "Gestionar Asignaci\u00f3n Tiempo Docentes"
+    },
+    {
+      "id": "id-21d9a977",
+      "name": "Interfaz persistencia"
+    },
+    {
+      "id": "id-1551af27",
+      "name": "Interfaz persistencia (copy)"
+    },
+    {
+      "id": "id-4e98105b",
+      "name": "CRUD productos"
+    },
+    {
+      "id": "id-0b263e16",
+      "name": "CRUD actividades"
+    },
+    {
+      "id": "id-49a9d1b7",
+      "name": "CRUD horario"
+    },
+    {
+      "id": "id-8dd902cd",
+      "name": "CRUD perfil"
+    },
+    {
+      "id": "id-9c7f5f9f",
+      "name": "Interfaz persistencia (copy) (copy)"
+    },
+    {
+      "id": "id-56d35595",
+      "name": "Sevicios logica (copy)"
+    },
+    {
+      "id": "df0c6e94",
+      "name": "Glassfish"
+    },
+    {
+      "id": "id-8a111f85",
+      "name": "Servicios datos"
+    },
+    {
+      "id": "eaf786ed",
+      "name": "Servicios logica"
+    },
+    {
+      "id": "id-57c3aeae",
+      "name": "Servicios logica"
+    },
+    {
+      "id": "id-882760e0",
+      "name": "JPA (Java Persistence API)"
+    },
+    {
+      "id": "id-2f6984ef",
+      "name": "Principle"
+    },
+    {
+      "id": "id-0f46d2d9",
+      "name": "hfh"
+    },
+    {
+      "id": "id-1b7af7f1",
+      "name": "Deliverable"
+    }
+  ],
+  "associations": [
+    {
+      "id": "id-9b84794d",
+      "name": "Access",
+      "source": "df0c6e94",
+      "target": "id-3dfe8db6"
+    },
+    {
+      "id": "id-3385ee1e",
+      "name": "Assignment",
+      "source": "df0c6e94",
+      "target": "id-8a111f85"
+    },
+    {
+      "id": "bdc7bdae",
+      "name": "Triggering",
+      "source": "id-21d9a977",
+      "target": "a226c12b"
+    },
+    {
+      "id": "id-42d8f366",
+      "name": "Association",
+      "source": "id-21d9a977",
+      "target": "a226c12b"
+    },
+    {
+      "id": "d76fb723",
+      "name": "Association",
+      "source": "id-21d9a977",
+      "target": "id-0bcc43e6"
+    },
+    {
+      "id": "id-3adb9f18",
+      "name": "Association",
+      "source": "id-21d9a977",
+      "target": "id-87ecf9d6"
+    },
+    {
+      "id": "id-48599d5f",
+      "name": "Association",
+      "source": "id-9c7f5f9f",
+      "target": "id-4e98105b"
+    },
+    {
+      "id": "id-0d9827e8",
+      "name": "Association",
+      "source": "id-49a9d1b7",
+      "target": "id-9c7f5f9f"
+    },
+    {
+      "id": "id-2e243011",
+      "name": "Association",
+      "source": "id-9c7f5f9f",
+      "target": "id-8dd902cd"
+    },
+    {
+      "id": "id-0653d891",
+      "name": "Association",
+      "source": "id-0b263e16",
+      "target": "id-9c7f5f9f"
+    },
+    {
+      "id": "a010b8ce",
+      "name": "Assignment",
+      "source": "id-68ae2da9",
+      "target": "id-12a702c7"
+    },
+    {
+      "id": "id-16152fcb",
+      "name": "Assignment",
+      "source": "id-68ae2da9",
+      "target": "bbbc0e66"
+    },
+    {
+      "id": "fcb4dec9",
+      "name": "Assignment",
+      "source": "id-68ae2da9",
+      "target": "f61e419f"
+    },
+    {
+      "id": "id-7670a1af",
+      "name": "Assignment",
+      "source": "id-95dee497",
+      "target": "id-04919056"
+    },
+    {
+      "id": "id-9645a6ea",
+      "name": "Assignment",
+      "source": "id-95dee497",
+      "target": "id-5243f08d"
+    },
+    {
+      "id": "id-1b1d73c6",
+      "name": "Assignment",
+      "source": "id-95dee497",
+      "target": "f1723033"
+    },
+    {
+      "id": "id-0d25c0bb",
+      "name": "Assignment",
+      "source": "id-95dee497",
+      "target": "id-919d2d02"
+    },
+    {
+      "id": "id-5311feb7",
+      "name": "Triggering",
+      "source": "id-68ae2da9",
+      "target": "daa7e11f"
+    },
+    {
+      "id": "id-7db74784",
+      "name": "Triggering",
+      "source": "id-95dee497",
+      "target": "id-8d5a5dcd"
+    },
+    {
+      "id": "f858325a",
+      "name": "Triggering",
+      "source": "id-882760e0",
+      "target": "id-21d9a977"
+    },
+    {
+      "id": "e40fd55a",
+      "name": "Triggering",
+      "source": "id-882760e0",
+      "target": "id-9c7f5f9f"
+    },
+    {
+      "id": "id-0688b036",
+      "name": "Triggering",
+      "source": "id-87ecf9d6",
+      "target": "eaf786ed"
+    },
+    {
+      "id": "id-628b9e1f",
+      "name": "Triggering",
+      "source": "id-0bcc43e6",
+      "target": "eaf786ed"
+    },
+    {
+      "id": "id-3a2ae3fe",
+      "name": "Triggering",
+      "source": "a226c12b",
+      "target": "eaf786ed"
+    },
+    {
+      "id": "id-3f8a31b4",
+      "name": "Triggering",
+      "source": "id-0b263e16",
+      "target": "id-57c3aeae"
+    },
+    {
+      "id": "cb247547",
+      "name": "Triggering",
+      "source": "id-4e98105b",
+      "target": "id-57c3aeae"
+    },
+    {
+      "id": "id-51ffff3a",
+      "name": "Triggering",
+      "source": "id-49a9d1b7",
+      "target": "id-57c3aeae"
+    },
+    {
+      "id": "id-8655478a",
+      "name": "Triggering",
+      "source": "id-8dd902cd",
+      "target": "id-57c3aeae"
+    },
+    {
+      "id": "c02af7ae",
+      "name": "Triggering",
+      "source": "id-57c3aeae",
+      "target": "id-0b414741"
+    },
+    {
+      "id": "da01926d",
+      "name": "Association",
+      "source": "id-0b414741",
+      "target": "id-81b80e76"
+    },
+    {
+      "id": "id-3c8c146f",
+      "name": "Association",
+      "source": "id-0b414741",
+      "target": "cad4ea53"
+    },
+    {
+      "id": "ea4f2e08",
+      "name": "Association",
+      "source": "id-0b414741",
+      "target": "f8511eec"
+    },
+    {
+      "id": "id-3878e8e7",
+      "name": "Association",
+      "source": "id-0b414741",
+      "target": "id-294213ec"
+    },
+    {
+      "id": "cb18aba2",
+      "name": "Association",
+      "source": "id-81b80e76",
+      "target": "id-8d5a5dcd"
+    },
+    {
+      "id": "id-511a0efe",
+      "name": "Association",
+      "source": "cad4ea53",
+      "target": "id-8d5a5dcd"
+    },
+    {
+      "id": "f1305532",
+      "name": "Association",
+      "source": "f8511eec",
+      "target": "id-8d5a5dcd"
+    },
+    {
+      "id": "id-2b1988a6",
+      "name": "Association",
+      "source": "id-294213ec",
+      "target": "id-8d5a5dcd"
+    },
+    {
+      "id": "id-89fe9e50",
+      "name": "Association",
+      "source": "b110ab4f",
+      "target": "daa7e11f"
+    },
+    {
+      "id": "id-25f0f8a9",
+      "name": "Association",
+      "source": "id-7a0b1662",
+      "target": "daa7e11f"
+    },
+    {
+      "id": "a2b5647f",
+      "name": "Association",
+      "source": "ca947b1a",
+      "target": "daa7e11f"
+    },
+    {
+      "id": "id-0c5e0c46",
+      "name": "Association",
+      "source": "fdb30b4e",
+      "target": "b110ab4f"
+    },
+    {
+      "id": "e6674e81",
+      "name": "Association",
+      "source": "fdb30b4e",
+      "target": "id-7a0b1662"
+    },
+    {
+      "id": "id-53cd4679",
+      "name": "Association",
+      "source": "fdb30b4e",
+      "target": "ca947b1a"
+    },
+    {
+      "id": "id-7ee6875e",
+      "name": "Triggering",
+      "source": "df0c6e94",
+      "target": "id-882760e0"
+    },
+    {
+      "id": "a9429f78",
+      "name": "Flow",
+      "source": "id-81b80e76",
+      "target": "eaf786ed"
+    },
+    {
+      "id": "id-4c738c90",
+      "name": "Triggering",
+      "source": "id-81b80e76",
+      "target": "eaf786ed"
+    },
+    {
+      "id": "c2c23652",
+      "name": "Triggering",
+      "source": "cad4ea53",
+      "target": "eaf786ed"
+    },
+    {
+      "id": "d1de01b2",
+      "name": "Triggering",
+      "source": "f8511eec",
+      "target": "eaf786ed"
+    },
+    {
+      "id": "id-2be51ab6",
+      "name": "Triggering",
+      "source": "id-294213ec",
+      "target": "eaf786ed"
+    },
+    {
+      "id": "id-147261a7",
+      "name": "Association",
+      "source": "id-21d9a977",
+      "target": "id-294213ec"
+    },
+    {
+      "id": "id-8b34d7a0",
+      "name": "Association",
+      "source": "id-21d9a977",
+      "target": "f8511eec"
+    },
+    {
+      "id": "id-9986462b",
+      "name": "Association",
+      "source": "id-21d9a977",
+      "target": "cad4ea53"
+    },
+    {
+      "id": "f2d1382e",
+      "name": "Association",
+      "source": "id-21d9a977",
+      "target": "id-81b80e76"
+    },
+    {
+      "id": "e83d66a2",
+      "name": "Triggering",
+      "source": "eaf786ed",
+      "target": "fdb30b4e"
+    },
+    {
+      "id": "id-92faf34d",
+      "name": "Triggering",
+      "source": "eaf786ed",
+      "target": "ea9378b3"
+    },
+    {
+      "id": "id-13cf1d8f",
+      "name": "Triggering",
+      "source": "id-12a702c7",
+      "target": "ea9378b3"
+    },
+    {
+      "id": "a10153ff",
+      "name": "Triggering",
+      "source": "bbbc0e66",
+      "target": "ea9378b3"
+    },
+    {
+      "id": "id-838b6b81",
+      "name": "Association",
+      "source": "id-12a702c7",
+      "target": "ea9378b3"
+    },
+    {
+      "id": "aa7e9c8f",
+      "name": "Association",
+      "source": "bbbc0e66",
+      "target": "ea9378b3"
+    },
+    {
+      "id": "id-512bdd64",
+      "name": "Association",
+      "source": "f61e419f",
+      "target": "ea9378b3"
+    },
+    {
+      "id": "b8db701a",
+      "name": "Association",
+      "source": "id-919d2d02",
+      "target": "ea9378b3"
+    },
+    {
+      "id": "f70ef496",
+      "name": "Association",
+      "source": "f1723033",
+      "target": "ea9378b3"
+    },
+    {
+      "id": "eadd015c",
+      "name": "Association",
+      "source": "id-5243f08d",
+      "target": "ea9378b3"
+    },
+    {
+      "id": "dcccd8b0",
+      "name": "Association",
+      "source": "id-04919056",
+      "target": "ea9378b3"
+    },
+    {
+      "id": "id-33670dee",
+      "name": "Association",
+      "source": "id-9bd7e95c",
+      "target": "id-919d2d02"
+    },
+    {
+      "id": "id-021740b7",
+      "name": "Association",
+      "source": "id-9bd7e95c",
+      "target": "id-12a702c7"
+    },
+    {
+      "id": "id-28591759",
+      "name": "Association",
+      "source": "id-9bd7e95c",
+      "target": "id-5243f08d"
+    },
+    {
+      "id": "id-0f5e6d21",
+      "name": "Association",
+      "source": "id-9bd7e95c",
+      "target": "id-04919056"
+    },
+    {
+      "id": "id-994ebf91",
+      "name": "Association",
+      "source": "id-9bd7e95c",
+      "target": "bbbc0e66"
+    },
+    {
+      "id": "id-1c5ad031",
+      "name": "Association",
+      "source": "id-9bd7e95c",
+      "target": "f61e419f"
+    },
+    {
+      "id": "id-036c77ad",
+      "name": "Realization",
+      "source": "id-9bd7e95c",
+      "target": "id-2f6984ef"
+    },
+    {
+      "id": "id-094a2df7",
+      "name": "Serving",
+      "source": "id-75fa50e7",
+      "target": "id-9bd7e95c"
+    }
+  ],
+  "generalizations": []
+}

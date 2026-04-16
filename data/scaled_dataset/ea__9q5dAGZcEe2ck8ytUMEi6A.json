@@ -1,0 +1,194 @@
+{
+  "model_id": "ea__9q5dAGZcEe2ck8ytUMEi6A",
+  "classes": [
+    {
+      "id": "_AYem0EiLEDu_9aebxBYipQ",
+      "name": "Slack"
+    },
+    {
+      "id": "_CLDXsEiLEDu_9aebxBYipQ",
+      "name": "Graylog"
+    },
+    {
+      "id": "_iIQ7MEiLEDu_9aebxBYipQ",
+      "name": "Utilisateur"
+    },
+    {
+      "id": "_vc4L4EiLEDu_9aebxBYipQ",
+      "name": "ElasticSearch"
+    },
+    {
+      "id": "_vzBbAEiLEDu_9aebxBYipQ",
+      "name": "MongoDB"
+    },
+    {
+      "id": "_7tea0EiLEDu_9aebxBYipQ",
+      "name": "GrayLog"
+    },
+    {
+      "id": "_rc89MEiMEDu_9aebxBYipQ",
+      "name": "LogServer"
+    },
+    {
+      "id": "_22rOgEiMEDu_9aebxBYipQ",
+      "name": "Work Package"
+    },
+    {
+      "id": "_4y_KMEiMEDu_9aebxBYipQ",
+      "name": "NxLog"
+    },
+    {
+      "id": "_Da0EgEiNEDu_9aebxBYipQ",
+      "name": "Service"
+    },
+    {
+      "id": "_EYTngEiNEDu_9aebxBYipQ",
+      "name": "Service"
+    },
+    {
+      "id": "_Gvp5YEiNEDu_9aebxBYipQ",
+      "name": "Logs server"
+    },
+    {
+      "id": "_Boa1oEiUEDu_9aebxBYipQ",
+      "name": "Utilisateur"
+    },
+    {
+      "id": "_GJraUEiUEDu_9aebxBYipQ",
+      "name": "GitLab"
+    },
+    {
+      "id": "_GjSNIEiUEDu_9aebxBYipQ",
+      "name": "Slack"
+    },
+    {
+      "id": "_BAfdgEiVEDu_9aebxBYipQ",
+      "name": "Utilisateur"
+    },
+    {
+      "id": "_TgzXAEiVEDu_9aebxBYipQ",
+      "name": "Zapier"
+    },
+    {
+      "id": "_T9LJ8EiVEDu_9aebxBYipQ",
+      "name": "Slack"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_N_At8EiLEDu_9aebxBYipQ",
+      "name": "Serving",
+      "source": "_AYem0EiLEDu_9aebxBYipQ",
+      "target": "_AYem0EiLEDu_9aebxBYipQ"
+    },
+    {
+      "id": "_ZDWlIEiLEDu_9aebxBYipQ",
+      "name": "Association",
+      "source": "_CLDXsEiLEDu_9aebxBYipQ",
+      "target": "_AYem0EiLEDu_9aebxBYipQ"
+    },
+    {
+      "id": "_oGX4YEiLEDu_9aebxBYipQ",
+      "name": "Serving",
+      "source": "_AYem0EiLEDu_9aebxBYipQ",
+      "target": "_iIQ7MEiLEDu_9aebxBYipQ"
+    },
+    {
+      "id": "_zRH5kEiLEDu_9aebxBYipQ",
+      "name": "Association",
+      "source": "_CLDXsEiLEDu_9aebxBYipQ",
+      "target": "_vc4L4EiLEDu_9aebxBYipQ"
+    },
+    {
+      "id": "_4UWi4EiLEDu_9aebxBYipQ",
+      "name": "Serving",
+      "source": "_vc4L4EiLEDu_9aebxBYipQ",
+      "target": "_vzBbAEiLEDu_9aebxBYipQ"
+    },
+    {
+      "id": "_5MGDMEiLEDu_9aebxBYipQ",
+      "name": "Serving",
+      "source": "_vzBbAEiLEDu_9aebxBYipQ",
+      "target": "_vc4L4EiLEDu_9aebxBYipQ"
+    },
+    {
+      "id": "__FpQgEiLEDu_9aebxBYipQ",
+      "name": "Serving",
+      "source": "_7tea0EiLEDu_9aebxBYipQ",
+      "target": "_vc4L4EiLEDu_9aebxBYipQ"
+    },
+    {
+      "id": "_AL01cEiMEDu_9aebxBYipQ",
+      "name": "Serving",
+      "source": "_vc4L4EiLEDu_9aebxBYipQ",
+      "target": "_7tea0EiLEDu_9aebxBYipQ"
+    },
+    {
+      "id": "_BJqWsEiMEDu_9aebxBYipQ",
+      "name": "Serving",
+      "source": "_7tea0EiLEDu_9aebxBYipQ",
+      "target": "_AYem0EiLEDu_9aebxBYipQ"
+    },
+    {
+      "id": "_AkTxcEiNEDu_9aebxBYipQ",
+      "name": "Association",
+      "source": "_rc89MEiMEDu_9aebxBYipQ",
+      "target": "_4y_KMEiMEDu_9aebxBYipQ"
+    },
+    {
+      "id": "_JbFk4EiNEDu_9aebxBYipQ",
+      "name": "Serving",
+      "source": "_Gvp5YEiNEDu_9aebxBYipQ",
+      "target": "_4y_KMEiMEDu_9aebxBYipQ"
+    },
+    {
+      "id": "_KT7RYEiNEDu_9aebxBYipQ",
+      "name": "Serving",
+      "source": "_4y_KMEiMEDu_9aebxBYipQ",
+      "target": "_7tea0EiLEDu_9aebxBYipQ"
+    },
+    {
+      "id": "_M8DGAEiUEDu_9aebxBYipQ",
+      "name": "Association",
+      "source": "_Boa1oEiUEDu_9aebxBYipQ",
+      "target": "_GJraUEiUEDu_9aebxBYipQ"
+    },
+    {
+      "id": "_OXaQwEiUEDu_9aebxBYipQ",
+      "name": "Serving",
+      "source": "_Boa1oEiUEDu_9aebxBYipQ",
+      "target": "_GJraUEiUEDu_9aebxBYipQ"
+    },
+    {
+      "id": "_PfaaoEiUEDu_9aebxBYipQ",
+      "name": "Serving",
+      "source": "_GJraUEiUEDu_9aebxBYipQ",
+      "target": "_GjSNIEiUEDu_9aebxBYipQ"
+    },
+    {
+      "id": "_QYRVQEiUEDu_9aebxBYipQ",
+      "name": "Serving",
+      "source": "_GjSNIEiUEDu_9aebxBYipQ",
+      "target": "_Boa1oEiUEDu_9aebxBYipQ"
+    },
+    {
+      "id": "_XNnnAEiVEDu_9aebxBYipQ",
+      "name": "Serving",
+      "source": "_BAfdgEiVEDu_9aebxBYipQ",
+      "target": "_TgzXAEiVEDu_9aebxBYipQ"
+    },
+    {
+      "id": "_X9I_cEiVEDu_9aebxBYipQ",
+      "name": "Serving",
+      "source": "_TgzXAEiVEDu_9aebxBYipQ",
+      "target": "_T9LJ8EiVEDu_9aebxBYipQ"
+    },
+    {
+      "id": "_Y5ujgEiVEDu_9aebxBYipQ",
+      "name": "Serving",
+      "source": "_T9LJ8EiVEDu_9aebxBYipQ",
+      "target": "_BAfdgEiVEDu_9aebxBYipQ"
+    }
+  ],
+  "generalizations": []
+}

@@ -1,0 +1,172 @@
+{
+  "model_id": "ea_id-5a57c28dbf954af69d489a273c53615a",
+  "classes": [
+    {
+      "id": "id-e94026ba1b874ab2bf77b34272dc8b1b",
+      "name": "ARGI"
+    },
+    {
+      "id": "id-6100768a48ed43828b24f23971e609f8",
+      "name": "Siege"
+    },
+    {
+      "id": "id-6037e563a9db404d8cef3e2a0cee7bb2",
+      "name": "Agences"
+    },
+    {
+      "id": "id-d2c569b438bb40aab9af0c67e10e7d81",
+      "name": "Facturation"
+    },
+    {
+      "id": "id-2c510fc26f774d6a92e40f7ee73ffdd8",
+      "name": "Marketing"
+    },
+    {
+      "id": "id-205b028f0444449cb520c44098854dd9",
+      "name": ""
+    },
+    {
+      "id": "id-b5d6153d34154753ab1bec3b0f56696b",
+      "name": "RH"
+    },
+    {
+      "id": "id-42d8f3129230457ea4e324abdbcd9b34",
+      "name": "finance et comptabilit\u00e9"
+    },
+    {
+      "id": "id-48f33a0c48444508afacdd10a79db5ab",
+      "name": "Service Clients"
+    },
+    {
+      "id": "id-7166f6cad2294fc28949bbf6889cfdb8",
+      "name": "Service Client"
+    },
+    {
+      "id": "id-7c3d3621ecf84b56946f15e84c1c483e",
+      "name": "Aide \u00e0 la d\u00e9cision"
+    },
+    {
+      "id": "id-6053bcaeb603460fb83e8eed1d864971",
+      "name": "Gestion de stock"
+    },
+    {
+      "id": "id-8c2076e4c4ae4ef9b90e3841c4e1145b",
+      "name": "Analyse de commandes"
+    },
+    {
+      "id": "id-f27bbcf7798f418081b1182ae0d5d33e",
+      "name": "Distributeur"
+    },
+    {
+      "id": "id-99bb36e98820464696836d1078980a8d",
+      "name": "Confirmation de commandes"
+    },
+    {
+      "id": "id-472cfb85a4c04157b1d9c4245bc13c7a",
+      "name": "Relation client"
+    },
+    {
+      "id": "id-31061ee193e441f98aed680463650542",
+      "name": "Qualite de produits"
+    }
+  ],
+  "associations": [
+    {
+      "id": "id-325d9b0f84434e83ad4f26899aaf8352",
+      "name": "Composition",
+      "source": "id-e94026ba1b874ab2bf77b34272dc8b1b",
+      "target": "id-6100768a48ed43828b24f23971e609f8"
+    },
+    {
+      "id": "id-2b7b4ec04859497e9be77f776e640888",
+      "name": "Composition",
+      "source": "id-e94026ba1b874ab2bf77b34272dc8b1b",
+      "target": "id-6037e563a9db404d8cef3e2a0cee7bb2"
+    },
+    {
+      "id": "id-fad3448462644deeb08931677fdf2ed0",
+      "name": "Composition",
+      "source": "id-6100768a48ed43828b24f23971e609f8",
+      "target": "id-d2c569b438bb40aab9af0c67e10e7d81"
+    },
+    {
+      "id": "id-94a7577188c64abaa3993e034875437a",
+      "name": "Composition",
+      "source": "id-6100768a48ed43828b24f23971e609f8",
+      "target": "id-2c510fc26f774d6a92e40f7ee73ffdd8"
+    },
+    {
+      "id": "id-d6820b7e6c9746e38d090346c987a895",
+      "name": "Composition",
+      "source": "id-6100768a48ed43828b24f23971e609f8",
+      "target": "id-205b028f0444449cb520c44098854dd9"
+    },
+    {
+      "id": "id-1cc7a427b0914bf590319fa6a73bcd66",
+      "name": "Composition",
+      "source": "id-6100768a48ed43828b24f23971e609f8",
+      "target": "id-b5d6153d34154753ab1bec3b0f56696b"
+    },
+    {
+      "id": "id-f6a242842d924a8996e3006bae4db638",
+      "name": "Composition",
+      "source": "id-6100768a48ed43828b24f23971e609f8",
+      "target": "id-42d8f3129230457ea4e324abdbcd9b34"
+    },
+    {
+      "id": "id-f5baa6c075a34234abe0ac0a37191e07",
+      "name": "Composition",
+      "source": "id-6100768a48ed43828b24f23971e609f8",
+      "target": "id-48f33a0c48444508afacdd10a79db5ab"
+    },
+    {
+      "id": "id-f383f5011ca745fe93f55070ed681b5c",
+      "name": "Composition",
+      "source": "id-6100768a48ed43828b24f23971e609f8",
+      "target": "id-7166f6cad2294fc28949bbf6889cfdb8"
+    },
+    {
+      "id": "id-fe2ad3a5ac0548258ff1f4d6ab5ff592",
+      "name": "Composition",
+      "source": "id-6100768a48ed43828b24f23971e609f8",
+      "target": "id-7c3d3621ecf84b56946f15e84c1c483e"
+    },
+    {
+      "id": "id-702335983d5848e3933bfcaf91f9d38c",
+      "name": "Composition",
+      "source": "id-6037e563a9db404d8cef3e2a0cee7bb2",
+      "target": "id-6053bcaeb603460fb83e8eed1d864971"
+    },
+    {
+      "id": "id-ab1f97d9291b4990b7eff1be5ceb1876",
+      "name": "Composition",
+      "source": "id-6037e563a9db404d8cef3e2a0cee7bb2",
+      "target": "id-8c2076e4c4ae4ef9b90e3841c4e1145b"
+    },
+    {
+      "id": "id-81c69574001f431b81a231e73b8c141f",
+      "name": "Composition",
+      "source": "id-6037e563a9db404d8cef3e2a0cee7bb2",
+      "target": "id-f27bbcf7798f418081b1182ae0d5d33e"
+    },
+    {
+      "id": "id-cd34654c9bb34cdcbd9f6bd761e985a4",
+      "name": "Composition",
+      "source": "id-6037e563a9db404d8cef3e2a0cee7bb2",
+      "target": "id-99bb36e98820464696836d1078980a8d"
+    },
+    {
+      "id": "id-93fbd976f7884044ab996901a2caef9e",
+      "name": "Composition",
+      "source": "id-6037e563a9db404d8cef3e2a0cee7bb2",
+      "target": "id-472cfb85a4c04157b1d9c4245bc13c7a"
+    },
+    {
+      "id": "id-996ab9c3379640aa8efc59d08358cd85",
+      "name": "Composition",
+      "source": "id-6037e563a9db404d8cef3e2a0cee7bb2",
+      "target": "id-31061ee193e441f98aed680463650542"
+    }
+  ],
+  "generalizations": []
+}

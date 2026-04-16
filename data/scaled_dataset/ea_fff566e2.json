@@ -1,0 +1,869 @@
+{
+  "model_id": "ea_fff566e2",
+  "classes": [
+    {
+      "id": "id-6d5f9411",
+      "name": "create component"
+    },
+    {
+      "id": "a304cc96",
+      "name": "create decorator (and put inside component)"
+    },
+    {
+      "id": "aab32adb",
+      "name": "call decorator method"
+    },
+    {
+      "id": "id-5b2efb67",
+      "name": "create concrete component"
+    },
+    {
+      "id": "id-31f7fa61",
+      "name": "create decorator A"
+    },
+    {
+      "id": "id-482b775c",
+      "name": "add concrete component inside decorator"
+    },
+    {
+      "id": "b4751a0a",
+      "name": "create decorator B"
+    },
+    {
+      "id": "id-072524bc",
+      "name": "interface component"
+    },
+    {
+      "id": "id-2280a6bb",
+      "name": "operation 2"
+    },
+    {
+      "id": "c4a50134",
+      "name": "constructor"
+    },
+    {
+      "id": "a62b87c6",
+      "name": "operation 1"
+    },
+    {
+      "id": "b6c5d1ac",
+      "name": "remove(component)"
+    },
+    {
+      "id": "id-3ef8886a",
+      "name": "getChields()"
+    },
+    {
+      "id": "id-0efb4ae8",
+      "name": "class Concrete Component (BASE functionality)"
+    },
+    {
+      "id": "id-0f5dab58",
+      "name": "operation 1"
+    },
+    {
+      "id": "id-631f8311",
+      "name": "some operation on DATA"
+    },
+    {
+      "id": "a586803c",
+      "name": "constructor"
+    },
+    {
+      "id": "id-22c6547d",
+      "name": "receive and store some DATA"
+    },
+    {
+      "id": "id-35b84d56",
+      "name": "remove(component)"
+    },
+    {
+      "id": "id-6b815416",
+      "name": "operation 2"
+    },
+    {
+      "id": "f8c91528",
+      "name": "getChields()"
+    },
+    {
+      "id": "ae2469e0",
+      "name": "class decorator (ADDITIONAL functionality)"
+    },
+    {
+      "id": "e16fc503",
+      "name": "constructor"
+    },
+    {
+      "id": "df2b8c2b",
+      "name": "return SELF"
+    },
+    {
+      "id": "id-2ae5002e",
+      "name": "operation 1"
+    },
+    {
+      "id": "id-3e4761de",
+      "name": "for each list member"
+    },
+    {
+      "id": "id-47ad65c3",
+      "name": "call operation on each list"
+    },
+    {
+      "id": "id-3e9f6457",
+      "name": "getChields()"
+    },
+    {
+      "id": "a87b76d3",
+      "name": "get components list"
+    },
+    {
+      "id": "fd9f1d0b",
+      "name": "add(component)"
+    },
+    {
+      "id": "d2b0bce4",
+      "name": "add component to list"
+    },
+    {
+      "id": "a56e7758",
+      "name": "remove(component)"
+    },
+    {
+      "id": "b01341f9",
+      "name": "remove component from list"
+    },
+    {
+      "id": "id-796f4bf2",
+      "name": "decorator B"
+    },
+    {
+      "id": "id-0e33f2d3",
+      "name": "leaf"
+    },
+    {
+      "id": "id-6a6cf80d",
+      "name": "decorator A"
+    },
+    {
+      "id": "id-196d975e",
+      "name": "leaf"
+    },
+    {
+      "id": "b0aea07f",
+      "name": "leaf"
+    },
+    {
+      "id": "id-0cff5c46",
+      "name": "concrete component"
+    },
+    {
+      "id": "b0814187",
+      "name": "leaf"
+    },
+    {
+      "id": "id-9e1f2523",
+      "name": "some operation on DATA"
+    },
+    {
+      "id": "id-73ab211e",
+      "name": "operation 1"
+    },
+    {
+      "id": "a875fb12",
+      "name": "call VAR.operation1"
+    },
+    {
+      "id": "c0d762e0",
+      "name": "constructor"
+    },
+    {
+      "id": "f4459f06",
+      "name": "VAR=some COMPONENT"
+    },
+    {
+      "id": "e1f7d834",
+      "name": "operation 2"
+    },
+    {
+      "id": "id-6516549a",
+      "name": "some operation on component (copy)"
+    },
+    {
+      "id": "aa8e1e0c",
+      "name": "class concrete decorator A"
+    },
+    {
+      "id": "faabd9df",
+      "name": "operation 1"
+    },
+    {
+      "id": "id-81fdd5e9",
+      "name": "call superclass.operation 1"
+    },
+    {
+      "id": "id-1500d1cd",
+      "name": "constructor"
+    },
+    {
+      "id": "id-96ff1fad",
+      "name": "return NULL (copy) (copy)"
+    },
+    {
+      "id": "id-2783151e",
+      "name": "operation 2 (copy)"
+    },
+    {
+      "id": "a3174833",
+      "name": "some operation on component (copy) (copy)"
+    },
+    {
+      "id": "id-4688237e",
+      "name": "class concrete decorator B"
+    },
+    {
+      "id": "id-88844be4",
+      "name": "operation 1 (copy)"
+    },
+    {
+      "id": "id-3663c579",
+      "name": "some operation on leaf (copy) (copy)"
+    },
+    {
+      "id": "id-4442b285",
+      "name": "constructor (copy)"
+    },
+    {
+      "id": "cf39bce8",
+      "name": "return NULL (copy) (copy)"
+    },
+    {
+      "id": "c72d1312",
+      "name": "operation 1"
+    },
+    {
+      "id": "ab2c8511",
+      "name": "call superclass.operation 1"
+    },
+    {
+      "id": "ca7f4fc3",
+      "name": "some operation on decorator B(through all tree)"
+    },
+    {
+      "id": "abff4c3b",
+      "name": "add decorator A inside"
+    },
+    {
+      "id": "a8bdd899",
+      "name": "enhance functional of operation 1"
+    },
+    {
+      "id": "id-820299dd",
+      "name": "enhance functional of operation 1"
+    },
+    {
+      "id": "f9065e4e",
+      "name": "added behavior"
+    },
+    {
+      "id": "d7f29448",
+      "name": "VARIABLE to some interface COMPONENT type"
+    },
+    {
+      "id": "b2126115",
+      "name": "VARIABLE of some HANDLER interface"
+    },
+    {
+      "id": "id-17c73d3c",
+      "name": "VARIABLE of some HANDLER interface"
+    },
+    {
+      "id": "b7d312d8",
+      "name": "VARIABLE to some interface COMPONENT type"
+    },
+    {
+      "id": "ae475cef",
+      "name": "VARIABLE to some interface COMPONENT type (copy)"
+    },
+    {
+      "id": "id-3cc93cd3",
+      "name": "VARIABLE to some interface COMPONENT type (copy)"
+    },
+    {
+      "id": "id-717ff9fb",
+      "name": "VARIABLE to some interface COMPONENT type (copy)"
+    },
+    {
+      "id": "id-3fd7f603",
+      "name": "SUPERCLASS::operation2"
+    },
+    {
+      "id": "a1eb2cb5",
+      "name": "SUPERCLASS:operation 2"
+    },
+    {
+      "id": "id-393da4ae",
+      "name": "some operation on component (copy) (copy)"
+    }
+  ],
+  "associations": [
+    {
+      "id": "id-898cddf7",
+      "name": "Serving",
+      "source": "a62b87c6",
+      "target": "id-482b775c"
+    },
+    {
+      "id": "id-90334ad7",
+      "name": "Composition",
+      "source": "a586803c",
+      "target": "id-22c6547d"
+    },
+    {
+      "id": "id-32bbae6d",
+      "name": "Assignment",
+      "source": "id-0efb4ae8",
+      "target": "f8c91528"
+    },
+    {
+      "id": "id-3104ade9",
+      "name": "Serving",
+      "source": "c4a50134",
+      "target": "id-31f7fa61"
+    },
+    {
+      "id": "f6c9ea8a",
+      "name": "Composition",
+      "source": "id-31f7fa61",
+      "target": "id-482b775c"
+    },
+    {
+      "id": "id-1589497d",
+      "name": "Composition",
+      "source": "id-796f4bf2",
+      "target": "id-0e33f2d3"
+    },
+    {
+      "id": "id-669fc134",
+      "name": "Composition",
+      "source": "id-0f5dab58",
+      "target": "id-631f8311"
+    },
+    {
+      "id": "f52f3d1c",
+      "name": "Realization",
+      "source": "id-0efb4ae8",
+      "target": "id-072524bc"
+    },
+    {
+      "id": "cb90044c",
+      "name": "Composition",
+      "source": "id-3e4761de",
+      "target": "id-47ad65c3"
+    },
+    {
+      "id": "id-80215edd",
+      "name": "Composition",
+      "source": "id-6a6cf80d",
+      "target": "id-0cff5c46"
+    },
+    {
+      "id": "id-8057b2f6",
+      "name": "Composition",
+      "source": "id-2ae5002e",
+      "target": "id-3e4761de"
+    },
+    {
+      "id": "id-2cb44278",
+      "name": "Association",
+      "source": "id-072524bc",
+      "target": "id-2280a6bb"
+    },
+    {
+      "id": "f6252442",
+      "name": "Composition",
+      "source": "id-3e9f6457",
+      "target": "a87b76d3"
+    },
+    {
+      "id": "f036c406",
+      "name": "Assignment",
+      "source": "ae2469e0",
+      "target": "e16fc503"
+    },
+    {
+      "id": "id-87b09f1d",
+      "name": "Association",
+      "source": "id-072524bc",
+      "target": "id-3ef8886a"
+    },
+    {
+      "id": "id-6850a506",
+      "name": "Assignment",
+      "source": "id-0efb4ae8",
+      "target": "id-0f5dab58"
+    },
+    {
+      "id": "fe5c2f25",
+      "name": "Composition",
+      "source": "id-6a6cf80d",
+      "target": "b0aea07f"
+    },
+    {
+      "id": "id-2129bd72",
+      "name": "Association",
+      "source": "id-072524bc",
+      "target": "b6c5d1ac"
+    },
+    {
+      "id": "id-5a17db1f",
+      "name": "Association",
+      "source": "id-072524bc",
+      "target": "c4a50134"
+    },
+    {
+      "id": "id-32276068",
+      "name": "Assignment",
+      "source": "ae2469e0",
+      "target": "id-2ae5002e"
+    },
+    {
+      "id": "id-6a41dd42",
+      "name": "Flow",
+      "source": "id-31f7fa61",
+      "target": "b4751a0a"
+    },
+    {
+      "id": "id-9563a758",
+      "name": "Composition",
+      "source": "fd9f1d0b",
+      "target": "d2b0bce4"
+    },
+    {
+      "id": "id-87544ded",
+      "name": "Assignment",
+      "source": "ae2469e0",
+      "target": "a56e7758"
+    },
+    {
+      "id": "id-67f4da43",
+      "name": "Composition",
+      "source": "ae2469e0",
+      "target": "id-072524bc"
+    },
+    {
+      "id": "id-209f386b",
+      "name": "Serving",
+      "source": "id-072524bc",
+      "target": "id-5b2efb67"
+    },
+    {
+      "id": "d26628a9",
+      "name": "Assignment",
+      "source": "ae2469e0",
+      "target": "id-3e9f6457"
+    },
+    {
+      "id": "id-196346a5",
+      "name": "Assignment",
+      "source": "id-0efb4ae8",
+      "target": "a586803c"
+    },
+    {
+      "id": "id-72ba1319",
+      "name": "Serving",
+      "source": "id-2280a6bb",
+      "target": "b4751a0a"
+    },
+    {
+      "id": "id-70c68501",
+      "name": "Flow",
+      "source": "id-5b2efb67",
+      "target": "id-31f7fa61"
+    },
+    {
+      "id": "id-8fd30ec7",
+      "name": "Assignment",
+      "source": "ae2469e0",
+      "target": "fd9f1d0b"
+    },
+    {
+      "id": "id-51e10022",
+      "name": "Assignment",
+      "source": "id-0efb4ae8",
+      "target": "id-35b84d56"
+    },
+    {
+      "id": "id-7dc75816",
+      "name": "Composition",
+      "source": "a56e7758",
+      "target": "b01341f9"
+    },
+    {
+      "id": "c0b00264",
+      "name": "Composition",
+      "source": "e16fc503",
+      "target": "df2b8c2b"
+    },
+    {
+      "id": "id-18ff8060",
+      "name": "Assignment",
+      "source": "id-0efb4ae8",
+      "target": "id-6b815416"
+    },
+    {
+      "id": "id-7f1c027a",
+      "name": "Composition",
+      "source": "id-796f4bf2",
+      "target": "id-6a6cf80d"
+    },
+    {
+      "id": "eb1a3b3b",
+      "name": "Association",
+      "source": "id-072524bc",
+      "target": "a62b87c6"
+    },
+    {
+      "id": "fcac4d56",
+      "name": "Realization",
+      "source": "ae2469e0",
+      "target": "id-072524bc"
+    },
+    {
+      "id": "id-1a56f9a0",
+      "name": "Composition",
+      "source": "id-6a6cf80d",
+      "target": "id-196d975e"
+    },
+    {
+      "id": "id-29556cc2",
+      "name": "Composition",
+      "source": "id-796f4bf2",
+      "target": "b0814187"
+    },
+    {
+      "id": "id-5a561b41",
+      "name": "Composition",
+      "source": "id-6b815416",
+      "target": "id-9e1f2523"
+    },
+    {
+      "id": "d20d6834",
+      "name": "Composition",
+      "source": "e1f7d834",
+      "target": "id-6516549a"
+    },
+    {
+      "id": "id-84f46642",
+      "name": "Composition",
+      "source": "id-73ab211e",
+      "target": "a875fb12"
+    },
+    {
+      "id": "id-31f2622d",
+      "name": "Composition",
+      "source": "c0d762e0",
+      "target": "f4459f06"
+    },
+    {
+      "id": "id-96cf331c",
+      "name": "Assignment",
+      "source": "ae2469e0",
+      "target": "c0d762e0"
+    },
+    {
+      "id": "id-38710432",
+      "name": "Assignment",
+      "source": "ae2469e0",
+      "target": "id-73ab211e"
+    },
+    {
+      "id": "id-557f0dae",
+      "name": "Assignment",
+      "source": "ae2469e0",
+      "target": "e1f7d834"
+    },
+    {
+      "id": "id-97b96bdc",
+      "name": "Assignment",
+      "source": "aa8e1e0c",
+      "target": "id-1500d1cd"
+    },
+    {
+      "id": "b06f4024",
+      "name": "Composition",
+      "source": "id-1500d1cd",
+      "target": "id-96ff1fad"
+    },
+    {
+      "id": "bc1bfee5",
+      "name": "Assignment",
+      "source": "aa8e1e0c",
+      "target": "faabd9df"
+    },
+    {
+      "id": "id-0bf2119b",
+      "name": "Assignment",
+      "source": "aa8e1e0c",
+      "target": "id-2783151e"
+    },
+    {
+      "id": "id-8aa95302",
+      "name": "Composition",
+      "source": "faabd9df",
+      "target": "id-81fdd5e9"
+    },
+    {
+      "id": "id-198436c2",
+      "name": "Composition",
+      "source": "id-2783151e",
+      "target": "a3174833"
+    },
+    {
+      "id": "id-118612e3",
+      "name": "Assignment",
+      "source": "id-4688237e",
+      "target": "id-4442b285"
+    },
+    {
+      "id": "id-1c597336",
+      "name": "Composition",
+      "source": "id-4442b285",
+      "target": "cf39bce8"
+    },
+    {
+      "id": "id-73496928",
+      "name": "Assignment",
+      "source": "id-4688237e",
+      "target": "id-88844be4"
+    },
+    {
+      "id": "c7165bf5",
+      "name": "Assignment",
+      "source": "id-4688237e",
+      "target": "c72d1312"
+    },
+    {
+      "id": "id-045b6497",
+      "name": "Composition",
+      "source": "id-88844be4",
+      "target": "id-3663c579"
+    },
+    {
+      "id": "id-3be4d13b",
+      "name": "Composition",
+      "source": "c72d1312",
+      "target": "ab2c8511"
+    },
+    {
+      "id": "ad3ad64c",
+      "name": "Serving",
+      "source": "id-0efb4ae8",
+      "target": "id-5b2efb67"
+    },
+    {
+      "id": "b4761b04",
+      "name": "Serving",
+      "source": "aa8e1e0c",
+      "target": "id-31f7fa61"
+    },
+    {
+      "id": "id-46ae44cb",
+      "name": "Association",
+      "source": "id-5b2efb67",
+      "target": "id-0cff5c46"
+    },
+    {
+      "id": "efdeb19a",
+      "name": "Association",
+      "source": "id-6a6cf80d",
+      "target": "id-31f7fa61"
+    },
+    {
+      "id": "id-7233f5a2",
+      "name": "Flow",
+      "source": "b4751a0a",
+      "target": "ca7f4fc3"
+    },
+    {
+      "id": "id-77959126",
+      "name": "Composition",
+      "source": "b4751a0a",
+      "target": "abff4c3b"
+    },
+    {
+      "id": "ac5daceb",
+      "name": "Association",
+      "source": "id-796f4bf2",
+      "target": "b4751a0a"
+    },
+    {
+      "id": "bdfd98fc",
+      "name": "Serving",
+      "source": "a62b87c6",
+      "target": "a875fb12"
+    },
+    {
+      "id": "id-9496c7da",
+      "name": "Serving",
+      "source": "id-2280a6bb",
+      "target": "id-6516549a"
+    },
+    {
+      "id": "id-8dfa4d97",
+      "name": "Serving",
+      "source": "id-4688237e",
+      "target": "b4751a0a"
+    },
+    {
+      "id": "a123ff29",
+      "name": "Serving",
+      "source": "a62b87c6",
+      "target": "ca7f4fc3"
+    },
+    {
+      "id": "id-17f5406c",
+      "name": "Composition",
+      "source": "faabd9df",
+      "target": "a8bdd899"
+    },
+    {
+      "id": "id-4dac0c32",
+      "name": "Composition",
+      "source": "c72d1312",
+      "target": "id-820299dd"
+    },
+    {
+      "id": "ecc59de1",
+      "name": "Serving",
+      "source": "id-73ab211e",
+      "target": "id-81fdd5e9"
+    },
+    {
+      "id": "id-7b1c58a6",
+      "name": "Serving",
+      "source": "e1f7d834",
+      "target": "ab2c8511"
+    },
+    {
+      "id": "d05864a1",
+      "name": "Assignment",
+      "source": "id-4688237e",
+      "target": "f9065e4e"
+    },
+    {
+      "id": "id-35b4e22b",
+      "name": "Access",
+      "source": "ae2469e0",
+      "target": "d7f29448"
+    },
+    {
+      "id": "id-809e523e",
+      "name": "Access",
+      "source": "id-072524bc",
+      "target": "b7d312d8"
+    },
+    {
+      "id": "id-0fb57dd5",
+      "name": "Association",
+      "source": "b7d312d8",
+      "target": "b7d312d8"
+    },
+    {
+      "id": "id-380d0186",
+      "name": "Access",
+      "source": "id-4688237e",
+      "target": "ae475cef"
+    },
+    {
+      "id": "id-3d41cd18",
+      "name": "Access",
+      "source": "aa8e1e0c",
+      "target": "id-3cc93cd3"
+    },
+    {
+      "id": "e1e9b97f",
+      "name": "Access",
+      "source": "id-0efb4ae8",
+      "target": "id-717ff9fb"
+    },
+    {
+      "id": "bc17e038",
+      "name": "Flow",
+      "source": "a62b87c6",
+      "target": "c72d1312"
+    },
+    {
+      "id": "id-1c29d4fa",
+      "name": "Flow",
+      "source": "id-2280a6bb",
+      "target": "c72d1312"
+    },
+    {
+      "id": "id-97f39983",
+      "name": "Assignment",
+      "source": "id-4688237e",
+      "target": "id-3fd7f603"
+    },
+    {
+      "id": "be80bf1a",
+      "name": "Composition",
+      "source": "a1eb2cb5",
+      "target": "id-393da4ae"
+    },
+    {
+      "id": "c6fac0ad",
+      "name": "Assignment",
+      "source": "id-4688237e",
+      "target": "a1eb2cb5"
+    },
+    {
+      "id": "d5443e78",
+      "name": "Flow",
+      "source": "ab2c8511",
+      "target": "e1f7d834"
+    },
+    {
+      "id": "id-6d2ab0f9",
+      "name": "Flow",
+      "source": "id-81fdd5e9",
+      "target": "id-73ab211e"
+    },
+    {
+      "id": "id-569e5229",
+      "name": "Flow",
+      "source": "ab2c8511",
+      "target": "faabd9df"
+    },
+    {
+      "id": "b5135b13",
+      "name": "Flow",
+      "source": "id-81fdd5e9",
+      "target": "id-0f5dab58"
+    },
+    {
+      "id": "ec58480b",
+      "name": "Flow",
+      "source": "id-820299dd",
+      "target": "ab2c8511"
+    },
+    {
+      "id": "id-2abec388",
+      "name": "Flow",
+      "source": "id-81fdd5e9",
+      "target": "a8bdd899"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "id-237ec2d3",
+      "child": "aa8e1e0c",
+      "parent": "ae2469e0"
+    },
+    {
+      "id": "id-5092d85f",
+      "child": "id-4688237e",
+      "parent": "ae2469e0"
+    }
+  ]
+}

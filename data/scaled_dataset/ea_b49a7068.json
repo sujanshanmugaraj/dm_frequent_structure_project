@@ -1,0 +1,408 @@
+{
+  "model_id": "ea_b49a7068",
+  "classes": [
+    {
+      "id": "e21a9bf1",
+      "name": "class 1"
+    },
+    {
+      "id": "f29155d4",
+      "name": "class factory 1"
+    },
+    {
+      "id": "id-30d5ba2a",
+      "name": "get object of class 1"
+    },
+    {
+      "id": "id-08498c54",
+      "name": "class 5"
+    },
+    {
+      "id": "id-624491d7",
+      "name": "class 4 (aggregate root)"
+    },
+    {
+      "id": "id-3460f467",
+      "name": "class 6"
+    },
+    {
+      "id": "id-6c92fe84",
+      "name": "class factory 2"
+    },
+    {
+      "id": "id-2e8c25e9",
+      "name": "create new aggregate 2 and return aggreagate root"
+    },
+    {
+      "id": "id-0cc9bd58",
+      "name": "recreate aggregate with given ID and params"
+    },
+    {
+      "id": "aa298cc1",
+      "name": "class entity A1"
+    },
+    {
+      "id": "fc879fa9",
+      "name": "ID"
+    },
+    {
+      "id": "a4c4a02a",
+      "name": "attributes"
+    },
+    {
+      "id": "id-908128bc",
+      "name": "constructor (params)"
+    },
+    {
+      "id": "id-5724ac9e",
+      "name": "validate input params"
+    },
+    {
+      "id": "id-13d95ff7",
+      "name": "set attrs"
+    },
+    {
+      "id": "id-74ae19ba",
+      "name": "check invariant 1 (param3, param4)"
+    },
+    {
+      "id": "a21dd415",
+      "name": "check rule 1 (param 1, param2)"
+    },
+    {
+      "id": "id-7d840473",
+      "name": "validate (params)"
+    },
+    {
+      "id": "bc231e25",
+      "name": "ref to spec"
+    },
+    {
+      "id": "id-691976e6",
+      "name": "check rule 3 ()"
+    },
+    {
+      "id": "cdf91a60",
+      "name": "call specification 1(this)"
+    },
+    {
+      "id": "id-149ebdec",
+      "name": "class entity factory 1"
+    },
+    {
+      "id": "id-73569bee",
+      "name": "static factory method (params)"
+    },
+    {
+      "id": "dba093f0",
+      "name": "return new instance of entity 1 with ID=GUID"
+    },
+    {
+      "id": "ad1152e7",
+      "name": "generate GUID"
+    },
+    {
+      "id": "id-63a94c0f",
+      "name": "static factory method"
+    },
+    {
+      "id": "id-6fc8a514",
+      "name": "Select a specific subtype of the object to be created"
+    },
+    {
+      "id": "id-284b6f57",
+      "name": "interface A"
+    },
+    {
+      "id": "ad1bcd98",
+      "name": "class entity A2"
+    },
+    {
+      "id": "aef79472",
+      "name": "constructor (params)"
+    },
+    {
+      "id": "id-30e92409",
+      "name": "class entity A1"
+    },
+    {
+      "id": "b6bec55e",
+      "name": "constructor (params)"
+    },
+    {
+      "id": "id-103324c6",
+      "name": "Must satisfy the invariants 2 after creation"
+    },
+    {
+      "id": "b47c29d8",
+      "name": "aggregate 2"
+    }
+  ],
+  "associations": [
+    {
+      "id": "e0394e11",
+      "name": "Assignment",
+      "source": "f29155d4",
+      "target": "id-30d5ba2a"
+    },
+    {
+      "id": "id-47395552",
+      "name": "Flow",
+      "source": "id-30d5ba2a",
+      "target": "e21a9bf1"
+    },
+    {
+      "id": "id-0ebda1c1",
+      "name": "Composition",
+      "source": "b47c29d8",
+      "target": "id-624491d7"
+    },
+    {
+      "id": "id-5e496316",
+      "name": "Association",
+      "source": "id-624491d7",
+      "target": "id-3460f467"
+    },
+    {
+      "id": "fb414de4",
+      "name": "Composition",
+      "source": "b47c29d8",
+      "target": "id-08498c54"
+    },
+    {
+      "id": "id-287eeea7",
+      "name": "Composition",
+      "source": "b47c29d8",
+      "target": "id-3460f467"
+    },
+    {
+      "id": "id-3c1e44c8",
+      "name": "Association",
+      "source": "id-3460f467",
+      "target": "id-08498c54"
+    },
+    {
+      "id": "d339f2ed",
+      "name": "Association",
+      "source": "id-08498c54",
+      "target": "id-624491d7"
+    },
+    {
+      "id": "id-6db6c9d3",
+      "name": "Assignment",
+      "source": "id-6c92fe84",
+      "target": "id-2e8c25e9"
+    },
+    {
+      "id": "de5a6039",
+      "name": "Flow",
+      "source": "id-2e8c25e9",
+      "target": "id-624491d7"
+    },
+    {
+      "id": "a989206a",
+      "name": "Flow",
+      "source": "id-2e8c25e9",
+      "target": "id-08498c54"
+    },
+    {
+      "id": "id-98b100c6",
+      "name": "Flow",
+      "source": "id-2e8c25e9",
+      "target": "id-3460f467"
+    },
+    {
+      "id": "cd656a8c",
+      "name": "Association",
+      "source": "id-103324c6",
+      "target": "b47c29d8"
+    },
+    {
+      "id": "b618ad85",
+      "name": "Flow",
+      "source": "id-624491d7",
+      "target": "id-08498c54"
+    },
+    {
+      "id": "id-5165f10a",
+      "name": "Flow",
+      "source": "id-624491d7",
+      "target": "id-3460f467"
+    },
+    {
+      "id": "ec380655",
+      "name": "Assignment",
+      "source": "id-6c92fe84",
+      "target": "id-0cc9bd58"
+    },
+    {
+      "id": "id-83264da2",
+      "name": "Assignment",
+      "source": "id-149ebdec",
+      "target": "id-73569bee"
+    },
+    {
+      "id": "id-22f8d937",
+      "name": "Access",
+      "source": "aa298cc1",
+      "target": "fc879fa9"
+    },
+    {
+      "id": "d15ecb2d",
+      "name": "Access",
+      "source": "aa298cc1",
+      "target": "a4c4a02a"
+    },
+    {
+      "id": "id-6c378b62",
+      "name": "Assignment",
+      "source": "aa298cc1",
+      "target": "id-7d840473"
+    },
+    {
+      "id": "id-82e9eef2",
+      "name": "Flow",
+      "source": "id-5724ac9e",
+      "target": "id-13d95ff7"
+    },
+    {
+      "id": "id-3d68e465",
+      "name": "Composition",
+      "source": "id-691976e6",
+      "target": "cdf91a60"
+    },
+    {
+      "id": "id-0ccf971b",
+      "name": "Composition",
+      "source": "id-73569bee",
+      "target": "ad1152e7"
+    },
+    {
+      "id": "a83a9f62",
+      "name": "Composition",
+      "source": "id-63a94c0f",
+      "target": "id-6fc8a514"
+    },
+    {
+      "id": "id-8778f062",
+      "name": "Flow",
+      "source": "id-5724ac9e",
+      "target": "id-7d840473"
+    },
+    {
+      "id": "id-9f281542",
+      "name": "Composition",
+      "source": "id-73569bee",
+      "target": "dba093f0"
+    },
+    {
+      "id": "fc89c82f",
+      "name": "Assignment",
+      "source": "id-149ebdec",
+      "target": "id-63a94c0f"
+    },
+    {
+      "id": "id-5e1ac117",
+      "name": "Flow",
+      "source": "id-6fc8a514",
+      "target": "id-908128bc"
+    },
+    {
+      "id": "id-8e4ef4a2",
+      "name": "Assignment",
+      "source": "aa298cc1",
+      "target": "id-908128bc"
+    },
+    {
+      "id": "id-482ff957",
+      "name": "Assignment",
+      "source": "aa298cc1",
+      "target": "id-74ae19ba"
+    },
+    {
+      "id": "id-2e7bb391",
+      "name": "Composition",
+      "source": "id-908128bc",
+      "target": "id-5724ac9e"
+    },
+    {
+      "id": "d487814e",
+      "name": "Composition",
+      "source": "id-908128bc",
+      "target": "id-13d95ff7"
+    },
+    {
+      "id": "id-989d5554",
+      "name": "Assignment",
+      "source": "aa298cc1",
+      "target": "a21dd415"
+    },
+    {
+      "id": "id-52dc8755",
+      "name": "Access",
+      "source": "aa298cc1",
+      "target": "bc231e25"
+    },
+    {
+      "id": "id-48532641",
+      "name": "Assignment",
+      "source": "aa298cc1",
+      "target": "id-691976e6"
+    },
+    {
+      "id": "id-036a6941",
+      "name": "Flow",
+      "source": "id-7d840473",
+      "target": "a21dd415"
+    },
+    {
+      "id": "id-057304f4",
+      "name": "Flow",
+      "source": "id-7d840473",
+      "target": "id-74ae19ba"
+    },
+    {
+      "id": "id-867bb545",
+      "name": "Assignment",
+      "source": "ad1bcd98",
+      "target": "aef79472"
+    },
+    {
+      "id": "id-059269d0",
+      "name": "Assignment",
+      "source": "id-30e92409",
+      "target": "b6bec55e"
+    },
+    {
+      "id": "id-2388bf3b",
+      "name": "Realization",
+      "source": "aa298cc1",
+      "target": "id-284b6f57"
+    },
+    {
+      "id": "id-8ac95863",
+      "name": "Realization",
+      "source": "ad1bcd98",
+      "target": "id-284b6f57"
+    },
+    {
+      "id": "id-6f62ac73",
+      "name": "Realization",
+      "source": "id-30e92409",
+      "target": "id-284b6f57"
+    },
+    {
+      "id": "id-98156735",
+      "name": "Flow",
+      "source": "id-6fc8a514",
+      "target": "aef79472"
+    },
+    {
+      "id": "c51e0332",
+      "name": "Flow",
+      "source": "id-6fc8a514",
+      "target": "b6bec55e"
+    }
+  ],
+  "generalizations": []
+}

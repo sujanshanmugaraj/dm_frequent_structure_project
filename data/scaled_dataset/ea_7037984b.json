@@ -1,0 +1,340 @@
+{
+  "model_id": "ea_7037984b",
+  "classes": [
+    {
+      "id": "e128b98a",
+      "name": "Salary app"
+    },
+    {
+      "id": "2da4ddd4",
+      "name": "Infirmary"
+    },
+    {
+      "id": "221f9269",
+      "name": "salary1.infirmary"
+    },
+    {
+      "id": "88d277df",
+      "name": "c64.infirmary"
+    },
+    {
+      "id": "d12e9581",
+      "name": "infirmary network"
+    },
+    {
+      "id": "6dc8eb9a",
+      "name": "uClinux"
+    },
+    {
+      "id": "3c2976b7",
+      "name": "File server"
+    },
+    {
+      "id": "32820434",
+      "name": "hurd"
+    },
+    {
+      "id": "561685a8",
+      "name": "Financial apps"
+    },
+    {
+      "id": "1b8ab55e",
+      "name": "Tax avoidance flash applet"
+    },
+    {
+      "id": "0d320b4b",
+      "name": "Odo"
+    },
+    {
+      "id": "008ef4a3",
+      "name": "Quark"
+    },
+    {
+      "id": "070226e2",
+      "name": "in preparation"
+    },
+    {
+      "id": "bce828e2",
+      "name": "in production"
+    },
+    {
+      "id": "d99d40ed",
+      "name": "in test"
+    },
+    {
+      "id": "fde629f6",
+      "name": "liquidated"
+    },
+    {
+      "id": "5e780ae3",
+      "name": "under liquidation"
+    },
+    {
+      "id": "c1164ece",
+      "name": "Application"
+    },
+    {
+      "id": "ee68b27d",
+      "name": "Server"
+    },
+    {
+      "id": "b5b72aa9",
+      "name": "ipAddress"
+    },
+    {
+      "id": "4704c7c8",
+      "name": "Location"
+    },
+    {
+      "id": "25df4f32",
+      "name": "NetworkZone"
+    },
+    {
+      "id": "588de21e",
+      "name": "OperatingSystem"
+    },
+    {
+      "id": "7378d9ce",
+      "name": "LifeCycleStatus"
+    },
+    {
+      "id": "200ad530",
+      "name": "ServerRole"
+    },
+    {
+      "id": "f1911570",
+      "name": "OrganisationalPerson"
+    },
+    {
+      "id": "df11e1b5",
+      "name": "ApplicationCollection"
+    }
+  ],
+  "associations": [
+    {
+      "id": "ae814378",
+      "name": "Assignment",
+      "source": "2da4ddd4",
+      "target": "221f9269"
+    },
+    {
+      "id": "46298dac",
+      "name": "Composition",
+      "source": "88d277df",
+      "target": "221f9269"
+    },
+    {
+      "id": "83c5ff92",
+      "name": "Assignment",
+      "source": "2da4ddd4",
+      "target": "88d277df"
+    },
+    {
+      "id": "cf51df42",
+      "name": "Association",
+      "source": "221f9269",
+      "target": "d12e9581"
+    },
+    {
+      "id": "a9696683",
+      "name": "Composition",
+      "source": "221f9269",
+      "target": "6dc8eb9a"
+    },
+    {
+      "id": "14ee726d",
+      "name": "Realization",
+      "source": "221f9269",
+      "target": "3c2976b7"
+    },
+    {
+      "id": "41d82fdb",
+      "name": "Aggregation",
+      "source": "fde629f6",
+      "target": "221f9269"
+    },
+    {
+      "id": "7ced8c96",
+      "name": "Association",
+      "source": "88d277df",
+      "target": "d12e9581"
+    },
+    {
+      "id": "b01816b3",
+      "name": "Aggregation",
+      "source": "070226e2",
+      "target": "88d277df"
+    },
+    {
+      "id": "9981edc1",
+      "name": "Composition",
+      "source": "88d277df",
+      "target": "32820434"
+    },
+    {
+      "id": "6c2f8573",
+      "name": "Composition",
+      "source": "561685a8",
+      "target": "e128b98a"
+    },
+    {
+      "id": "de417761",
+      "name": "Realization",
+      "source": "221f9269",
+      "target": "e128b98a"
+    },
+    {
+      "id": "9dc95b34",
+      "name": "Realization",
+      "source": "88d277df",
+      "target": "1b8ab55e"
+    },
+    {
+      "id": "46c6ea7f",
+      "name": "Realization",
+      "source": "88d277df",
+      "target": "e128b98a"
+    },
+    {
+      "id": "b2648e75",
+      "name": "Association",
+      "source": "ee68b27d",
+      "target": "b5b72aa9"
+    },
+    {
+      "id": "af42e899",
+      "name": "Association",
+      "source": "ee68b27d",
+      "target": "25df4f32"
+    },
+    {
+      "id": "fdf02722",
+      "name": "Realization",
+      "source": "ee68b27d",
+      "target": "200ad530"
+    },
+    {
+      "id": "0230dd26",
+      "name": "Aggregation",
+      "source": "7378d9ce",
+      "target": "ee68b27d"
+    },
+    {
+      "id": "afc46c36",
+      "name": "Serving",
+      "source": "ee68b27d",
+      "target": "f1911570"
+    },
+    {
+      "id": "44e21017",
+      "name": "Serving",
+      "source": "c1164ece",
+      "target": "f1911570"
+    },
+    {
+      "id": "9415eac1",
+      "name": "Realization",
+      "source": "ee68b27d",
+      "target": "c1164ece"
+    },
+    {
+      "id": "7871b762",
+      "name": "Serving",
+      "source": "c1164ece",
+      "target": "f1911570"
+    },
+    {
+      "id": "cb77baae",
+      "name": "Composition",
+      "source": "df11e1b5",
+      "target": "c1164ece"
+    },
+    {
+      "id": "a851dfdb",
+      "name": "Composition",
+      "source": "561685a8",
+      "target": "1b8ab55e"
+    },
+    {
+      "id": "ff84d2d6",
+      "name": "Serving",
+      "source": "1b8ab55e",
+      "target": "008ef4a3"
+    },
+    {
+      "id": "c2c72058",
+      "name": "Serving",
+      "source": "e128b98a",
+      "target": "008ef4a3"
+    },
+    {
+      "id": "6d64f8b6",
+      "name": "Serving",
+      "source": "e128b98a",
+      "target": "0d320b4b"
+    },
+    {
+      "id": "d447e05f",
+      "name": "Serving",
+      "source": "1b8ab55e",
+      "target": "008ef4a3"
+    },
+    {
+      "id": "69428772",
+      "name": "Assignment",
+      "source": "4704c7c8",
+      "target": "ee68b27d"
+    },
+    {
+      "id": "ca099b94",
+      "name": "Composition",
+      "source": "ee68b27d",
+      "target": "ee68b27d"
+    },
+    {
+      "id": "bac28448",
+      "name": "Serving",
+      "source": "221f9269",
+      "target": "0d320b4b"
+    },
+    {
+      "id": "2f7a43bc",
+      "name": "Serving",
+      "source": "88d277df",
+      "target": "008ef4a3"
+    },
+    {
+      "id": "e9476ebb",
+      "name": "Composition",
+      "source": "ee68b27d",
+      "target": "588de21e"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "034a3979",
+      "child": "070226e2",
+      "parent": "7378d9ce"
+    },
+    {
+      "id": "e7ea041d",
+      "child": "d99d40ed",
+      "parent": "7378d9ce"
+    },
+    {
+      "id": "6af91141",
+      "child": "bce828e2",
+      "parent": "7378d9ce"
+    },
+    {
+      "id": "85681110",
+      "child": "5e780ae3",
+      "parent": "7378d9ce"
+    },
+    {
+      "id": "b13c6a91",
+      "child": "fde629f6",
+      "parent": "7378d9ce"
+    }
+  ]
+}

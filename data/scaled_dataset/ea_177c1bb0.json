@@ -1,0 +1,266 @@
+{
+  "model_id": "ea_177c1bb0",
+  "classes": [
+    {
+      "id": "616442e8",
+      "name": "Citizen"
+    },
+    {
+      "id": "66b486b5",
+      "name": "Capability Provider"
+    },
+    {
+      "id": "d7907347",
+      "name": "Service Provider"
+    },
+    {
+      "id": "bdb3fe12",
+      "name": "Public Authority"
+    },
+    {
+      "id": "2cd4a2f0",
+      "name": "Domain Information"
+    },
+    {
+      "id": "10271992",
+      "name": "eService"
+    },
+    {
+      "id": "e7c9d095",
+      "name": "Capability"
+    },
+    {
+      "id": "07b6a5e5",
+      "name": "Business Process"
+    },
+    {
+      "id": "8c504c62",
+      "name": "Component"
+    },
+    {
+      "id": "d270d0be",
+      "name": "Feature"
+    },
+    {
+      "id": "5409e72d",
+      "name": "Domain Data"
+    },
+    {
+      "id": "9ded2436",
+      "name": "Solution"
+    },
+    {
+      "id": "b47368a7",
+      "name": "Maturity"
+    },
+    {
+      "id": "51f1f5b7",
+      "name": "Openess"
+    },
+    {
+      "id": "f8589dfd",
+      "name": "Policy Alignment"
+    },
+    {
+      "id": "4d45ebd5",
+      "name": "IPR"
+    },
+    {
+      "id": "de0b0b67",
+      "name": "Standardisation"
+    },
+    {
+      "id": "348ecb58",
+      "name": "Sustainability Assessment"
+    },
+    {
+      "id": "298ac050",
+      "name": "Sustainability"
+    },
+    {
+      "id": "c7d8ce1d",
+      "name": "Business Need"
+    },
+    {
+      "id": "854d457b",
+      "name": "Stakeholder"
+    },
+    {
+      "id": "50694e3c",
+      "name": "Specification Owner"
+    },
+    {
+      "id": "1a81a7b6",
+      "name": "Goal"
+    },
+    {
+      "id": "c1aca758",
+      "name": "Business Need"
+    },
+    {
+      "id": "925d014d",
+      "name": "Generic Requirement"
+    },
+    {
+      "id": "1e450512",
+      "name": "Technical Specification"
+    },
+    {
+      "id": "53d6f5f2",
+      "name": "Policy"
+    }
+  ],
+  "associations": [
+    {
+      "id": "5c17e411",
+      "name": "Assignment",
+      "source": "d7907347",
+      "target": "66b486b5"
+    },
+    {
+      "id": "febe90bd",
+      "name": "Aggregation",
+      "source": "de0b0b67",
+      "target": "b47368a7"
+    },
+    {
+      "id": "c25e3f5b",
+      "name": "Aggregation",
+      "source": "de0b0b67",
+      "target": "51f1f5b7"
+    },
+    {
+      "id": "ce47efd0",
+      "name": "Aggregation",
+      "source": "de0b0b67",
+      "target": "4d45ebd5"
+    },
+    {
+      "id": "1a2a104a",
+      "name": "Association",
+      "source": "298ac050",
+      "target": "348ecb58"
+    },
+    {
+      "id": "b608ad00",
+      "name": "Influence",
+      "source": "de0b0b67",
+      "target": "298ac050"
+    },
+    {
+      "id": "9e005213",
+      "name": "Influence",
+      "source": "f8589dfd",
+      "target": "298ac050"
+    },
+    {
+      "id": "1012bf89",
+      "name": "Influence",
+      "source": "c7d8ce1d",
+      "target": "298ac050"
+    },
+    {
+      "id": "6525a6bb",
+      "name": "Association",
+      "source": "50694e3c",
+      "target": "1e450512"
+    },
+    {
+      "id": "c539e71a",
+      "name": "Assignment",
+      "source": "8c504c62",
+      "target": "d270d0be"
+    },
+    {
+      "id": "4a99efb2",
+      "name": "Realization",
+      "source": "8c504c62",
+      "target": "1e450512"
+    },
+    {
+      "id": "5bea5b70",
+      "name": "Influence",
+      "source": "925d014d",
+      "target": "c1aca758"
+    },
+    {
+      "id": "c6e0d166",
+      "name": "Influence",
+      "source": "c1aca758",
+      "target": "925d014d"
+    },
+    {
+      "id": "cd5dab42",
+      "name": "Realization",
+      "source": "53d6f5f2",
+      "target": "1a81a7b6"
+    },
+    {
+      "id": "fa5a6d15",
+      "name": "Realization",
+      "source": "c1aca758",
+      "target": "53d6f5f2"
+    },
+    {
+      "id": "e5c606f3",
+      "name": "Realization",
+      "source": "c1aca758",
+      "target": "1a81a7b6"
+    },
+    {
+      "id": "ac7c8034",
+      "name": "Realization",
+      "source": "5409e72d",
+      "target": "2cd4a2f0"
+    },
+    {
+      "id": "13812f5e",
+      "name": "Access",
+      "source": "d270d0be",
+      "target": "5409e72d"
+    },
+    {
+      "id": "3edf5d45",
+      "name": "Realization",
+      "source": "e7c9d095",
+      "target": "925d014d"
+    },
+    {
+      "id": "86cf2ff8",
+      "name": "Serving",
+      "source": "e7c9d095",
+      "target": "07b6a5e5"
+    },
+    {
+      "id": "c996bd57",
+      "name": "Access",
+      "source": "e7c9d095",
+      "target": "2cd4a2f0"
+    },
+    {
+      "id": "8270db1a",
+      "name": "Serving",
+      "source": "d270d0be",
+      "target": "e7c9d095"
+    },
+    {
+      "id": "ac852bf2",
+      "name": "Association",
+      "source": "d270d0be",
+      "target": "1e450512"
+    },
+    {
+      "id": "3b295ce0",
+      "name": "Serving",
+      "source": "07b6a5e5",
+      "target": "10271992"
+    },
+    {
+      "id": "e3801879",
+      "name": "Serving",
+      "source": "9ded2436",
+      "target": "8c504c62"
+    }
+  ],
+  "generalizations": []
+}

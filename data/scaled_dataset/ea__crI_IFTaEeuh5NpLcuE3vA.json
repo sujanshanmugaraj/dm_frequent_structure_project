@@ -1,0 +1,124 @@
+{
+  "model_id": "ea__crI_IFTaEeuh5NpLcuE3vA",
+  "classes": [
+    {
+      "id": "_2ll4MDcIEDmOp-d7qwzFRQ",
+      "name": "Requirements database"
+    },
+    {
+      "id": "_47QvEDcIEDmOp-d7qwzFRQ",
+      "name": "JSC ATOMPROEKT (General designer)"
+    },
+    {
+      "id": "_JkM3QDcJEDmOp-d7qwzFRQ",
+      "name": "I&C participant"
+    },
+    {
+      "id": "_dKUiQDcJEDmOp-d7qwzFRQ",
+      "name": "JSC RASU"
+    },
+    {
+      "id": "_gGsMwDcJEDmOp-d7qwzFRQ",
+      "name": "Select scope of requirements"
+    },
+    {
+      "id": "_lFN8QDcJEDmOp-d7qwzFRQ",
+      "name": "Prepare data exchange file"
+    },
+    {
+      "id": "_pDGHEDcJEDmOp-d7qwzFRQ",
+      "name": "Data exchange file (MS Excel)"
+    },
+    {
+      "id": "_vEg28DcJEDmOp-d7qwzFRQ",
+      "name": "Send file to a participant"
+    },
+    {
+      "id": "_fJE4gDcKEDmOp-d7qwzFRQ",
+      "name": "Participant's requirements management process"
+    },
+    {
+      "id": "_qA2TUDcKEDmOp-d7qwzFRQ",
+      "name": "Participant's requirements management system"
+    },
+    {
+      "id": "_l5kfcDcLEDmOp-d7qwzFRQ",
+      "name": "Design specifications of Basic Design {REQ-....}"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_9f7NEDcIEDmOp-d7qwzFRQ",
+      "name": "Association",
+      "source": "_47QvEDcIEDmOp-d7qwzFRQ",
+      "target": "_2ll4MDcIEDmOp-d7qwzFRQ"
+    },
+    {
+      "id": "_jnbvoDcJEDmOp-d7qwzFRQ",
+      "name": "Association",
+      "source": "_dKUiQDcJEDmOp-d7qwzFRQ",
+      "target": "_gGsMwDcJEDmOp-d7qwzFRQ"
+    },
+    {
+      "id": "_kXmoUDcJEDmOp-d7qwzFRQ",
+      "name": "Triggering",
+      "source": "_2ll4MDcIEDmOp-d7qwzFRQ",
+      "target": "_gGsMwDcJEDmOp-d7qwzFRQ"
+    },
+    {
+      "id": "_ova9IDcJEDmOp-d7qwzFRQ",
+      "name": "Triggering",
+      "source": "_gGsMwDcJEDmOp-d7qwzFRQ",
+      "target": "_lFN8QDcJEDmOp-d7qwzFRQ"
+    },
+    {
+      "id": "_rqsbcDcJEDmOp-d7qwzFRQ",
+      "name": "Triggering",
+      "source": "_lFN8QDcJEDmOp-d7qwzFRQ",
+      "target": "_pDGHEDcJEDmOp-d7qwzFRQ"
+    },
+    {
+      "id": "_yZlVUDcJEDmOp-d7qwzFRQ",
+      "name": "Triggering",
+      "source": "_pDGHEDcJEDmOp-d7qwzFRQ",
+      "target": "_vEg28DcJEDmOp-d7qwzFRQ"
+    },
+    {
+      "id": "_iDHnwDcKEDmOp-d7qwzFRQ",
+      "name": "Association",
+      "source": "_JkM3QDcJEDmOp-d7qwzFRQ",
+      "target": "_fJE4gDcKEDmOp-d7qwzFRQ"
+    },
+    {
+      "id": "_izc4gDcKEDmOp-d7qwzFRQ",
+      "name": "Triggering",
+      "source": "_vEg28DcJEDmOp-d7qwzFRQ",
+      "target": "_fJE4gDcKEDmOp-d7qwzFRQ"
+    },
+    {
+      "id": "_tho5gDcKEDmOp-d7qwzFRQ",
+      "name": "Association",
+      "source": "_JkM3QDcJEDmOp-d7qwzFRQ",
+      "target": "_qA2TUDcKEDmOp-d7qwzFRQ"
+    },
+    {
+      "id": "_wbrBsDcKEDmOp-d7qwzFRQ",
+      "name": "Association",
+      "source": "_lFN8QDcJEDmOp-d7qwzFRQ",
+      "target": "_dKUiQDcJEDmOp-d7qwzFRQ"
+    },
+    {
+      "id": "_wr_8sDcKEDmOp-d7qwzFRQ",
+      "name": "Association",
+      "source": "_dKUiQDcJEDmOp-d7qwzFRQ",
+      "target": "_vEg28DcJEDmOp-d7qwzFRQ"
+    },
+    {
+      "id": "_ph87YDcLEDmOp-d7qwzFRQ",
+      "name": "Association",
+      "source": "_l5kfcDcLEDmOp-d7qwzFRQ",
+      "target": "_2ll4MDcIEDmOp-d7qwzFRQ"
+    }
+  ],
+  "generalizations": []
+}

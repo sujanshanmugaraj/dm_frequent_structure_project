@@ -1,0 +1,374 @@
+{
+  "model_id": "ea__GWBDsKV0EeqEM7mFKilpXw",
+  "classes": [
+    {
+      "id": "_FahOAIeiEDiX9_A-FKNIhA",
+      "name": "Visualisierung KeepMoving Portal"
+    },
+    {
+      "id": "_TUiR0IeiEDiX9_A-FKNIhA",
+      "name": "LSA"
+    },
+    {
+      "id": "_XT0K0IeiEDiX9_A-FKNIhA",
+      "name": "Externe Services und Aktorik"
+    },
+    {
+      "id": "_fIOiUYeiEDiX9_A-FKNIhA",
+      "name": "VMS"
+    },
+    {
+      "id": "_mxmHcIeiEDiX9_A-FKNIhA",
+      "name": "Traveller Information Services"
+    },
+    {
+      "id": "_sEMpgIeiEDiX9_A-FKNIhA",
+      "name": "OBU Bus "
+    },
+    {
+      "id": "_vqOVAIeiEDiX9_A-FKNIhA",
+      "name": "OBU Flotte"
+    },
+    {
+      "id": "_UDBTAYejEDiX9_A-FKNIhA",
+      "name": "Externe Sensorik"
+    },
+    {
+      "id": "_Zn4CsIejEDiX9_A-FKNIhA",
+      "name": "Loop"
+    },
+    {
+      "id": "_lAT6kYejEDiX9_A-FKNIhA",
+      "name": "FCD"
+    },
+    {
+      "id": "_oCjjkYejEDiX9_A-FKNIhA",
+      "name": "Mobile GPS Data"
+    },
+    {
+      "id": "_TmMXoYekEDiX9_A-FKNIhA",
+      "name": "Mobile Network Data 5G"
+    },
+    {
+      "id": "_jGQzQIekEDiX9_A-FKNIhA",
+      "name": "V2X Data"
+    },
+    {
+      "id": "_x-snIYekEDiX9_A-FKNIhA",
+      "name": "Services vernetzte & automatisierte Fahrzeuge"
+    },
+    {
+      "id": "_9gpAUYekEDiX9_A-FKNIhA",
+      "name": "Realtime Verkehrslage und Prognose"
+    },
+    {
+      "id": "_FrHHYYelEDiX9_A-FKNIhA",
+      "name": "Kamera"
+    },
+    {
+      "id": "_TFUNQIemEDiX9_A-FKNIhA",
+      "name": "Umwelt Monitoring"
+    },
+    {
+      "id": "_ewJcsIemEDiX9_A-FKNIhA",
+      "name": "Analyse Unf\u00e4lle & Verkehrssicherheit"
+    },
+    {
+      "id": "_o2SmQIemEDiX9_A-FKNIhA",
+      "name": "Datenservices"
+    },
+    {
+      "id": "_sSx7QIemEDiX9_A-FKNIhA",
+      "name": "Unfalldaten statistisch bereitstellen"
+    },
+    {
+      "id": "_XdhHIIenEDiX9_A-FKNIhA",
+      "name": "Intersection Monitoring"
+    },
+    {
+      "id": "_qfOdgIenEDiX9_A-FKNIhA",
+      "name": "Strategiemanagement"
+    },
+    {
+      "id": "_8ScAcIenEDiX9_A-FKNIhA",
+      "name": "Benefitanalyse"
+    },
+    {
+      "id": "_izq_sIeqEDiX9_A-FKNIhA",
+      "name": "Flottenmanagement"
+    },
+    {
+      "id": "_pqdRUYeqEDiX9_A-FKNIhA",
+      "name": "PT Management"
+    },
+    {
+      "id": "_sOf7YIeqEDiX9_A-FKNIhA",
+      "name": "Steuerungsverfahren"
+    },
+    {
+      "id": "_0x11cYeqEDiX9_A-FKNIhA",
+      "name": "Information Services"
+    },
+    {
+      "id": "_34qccYeqEDiX9_A-FKNIhA",
+      "name": "In vehicle Services"
+    },
+    {
+      "id": "_l21R4IeuEDiW8rPAaCydpg",
+      "name": "stat. Berichte erstellen"
+    },
+    {
+      "id": "_5SVoUIeuEDiW8rPAaCydpg",
+      "name": "Unterst\u00fctzung der Planung"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_av86gYeiEDiX9_A-FKNIhA",
+      "name": "Composition",
+      "source": "_XT0K0IeiEDiX9_A-FKNIhA",
+      "target": "_TUiR0IeiEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_fITa0IeiEDiX9_A-FKNIhA",
+      "name": "Composition",
+      "source": "_XT0K0IeiEDiX9_A-FKNIhA",
+      "target": "_fIOiUYeiEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_mxqY4IeiEDiX9_A-FKNIhA",
+      "name": "Composition",
+      "source": "_XT0K0IeiEDiX9_A-FKNIhA",
+      "target": "_mxmHcIeiEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_sERiAIeiEDiX9_A-FKNIhA",
+      "name": "Composition",
+      "source": "_XT0K0IeiEDiX9_A-FKNIhA",
+      "target": "_sEMpgIeiEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_vqQKMIeiEDiX9_A-FKNIhA",
+      "name": "Composition",
+      "source": "_XT0K0IeiEDiX9_A-FKNIhA",
+      "target": "_vqOVAIeiEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_ZoDB1IejEDiX9_A-FKNIhA",
+      "name": "Composition",
+      "source": "_UDBTAYejEDiX9_A-FKNIhA",
+      "target": "_Zn4CsIejEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_lAYMAYejEDiX9_A-FKNIhA",
+      "name": "Composition",
+      "source": "_UDBTAYejEDiX9_A-FKNIhA",
+      "target": "_lAT6kYejEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_oCl_0oejEDiX9_A-FKNIhA",
+      "name": "Composition",
+      "source": "_UDBTAYejEDiX9_A-FKNIhA",
+      "target": "_oCjjkYejEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_TmOz4YekEDiX9_A-FKNIhA",
+      "name": "Composition",
+      "source": "_UDBTAYejEDiX9_A-FKNIhA",
+      "target": "_TmMXoYekEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_jGT2lYekEDiX9_A-FKNIhA",
+      "name": "Composition",
+      "source": "_UDBTAYejEDiX9_A-FKNIhA",
+      "target": "_jGQzQIekEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_x-vDYIekEDiX9_A-FKNIhA",
+      "name": "Composition",
+      "source": "_XT0K0IeiEDiX9_A-FKNIhA",
+      "target": "_x-snIYekEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_FrapYIelEDiX9_A-FKNIhA",
+      "name": "Composition",
+      "source": "_UDBTAYejEDiX9_A-FKNIhA",
+      "target": "_FrHHYYelEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_T0DYAIelEDiX9_A-FKNIhA",
+      "name": "Serving",
+      "source": "_Zn4CsIejEDiX9_A-FKNIhA",
+      "target": "_9gpAUYekEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_VgUskYelEDiX9_A-FKNIhA",
+      "name": "Serving",
+      "source": "_FrHHYYelEDiX9_A-FKNIhA",
+      "target": "_9gpAUYekEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_ay1IAYelEDiX9_A-FKNIhA",
+      "name": "Serving",
+      "source": "_lAT6kYejEDiX9_A-FKNIhA",
+      "target": "_9gpAUYekEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_bk3B44elEDiX9_A-FKNIhA",
+      "name": "Serving",
+      "source": "_oCjjkYejEDiX9_A-FKNIhA",
+      "target": "_9gpAUYekEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_dPgl0IelEDiX9_A-FKNIhA",
+      "name": "Serving",
+      "source": "_TmMXoYekEDiX9_A-FKNIhA",
+      "target": "_9gpAUYekEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_fOurkIelEDiX9_A-FKNIhA",
+      "name": "Serving",
+      "source": "_jGQzQIekEDiX9_A-FKNIhA",
+      "target": "_9gpAUYekEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_sEigYIelEDiX9_A-FKNIhA",
+      "name": "Serving",
+      "source": "_9gpAUYekEDiX9_A-FKNIhA",
+      "target": "_FahOAIeiEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_WC5YsIemEDiX9_A-FKNIhA",
+      "name": "Serving",
+      "source": "_9gpAUYekEDiX9_A-FKNIhA",
+      "target": "_TFUNQIemEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_W5IdI4emEDiX9_A-FKNIhA",
+      "name": "Serving",
+      "source": "_TFUNQIemEDiX9_A-FKNIhA",
+      "target": "_FahOAIeiEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_sTBy4YemEDiX9_A-FKNIhA",
+      "name": "Composition",
+      "source": "_o2SmQIemEDiX9_A-FKNIhA",
+      "target": "_sSx7QIemEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_wcEr4oemEDiX9_A-FKNIhA",
+      "name": "Serving",
+      "source": "_sSx7QIemEDiX9_A-FKNIhA",
+      "target": "_ewJcsIemEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_CD1MwYenEDiX9_A-FKNIhA",
+      "name": "Serving",
+      "source": "_ewJcsIemEDiX9_A-FKNIhA",
+      "target": "_FahOAIeiEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_Xdyz8IenEDiX9_A-FKNIhA",
+      "name": "Composition",
+      "source": "_o2SmQIemEDiX9_A-FKNIhA",
+      "target": "_XdhHIIenEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_bl7uAIenEDiX9_A-FKNIhA",
+      "name": "Serving",
+      "source": "_XdhHIIenEDiX9_A-FKNIhA",
+      "target": "_ewJcsIemEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_1OfckoenEDiX9_A-FKNIhA",
+      "name": "Serving",
+      "source": "_9gpAUYekEDiX9_A-FKNIhA",
+      "target": "_qfOdgIenEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_AHRkA4eoEDiX9_A-FKNIhA",
+      "name": "Serving",
+      "source": "_FahOAIeiEDiX9_A-FKNIhA",
+      "target": "_qfOdgIenEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_A5tGg4eoEDiX9_A-FKNIhA",
+      "name": "Serving",
+      "source": "_8ScAcIenEDiX9_A-FKNIhA",
+      "target": "_qfOdgIenEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_wztzAIeqEDiX9_A-FKNIhA",
+      "name": "Serving",
+      "source": "_sOf7YIeqEDiX9_A-FKNIhA",
+      "target": "_TUiR0IeiEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_ykUN84eqEDiX9_A-FKNIhA",
+      "name": "Serving",
+      "source": "_sOf7YIeqEDiX9_A-FKNIhA",
+      "target": "_fIOiUYeiEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_J3XdsIerEDiX9_A-FKNIhA",
+      "name": "Serving",
+      "source": "_34qccYeqEDiX9_A-FKNIhA",
+      "target": "_x-snIYekEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_LguBIYerEDiX9_A-FKNIhA",
+      "name": "Serving",
+      "source": "_izq_sIeqEDiX9_A-FKNIhA",
+      "target": "_vqOVAIeiEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_MbrNg4erEDiX9_A-FKNIhA",
+      "name": "Serving",
+      "source": "_pqdRUYeqEDiX9_A-FKNIhA",
+      "target": "_sEMpgIeiEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_NPLHA4erEDiX9_A-FKNIhA",
+      "name": "Serving",
+      "source": "_0x11cYeqEDiX9_A-FKNIhA",
+      "target": "_mxmHcIeiEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_P9yCUIerEDiX9_A-FKNIhA",
+      "name": "Serving",
+      "source": "_pqdRUYeqEDiX9_A-FKNIhA",
+      "target": "_0x11cYeqEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_RKbboYerEDiX9_A-FKNIhA",
+      "name": "Serving",
+      "source": "_qfOdgIenEDiX9_A-FKNIhA",
+      "target": "_34qccYeqEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_SYjbooerEDiX9_A-FKNIhA",
+      "name": "Serving",
+      "source": "_qfOdgIenEDiX9_A-FKNIhA",
+      "target": "_izq_sIeqEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_bJGEMYerEDiX9_A-FKNIhA",
+      "name": "Serving",
+      "source": "_qfOdgIenEDiX9_A-FKNIhA",
+      "target": "_pqdRUYeqEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_drl2I4erEDiX9_A-FKNIhA",
+      "name": "Serving",
+      "source": "_qfOdgIenEDiX9_A-FKNIhA",
+      "target": "_0x11cYeqEDiX9_A-FKNIhA"
+    },
+    {
+      "id": "_oyJT0YerEDiX9_A-FKNIhA",
+      "name": "Serving",
+      "source": "_qfOdgIenEDiX9_A-FKNIhA",
+      "target": "_sOf7YIeqEDiX9_A-FKNIhA"
+    }
+  ],
+  "generalizations": []
+}

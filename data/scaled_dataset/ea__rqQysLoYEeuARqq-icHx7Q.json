@@ -1,0 +1,284 @@
+{
+  "model_id": "ea__rqQysLoYEeuARqq-icHx7Q",
+  "classes": [
+    {
+      "id": "_xBQOwJxGEDm_I_Qx11Jw1g",
+      "name": "Klima sch\u00fctzen"
+    },
+    {
+      "id": "_1NovoJxGEDm_I_Qx11Jw1g",
+      "name": "MaaS Angebot"
+    },
+    {
+      "id": "_HVu9cJxHEDm_I_Qx11Jw1g",
+      "name": "Registrierung durchf\u00fchren"
+    },
+    {
+      "id": "_YDMZQJxHEDm_I_Qx11Jw1g",
+      "name": "App Komponente f\u00fcr Registrierung "
+    },
+    {
+      "id": "_hGV0wJxHEDm_I_Qx11Jw1g",
+      "name": "Zentralseitige Komponente f\u00fcr Registrierung "
+    },
+    {
+      "id": "_oBm9wJxHEDm_I_Qx11Jw1g",
+      "name": "Smart Phone"
+    },
+    {
+      "id": "_qQepEJxHEDm_I_Qx11Jw1g",
+      "name": "Server"
+    },
+    {
+      "id": "_aD_KoL0oEDmn3YC-uPBEJw",
+      "name": "Stakeholder"
+    },
+    {
+      "id": "_ABv7UL0pEDmn3YC-uPBEJw",
+      "name": "Klimaschutz"
+    },
+    {
+      "id": "_GtpyoL0pEDmn3YC-uPBEJw",
+      "name": "Notwenigkeit zur Digitalisierung"
+    },
+    {
+      "id": "_L9sv8L0pEDmn3YC-uPBEJw",
+      "name": "St\u00e4dte und Kommunen"
+    },
+    {
+      "id": "_RLuUAL0pEDmn3YC-uPBEJw",
+      "name": "Indusrie"
+    },
+    {
+      "id": "_V6NcYL0pEDmn3YC-uPBEJw",
+      "name": "Klimascutzziele werden erreicht"
+    },
+    {
+      "id": "_bxR9cL0pEDmn3YC-uPBEJw",
+      "name": "\u00d6V Angebot f\u00fcr die letzte Meile"
+    },
+    {
+      "id": "_xYJ_QL0pEDmn3YC-uPBEJw",
+      "name": "Requirement"
+    },
+    {
+      "id": "_2krugL0pEDmn3YC-uPBEJw",
+      "name": "Constraint"
+    },
+    {
+      "id": "__O8v8L0pEDmn3YC-uPBEJw",
+      "name": "Service"
+    },
+    {
+      "id": "_WKsS8L0qEDmn3YC-uPBEJw",
+      "name": "Function"
+    },
+    {
+      "id": "_XmdtYL0qEDmn3YC-uPBEJw",
+      "name": "Function"
+    },
+    {
+      "id": "_sO_3oL0qEDmn3YC-uPBEJw",
+      "name": "Aushandeln von Vert\u00e4gen"
+    },
+    {
+      "id": "_voVyAL0qEDmn3YC-uPBEJw",
+      "name": "Contract"
+    },
+    {
+      "id": "_6vDnwL0qEDmn3YC-uPBEJw",
+      "name": "Service"
+    },
+    {
+      "id": "_808WML0qEDmn3YC-uPBEJw",
+      "name": "Backend"
+    },
+    {
+      "id": "_Fo-XoL0rEDmn3YC-uPBEJw",
+      "name": "Function"
+    },
+    {
+      "id": "_OXxTwL0rEDmn3YC-uPBEJw",
+      "name": "Node"
+    },
+    {
+      "id": "_PyMqYL0rEDmn3YC-uPBEJw",
+      "name": "Device"
+    },
+    {
+      "id": "_VrD7ML0rEDmn3YC-uPBEJw",
+      "name": "Frontend"
+    },
+    {
+      "id": "_UGFsMFmREDqIRLPVFtS8_w",
+      "name": "Product"
+    },
+    {
+      "id": "_V49YAFmREDqIRLPVFtS8_w",
+      "name": "Object"
+    },
+    {
+      "id": "_XgTJQFmREDqIRLPVFtS8_w",
+      "name": "Representation"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_4mVJwJxGEDm_I_Qx11Jw1g",
+      "name": "Influence",
+      "source": "_xBQOwJxGEDm_I_Qx11Jw1g",
+      "target": "_1NovoJxGEDm_I_Qx11Jw1g"
+    },
+    {
+      "id": "_K8PxIJxHEDm_I_Qx11Jw1g",
+      "name": "Influence",
+      "source": "_HVu9cJxHEDm_I_Qx11Jw1g",
+      "target": "_1NovoJxGEDm_I_Qx11Jw1g"
+    },
+    {
+      "id": "_Y7BZIJxHEDm_I_Qx11Jw1g",
+      "name": "Realization",
+      "source": "_YDMZQJxHEDm_I_Qx11Jw1g",
+      "target": "_HVu9cJxHEDm_I_Qx11Jw1g"
+    },
+    {
+      "id": "_iGNWUJxHEDm_I_Qx11Jw1g",
+      "name": "Realization",
+      "source": "_hGV0wJxHEDm_I_Qx11Jw1g",
+      "target": "_HVu9cJxHEDm_I_Qx11Jw1g"
+    },
+    {
+      "id": "_owEmQJxHEDm_I_Qx11Jw1g",
+      "name": "Realization",
+      "source": "_oBm9wJxHEDm_I_Qx11Jw1g",
+      "target": "_YDMZQJxHEDm_I_Qx11Jw1g"
+    },
+    {
+      "id": "_sCvQ4JxHEDm_I_Qx11Jw1g",
+      "name": "Realization",
+      "source": "_qQepEJxHEDm_I_Qx11Jw1g",
+      "target": "_hGV0wJxHEDm_I_Qx11Jw1g"
+    },
+    {
+      "id": "_QSGkYL0pEDmn3YC-uPBEJw",
+      "name": "Association",
+      "source": "_ABv7UL0pEDmn3YC-uPBEJw",
+      "target": "_L9sv8L0pEDmn3YC-uPBEJw"
+    },
+    {
+      "id": "_Tx3P0L0pEDmn3YC-uPBEJw",
+      "name": "Association",
+      "source": "_RLuUAL0pEDmn3YC-uPBEJw",
+      "target": "_GtpyoL0pEDmn3YC-uPBEJw"
+    },
+    {
+      "id": "_Zi9EsL0pEDmn3YC-uPBEJw",
+      "name": "Association",
+      "source": "_L9sv8L0pEDmn3YC-uPBEJw",
+      "target": "_V6NcYL0pEDmn3YC-uPBEJw"
+    },
+    {
+      "id": "_etMU8L0pEDmn3YC-uPBEJw",
+      "name": "Influence",
+      "source": "_ABv7UL0pEDmn3YC-uPBEJw",
+      "target": "_bxR9cL0pEDmn3YC-uPBEJw"
+    },
+    {
+      "id": "_g3__oL0pEDmn3YC-uPBEJw",
+      "name": "Influence",
+      "source": "_GtpyoL0pEDmn3YC-uPBEJw",
+      "target": "_bxR9cL0pEDmn3YC-uPBEJw"
+    },
+    {
+      "id": "_mkZhwL0pEDmn3YC-uPBEJw",
+      "name": "Influence",
+      "source": "_V6NcYL0pEDmn3YC-uPBEJw",
+      "target": "_bxR9cL0pEDmn3YC-uPBEJw"
+    },
+    {
+      "id": "_ypJGAL0pEDmn3YC-uPBEJw",
+      "name": "Association",
+      "source": "_L9sv8L0pEDmn3YC-uPBEJw",
+      "target": "_xYJ_QL0pEDmn3YC-uPBEJw"
+    },
+    {
+      "id": "_1f-JML0pEDmn3YC-uPBEJw",
+      "name": "Realization",
+      "source": "_xYJ_QL0pEDmn3YC-uPBEJw",
+      "target": "_bxR9cL0pEDmn3YC-uPBEJw"
+    },
+    {
+      "id": "_3Ugo8L0pEDmn3YC-uPBEJw",
+      "name": "Association",
+      "source": "_L9sv8L0pEDmn3YC-uPBEJw",
+      "target": "_2krugL0pEDmn3YC-uPBEJw"
+    },
+    {
+      "id": "_33XeYL0pEDmn3YC-uPBEJw",
+      "name": "Realization",
+      "source": "_2krugL0pEDmn3YC-uPBEJw",
+      "target": "_bxR9cL0pEDmn3YC-uPBEJw"
+    },
+    {
+      "id": "_ADw4EL0qEDmn3YC-uPBEJw",
+      "name": "Realization",
+      "source": "__O8v8L0pEDmn3YC-uPBEJw",
+      "target": "_bxR9cL0pEDmn3YC-uPBEJw"
+    },
+    {
+      "id": "_W-B0YL0qEDmn3YC-uPBEJw",
+      "name": "Realization",
+      "source": "_WKsS8L0qEDmn3YC-uPBEJw",
+      "target": "__O8v8L0pEDmn3YC-uPBEJw"
+    },
+    {
+      "id": "_YZj-QL0qEDmn3YC-uPBEJw",
+      "name": "Realization",
+      "source": "_XmdtYL0qEDmn3YC-uPBEJw",
+      "target": "__O8v8L0pEDmn3YC-uPBEJw"
+    },
+    {
+      "id": "_ZSLoUL0qEDmn3YC-uPBEJw",
+      "name": "Triggering",
+      "source": "_XmdtYL0qEDmn3YC-uPBEJw",
+      "target": "_WKsS8L0qEDmn3YC-uPBEJw"
+    },
+    {
+      "id": "_ujGBML0qEDmn3YC-uPBEJw",
+      "name": "Realization",
+      "source": "_sO_3oL0qEDmn3YC-uPBEJw",
+      "target": "__O8v8L0pEDmn3YC-uPBEJw"
+    },
+    {
+      "id": "_wVmgoL0qEDmn3YC-uPBEJw",
+      "name": "Association",
+      "source": "_voVyAL0qEDmn3YC-uPBEJw",
+      "target": "_sO_3oL0qEDmn3YC-uPBEJw"
+    },
+    {
+      "id": "_BxAnkL0rEDmn3YC-uPBEJw",
+      "name": "Realization",
+      "source": "_808WML0qEDmn3YC-uPBEJw",
+      "target": "_XmdtYL0qEDmn3YC-uPBEJw"
+    },
+    {
+      "id": "_EEqFML0rEDmn3YC-uPBEJw",
+      "name": "Realization",
+      "source": "_808WML0qEDmn3YC-uPBEJw",
+      "target": "_6vDnwL0qEDmn3YC-uPBEJw"
+    },
+    {
+      "id": "_GbVBoL0rEDmn3YC-uPBEJw",
+      "name": "Realization",
+      "source": "_Fo-XoL0rEDmn3YC-uPBEJw",
+      "target": "_6vDnwL0qEDmn3YC-uPBEJw"
+    },
+    {
+      "id": "_W0SNEL0rEDmn3YC-uPBEJw",
+      "name": "Realization",
+      "source": "_VrD7ML0rEDmn3YC-uPBEJw",
+      "target": "_XmdtYL0qEDmn3YC-uPBEJw"
+    }
+  ],
+  "generalizations": []
+}

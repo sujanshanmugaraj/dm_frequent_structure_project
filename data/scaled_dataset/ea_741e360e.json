@@ -1,0 +1,500 @@
+{
+  "model_id": "ea_741e360e",
+  "classes": [
+    {
+      "id": "0c0cb63c",
+      "name": "Z\u00e1kazn\u00edk"
+    },
+    {
+      "id": "33e09e99",
+      "name": "\u00da\u010detn\u00ed"
+    },
+    {
+      "id": "30bff620",
+      "name": "Pl\u00e1nova\u010d"
+    },
+    {
+      "id": "508427c4",
+      "name": "P\u0159ihl\u00e1\u0161en\u00ed do syst\u00e9mu"
+    },
+    {
+      "id": "321eefc3",
+      "name": "Vypln\u00ed registraci zak\u00e1zky"
+    },
+    {
+      "id": "89f0778e",
+      "name": "Zak\u00e1zka"
+    },
+    {
+      "id": "1fe99186",
+      "name": "Vystav\u00ed fakturu"
+    },
+    {
+      "id": "890cc266",
+      "name": "Faktura"
+    },
+    {
+      "id": "6a4679f8",
+      "name": "P\u0159i\u0159ad\u00ed nov\u00e9 zak\u00e1zky k j\u00edzd\u00e1m"
+    },
+    {
+      "id": "38c60fac",
+      "name": "J\u00edzda"
+    },
+    {
+      "id": "db6523fc",
+      "name": "Informace o napl\u00e1novan\u00e9 j\u00edzd\u011b"
+    },
+    {
+      "id": "e7df00ee",
+      "name": "\u0158idi\u010d"
+    },
+    {
+      "id": "b43fb283",
+      "name": "\u0158idi\u010d"
+    },
+    {
+      "id": "cf93e7d1",
+      "name": "Return Freight"
+    },
+    {
+      "id": "8628fbe1",
+      "name": "P\u0159ihl\u00e1\u0161en\u00ed z\u00e1kazn\u00edka"
+    },
+    {
+      "id": "6dff7f0c",
+      "name": "Registrace zak\u00e1zky"
+    },
+    {
+      "id": "91b7f123",
+      "name": "V\u00fdpo\u010det ceny faktury"
+    },
+    {
+      "id": "4c3fc23b",
+      "name": "Zobrazen\u00ed faktury"
+    },
+    {
+      "id": "d7e438c8",
+      "name": "Zobrazen\u00ed faktury"
+    },
+    {
+      "id": "a21bfdf0",
+      "name": "P\u0159i\u0159azen\u00ed zak\u00e1zky k existuj\u00edc\u00ed j\u00edzd\u011b"
+    },
+    {
+      "id": "4b2bb330",
+      "name": "Vytvo\u0159en\u00ed nov\u00e9 j\u00edzdy"
+    },
+    {
+      "id": "d815c0ed",
+      "name": "E-mail klient"
+    },
+    {
+      "id": "798b76e1",
+      "name": "Naviga\u010dn\u00ed syst\u00e9m n\u00e1kladn\u00edho auta"
+    },
+    {
+      "id": "1d3ff0f7",
+      "name": "Napl\u00e1novan\u00e1 j\u00edzda"
+    },
+    {
+      "id": "8e507679",
+      "name": "Odesl\u00e1n\u00ed SMS zpr\u00e1vy"
+    },
+    {
+      "id": "0e32e9be",
+      "name": "Statistick\u00fd syst\u00e9m Ministerstva \u017eivotn\u00edho prostred\u00ed pro sledov\u00e1n\u00ed emis\u00ed"
+    },
+    {
+      "id": "0d9524fe",
+      "name": "Informace o napl\u00e1novan\u00fdch kilometrech"
+    },
+    {
+      "id": "26ed38a6",
+      "name": "Odesl\u00e1n\u00ed e-mail zpr\u00e1vy"
+    },
+    {
+      "id": "cf2ef1de",
+      "name": "SMS klient"
+    },
+    {
+      "id": "9d71c4aa",
+      "name": "Registruj kilometry"
+    },
+    {
+      "id": "f65dc67e",
+      "name": "Aplika\u010dn\u00ed server"
+    },
+    {
+      "id": "ff96afda",
+      "name": "Windows Server"
+    },
+    {
+      "id": "c2f085ab",
+      "name": "ADO.NET"
+    },
+    {
+      "id": "a01c3ba9",
+      "name": "MS SQL"
+    },
+    {
+      "id": "24cf3c88",
+      "name": "C# .NET"
+    },
+    {
+      "id": "c7f85bc6",
+      "name": "Webov\u00e1 slu\u017eba"
+    },
+    {
+      "id": "88b14c05",
+      "name": "Po\u010d\u00edta\u010dov\u00e1 s\u00ed\u0165 ve\u0159ejn\u00e9 spr\u00e1vy"
+    },
+    {
+      "id": "8a2e857d",
+      "name": "SMS klient"
+    },
+    {
+      "id": "c19d3c56",
+      "name": "E-mail klient"
+    },
+    {
+      "id": "67864f21",
+      "name": "Web service"
+    },
+    {
+      "id": "1d4adc67",
+      "name": "XML"
+    },
+    {
+      "id": "608571bd",
+      "name": "Web service"
+    }
+  ],
+  "associations": [
+    {
+      "id": "1818c51a",
+      "name": "Assignment",
+      "source": "0c0cb63c",
+      "target": "508427c4"
+    },
+    {
+      "id": "304d7e9e",
+      "name": "Realization",
+      "source": "cf93e7d1",
+      "target": "8628fbe1"
+    },
+    {
+      "id": "a4f3b437",
+      "name": "Serving",
+      "source": "8628fbe1",
+      "target": "508427c4"
+    },
+    {
+      "id": "f10c88e1",
+      "name": "Realization",
+      "source": "cf93e7d1",
+      "target": "6dff7f0c"
+    },
+    {
+      "id": "1932a115",
+      "name": "Assignment",
+      "source": "0c0cb63c",
+      "target": "321eefc3"
+    },
+    {
+      "id": "ee9e4b72",
+      "name": "Flow",
+      "source": "508427c4",
+      "target": "321eefc3"
+    },
+    {
+      "id": "2fbe6a41",
+      "name": "Serving",
+      "source": "6dff7f0c",
+      "target": "321eefc3"
+    },
+    {
+      "id": "bd003fa1",
+      "name": "Access",
+      "source": "321eefc3",
+      "target": "89f0778e"
+    },
+    {
+      "id": "6b40bc23",
+      "name": "Access",
+      "source": "cf93e7d1",
+      "target": "89f0778e"
+    },
+    {
+      "id": "8341bd70",
+      "name": "Assignment",
+      "source": "cf93e7d1",
+      "target": "91b7f123"
+    },
+    {
+      "id": "4a14743a",
+      "name": "Assignment",
+      "source": "33e09e99",
+      "target": "1fe99186"
+    },
+    {
+      "id": "8e7fc1eb",
+      "name": "Assignment",
+      "source": "cf93e7d1",
+      "target": "4c3fc23b"
+    },
+    {
+      "id": "a8a70d8f",
+      "name": "Flow",
+      "source": "321eefc3",
+      "target": "1fe99186"
+    },
+    {
+      "id": "246bc8af",
+      "name": "Realization",
+      "source": "cf93e7d1",
+      "target": "d7e438c8"
+    },
+    {
+      "id": "b44d22aa",
+      "name": "Serving",
+      "source": "d7e438c8",
+      "target": "1fe99186"
+    },
+    {
+      "id": "1c938a27",
+      "name": "Access",
+      "source": "1fe99186",
+      "target": "890cc266"
+    },
+    {
+      "id": "640c2a68",
+      "name": "Assignment",
+      "source": "30bff620",
+      "target": "6a4679f8"
+    },
+    {
+      "id": "d38bdb22",
+      "name": "Access",
+      "source": "6a4679f8",
+      "target": "38c60fac"
+    },
+    {
+      "id": "e358dacc",
+      "name": "Serving",
+      "source": "a21bfdf0",
+      "target": "6a4679f8"
+    },
+    {
+      "id": "4ed33a71",
+      "name": "Serving",
+      "source": "4b2bb330",
+      "target": "6a4679f8"
+    },
+    {
+      "id": "3c7c5a30",
+      "name": "Realization",
+      "source": "cf93e7d1",
+      "target": "a21bfdf0"
+    },
+    {
+      "id": "5d490d80",
+      "name": "Realization",
+      "source": "cf93e7d1",
+      "target": "4b2bb330"
+    },
+    {
+      "id": "bc5355ef",
+      "name": "Realization",
+      "source": "cf93e7d1",
+      "target": "d815c0ed"
+    },
+    {
+      "id": "c358e999",
+      "name": "Access",
+      "source": "d815c0ed",
+      "target": "db6523fc"
+    },
+    {
+      "id": "ca20ca0f",
+      "name": "Access",
+      "source": "0c0cb63c",
+      "target": "db6523fc"
+    },
+    {
+      "id": "3bd0bb10",
+      "name": "Access",
+      "source": "cf93e7d1",
+      "target": "1d3ff0f7"
+    },
+    {
+      "id": "ccabb1dd",
+      "name": "Access",
+      "source": "798b76e1",
+      "target": "1d3ff0f7"
+    },
+    {
+      "id": "ceb7cee2",
+      "name": "Assignment",
+      "source": "cf93e7d1",
+      "target": "8e507679"
+    },
+    {
+      "id": "8b2ede84",
+      "name": "Access",
+      "source": "cf93e7d1",
+      "target": "0d9524fe"
+    },
+    {
+      "id": "5f0d67cc",
+      "name": "Access",
+      "source": "0e32e9be",
+      "target": "0d9524fe"
+    },
+    {
+      "id": "8033d7c0",
+      "name": "Assignment",
+      "source": "cf93e7d1",
+      "target": "26ed38a6"
+    },
+    {
+      "id": "42f0020e",
+      "name": "Access",
+      "source": "b43fb283",
+      "target": "db6523fc"
+    },
+    {
+      "id": "9f7e66ec",
+      "name": "Realization",
+      "source": "cf93e7d1",
+      "target": "cf2ef1de"
+    },
+    {
+      "id": "695d973a",
+      "name": "Access",
+      "source": "cf2ef1de",
+      "target": "db6523fc"
+    },
+    {
+      "id": "cf0427d5",
+      "name": "Realization",
+      "source": "0e32e9be",
+      "target": "9d71c4aa"
+    },
+    {
+      "id": "1a680f99",
+      "name": "Access",
+      "source": "9d71c4aa",
+      "target": "0d9524fe"
+    },
+    {
+      "id": "97775cff",
+      "name": "Access",
+      "source": "6dff7f0c",
+      "target": "89f0778e"
+    },
+    {
+      "id": "049e4501",
+      "name": "Realization",
+      "source": "f65dc67e",
+      "target": "cf93e7d1"
+    },
+    {
+      "id": "1ba4c21e",
+      "name": "Composition",
+      "source": "f65dc67e",
+      "target": "ff96afda"
+    },
+    {
+      "id": "4c4dcf98",
+      "name": "Composition",
+      "source": "f65dc67e",
+      "target": "c2f085ab"
+    },
+    {
+      "id": "9ba32593",
+      "name": "Composition",
+      "source": "f65dc67e",
+      "target": "a01c3ba9"
+    },
+    {
+      "id": "47861e27",
+      "name": "Composition",
+      "source": "f65dc67e",
+      "target": "24cf3c88"
+    },
+    {
+      "id": "a2b5fb2c",
+      "name": "Association",
+      "source": "88b14c05",
+      "target": "c7f85bc6"
+    },
+    {
+      "id": "ccd3edce",
+      "name": "Serving",
+      "source": "c7f85bc6",
+      "target": "0e32e9be"
+    },
+    {
+      "id": "0d3c1eac",
+      "name": "Association",
+      "source": "f65dc67e",
+      "target": "88b14c05"
+    },
+    {
+      "id": "5e2aa239",
+      "name": "Realization",
+      "source": "f65dc67e",
+      "target": "8a2e857d"
+    },
+    {
+      "id": "71a2379b",
+      "name": "Realization",
+      "source": "f65dc67e",
+      "target": "c19d3c56"
+    },
+    {
+      "id": "18eb6747",
+      "name": "Serving",
+      "source": "67864f21",
+      "target": "9d71c4aa"
+    },
+    {
+      "id": "18247b7c",
+      "name": "Association",
+      "source": "88b14c05",
+      "target": "67864f21"
+    },
+    {
+      "id": "da3d1a32",
+      "name": "Realization",
+      "source": "1d4adc67",
+      "target": "0d9524fe"
+    },
+    {
+      "id": "2994df7b",
+      "name": "Serving",
+      "source": "8a2e857d",
+      "target": "cf93e7d1"
+    },
+    {
+      "id": "6e2f4b22",
+      "name": "Serving",
+      "source": "c19d3c56",
+      "target": "cf93e7d1"
+    },
+    {
+      "id": "1721a617",
+      "name": "Serving",
+      "source": "608571bd",
+      "target": "91b7f123"
+    },
+    {
+      "id": "a7e1357f",
+      "name": "Realization",
+      "source": "f65dc67e",
+      "target": "608571bd"
+    }
+  ],
+  "generalizations": []
+}

@@ -1,0 +1,167 @@
+{
+  "model_id": "onto_swo2016",
+  "classes": [
+    {
+      "id": "EB9xP76AUBgIYwmW",
+      "name": "Unnamed"
+    },
+    {
+      "id": "qyjxP76AUBgIYwmh",
+      "name": "Unnamed"
+    },
+    {
+      "id": "LRTxP76AUBgIYwms",
+      "name": "Unnamed"
+    },
+    {
+      "id": "I2_xP76AUBgIYwnL",
+      "name": "Unnamed"
+    },
+    {
+      "id": "8kQJP76AUBgIYwnW",
+      "name": "Unnamed"
+    },
+    {
+      "id": "yAwJP76AUBgIYwnh",
+      "name": "Unnamed"
+    },
+    {
+      "id": "GbwJP76AUBgIYwns",
+      "name": "Unnamed"
+    },
+    {
+      "id": "okoJP76AUBgIYwn3",
+      "name": "Unnamed"
+    },
+    {
+      "id": "MU4JP76AUBgIYwoC",
+      "name": "Unnamed"
+    },
+    {
+      "id": "nMEJP76AUBgIYwoN",
+      "name": "Unnamed"
+    },
+    {
+      "id": "NlkJP76AUBgIYwoY",
+      "name": "Unnamed"
+    },
+    {
+      "id": "a44Lrv6GAqACAwpc",
+      "name": "Unnamed"
+    },
+    {
+      "id": "kICLrv6GAqACAwp1",
+      "name": "Unnamed"
+    },
+    {
+      "id": "8zyLrv6GAqACAwp_",
+      "name": "Unnamed"
+    },
+    {
+      "id": "hKsr7v6GAqACAwr5",
+      "name": "Unnamed"
+    },
+    {
+      "id": "vR8r7v6GAqACAwsH",
+      "name": "Unnamed"
+    }
+  ],
+  "associations": [
+    {
+      "id": "Fy3JP76AUBgIYwqr",
+      "name": "constituted of",
+      "source": "I2_xP76AUBgIYwnL",
+      "target": "8kQJP76AUBgIYwnW"
+    },
+    {
+      "id": "E_3JP76AUBgIYwq3",
+      "name": "constituted of",
+      "source": "8kQJP76AUBgIYwnW",
+      "target": "yAwJP76AUBgIYwnh"
+    },
+    {
+      "id": "CgUpP76AUBgIYwsF",
+      "name": "constituted of",
+      "source": "EB9xP76AUBgIYwmW",
+      "target": "I2_xP76AUBgIYwnL"
+    },
+    {
+      "id": "gFHpP76AUBgIYwul",
+      "name": "intends to implement",
+      "source": "I2_xP76AUBgIYwnL",
+      "target": "GbwJP76AUBgIYwns"
+    },
+    {
+      "id": "2ynpP76AUBgIYwuv",
+      "name": "intends to implement",
+      "source": "8kQJP76AUBgIYwnW",
+      "target": "okoJP76AUBgIYwn3"
+    },
+    {
+      "id": "oesZP76AUBgIYwwV",
+      "name": "implements",
+      "source": "yAwJP76AUBgIYwnh",
+      "target": "okoJP76AUBgIYwn3"
+    },
+    {
+      "id": "wRlZP76AUBgIYwxb",
+      "name": "generated from",
+      "source": "nMEJP76AUBgIYwoN",
+      "target": "MU4JP76AUBgIYwoC"
+    },
+    {
+      "id": "1yVZP76AUBgIYwxl",
+      "name": "written in",
+      "source": "MU4JP76AUBgIYwoC",
+      "target": "NlkJP76AUBgIYwoY"
+    },
+    {
+      "id": "xVLLrv6GAqACAwqz",
+      "name": null,
+      "source": "kICLrv6GAqACAwp1",
+      "target": "a44Lrv6GAqACAwpc"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": ".41JP76AUBgIYwpl",
+      "parent": "qyjxP76AUBgIYwmh",
+      "child": "I2_xP76AUBgIYwnL"
+    },
+    {
+      "id": "w.1JP76AUBgIYwpv",
+      "parent": "qyjxP76AUBgIYwmh",
+      "child": "8kQJP76AUBgIYwnW"
+    },
+    {
+      "id": "RP1JP76AUBgIYwp5",
+      "parent": "qyjxP76AUBgIYwmh",
+      "child": "yAwJP76AUBgIYwnh"
+    },
+    {
+      "id": "u25pP76AUBgIYwth",
+      "parent": "yAwJP76AUBgIYwnh",
+      "child": "MU4JP76AUBgIYwoC"
+    },
+    {
+      "id": "BkFpP76AUBgIYwtr",
+      "parent": "yAwJP76AUBgIYwnh",
+      "child": "nMEJP76AUBgIYwoN"
+    },
+    {
+      "id": "7P1pP76AUBgIYwt9",
+      "parent": "LRTxP76AUBgIYwms",
+      "child": "GbwJP76AUBgIYwns"
+    },
+    {
+      "id": "daTpP76AUBgIYwuT",
+      "parent": "LRTxP76AUBgIYwms",
+      "child": "okoJP76AUBgIYwn3"
+    },
+    {
+      "id": "Ztorrv6GAqACAwrb",
+      "parent": "kICLrv6GAqACAwp1",
+      "child": "EB9xP76AUBgIYwmW"
+    }
+  ]
+}

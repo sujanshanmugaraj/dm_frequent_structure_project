@@ -1,0 +1,437 @@
+{
+  "model_id": "onto_telecom-equipment2013",
+  "classes": [
+    {
+      "id": "6Vlf3OGFS_j2pGhG",
+      "name": "Unnamed"
+    },
+    {
+      "id": "uVlf3OGFS_j2pGhI",
+      "name": "Unnamed"
+    },
+    {
+      "id": "BVlf3OGFS_j2pGhJ",
+      "name": "Unnamed"
+    },
+    {
+      "id": "RVlf3OGFS_j2pGhK",
+      "name": "Unnamed"
+    },
+    {
+      "id": "5Vlf3OGFS_j2pGhM",
+      "name": "Unnamed"
+    },
+    {
+      "id": "DVlf3OGFS_j2pGhO",
+      "name": "Unnamed"
+    },
+    {
+      "id": "rVlf3OGFS_j2pGhQ",
+      "name": "Unnamed"
+    },
+    {
+      "id": "HVlf3OGFS_j2pGhS",
+      "name": "Unnamed"
+    },
+    {
+      "id": "vVlf3OGFS_j2pGhT",
+      "name": "Unnamed"
+    },
+    {
+      "id": "_Vlf3OGFS_j2pGhU",
+      "name": "Unnamed"
+    },
+    {
+      "id": "Q1lf3OGFS_j2pGhV",
+      "name": "Unnamed"
+    },
+    {
+      "id": "I1lf3OGFS_j2pGhW",
+      "name": "Unnamed"
+    },
+    {
+      "id": "o1lf3OGFS_j2pGhX",
+      "name": "Unnamed"
+    },
+    {
+      "id": "Y1lf3OGFS_j2pGhY",
+      "name": "Unnamed"
+    },
+    {
+      "id": "41lf3OGFS_j2pGhZ",
+      "name": "Unnamed"
+    },
+    {
+      "id": "E1lf3OGFS_j2pGha",
+      "name": "Unnamed"
+    },
+    {
+      "id": "etlf3OGFS_j2pGhw",
+      "name": "Unnamed"
+    },
+    {
+      "id": "utlf3OGFS_j2pGhv",
+      "name": "Unnamed"
+    },
+    {
+      "id": "01lf3OGFS_j2pGhd",
+      "name": "Unnamed"
+    },
+    {
+      "id": "i1lf3OGFS_j2pGhg",
+      "name": "Unnamed"
+    },
+    {
+      "id": "y1lf3OGFS_j2pGhh",
+      "name": "Unnamed"
+    },
+    {
+      "id": "K1lf3OGFS_j2pGhi",
+      "name": "Unnamed"
+    },
+    {
+      "id": "q1lf3OGFS_j2pGhj",
+      "name": "Unnamed"
+    },
+    {
+      "id": "G1lf3OGFS_j2pGhl",
+      "name": "Unnamed"
+    },
+    {
+      "id": "m1lf3OGFS_j2pGhm",
+      "name": "Unnamed"
+    },
+    {
+      "id": "W1lf3OGFS_j2pGhn",
+      "name": "Unnamed"
+    },
+    {
+      "id": "e1lf3OGFS_j2pGho",
+      "name": "Unnamed"
+    },
+    {
+      "id": "x1lf3OGFS_j2pGhp",
+      "name": "Unnamed"
+    },
+    {
+      "id": "qDlf3OGFS_j2pGh6",
+      "name": "Unnamed"
+    },
+    {
+      "id": "6Dlf3OGFS_j2pGh8",
+      "name": "Unnamed"
+    },
+    {
+      "id": "aDlf3OGFS_j2pGh7",
+      "name": "Unnamed"
+    },
+    {
+      "id": "81lf3OGFS_j2pGhf",
+      "name": "Unnamed"
+    },
+    {
+      "id": "a1lf3OGFS_j2pGhk",
+      "name": "Unnamed"
+    },
+    {
+      "id": "WDlf3OGFS_j2pGh9",
+      "name": "Unnamed"
+    }
+  ],
+  "associations": [
+    {
+      "id": "ODlf3OGFS_j2pGiF",
+      "name": "fit in",
+      "source": "41lf3OGFS_j2pGhZ",
+      "target": "_Vlf3OGFS_j2pGhU"
+    },
+    {
+      "id": "eDlf3OGFS_j2pGiK",
+      "name": "slotHoldsSubSlot",
+      "source": "BVlf3OGFS_j2pGhJ",
+      "target": "41lf3OGFS_j2pGhZ"
+    },
+    {
+      "id": ".Dlf3OGFS_j2pGiP",
+      "name": "socketHoldsEquipment",
+      "source": "5Vlf3OGFS_j2pGhM",
+      "target": "RVlf3OGFS_j2pGhK"
+    },
+    {
+      "id": "hDlf3OGFS_j2pGiU",
+      "name": "fit in",
+      "source": "o1lf3OGFS_j2pGhX",
+      "target": "HVlf3OGFS_j2pGhS"
+    },
+    {
+      "id": "RDlf3OGFS_j2pGiZ",
+      "name": "shelfHoldsSlot",
+      "source": "uVlf3OGFS_j2pGhI",
+      "target": "o1lf3OGFS_j2pGhX"
+    },
+    {
+      "id": "JDlf3OGFS_j2pGie",
+      "name": "fit in",
+      "source": "I1lf3OGFS_j2pGhW",
+      "target": "rVlf3OGFS_j2pGhQ"
+    },
+    {
+      "id": "pDlf3OGFS_j2pGij",
+      "name": "rackHoldsShelf",
+      "source": "6Vlf3OGFS_j2pGhG",
+      "target": "I1lf3OGFS_j2pGhW"
+    },
+    {
+      "id": "5Dlf3OGFS_j2pGio",
+      "name": "fit in",
+      "source": "5Vlf3OGFS_j2pGhM",
+      "target": "vVlf3OGFS_j2pGhT"
+    },
+    {
+      "id": "FDlf3OGFS_j2pGit",
+      "name": "suffers",
+      "source": "RVlf3OGFS_j2pGhK",
+      "target": "vVlf3OGFS_j2pGhT"
+    },
+    {
+      "id": "VDlf3OGFS_j2pGiz",
+      "name": "suffers",
+      "source": "BVlf3OGFS_j2pGhJ",
+      "target": "_Vlf3OGFS_j2pGhU"
+    },
+    {
+      "id": "NDlf3OGFS_j2pGi5",
+      "name": "suffers",
+      "source": "uVlf3OGFS_j2pGhI",
+      "target": "HVlf3OGFS_j2pGhS"
+    },
+    {
+      "id": "dDlf3OGFS_j2pGi_",
+      "name": "suffers",
+      "source": "6Vlf3OGFS_j2pGhG",
+      "target": "rVlf3OGFS_j2pGhQ"
+    },
+    {
+      "id": "TDlf3OGFS_j2pGjP",
+      "name": "is in",
+      "source": "Q1lf3OGFS_j2pGhV",
+      "target": "E1lf3OGFS_j2pGha"
+    },
+    {
+      "id": "5jlf3OGFS_j2pGkZ",
+      "name": "endsEquipment",
+      "source": "5Vlf3OGFS_j2pGhM",
+      "target": "utlf3OGFS_j2pGhv"
+    },
+    {
+      "id": "rDlf3OGFS_j2pGja",
+      "name": "PTPisCo-Located",
+      "source": "q1lf3OGFS_j2pGhj",
+      "target": "01lf3OGFS_j2pGhd"
+    },
+    {
+      "id": "Jjlf3OGFS_j2pGkP",
+      "name": "equipmentTerminatedByPTP",
+      "source": "i1lf3OGFS_j2pGhg",
+      "target": "5Vlf3OGFS_j2pGhM"
+    },
+    {
+      "id": "pjlf3OGFS_j2pGkU",
+      "name": "equipmentEndsAt",
+      "source": "i1lf3OGFS_j2pGhg",
+      "target": "utlf3OGFS_j2pGhv"
+    },
+    {
+      "id": "Fjlf3OGFS_j2pGke",
+      "name": "CTPterminesSNCofPTP",
+      "source": "i1lf3OGFS_j2pGhg",
+      "target": "K1lf3OGFS_j2pGhi"
+    },
+    {
+      "id": "ljlf3OGFS_j2pGkj",
+      "name": "PTPhasSNCtermination",
+      "source": "i1lf3OGFS_j2pGhg",
+      "target": "etlf3OGFS_j2pGhw"
+    },
+    {
+      "id": "ljlf3OGFS_j2pGko",
+      "name": "CTPterminesSNC",
+      "source": "K1lf3OGFS_j2pGhi",
+      "target": "etlf3OGFS_j2pGhw"
+    },
+    {
+      "id": "PDlf3OGFS_j2pGjs",
+      "name": "EMSmanagesME",
+      "source": "6Dlf3OGFS_j2pGh8",
+      "target": "aDlf3OGFS_j2pGh7"
+    },
+    {
+      "id": "_Dlf3OGFS_j2pGjx",
+      "name": "/EMSmanagesRack",
+      "source": "G1lf3OGFS_j2pGhl",
+      "target": "Q1lf3OGFS_j2pGhV"
+    },
+    {
+      "id": "Ajlf3OGFS_j2pGj2",
+      "name": "/EMSmanagesShelf",
+      "source": "m1lf3OGFS_j2pGhm",
+      "target": "I1lf3OGFS_j2pGhW"
+    },
+    {
+      "id": "Qjlf3OGFS_j2pGj7",
+      "name": "/EMSmanagesSlot",
+      "source": "W1lf3OGFS_j2pGhn",
+      "target": "o1lf3OGFS_j2pGhX"
+    },
+    {
+      "id": ".jlf3OGFS_j2pGkA",
+      "name": "/EMSmanagesSubSlot",
+      "source": "e1lf3OGFS_j2pGho",
+      "target": "41lf3OGFS_j2pGhZ"
+    },
+    {
+      "id": "hjlf3OGFS_j2pGkF",
+      "name": "/EMSmanagesEquipment",
+      "source": "x1lf3OGFS_j2pGhp",
+      "target": "5Vlf3OGFS_j2pGhM"
+    },
+    {
+      "id": "DDlf3OGFS_j2pGjF",
+      "name": "rackIsPhysicalResourceOf",
+      "source": "WDlf3OGFS_j2pGh9",
+      "target": "Q1lf3OGFS_j2pGhV"
+    },
+    {
+      "id": "jDlf3OGFS_j2pGjK",
+      "name": "groups",
+      "source": "WDlf3OGFS_j2pGh9",
+      "target": "E1lf3OGFS_j2pGha"
+    },
+    {
+      "id": "LDlf3OGFS_j2pGjV",
+      "name": "MEComposedByCo-Localization",
+      "source": "81lf3OGFS_j2pGhf",
+      "target": "01lf3OGFS_j2pGhd"
+    },
+    {
+      "id": "7Dlf3OGFS_j2pGjf",
+      "name": "PTPisPhysicalResourceOf",
+      "source": "81lf3OGFS_j2pGhf",
+      "target": "q1lf3OGFS_j2pGhj"
+    },
+    {
+      "id": "HDlf3OGFS_j2pGjn",
+      "name": "managed",
+      "source": "a1lf3OGFS_j2pGhk",
+      "target": "aDlf3OGFS_j2pGh7"
+    },
+    {
+      "id": "tjlf3OGFS_j2pGkt",
+      "name": "manager",
+      "source": "a1lf3OGFS_j2pGhk",
+      "target": "6Dlf3OGFS_j2pGh8"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "2Dlf3OGFS_j2pGiA",
+      "parent": "Y1lf3OGFS_j2pGhY",
+      "child": "41lf3OGFS_j2pGhZ"
+    },
+    {
+      "id": "ODlf3OGFS_j2pGiB",
+      "parent": "DVlf3OGFS_j2pGhO",
+      "child": "Y1lf3OGFS_j2pGhY"
+    },
+    {
+      "id": "ODlf3OGFS_j2pGiC",
+      "parent": "Y1lf3OGFS_j2pGhY",
+      "child": "o1lf3OGFS_j2pGhX"
+    },
+    {
+      "id": "ODlf3OGFS_j2pGiD",
+      "parent": "DVlf3OGFS_j2pGhO",
+      "child": "I1lf3OGFS_j2pGhW"
+    },
+    {
+      "id": "ODlf3OGFS_j2pGiE",
+      "parent": "DVlf3OGFS_j2pGhO",
+      "child": "Q1lf3OGFS_j2pGhV"
+    },
+    {
+      "id": "VDlf3OGFS_j2pGiy",
+      "parent": "Y1lf3OGFS_j2pGhY",
+      "child": "RVlf3OGFS_j2pGhK"
+    },
+    {
+      "id": "NDlf3OGFS_j2pGi4",
+      "parent": "o1lf3OGFS_j2pGhX",
+      "child": "BVlf3OGFS_j2pGhJ"
+    },
+    {
+      "id": "tDlf3OGFS_j2pGi.",
+      "parent": "I1lf3OGFS_j2pGhW",
+      "child": "uVlf3OGFS_j2pGhI"
+    },
+    {
+      "id": "9Dlf3OGFS_j2pGjE",
+      "parent": "Q1lf3OGFS_j2pGhV",
+      "child": "6Vlf3OGFS_j2pGhG"
+    },
+    {
+      "id": "HDlf3OGFS_j2pGjk",
+      "parent": "y1lf3OGFS_j2pGhh",
+      "child": "i1lf3OGFS_j2pGhg"
+    },
+    {
+      "id": "HDlf3OGFS_j2pGjl",
+      "parent": "y1lf3OGFS_j2pGhh",
+      "child": "K1lf3OGFS_j2pGhi"
+    },
+    {
+      "id": "HDlf3OGFS_j2pGjm",
+      "parent": "i1lf3OGFS_j2pGhg",
+      "child": "q1lf3OGFS_j2pGhj"
+    },
+    {
+      "id": "2Dlf3OGFS_j2pGh.",
+      "parent": "qDlf3OGFS_j2pGh6",
+      "child": "6Dlf3OGFS_j2pGh8"
+    },
+    {
+      "id": "xjlf3OGFS_j2pGkK",
+      "parent": "6Dlf3OGFS_j2pGh8",
+      "child": "G1lf3OGFS_j2pGhl"
+    },
+    {
+      "id": "xjlf3OGFS_j2pGkL",
+      "parent": "6Dlf3OGFS_j2pGh8",
+      "child": "m1lf3OGFS_j2pGhm"
+    },
+    {
+      "id": "xjlf3OGFS_j2pGkM",
+      "parent": "6Dlf3OGFS_j2pGh8",
+      "child": "W1lf3OGFS_j2pGhn"
+    },
+    {
+      "id": "Jjlf3OGFS_j2pGkN",
+      "parent": "6Dlf3OGFS_j2pGh8",
+      "child": "e1lf3OGFS_j2pGho"
+    },
+    {
+      "id": "Jjlf3OGFS_j2pGkO",
+      "parent": "6Dlf3OGFS_j2pGh8",
+      "child": "x1lf3OGFS_j2pGhp"
+    },
+    {
+      "id": "2Dlf3OGFS_j2pGh_",
+      "parent": "aDlf3OGFS_j2pGh7",
+      "child": "WDlf3OGFS_j2pGh9"
+    },
+    {
+      "id": "LDlf3OGFS_j2pGjU",
+      "parent": "aDlf3OGFS_j2pGh7",
+      "child": "81lf3OGFS_j2pGhf"
+    }
+  ]
+}

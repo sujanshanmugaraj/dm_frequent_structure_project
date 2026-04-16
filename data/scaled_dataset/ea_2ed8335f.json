@@ -1,0 +1,254 @@
+{
+  "model_id": "ea_2ed8335f",
+  "classes": [
+    {
+      "id": "4945b863",
+      "name": "Registry"
+    },
+    {
+      "id": "05c3036d",
+      "name": "class1 finder"
+    },
+    {
+      "id": "a5b03355",
+      "name": "class 2 finder"
+    },
+    {
+      "id": "22e98756",
+      "name": "class3 finder"
+    },
+    {
+      "id": "4493f058",
+      "name": "class 1"
+    },
+    {
+      "id": "fc6c5589",
+      "name": "class 2"
+    },
+    {
+      "id": "71227915",
+      "name": "class 3"
+    },
+    {
+      "id": "3af3cef7",
+      "name": "Find (ID)"
+    },
+    {
+      "id": "41504faf",
+      "name": "Application Function"
+    },
+    {
+      "id": "b6c3fff7",
+      "name": "Application Function"
+    },
+    {
+      "id": "e550f97d",
+      "name": "return object of class 1"
+    },
+    {
+      "id": "409e817e",
+      "name": "ref to finder 1"
+    },
+    {
+      "id": "4c53dd14",
+      "name": "ref to finder 2"
+    },
+    {
+      "id": "a21b3752",
+      "name": "ref to finder 3"
+    },
+    {
+      "id": "77a6b45a",
+      "name": "class3 finder"
+    },
+    {
+      "id": "1d88f7d5",
+      "name": "Find (ID)"
+    },
+    {
+      "id": "c7f5c125",
+      "name": "return object of class 3"
+    },
+    {
+      "id": "418cbd37",
+      "name": "class2 finder"
+    },
+    {
+      "id": "27ab999a",
+      "name": "Find (ID)"
+    },
+    {
+      "id": "0bbb14a5",
+      "name": "return object of class 2"
+    },
+    {
+      "id": "b618f6bb",
+      "name": "find some objects of class 2"
+    },
+    {
+      "id": "1e3ac5aa",
+      "name": "get finder"
+    },
+    {
+      "id": "0a612a2e",
+      "name": "find"
+    },
+    {
+      "id": "fd38ecc1",
+      "name": "get registry (one for all)"
+    }
+  ],
+  "associations": [
+    {
+      "id": "3f6e1ab8",
+      "name": "Assignment",
+      "source": "05c3036d",
+      "target": "3af3cef7"
+    },
+    {
+      "id": "d575d7c6",
+      "name": "Assignment",
+      "source": "a5b03355",
+      "target": "41504faf"
+    },
+    {
+      "id": "61141c7a",
+      "name": "Assignment",
+      "source": "22e98756",
+      "target": "b6c3fff7"
+    },
+    {
+      "id": "e1b1c28d",
+      "name": "Composition",
+      "source": "3af3cef7",
+      "target": "e550f97d"
+    },
+    {
+      "id": "fe47c9c1",
+      "name": "Access",
+      "source": "4945b863",
+      "target": "409e817e"
+    },
+    {
+      "id": "3be4a903",
+      "name": "Access",
+      "source": "4945b863",
+      "target": "4c53dd14"
+    },
+    {
+      "id": "b0faa1c4",
+      "name": "Access",
+      "source": "4945b863",
+      "target": "a21b3752"
+    },
+    {
+      "id": "be406a00",
+      "name": "Assignment",
+      "source": "77a6b45a",
+      "target": "1d88f7d5"
+    },
+    {
+      "id": "e8146418",
+      "name": "Composition",
+      "source": "1d88f7d5",
+      "target": "c7f5c125"
+    },
+    {
+      "id": "363690ad",
+      "name": "Assignment",
+      "source": "418cbd37",
+      "target": "27ab999a"
+    },
+    {
+      "id": "341f5a7a",
+      "name": "Composition",
+      "source": "27ab999a",
+      "target": "0bbb14a5"
+    },
+    {
+      "id": "c4a9dd32",
+      "name": "Composition",
+      "source": "b618f6bb",
+      "target": "1e3ac5aa"
+    },
+    {
+      "id": "51c8307c",
+      "name": "Access",
+      "source": "1e3ac5aa",
+      "target": "4c53dd14"
+    },
+    {
+      "id": "19c101f8",
+      "name": "Association",
+      "source": "409e817e",
+      "target": "05c3036d"
+    },
+    {
+      "id": "20330209",
+      "name": "Association",
+      "source": "4c53dd14",
+      "target": "418cbd37"
+    },
+    {
+      "id": "cf1998de",
+      "name": "Association",
+      "source": "a21b3752",
+      "target": "77a6b45a"
+    },
+    {
+      "id": "4d4645f1",
+      "name": "Association",
+      "source": "05c3036d",
+      "target": "4493f058"
+    },
+    {
+      "id": "59cad70b",
+      "name": "Association",
+      "source": "418cbd37",
+      "target": "fc6c5589"
+    },
+    {
+      "id": "fa504e15",
+      "name": "Association",
+      "source": "77a6b45a",
+      "target": "71227915"
+    },
+    {
+      "id": "e5d1753a",
+      "name": "Composition",
+      "source": "b618f6bb",
+      "target": "0a612a2e"
+    },
+    {
+      "id": "1a38b981",
+      "name": "Flow",
+      "source": "1e3ac5aa",
+      "target": "0a612a2e"
+    },
+    {
+      "id": "48217565",
+      "name": "Triggering",
+      "source": "0a612a2e",
+      "target": "27ab999a"
+    },
+    {
+      "id": "ca79a827",
+      "name": "Composition",
+      "source": "b618f6bb",
+      "target": "fd38ecc1"
+    },
+    {
+      "id": "b8f8b6c1",
+      "name": "Flow",
+      "source": "fd38ecc1",
+      "target": "1e3ac5aa"
+    },
+    {
+      "id": "a3f7c4fe",
+      "name": "Triggering",
+      "source": "fd38ecc1",
+      "target": "4945b863"
+    }
+  ],
+  "generalizations": []
+}

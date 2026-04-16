@@ -1,0 +1,83 @@
+{
+  "id": "model_17_airline",
+  "domain": "airline",
+  "quality": "good",
+  "classes": [
+    {
+      "id": "c1",
+      "name": "Entity",
+      "stereotype": "Class"
+    },
+    {
+      "id": "c2",
+      "name": "SubEntity",
+      "stereotype": "Class"
+    },
+    {
+      "id": "c3",
+      "name": "RelatedEntity",
+      "stereotype": "Class"
+    },
+    {
+      "id": "c4",
+      "name": "Association",
+      "stereotype": "Class"
+    },
+    {
+      "id": "c5",
+      "name": "Property",
+      "stereotype": "Class"
+    },
+    {
+      "id": "c6",
+      "name": "ExtendedEntity",
+      "stereotype": "Class"
+    }
+  ],
+  "associations": [
+    {
+      "id": "a1",
+      "name": "relatesTo",
+      "source": "c1",
+      "target": "c3",
+      "sourceCardinality": "1",
+      "targetCardinality": "*"
+    },
+    {
+      "id": "a2",
+      "name": "links",
+      "source": "c3",
+      "target": "c4",
+      "sourceCardinality": "1",
+      "targetCardinality": "*"
+    },
+    {
+      "id": "a3",
+      "name": "has",
+      "source": "c4",
+      "target": "c5",
+      "sourceCardinality": "1",
+      "targetCardinality": "*"
+    },
+    {
+      "id": "a4",
+      "name": "extends",
+      "source": "c6",
+      "target": "c5",
+      "sourceCardinality": "1",
+      "targetCardinality": "*"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "g1",
+      "general": "c1",
+      "specific": "c2"
+    },
+    {
+      "id": "g2",
+      "general": "c1",
+      "specific": "c6"
+    }
+  ]
+}

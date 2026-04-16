@@ -1,0 +1,102 @@
+{
+  "model_id": "ea__UkgRcKUPEeyVi7WGkDHboQ",
+  "classes": [
+    {
+      "id": "_AbMGkIc-EDqf6NwV2csqig",
+      "name": "Token Exchange"
+    },
+    {
+      "id": "_C-yrwIc-EDqf6NwV2csqig",
+      "name": "Normal User"
+    },
+    {
+      "id": "_nGpsEIhBEDqyN_cb36yUaA",
+      "name": "Login or Register"
+    },
+    {
+      "id": "_y_W_cIhBEDqyN_cb36yUaA",
+      "name": "peer-to-peer trade"
+    },
+    {
+      "id": "_oq93IIhEEDqyN_cb36yUaA",
+      "name": "bills payment (ph only)"
+    },
+    {
+      "id": "_v76VMIhEEDqyN_cb36yUaA",
+      "name": "fund transfer (instapay, pesonet)"
+    },
+    {
+      "id": "_y7S3cIhEEDqyN_cb36yUaA",
+      "name": "electronic loads"
+    },
+    {
+      "id": "_yrnAMIhFEDqyN_cb36yUaA",
+      "name": "remittances(da5/mlhuiller)"
+    },
+    {
+      "id": "_BqmIAIhGEDqyN_cb36yUaA",
+      "name": "QR code, partnered w/ GCash and Paymaya"
+    },
+    {
+      "id": "_gfj0kIhHEDqyN_cb36yUaA",
+      "name": "spot trading"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_qZvNcIhBEDqyN_cb36yUaA",
+      "name": "Flow",
+      "source": "_C-yrwIc-EDqf6NwV2csqig",
+      "target": "_nGpsEIhBEDqyN_cb36yUaA"
+    },
+    {
+      "id": "_Li9JsIhFEDqyN_cb36yUaA",
+      "name": "Flow",
+      "source": "_nGpsEIhBEDqyN_cb36yUaA",
+      "target": "_AbMGkIc-EDqf6NwV2csqig"
+    },
+    {
+      "id": "_N5MoUIhFEDqyN_cb36yUaA",
+      "name": "Flow",
+      "source": "_nGpsEIhBEDqyN_cb36yUaA",
+      "target": "_y_W_cIhBEDqyN_cb36yUaA"
+    },
+    {
+      "id": "_RFjPkIhFEDqyN_cb36yUaA",
+      "name": "Flow",
+      "source": "_nGpsEIhBEDqyN_cb36yUaA",
+      "target": "_oq93IIhEEDqyN_cb36yUaA"
+    },
+    {
+      "id": "_X96OgIhFEDqyN_cb36yUaA",
+      "name": "Flow",
+      "source": "_nGpsEIhBEDqyN_cb36yUaA",
+      "target": "_v76VMIhEEDqyN_cb36yUaA"
+    },
+    {
+      "id": "_biP38IhFEDqyN_cb36yUaA",
+      "name": "Flow",
+      "source": "_nGpsEIhBEDqyN_cb36yUaA",
+      "target": "_y7S3cIhEEDqyN_cb36yUaA"
+    },
+    {
+      "id": "_0IgcAIhFEDqyN_cb36yUaA",
+      "name": "Flow",
+      "source": "_nGpsEIhBEDqyN_cb36yUaA",
+      "target": "_yrnAMIhFEDqyN_cb36yUaA"
+    },
+    {
+      "id": "_eQr-sIhGEDqyN_cb36yUaA",
+      "name": "Flow",
+      "source": "_nGpsEIhBEDqyN_cb36yUaA",
+      "target": "_BqmIAIhGEDqyN_cb36yUaA"
+    },
+    {
+      "id": "_oEqkwIhHEDqyN_cb36yUaA",
+      "name": "Flow",
+      "source": "_nGpsEIhBEDqyN_cb36yUaA",
+      "target": "_gfj0kIhHEDqyN_cb36yUaA"
+    }
+  ],
+  "generalizations": []
+}

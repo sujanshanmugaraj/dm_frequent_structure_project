@@ -1,0 +1,100 @@
+{
+  "model_id": "ea__th0msJXREey7XMPwOAXJ1g",
+  "classes": [
+    {
+      "id": "_sUXeUHf_EDq3Zc90FJaPBQ",
+      "name": "Servidor Web"
+    },
+    {
+      "id": "_3eHZ8Hf_EDq3Zc90FJaPBQ",
+      "name": "Service"
+    },
+    {
+      "id": "_0n6o4Hf_EDq3Zc90FJaPBQ",
+      "name": "Service"
+    },
+    {
+      "id": "_7h2VIHf_EDq3Zc90FJaPBQ",
+      "name": "Cliente"
+    },
+    {
+      "id": "_-LFoQHf_EDq3Zc90FJaPBQ",
+      "name": "Mobile"
+    },
+    {
+      "id": "_EDwEwHgAEDq3Zc90FJaPBQ",
+      "name": "Servidor de Aplica\u00e7\u00f5es Web"
+    },
+    {
+      "id": "_H1B-AHgAEDq3Zc90FJaPBQ",
+      "name": "Arquitetura de Microservi\u00e7os"
+    },
+    {
+      "id": "_Syme0HgAEDq3Zc90FJaPBQ",
+      "name": "Cliente"
+    },
+    {
+      "id": "_Syme0ngAEDq3Zc90FJaPBQ",
+      "name": "Mobile"
+    },
+    {
+      "id": "_jkbdQHgAEDq3Zc90FJaPBQ",
+      "name": "Component"
+    },
+    {
+      "id": "_pcHpYHgAEDq3Zc90FJaPBQ",
+      "name": "Component"
+    },
+    {
+      "id": "_rYTCMHgAEDq3Zc90FJaPBQ",
+      "name": "Component"
+    },
+    {
+      "id": "_0AJo0HgAEDq3Zc90FJaPBQ",
+      "name": "Interface"
+    },
+    {
+      "id": "_1eSawHgAEDq3Zc90FJaPBQ",
+      "name": "Interface"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_BMVLsHgAEDq3Zc90FJaPBQ",
+      "name": "Association",
+      "source": "_sUXeUHf_EDq3Zc90FJaPBQ",
+      "target": "_7h2VIHf_EDq3Zc90FJaPBQ"
+    },
+    {
+      "id": "_CJFH0HgAEDq3Zc90FJaPBQ",
+      "name": "Association",
+      "source": "_sUXeUHf_EDq3Zc90FJaPBQ",
+      "target": "_-LFoQHf_EDq3Zc90FJaPBQ"
+    },
+    {
+      "id": "_Q4IWMHgAEDq3Zc90FJaPBQ",
+      "name": "Association",
+      "source": "_EDwEwHgAEDq3Zc90FJaPBQ",
+      "target": "_H1B-AHgAEDq3Zc90FJaPBQ"
+    },
+    {
+      "id": "_UmqdcHgAEDq3Zc90FJaPBQ",
+      "name": "Association",
+      "source": "_EDwEwHgAEDq3Zc90FJaPBQ",
+      "target": "_Syme0HgAEDq3Zc90FJaPBQ"
+    },
+    {
+      "id": "_VhJIsHgAEDq3Zc90FJaPBQ",
+      "name": "Association",
+      "source": "_EDwEwHgAEDq3Zc90FJaPBQ",
+      "target": "_Syme0ngAEDq3Zc90FJaPBQ"
+    },
+    {
+      "id": "_2vNQEHgAEDq3Zc90FJaPBQ",
+      "name": "Serving",
+      "source": "_0AJo0HgAEDq3Zc90FJaPBQ",
+      "target": "_1eSawHgAEDq3Zc90FJaPBQ"
+    }
+  ],
+  "generalizations": []
+}

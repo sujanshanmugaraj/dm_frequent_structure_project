@@ -1,0 +1,106 @@
+{
+  "model_id": "ea_aa25824a",
+  "classes": [
+    {
+      "id": "id-8794d1c0",
+      "name": "entity 1"
+    },
+    {
+      "id": "id-14c61bfe",
+      "name": "entity 1"
+    },
+    {
+      "id": "id-287114fa",
+      "name": "table 1"
+    },
+    {
+      "id": "c9406b02",
+      "name": "persistence table (event sourcing)"
+    },
+    {
+      "id": "id-03b1e8b3",
+      "name": "event type"
+    },
+    {
+      "id": "id-7beb2964",
+      "name": "event content"
+    },
+    {
+      "id": "f0a96881",
+      "name": "aggregate name"
+    },
+    {
+      "id": "id-0de516be",
+      "name": "ordinal number"
+    },
+    {
+      "id": "cc8e9126",
+      "name": "Application Event"
+    },
+    {
+      "id": "id-47caee49",
+      "name": "aggregate 1"
+    },
+    {
+      "id": "f0cc4a65",
+      "name": "aggregate 1"
+    }
+  ],
+  "associations": [
+    {
+      "id": "id-43de4979",
+      "name": "Composition",
+      "source": "c9406b02",
+      "target": "id-0de516be"
+    },
+    {
+      "id": "id-14df45bd",
+      "name": "Association",
+      "source": "id-287114fa",
+      "target": "id-47caee49"
+    },
+    {
+      "id": "id-22fad559",
+      "name": "Composition",
+      "source": "c9406b02",
+      "target": "id-03b1e8b3"
+    },
+    {
+      "id": "a71742e4",
+      "name": "Association",
+      "source": "id-47caee49",
+      "target": "id-8794d1c0"
+    },
+    {
+      "id": "id-122f4445",
+      "name": "Composition",
+      "source": "c9406b02",
+      "target": "f0a96881"
+    },
+    {
+      "id": "id-57c012c6",
+      "name": "Association",
+      "source": "f0cc4a65",
+      "target": "id-14c61bfe"
+    },
+    {
+      "id": "a03ed7b6",
+      "name": "Composition",
+      "source": "c9406b02",
+      "target": "id-7beb2964"
+    },
+    {
+      "id": "f737d38f",
+      "name": "Association",
+      "source": "f0cc4a65",
+      "target": "c9406b02"
+    },
+    {
+      "id": "a06e073b",
+      "name": "Influence",
+      "source": "cc8e9126",
+      "target": "f0cc4a65"
+    }
+  ],
+  "generalizations": []
+}

@@ -1,0 +1,208 @@
+{
+  "model_id": "ea_f5eee014-861f-40fe-922e-fe24bfd562c7",
+  "classes": [
+    {
+      "id": "_HAxLALUPEDaaVc4rj22kRw",
+      "name": "PLAN DE TRABAJO"
+    },
+    {
+      "id": "_Nia6IbUPEDaaVc4rj22kRw",
+      "name": "PLAN DE TRABAJO"
+    },
+    {
+      "id": "_P3f7IbUPEDaaVc4rj22kRw",
+      "name": "MARKETING"
+    },
+    {
+      "id": "_dnm1AbUPEDaaVc4rj22kRw",
+      "name": "Desarrolla una investigaci\u00f3n de mercado"
+    },
+    {
+      "id": "_eTOk4bUPEDaaVc4rj22kRw",
+      "name": "Elabora \u00e1nalisis de la competencia"
+    },
+    {
+      "id": "_fbvFEbUPEDaaVc4rj22kRw",
+      "name": "Estudios de mercado"
+    },
+    {
+      "id": "_Ot8j0NI0EDa6P43StyjgDw",
+      "name": "PRODUCCION"
+    },
+    {
+      "id": "_QNE0QNI0EDa6P43StyjgDw",
+      "name": "ORGANIZACION"
+    },
+    {
+      "id": "_RMoz0NI0EDa6P43StyjgDw",
+      "name": "ASPECTOS LEGALES DE IMPLANTACION Y OPERACION"
+    },
+    {
+      "id": "_Uxy8oNI0EDa6P43StyjgDw",
+      "name": "FINANZAS"
+    },
+    {
+      "id": "_XiYN4NI0EDa6P43StyjgDw",
+      "name": "INTEGRACION DE ACTIVIDADES"
+    },
+    {
+      "id": "_guKoANI0EDa6P43StyjgDw",
+      "name": "Establece el sistema de distribucci\u00f3n"
+    },
+    {
+      "id": "_m45E4NI0EDa6P43StyjgDw",
+      "name": "Dise\u00f1o de empaque"
+    },
+    {
+      "id": "_cw5EsNI1EDa6P43StyjgDw",
+      "name": "Publicidad de la empresa"
+    },
+    {
+      "id": "_foKz0NI1EDa6P43StyjgDw",
+      "name": "Dise\u00f1o, etiquetas, anuncios, nombre comercial"
+    },
+    {
+      "id": "_f3lI0NI1EDa6P43StyjgDw",
+      "name": "Define sistema de promoci\u00f3n"
+    },
+    {
+      "id": "_fSfh8NI5EDa6P43StyjgDw",
+      "name": "Metas"
+    },
+    {
+      "id": "_YxmLUNI6EDaLK_908QdQtw",
+      "name": "Asignar tiempos"
+    },
+    {
+      "id": "_ZGVsQNI6EDaLK_908QdQtw",
+      "name": "Responsabilidades"
+    },
+    {
+      "id": "_ZntT8NI6EDaLK_908QdQtw",
+      "name": "Recursos"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_W07AQLUPEDaaVc4rj22kRw",
+      "name": "Triggering",
+      "source": "_HAxLALUPEDaaVc4rj22kRw",
+      "target": "_Nia6IbUPEDaaVc4rj22kRw"
+    },
+    {
+      "id": "_XZfs8rUPEDaaVc4rj22kRw",
+      "name": "Triggering",
+      "source": "_HAxLALUPEDaaVc4rj22kRw",
+      "target": "_P3f7IbUPEDaaVc4rj22kRw"
+    },
+    {
+      "id": "_qNCWMNI0EDa6P43StyjgDw",
+      "name": "Triggering",
+      "source": "_HAxLALUPEDaaVc4rj22kRw",
+      "target": "_Ot8j0NI0EDa6P43StyjgDw"
+    },
+    {
+      "id": "_t0lrsNI0EDa6P43StyjgDw",
+      "name": "Triggering",
+      "source": "_HAxLALUPEDaaVc4rj22kRw",
+      "target": "_QNE0QNI0EDa6P43StyjgDw"
+    },
+    {
+      "id": "_xhrBcNI0EDa6P43StyjgDw",
+      "name": "Triggering",
+      "source": "_HAxLALUPEDaaVc4rj22kRw",
+      "target": "_RMoz0NI0EDa6P43StyjgDw"
+    },
+    {
+      "id": "_0uZcINI0EDa6P43StyjgDw",
+      "name": "Triggering",
+      "source": "_HAxLALUPEDaaVc4rj22kRw",
+      "target": "_XiYN4NI0EDa6P43StyjgDw"
+    },
+    {
+      "id": "_12LjkNI0EDa6P43StyjgDw",
+      "name": "Triggering",
+      "source": "_HAxLALUPEDaaVc4rj22kRw",
+      "target": "_Uxy8oNI0EDa6P43StyjgDw"
+    },
+    {
+      "id": "_tO_ZYNI2EDa6P43StyjgDw",
+      "name": "Composition",
+      "source": "_dnm1AbUPEDaaVc4rj22kRw",
+      "target": "_eTOk4bUPEDaaVc4rj22kRw"
+    },
+    {
+      "id": "_vW0BgNI2EDa6P43StyjgDw",
+      "name": "Association",
+      "source": "_dnm1AbUPEDaaVc4rj22kRw",
+      "target": "_eTOk4bUPEDaaVc4rj22kRw"
+    },
+    {
+      "id": "_zGYDgdI2EDa6P43StyjgDw",
+      "name": "Association",
+      "source": "_eTOk4bUPEDaaVc4rj22kRw",
+      "target": "_fbvFEbUPEDaaVc4rj22kRw"
+    },
+    {
+      "id": "_0IK3sNI2EDa6P43StyjgDw",
+      "name": "Association",
+      "source": "_fbvFEbUPEDaaVc4rj22kRw",
+      "target": "_guKoANI0EDa6P43StyjgDw"
+    },
+    {
+      "id": "_078eAdI2EDa6P43StyjgDw",
+      "name": "Association",
+      "source": "_guKoANI0EDa6P43StyjgDw",
+      "target": "_cw5EsNI1EDa6P43StyjgDw"
+    },
+    {
+      "id": "_2o9ZcNI2EDa6P43StyjgDw",
+      "name": "Association",
+      "source": "_cw5EsNI1EDa6P43StyjgDw",
+      "target": "_foKz0NI1EDa6P43StyjgDw"
+    },
+    {
+      "id": "_3wozMdI2EDa6P43StyjgDw",
+      "name": "Association",
+      "source": "_foKz0NI1EDa6P43StyjgDw",
+      "target": "_f3lI0NI1EDa6P43StyjgDw"
+    },
+    {
+      "id": "_4vWeMNI2EDa6P43StyjgDw",
+      "name": "Association",
+      "source": "_f3lI0NI1EDa6P43StyjgDw",
+      "target": "_m45E4NI0EDa6P43StyjgDw"
+    },
+    {
+      "id": "_X0S1kNI6EDaLK_908QdQtw",
+      "name": "Association",
+      "source": "_P3f7IbUPEDaaVc4rj22kRw",
+      "target": "_dnm1AbUPEDaaVc4rj22kRw"
+    },
+    {
+      "id": "_Y9EJkNI8EDaLK_908QdQtw",
+      "name": "Association",
+      "source": "_Nia6IbUPEDaaVc4rj22kRw",
+      "target": "_YxmLUNI6EDaLK_908QdQtw"
+    },
+    {
+      "id": "_cMLw8dI8EDaLK_908QdQtw",
+      "name": "Association",
+      "source": "_YxmLUNI6EDaLK_908QdQtw",
+      "target": "_ZGVsQNI6EDaLK_908QdQtw"
+    },
+    {
+      "id": "_gg6VgNI8EDaLK_908QdQtw",
+      "name": "Association",
+      "source": "_ZGVsQNI6EDaLK_908QdQtw",
+      "target": "_fSfh8NI5EDa6P43StyjgDw"
+    },
+    {
+      "id": "_iCL7ANI8EDaLK_908QdQtw",
+      "name": "Association",
+      "source": "_fSfh8NI5EDa6P43StyjgDw",
+      "target": "_ZntT8NI6EDaLK_908QdQtw"
+    }
+  ],
+  "generalizations": []
+}

@@ -1,0 +1,150 @@
+{
+  "model_id": "ea_0d8270d9",
+  "classes": [
+    {
+      "id": "f0a4e7ed",
+      "name": "class 1"
+    },
+    {
+      "id": "09835081",
+      "name": "method 1"
+    },
+    {
+      "id": "b2998166",
+      "name": "step1"
+    },
+    {
+      "id": "88e429c9",
+      "name": "step 2"
+    },
+    {
+      "id": "e4207eaa",
+      "name": "method 2"
+    },
+    {
+      "id": "af097911",
+      "name": "step1"
+    },
+    {
+      "id": "680855d4",
+      "name": "step 2"
+    },
+    {
+      "id": "46665508",
+      "name": "event 1"
+    },
+    {
+      "id": "b3d574f7",
+      "name": "event 2"
+    },
+    {
+      "id": "071fc689",
+      "name": "class transaction script 1"
+    },
+    {
+      "id": "12de32cc",
+      "name": "class transaction script 2"
+    },
+    {
+      "id": "628c944d",
+      "name": "class 1"
+    },
+    {
+      "id": "aecb3b93",
+      "name": "data source classes"
+    }
+  ],
+  "associations": [
+    {
+      "id": "2cecee42",
+      "name": "Composition",
+      "source": "628c944d",
+      "target": "f0a4e7ed"
+    },
+    {
+      "id": "ec6996f9",
+      "name": "Assignment",
+      "source": "f0a4e7ed",
+      "target": "e4207eaa"
+    },
+    {
+      "id": "ecb5de0a",
+      "name": "Composition",
+      "source": "628c944d",
+      "target": "09835081"
+    },
+    {
+      "id": "077d3f4d",
+      "name": "Composition",
+      "source": "09835081",
+      "target": "88e429c9"
+    },
+    {
+      "id": "323f34ce",
+      "name": "Flow",
+      "source": "b2998166",
+      "target": "88e429c9"
+    },
+    {
+      "id": "63f72eda",
+      "name": "Composition",
+      "source": "e4207eaa",
+      "target": "680855d4"
+    },
+    {
+      "id": "8f103dff",
+      "name": "Composition",
+      "source": "e4207eaa",
+      "target": "af097911"
+    },
+    {
+      "id": "a4675da9",
+      "name": "Flow",
+      "source": "af097911",
+      "target": "680855d4"
+    },
+    {
+      "id": "cbebdd02",
+      "name": "Composition",
+      "source": "628c944d",
+      "target": "e4207eaa"
+    },
+    {
+      "id": "51fcaff1",
+      "name": "Assignment",
+      "source": "f0a4e7ed",
+      "target": "09835081"
+    },
+    {
+      "id": "9f0b2aca",
+      "name": "Composition",
+      "source": "09835081",
+      "target": "b2998166"
+    },
+    {
+      "id": "5632e689",
+      "name": "Flow",
+      "source": "46665508",
+      "target": "071fc689"
+    },
+    {
+      "id": "66cd0b17",
+      "name": "Flow",
+      "source": "b3d574f7",
+      "target": "12de32cc"
+    },
+    {
+      "id": "dfecb682",
+      "name": "Triggering",
+      "source": "071fc689",
+      "target": "aecb3b93"
+    },
+    {
+      "id": "7a3a87fe",
+      "name": "Triggering",
+      "source": "12de32cc",
+      "target": "aecb3b93"
+    }
+  ],
+  "generalizations": []
+}

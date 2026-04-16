@@ -1,0 +1,116 @@
+{
+  "model_id": "ea_0d52e35d",
+  "classes": [
+    {
+      "id": "e763f461",
+      "name": "Service"
+    },
+    {
+      "id": "62bef46a",
+      "name": "class"
+    },
+    {
+      "id": "29319dba",
+      "name": "value-object"
+    },
+    {
+      "id": "b7e33c67",
+      "name": "service"
+    },
+    {
+      "id": "ca751b2a",
+      "name": "stateless "
+    },
+    {
+      "id": "c3f8d8d3",
+      "name": "low coupling between modules"
+    },
+    {
+      "id": "b35de0f4",
+      "name": "high cohesion inside module"
+    },
+    {
+      "id": "7f52c402",
+      "name": "high cohesion inside module"
+    },
+    {
+      "id": "ebe5acf0",
+      "name": "high cohesion inside module"
+    },
+    {
+      "id": "c5e397b6",
+      "name": "module 1"
+    },
+    {
+      "id": "4473aae1",
+      "name": "module 2"
+    },
+    {
+      "id": "20b66991",
+      "name": "module 3"
+    }
+  ],
+  "associations": [
+    {
+      "id": "56e43088",
+      "name": "Association",
+      "source": "ca751b2a",
+      "target": "e763f461"
+    },
+    {
+      "id": "6c8db3e7",
+      "name": "Composition",
+      "source": "c5e397b6",
+      "target": "62bef46a"
+    },
+    {
+      "id": "1793af3f",
+      "name": "Composition",
+      "source": "c5e397b6",
+      "target": "29319dba"
+    },
+    {
+      "id": "24ce1e2d",
+      "name": "Composition",
+      "source": "c5e397b6",
+      "target": "b7e33c67"
+    },
+    {
+      "id": "c94de81e",
+      "name": "Association",
+      "source": "4473aae1",
+      "target": "c3f8d8d3"
+    },
+    {
+      "id": "83f89c6e",
+      "name": "Association",
+      "source": "c5e397b6",
+      "target": "c3f8d8d3"
+    },
+    {
+      "id": "b5ef9141",
+      "name": "Association",
+      "source": "20b66991",
+      "target": "c3f8d8d3"
+    },
+    {
+      "id": "b5088e96",
+      "name": "Composition",
+      "source": "c5e397b6",
+      "target": "b35de0f4"
+    },
+    {
+      "id": "8333f9c6",
+      "name": "Composition",
+      "source": "20b66991",
+      "target": "7f52c402"
+    },
+    {
+      "id": "3c69008b",
+      "name": "Composition",
+      "source": "4473aae1",
+      "target": "ebe5acf0"
+    }
+  ],
+  "generalizations": []
+}

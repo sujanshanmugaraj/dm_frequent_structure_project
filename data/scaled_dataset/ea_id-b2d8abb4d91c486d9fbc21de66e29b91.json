@@ -1,0 +1,618 @@
+{
+  "model_id": "ea_id-b2d8abb4d91c486d9fbc21de66e29b91",
+  "classes": [
+    {
+      "id": "id-1b5666061ef04b73bda26c8ecd94e92a",
+      "name": "Klijent"
+    },
+    {
+      "id": "id-3d78cc2ce5944e8e8113b22829c63d89",
+      "name": "Vlasnik OPG-a"
+    },
+    {
+      "id": "id-5e6a1c5b44f04f119f6acb3e1249e59d",
+      "name": "Web-stranica"
+    },
+    {
+      "id": "id-bff6e47eb7ae4d608e79d74623fd6d50",
+      "name": "Dostavlja\u010d"
+    },
+    {
+      "id": "id-e90139664b744584895582986b7e0c22",
+      "name": "Zahtjev za narud\u017ebu hrane"
+    },
+    {
+      "id": "id-7390ec8137384c44b59ed080b2368b0d",
+      "name": "Potvrda narud\u017ebe"
+    },
+    {
+      "id": "id-ec25d2205f7444e3be160c34d57b7905",
+      "name": "Kreiranje narud\u017ebe"
+    },
+    {
+      "id": "id-1734aa87f28c44bca6584a15c52a78d5",
+      "name": "Business Service"
+    },
+    {
+      "id": "id-551157f03ea94c85afff2b77c96dc34c",
+      "name": "Valfresco sustav narud\u017ebi"
+    },
+    {
+      "id": "id-ca3839b9eb8441889ee59bbc53686765",
+      "name": "Telefon"
+    },
+    {
+      "id": "id-3bc0cd277e02494db1bb16843b0c579b",
+      "name": "Agent za podr\u0161ku"
+    },
+    {
+      "id": "id-d52d1dac5f914ec7977348cebaf5e47f",
+      "name": "Telefonska podr\u0161ka"
+    },
+    {
+      "id": "id-c0765e9780a94421b25f23d282e4ccee",
+      "name": "Odabir vrste proizvoda"
+    },
+    {
+      "id": "id-61a202a92bc94105bb1f77e7c0e4cb07",
+      "name": "Odabir vremena dostave"
+    },
+    {
+      "id": "id-0fd5e7345d6d4602b1066e3207f7f892",
+      "name": "Odabir mjesta dostave"
+    },
+    {
+      "id": "id-034d36dd74a34281bfd1b9a32793d661",
+      "name": "Odobravanje narud\u017ebe"
+    },
+    {
+      "id": "id-bbed6fcc52fd4f94b6e2d3ce90fb853b",
+      "name": "Zahtjev za otkaz narud\u017ebe"
+    },
+    {
+      "id": "id-34e114a111774701b8e6fbc2e317b525",
+      "name": "Obrada otkaza narud\u017ebe"
+    },
+    {
+      "id": "id-9f4e7176ef73449cb722f87b5ed7ff3d",
+      "name": "Zahtjev za promjenu detalja narud\u017ebe"
+    },
+    {
+      "id": "id-dffdd045b6b9439ca40a397f55e7f4e7",
+      "name": "Obrada promjene detalja narud\u017ebe"
+    },
+    {
+      "id": "id-a5fd21647ea34706a028a68a9843cea2",
+      "name": "Promjena vrste proizvoda"
+    },
+    {
+      "id": "id-2af560dd6b9440b7a90736027e5ef006",
+      "name": "Promjena vremena dostave"
+    },
+    {
+      "id": "id-a3512db0d08e48dead855821cb7077a1",
+      "name": "Promjena mjesta dostave"
+    },
+    {
+      "id": "id-e8884b88211e45fbbe5e2fb95b8dfc1e",
+      "name": "Pregled zahtjeva za promjenom"
+    },
+    {
+      "id": "id-59267cbf7a234af1bbf4ddb8a560a0a2",
+      "name": "Promjena detalja narud\u017ebe"
+    },
+    {
+      "id": "id-e77e48505b684f60995793353a6e0a96",
+      "name": "Otkaz narud\u017ebe"
+    },
+    {
+      "id": "id-f9afd3ef795f47b18d2eb4d92bc408fd",
+      "name": "OPG"
+    },
+    {
+      "id": "id-5dc0814d1fbc4f5989d37a8db38aade8",
+      "name": "Narud\u017eba"
+    },
+    {
+      "id": "id-9f84e3c24d5047d992c72447cf99c02b",
+      "name": "Namirnice"
+    },
+    {
+      "id": "id-eee28530896d4fb386ea1ae55cf45ff8",
+      "name": "Gotova hrana"
+    },
+    {
+      "id": "id-4811ed8d65af441ebacc1a26440b23ff",
+      "name": "Slu\u017eba za korisnike"
+    },
+    {
+      "id": "id-74d094cb84f24b7da29cef5f288f4afc",
+      "name": "Pomo\u0107 pri naru\u010divanju"
+    },
+    {
+      "id": "id-871b0f569c2947dba38a043fefb5f052",
+      "name": "Problemi s narud\u017ebom"
+    },
+    {
+      "id": "id-fe4fe3eddc994a0b96a43259501de4d3",
+      "name": "Pritu\u017ebe"
+    },
+    {
+      "id": "id-2f13216038a9402596dfeae9000efee9",
+      "name": "Ostali upiti"
+    },
+    {
+      "id": "id-ee885f71de194803b1bca462c4c418b0",
+      "name": "Logisti\u010dki odjel"
+    },
+    {
+      "id": "id-9ce7c6256385487fac239bfd344b60b6",
+      "name": "Dovoz proizvoda kupljenih od OPG-a"
+    },
+    {
+      "id": "id-6f14a8e3c5ed4f4a8ed3b145e6fd1cd0",
+      "name": "Dostava namirnica"
+    },
+    {
+      "id": "id-f470a81af52e475a92131596869ea489",
+      "name": "Slu\u017eba za korisnike"
+    },
+    {
+      "id": "id-5eef06a27bd0468ca9a74c2ecbb0de40",
+      "name": "Pomo\u0107 pri naru\u010divanju"
+    },
+    {
+      "id": "id-8f6716ecf6c74f13a6f07e881cca04eb",
+      "name": "Problemi s narud\u017ebom"
+    },
+    {
+      "id": "id-0e9b6a0f4318439dbaffdded5c3a082b",
+      "name": "Ostali upiti"
+    },
+    {
+      "id": "id-95f87edf604b473a94e0975f4c0b29ea",
+      "name": "Pritu\u017ebe"
+    },
+    {
+      "id": "id-d8c7a985425c4f20a72ed6ee98d4e614",
+      "name": "Dovoz gotove hrane iz centralne kuhinje"
+    },
+    {
+      "id": "id-a824240e7b46409fb3896378a38d533a",
+      "name": "Dostava gotove hrane"
+    },
+    {
+      "id": "id-84f05afd160d4eca9f05102c0ff47699",
+      "name": "Junction"
+    }
+  ],
+  "associations": [
+    {
+      "id": "id-fb9f42221e5948448d5a4a6e123dc99e",
+      "name": "Aggregation",
+      "source": "id-551157f03ea94c85afff2b77c96dc34c",
+      "target": "id-5e6a1c5b44f04f119f6acb3e1249e59d"
+    },
+    {
+      "id": "id-5bd43a70d4a740279eb5f8c3db77c67b",
+      "name": "Assignment",
+      "source": "id-551157f03ea94c85afff2b77c96dc34c",
+      "target": "id-ec25d2205f7444e3be160c34d57b7905"
+    },
+    {
+      "id": "id-cbd7fd9fe6474532b14a8b67a83c4812",
+      "name": "Realization",
+      "source": "id-ec25d2205f7444e3be160c34d57b7905",
+      "target": "id-7390ec8137384c44b59ed080b2368b0d"
+    },
+    {
+      "id": "id-9c6ddcfe4c7f4bbd9c4625a5c6c664d3",
+      "name": "Serving",
+      "source": "id-7390ec8137384c44b59ed080b2368b0d",
+      "target": "id-1b5666061ef04b73bda26c8ecd94e92a"
+    },
+    {
+      "id": "id-6c94fe01a2fe42998e4eb8bb6c38262f",
+      "name": "Serving",
+      "source": "id-e90139664b744584895582986b7e0c22",
+      "target": "id-ec25d2205f7444e3be160c34d57b7905"
+    },
+    {
+      "id": "id-533994fe36de4199a41f3a7c02683a56",
+      "name": "Composition",
+      "source": "id-d52d1dac5f914ec7977348cebaf5e47f",
+      "target": "id-3bc0cd277e02494db1bb16843b0c579b"
+    },
+    {
+      "id": "id-74cb9e3bffc0496fb69803bbd151b17b",
+      "name": "Serving",
+      "source": "id-ca3839b9eb8441889ee59bbc53686765",
+      "target": "id-d52d1dac5f914ec7977348cebaf5e47f"
+    },
+    {
+      "id": "id-0aae248f3c7342ec9e0b7c3f8b07a0f2",
+      "name": "Assignment",
+      "source": "id-3bc0cd277e02494db1bb16843b0c579b",
+      "target": "id-ec25d2205f7444e3be160c34d57b7905"
+    },
+    {
+      "id": "id-337fd3c6287941458d4b85cc7fc10b5a",
+      "name": "Serving",
+      "source": "id-5e6a1c5b44f04f119f6acb3e1249e59d",
+      "target": "id-551157f03ea94c85afff2b77c96dc34c"
+    },
+    {
+      "id": "id-dda2aa9ac90c4ffca6f1bc211affce7f",
+      "name": "Serving",
+      "source": "id-5e6a1c5b44f04f119f6acb3e1249e59d",
+      "target": "id-5e6a1c5b44f04f119f6acb3e1249e59d"
+    },
+    {
+      "id": "id-84a10ac71a7542e58a55fed17536466d",
+      "name": "Serving",
+      "source": "id-551157f03ea94c85afff2b77c96dc34c",
+      "target": "id-ec25d2205f7444e3be160c34d57b7905"
+    },
+    {
+      "id": "id-173f5cd516284751aa37b2d8707ca6e4",
+      "name": "Composition",
+      "source": "id-3bc0cd277e02494db1bb16843b0c579b",
+      "target": "id-ca3839b9eb8441889ee59bbc53686765"
+    },
+    {
+      "id": "id-d061433da32d47fe8f30312ebf0b3a92",
+      "name": "Serving",
+      "source": "id-c0765e9780a94421b25f23d282e4ccee",
+      "target": "id-61a202a92bc94105bb1f77e7c0e4cb07"
+    },
+    {
+      "id": "id-95e072d7cc614e6c92abd6e620972b2e",
+      "name": "Serving",
+      "source": "id-61a202a92bc94105bb1f77e7c0e4cb07",
+      "target": "id-0fd5e7345d6d4602b1066e3207f7f892"
+    },
+    {
+      "id": "id-6428eb66186f4cb0b39c96cc76999bf2",
+      "name": "Serving",
+      "source": "id-0fd5e7345d6d4602b1066e3207f7f892",
+      "target": "id-034d36dd74a34281bfd1b9a32793d661"
+    },
+    {
+      "id": "id-0dce84f474b2416a943553c07e8aed04",
+      "name": "Composition",
+      "source": "id-ec25d2205f7444e3be160c34d57b7905",
+      "target": "id-c0765e9780a94421b25f23d282e4ccee"
+    },
+    {
+      "id": "id-b775dd39a9c6434e9d853bb6dc080286",
+      "name": "Composition",
+      "source": "id-ec25d2205f7444e3be160c34d57b7905",
+      "target": "id-034d36dd74a34281bfd1b9a32793d661"
+    },
+    {
+      "id": "id-0d47bbde960b406ab7ed93a8897e8315",
+      "name": "Composition",
+      "source": "id-ec25d2205f7444e3be160c34d57b7905",
+      "target": "id-0fd5e7345d6d4602b1066e3207f7f892"
+    },
+    {
+      "id": "id-a9fe527437fa4867bdfd3836b7fb0d0f",
+      "name": "Composition",
+      "source": "id-ec25d2205f7444e3be160c34d57b7905",
+      "target": "id-61a202a92bc94105bb1f77e7c0e4cb07"
+    },
+    {
+      "id": "id-07c5b61220b24d9a89c4d9f7fcb48ab9",
+      "name": "Serving",
+      "source": "id-9f4e7176ef73449cb722f87b5ed7ff3d",
+      "target": "id-dffdd045b6b9439ca40a397f55e7f4e7"
+    },
+    {
+      "id": "id-0e0b1da50ffe4713bf5262aaf01d25f3",
+      "name": "Composition",
+      "source": "id-dffdd045b6b9439ca40a397f55e7f4e7",
+      "target": "id-2af560dd6b9440b7a90736027e5ef006"
+    },
+    {
+      "id": "id-86714b109e8a47a588ca6682d4e1803f",
+      "name": "Composition",
+      "source": "id-dffdd045b6b9439ca40a397f55e7f4e7",
+      "target": "id-a3512db0d08e48dead855821cb7077a1"
+    },
+    {
+      "id": "id-1aa1d3a675334a89a1d66d00b5336996",
+      "name": "Composition",
+      "source": "id-dffdd045b6b9439ca40a397f55e7f4e7",
+      "target": "id-a5fd21647ea34706a028a68a9843cea2"
+    },
+    {
+      "id": "id-382e4593105242d886c817b429e03e41",
+      "name": "Composition",
+      "source": "id-dffdd045b6b9439ca40a397f55e7f4e7",
+      "target": "id-e8884b88211e45fbbe5e2fb95b8dfc1e"
+    },
+    {
+      "id": "id-2c48347e345841f09d7808169f1ba368",
+      "name": "Serving",
+      "source": "id-e8884b88211e45fbbe5e2fb95b8dfc1e",
+      "target": "id-84f05afd160d4eca9f05102c0ff47699"
+    },
+    {
+      "id": "id-9f9599780d7b4c67bc96f0ac83cc67c8",
+      "name": "Serving",
+      "source": "id-84f05afd160d4eca9f05102c0ff47699",
+      "target": "id-a5fd21647ea34706a028a68a9843cea2"
+    },
+    {
+      "id": "id-b9b7e28bbd1d4331bfc741be5d25dec7",
+      "name": "Serving",
+      "source": "id-84f05afd160d4eca9f05102c0ff47699",
+      "target": "id-2af560dd6b9440b7a90736027e5ef006"
+    },
+    {
+      "id": "id-3303915afd5a4c2698154301c25819b4",
+      "name": "Serving",
+      "source": "id-84f05afd160d4eca9f05102c0ff47699",
+      "target": "id-a3512db0d08e48dead855821cb7077a1"
+    },
+    {
+      "id": "id-fb415a8f1ed54311ada49adc892cc004",
+      "name": "Realization",
+      "source": "id-dffdd045b6b9439ca40a397f55e7f4e7",
+      "target": "id-59267cbf7a234af1bbf4ddb8a560a0a2"
+    },
+    {
+      "id": "id-6cd0a799a2b94ace8a319dd0f3cb100f",
+      "name": "Serving",
+      "source": "id-59267cbf7a234af1bbf4ddb8a560a0a2",
+      "target": "id-1b5666061ef04b73bda26c8ecd94e92a"
+    },
+    {
+      "id": "id-f6a1abc14ad047059235de87de4fa43c",
+      "name": "Realization",
+      "source": "id-34e114a111774701b8e6fbc2e317b525",
+      "target": "id-e77e48505b684f60995793353a6e0a96"
+    },
+    {
+      "id": "id-366915e9fe1a4beaa9d88c82203af267",
+      "name": "Serving",
+      "source": "id-bbed6fcc52fd4f94b6e2d3ce90fb853b",
+      "target": "id-34e114a111774701b8e6fbc2e317b525"
+    },
+    {
+      "id": "id-c9ddde0336e74eb3af65759304a0a54e",
+      "name": "Access",
+      "source": "id-ec25d2205f7444e3be160c34d57b7905",
+      "target": "id-5dc0814d1fbc4f5989d37a8db38aade8"
+    },
+    {
+      "id": "id-929e4af3788f4bc0817608a02c96f3a9",
+      "name": "Realization",
+      "source": "id-9f84e3c24d5047d992c72447cf99c02b",
+      "target": "id-f9afd3ef795f47b18d2eb4d92bc408fd"
+    },
+    {
+      "id": "id-3e09b61f3c634569b22e6bca8b32ed61",
+      "name": "Access",
+      "source": "id-9f84e3c24d5047d992c72447cf99c02b",
+      "target": "id-5dc0814d1fbc4f5989d37a8db38aade8"
+    },
+    {
+      "id": "id-892c1b2de74d458bbcbe0b7a1d0204c5",
+      "name": "Access",
+      "source": "id-eee28530896d4fb386ea1ae55cf45ff8",
+      "target": "id-5dc0814d1fbc4f5989d37a8db38aade8"
+    },
+    {
+      "id": "id-cf047152454444cab0a122e1470a004f",
+      "name": "Serving",
+      "source": "id-f9afd3ef795f47b18d2eb4d92bc408fd",
+      "target": "id-9f84e3c24d5047d992c72447cf99c02b"
+    },
+    {
+      "id": "id-2b827e7da2f54d508773304a78076630",
+      "name": "Triggering",
+      "source": "id-9f84e3c24d5047d992c72447cf99c02b",
+      "target": "id-1b5666061ef04b73bda26c8ecd94e92a"
+    },
+    {
+      "id": "id-6156cecd92034541b45f1ee45887aecd",
+      "name": "Serving",
+      "source": "id-eee28530896d4fb386ea1ae55cf45ff8",
+      "target": "id-1b5666061ef04b73bda26c8ecd94e92a"
+    },
+    {
+      "id": "id-c25670ebc3e3469d85364be3cdc7c38a",
+      "name": "Serving",
+      "source": "id-9f84e3c24d5047d992c72447cf99c02b",
+      "target": "id-1b5666061ef04b73bda26c8ecd94e92a"
+    },
+    {
+      "id": "id-6c2d780b201c4e4e9064d9ba6c4f405b",
+      "name": "Composition",
+      "source": "id-74d094cb84f24b7da29cef5f288f4afc",
+      "target": "id-4811ed8d65af441ebacc1a26440b23ff"
+    },
+    {
+      "id": "id-396b37c6aeca4e3484414a8b55f3cacd",
+      "name": "Composition",
+      "source": "id-871b0f569c2947dba38a043fefb5f052",
+      "target": "id-4811ed8d65af441ebacc1a26440b23ff"
+    },
+    {
+      "id": "id-7a4c8086435a40e691b9be35437afff7",
+      "name": "Composition",
+      "source": "id-fe4fe3eddc994a0b96a43259501de4d3",
+      "target": "id-4811ed8d65af441ebacc1a26440b23ff"
+    },
+    {
+      "id": "id-8f597a378a1145f3b150f352efe83454",
+      "name": "Aggregation",
+      "source": "id-74d094cb84f24b7da29cef5f288f4afc",
+      "target": "id-4811ed8d65af441ebacc1a26440b23ff"
+    },
+    {
+      "id": "id-32a66ad9d58e462f963eff65da186313",
+      "name": "Aggregation",
+      "source": "id-871b0f569c2947dba38a043fefb5f052",
+      "target": "id-4811ed8d65af441ebacc1a26440b23ff"
+    },
+    {
+      "id": "id-ce80749b98104de1a8989847b940b83f",
+      "name": "Aggregation",
+      "source": "id-fe4fe3eddc994a0b96a43259501de4d3",
+      "target": "id-4811ed8d65af441ebacc1a26440b23ff"
+    },
+    {
+      "id": "id-983196b4f2c04b0f8dcf0915b198ee7a",
+      "name": "Aggregation",
+      "source": "id-2f13216038a9402596dfeae9000efee9",
+      "target": "id-4811ed8d65af441ebacc1a26440b23ff"
+    },
+    {
+      "id": "id-348971bbae2d4e88b0f82c4ccc45fb91",
+      "name": "Composition",
+      "source": "id-9f84e3c24d5047d992c72447cf99c02b",
+      "target": "id-4811ed8d65af441ebacc1a26440b23ff"
+    },
+    {
+      "id": "id-3cd9528ef6ed4dbebb3f6f167f7d6341",
+      "name": "Composition",
+      "source": "id-9f84e3c24d5047d992c72447cf99c02b",
+      "target": "id-74d094cb84f24b7da29cef5f288f4afc"
+    },
+    {
+      "id": "id-894627c30344456284bacf2072c2456a",
+      "name": "Composition",
+      "source": "id-9f84e3c24d5047d992c72447cf99c02b",
+      "target": "id-871b0f569c2947dba38a043fefb5f052"
+    },
+    {
+      "id": "id-631b341aad7049398b8988be21ffb5be",
+      "name": "Composition",
+      "source": "id-9f84e3c24d5047d992c72447cf99c02b",
+      "target": "id-2f13216038a9402596dfeae9000efee9"
+    },
+    {
+      "id": "id-d13fe0a36b5349f0a62ebbe3aec10d31",
+      "name": "Composition",
+      "source": "id-9f84e3c24d5047d992c72447cf99c02b",
+      "target": "id-fe4fe3eddc994a0b96a43259501de4d3"
+    },
+    {
+      "id": "id-121e00e4e75f439889e06a2928396a10",
+      "name": "Aggregation",
+      "source": "id-6f14a8e3c5ed4f4a8ed3b145e6fd1cd0",
+      "target": "id-ee885f71de194803b1bca462c4c418b0"
+    },
+    {
+      "id": "id-33e7dea219b4496d82103840a5618f81",
+      "name": "Aggregation",
+      "source": "id-9ce7c6256385487fac239bfd344b60b6",
+      "target": "id-ee885f71de194803b1bca462c4c418b0"
+    },
+    {
+      "id": "id-0d5c219cae6d439ca1c17416bad0a573",
+      "name": "Composition",
+      "source": "id-9f84e3c24d5047d992c72447cf99c02b",
+      "target": "id-ee885f71de194803b1bca462c4c418b0"
+    },
+    {
+      "id": "id-0cfeb14a58b9468dbf2993227c528860",
+      "name": "Composition",
+      "source": "id-9f84e3c24d5047d992c72447cf99c02b",
+      "target": "id-9ce7c6256385487fac239bfd344b60b6"
+    },
+    {
+      "id": "id-eac368c2922345cda03802a0123aa029",
+      "name": "Composition",
+      "source": "id-9f84e3c24d5047d992c72447cf99c02b",
+      "target": "id-6f14a8e3c5ed4f4a8ed3b145e6fd1cd0"
+    },
+    {
+      "id": "id-049ecf7f1ec14961814fa9f807b07a31",
+      "name": "Aggregation",
+      "source": "id-8f6716ecf6c74f13a6f07e881cca04eb",
+      "target": "id-f470a81af52e475a92131596869ea489"
+    },
+    {
+      "id": "id-74d7127bc3bf4713a2db1838b5fe946e",
+      "name": "Aggregation",
+      "source": "id-95f87edf604b473a94e0975f4c0b29ea",
+      "target": "id-f470a81af52e475a92131596869ea489"
+    },
+    {
+      "id": "id-4a5b32a57f8342fab1de725e125b62c2",
+      "name": "Aggregation",
+      "source": "id-0e9b6a0f4318439dbaffdded5c3a082b",
+      "target": "id-f470a81af52e475a92131596869ea489"
+    },
+    {
+      "id": "id-c0c23966e7e84777807e0c46b07aa238",
+      "name": "Aggregation",
+      "source": "id-5eef06a27bd0468ca9a74c2ecbb0de40",
+      "target": "id-f470a81af52e475a92131596869ea489"
+    },
+    {
+      "id": "id-bcc2ca033e204f48a2e26282e781333c",
+      "name": "Composition",
+      "source": "id-eee28530896d4fb386ea1ae55cf45ff8",
+      "target": "id-f470a81af52e475a92131596869ea489"
+    },
+    {
+      "id": "id-2d9da0c1dc5e4d24b09331733bf95b4b",
+      "name": "Composition",
+      "source": "id-eee28530896d4fb386ea1ae55cf45ff8",
+      "target": "id-5eef06a27bd0468ca9a74c2ecbb0de40"
+    },
+    {
+      "id": "id-f386f11c6f2748f29d0e7da5820309c3",
+      "name": "Composition",
+      "source": "id-eee28530896d4fb386ea1ae55cf45ff8",
+      "target": "id-8f6716ecf6c74f13a6f07e881cca04eb"
+    },
+    {
+      "id": "id-72125e3043124e7885b2c92e1560b8d0",
+      "name": "Composition",
+      "source": "id-eee28530896d4fb386ea1ae55cf45ff8",
+      "target": "id-0e9b6a0f4318439dbaffdded5c3a082b"
+    },
+    {
+      "id": "id-576bdb9723eb48c0b9a65b8e85eb11a3",
+      "name": "Composition",
+      "source": "id-eee28530896d4fb386ea1ae55cf45ff8",
+      "target": "id-95f87edf604b473a94e0975f4c0b29ea"
+    },
+    {
+      "id": "id-427b8eaa897243b393a50d4b453e5310",
+      "name": "Aggregation",
+      "source": "id-a824240e7b46409fb3896378a38d533a",
+      "target": "id-ee885f71de194803b1bca462c4c418b0"
+    },
+    {
+      "id": "id-59a1f1ee74274d9abf5745b6075a781d",
+      "name": "Aggregation",
+      "source": "id-d8c7a985425c4f20a72ed6ee98d4e614",
+      "target": "id-ee885f71de194803b1bca462c4c418b0"
+    },
+    {
+      "id": "id-dfd949d1f3a74c51b35f0bdb9593c85c",
+      "name": "Composition",
+      "source": "id-eee28530896d4fb386ea1ae55cf45ff8",
+      "target": "id-d8c7a985425c4f20a72ed6ee98d4e614"
+    },
+    {
+      "id": "id-fdb86d8a2f154a6bbe40b74d24f82610",
+      "name": "Composition",
+      "source": "id-eee28530896d4fb386ea1ae55cf45ff8",
+      "target": "id-ee885f71de194803b1bca462c4c418b0"
+    },
+    {
+      "id": "id-55512b111a714ccdbe57bc566bd336c1",
+      "name": "Composition",
+      "source": "id-eee28530896d4fb386ea1ae55cf45ff8",
+      "target": "id-a824240e7b46409fb3896378a38d533a"
+    }
+  ],
+  "generalizations": []
+}

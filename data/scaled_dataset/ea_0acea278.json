@@ -1,0 +1,348 @@
+{
+  "model_id": "ea_0acea278",
+  "classes": [
+    {
+      "id": "a5414217",
+      "name": "Damage Event"
+    },
+    {
+      "id": "b8a7a1c0",
+      "name": "Claim Evaluation"
+    },
+    {
+      "id": "ec7de880",
+      "name": "Claim Value Estimation"
+    },
+    {
+      "id": "53c25672",
+      "name": "Claim Payment"
+    },
+    {
+      "id": "eb4fc031",
+      "name": "Claim Registration"
+    },
+    {
+      "id": "bcc9866e",
+      "name": "Claim Registration Service"
+    },
+    {
+      "id": "8ea7e97a",
+      "name": "Customer Information Service"
+    },
+    {
+      "id": "51a2d1ec",
+      "name": "Client"
+    },
+    {
+      "id": "43307181",
+      "name": "Customer Payment Service"
+    },
+    {
+      "id": "0915440a",
+      "name": "Employee"
+    },
+    {
+      "id": "e3caae07",
+      "name": "Customer Relationship Management System"
+    },
+    {
+      "id": "8d7f6e3a",
+      "name": "Policy Administration System"
+    },
+    {
+      "id": "dda6d668",
+      "name": "Finance Management System"
+    },
+    {
+      "id": "18cdd140",
+      "name": "Customer Service"
+    },
+    {
+      "id": "8b87d62a",
+      "name": "Policy Service"
+    },
+    {
+      "id": "445debbc",
+      "name": "Finance Service"
+    },
+    {
+      "id": "58ed6a02",
+      "name": "Mainframe"
+    },
+    {
+      "id": "802eedc4",
+      "name": "UNIX Application Server"
+    },
+    {
+      "id": "70efeab7",
+      "name": "Financial System"
+    },
+    {
+      "id": "0c144311",
+      "name": "CRM System"
+    },
+    {
+      "id": "e7b06ebd",
+      "name": "Internal Network"
+    },
+    {
+      "id": "fede6628",
+      "name": "Customer Data"
+    },
+    {
+      "id": "fbf07644",
+      "name": "Claim Data"
+    },
+    {
+      "id": "3759c6ff",
+      "name": "Finance Data"
+    },
+    {
+      "id": "1caec896",
+      "name": "Policy System"
+    },
+    {
+      "id": "f2a35c1e",
+      "name": "Policy Data"
+    },
+    {
+      "id": "c3d59994",
+      "name": "UNIX Application Server"
+    },
+    {
+      "id": "d7ccb84b",
+      "name": "CRM System"
+    }
+  ],
+  "associations": [
+    {
+      "id": "f0926c36",
+      "name": "Composition",
+      "source": "58ed6a02",
+      "target": "70efeab7"
+    },
+    {
+      "id": "6ec3ea1e",
+      "name": "Assignment",
+      "source": "802eedc4",
+      "target": "0c144311"
+    },
+    {
+      "id": "1601c315",
+      "name": "Association",
+      "source": "e7b06ebd",
+      "target": "58ed6a02"
+    },
+    {
+      "id": "1968b2d5",
+      "name": "Association",
+      "source": "e7b06ebd",
+      "target": "802eedc4"
+    },
+    {
+      "id": "b878b095",
+      "name": "Realization",
+      "source": "70efeab7",
+      "target": "3759c6ff"
+    },
+    {
+      "id": "1a83a13a",
+      "name": "Serving",
+      "source": "fede6628",
+      "target": "e3caae07"
+    },
+    {
+      "id": "d25e40ae",
+      "name": "Serving",
+      "source": "3759c6ff",
+      "target": "dda6d668"
+    },
+    {
+      "id": "7c4fb088",
+      "name": "Serving",
+      "source": "e3caae07",
+      "target": "8d7f6e3a"
+    },
+    {
+      "id": "07b65b05",
+      "name": "Realization",
+      "source": "dda6d668",
+      "target": "445debbc"
+    },
+    {
+      "id": "570ee6d5",
+      "name": "Realization",
+      "source": "8d7f6e3a",
+      "target": "8b87d62a"
+    },
+    {
+      "id": "603fc444",
+      "name": "Realization",
+      "source": "e3caae07",
+      "target": "18cdd140"
+    },
+    {
+      "id": "01ddbfef",
+      "name": "Serving",
+      "source": "8d7f6e3a",
+      "target": "dda6d668"
+    },
+    {
+      "id": "d8c0b020",
+      "name": "Triggering",
+      "source": "a5414217",
+      "target": "eb4fc031"
+    },
+    {
+      "id": "ff4a6c12",
+      "name": "Triggering",
+      "source": "eb4fc031",
+      "target": "b8a7a1c0"
+    },
+    {
+      "id": "94016e03",
+      "name": "Triggering",
+      "source": "b8a7a1c0",
+      "target": "ec7de880"
+    },
+    {
+      "id": "e1e914a2",
+      "name": "Triggering",
+      "source": "ec7de880",
+      "target": "53c25672"
+    },
+    {
+      "id": "025a0cca",
+      "name": "Serving",
+      "source": "18cdd140",
+      "target": "eb4fc031"
+    },
+    {
+      "id": "e4b37889",
+      "name": "Serving",
+      "source": "8b87d62a",
+      "target": "eb4fc031"
+    },
+    {
+      "id": "a58772c5",
+      "name": "Serving",
+      "source": "8b87d62a",
+      "target": "b8a7a1c0"
+    },
+    {
+      "id": "f2b5bfb5",
+      "name": "Serving",
+      "source": "8b87d62a",
+      "target": "ec7de880"
+    },
+    {
+      "id": "f519a0a1",
+      "name": "Serving",
+      "source": "445debbc",
+      "target": "53c25672"
+    },
+    {
+      "id": "a3345d01",
+      "name": "Realization",
+      "source": "eb4fc031",
+      "target": "bcc9866e"
+    },
+    {
+      "id": "8a50bdb4",
+      "name": "Realization",
+      "source": "b8a7a1c0",
+      "target": "8ea7e97a"
+    },
+    {
+      "id": "34622413",
+      "name": "Realization",
+      "source": "53c25672",
+      "target": "43307181"
+    },
+    {
+      "id": "f9f4afba",
+      "name": "Serving",
+      "source": "bcc9866e",
+      "target": "51a2d1ec"
+    },
+    {
+      "id": "18947a2a",
+      "name": "Serving",
+      "source": "8ea7e97a",
+      "target": "51a2d1ec"
+    },
+    {
+      "id": "f7d3f2aa",
+      "name": "Serving",
+      "source": "43307181",
+      "target": "51a2d1ec"
+    },
+    {
+      "id": "13715838",
+      "name": "Serving",
+      "source": "8b87d62a",
+      "target": "0915440a"
+    },
+    {
+      "id": "ad11042b",
+      "name": "Composition",
+      "source": "58ed6a02",
+      "target": "1caec896"
+    },
+    {
+      "id": "9ef00ad3",
+      "name": "Realization",
+      "source": "0c144311",
+      "target": "fede6628"
+    },
+    {
+      "id": "7132086e",
+      "name": "Realization",
+      "source": "0c144311",
+      "target": "fbf07644"
+    },
+    {
+      "id": "f7748328",
+      "name": "Realization",
+      "source": "1caec896",
+      "target": "f2a35c1e"
+    },
+    {
+      "id": "7cbe9ff1",
+      "name": "Serving",
+      "source": "fbf07644",
+      "target": "e3caae07"
+    },
+    {
+      "id": "9094d362",
+      "name": "Serving",
+      "source": "f2a35c1e",
+      "target": "8d7f6e3a"
+    },
+    {
+      "id": "abbe176a",
+      "name": "Association",
+      "source": "e7b06ebd",
+      "target": "c3d59994"
+    },
+    {
+      "id": "e33b5d5f",
+      "name": "Composition",
+      "source": "c3d59994",
+      "target": "d7ccb84b"
+    },
+    {
+      "id": "826e551b",
+      "name": "Realization",
+      "source": "d7ccb84b",
+      "target": "fede6628"
+    },
+    {
+      "id": "eeada709",
+      "name": "Realization",
+      "source": "d7ccb84b",
+      "target": "fbf07644"
+    }
+  ],
+  "generalizations": []
+}

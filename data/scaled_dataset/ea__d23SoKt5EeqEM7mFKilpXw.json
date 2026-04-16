@@ -1,0 +1,228 @@
+{
+  "model_id": "ea__d23SoKt5EeqEM7mFKilpXw",
+  "classes": [
+    {
+      "id": "_d25IBat5EeqEM7mFKilpXw",
+      "name": "IIS01 - 172.31.32.10 (RiscWeb IIS, PGT API)"
+    },
+    {
+      "id": "_d25IB6t5EeqEM7mFKilpXw",
+      "name": "SQLSRV1-AMAZON - 172.31.32.11 (SQL)"
+    },
+    {
+      "id": "_d25ICat5EeqEM7mFKilpXw",
+      "name": "ADFS1-AMAZON - 172.31.32.13 (Centro Analisi, Centro Stampa)"
+    },
+    {
+      "id": "_d25IC6t5EeqEM7mFKilpXw",
+      "name": "ICA-SQLPROD - 172.31.32.44 (SQL) - CED + PGT"
+    },
+    {
+      "id": "_d25IDat5EeqEM7mFKilpXw",
+      "name": "IIS07 - 172.31.32.80 (RWPGT API)"
+    },
+    {
+      "id": "_d25ID6t5EeqEM7mFKilpXw",
+      "name": "riscapi.icatributi.it"
+    },
+    {
+      "id": "_d25IEat5EeqEM7mFKilpXw",
+      "name": "riscext.icatributi.it"
+    },
+    {
+      "id": "_d25IE6t5EeqEM7mFKilpXw",
+      "name": "riscweb.icatributi.it"
+    },
+    {
+      "id": "_d25IFat5EeqEM7mFKilpXw",
+      "name": "AWS-ICASERVER - 172.31.32.76 (RiscWeb,RiscCed,RiscExt,TS,WC)"
+    },
+    {
+      "id": "_d25IF6t5EeqEM7mFKilpXw",
+      "name": "RISCDB - 172.31.32.189 (SQL) - SERVIZI + BLINDEX + TS +WC"
+    },
+    {
+      "id": "_d25IGat5EeqEM7mFKilpXw",
+      "name": "ICA-CSTAMPA-01 - 172.31.32.40 (Centro Stampa Massivo Servizi+CED)"
+    },
+    {
+      "id": "_d25IH6t5EeqEM7mFKilpXw",
+      "name": "ICA-CANALISI-02 - 172.31.32.43 (Centro Analisi CED, Tasks CED)"
+    },
+    {
+      "id": "_d25IIat5EeqEM7mFKilpXw",
+      "name": "ICA-CANALISI-01 - 172.31.32.42 (Centro Analisi Servizi, Tasks Servizi)"
+    },
+    {
+      "id": "_d25II6t5EeqEM7mFKilpXw",
+      "name": "ICA-CSTAMPA-02 - 172.31.32.41 (Centro Stampa Puntuale Servizi+CED)"
+    },
+    {
+      "id": "_d25IJat5EeqEM7mFKilpXw",
+      "name": "workcenter.icatributi.it"
+    },
+    {
+      "id": "_d25IJ6t5EeqEM7mFKilpXw",
+      "name": "ICA-REPFILES - 172.31.32.150 (File Server)"
+    },
+    {
+      "id": "_d25IKat5EeqEM7mFKilpXw",
+      "name": "pagamenti.icatributi.it"
+    },
+    {
+      "id": "_d25IK6t5EeqEM7mFKilpXw",
+      "name": "Data Object"
+    },
+    {
+      "id": "_d25ILat5EeqEM7mFKilpXw",
+      "name": "Component"
+    },
+    {
+      "id": "_d25IL6t5EeqEM7mFKilpXw",
+      "name": "Junction"
+    },
+    {
+      "id": "_d25IMat5EeqEM7mFKilpXw",
+      "name": "Component"
+    },
+    {
+      "id": "_d25IM6t5EeqEM7mFKilpXw",
+      "name": "Service"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_d25INat5EeqEM7mFKilpXw",
+      "name": "Serving",
+      "source": "_d25IB6t5EeqEM7mFKilpXw",
+      "target": "_d25ICat5EeqEM7mFKilpXw"
+    },
+    {
+      "id": "_d25IN6t5EeqEM7mFKilpXw",
+      "name": "Serving",
+      "source": "_d25IB6t5EeqEM7mFKilpXw",
+      "target": "_d25IBat5EeqEM7mFKilpXw"
+    },
+    {
+      "id": "_d25IOat5EeqEM7mFKilpXw",
+      "name": "Composition",
+      "source": "_d25IDat5EeqEM7mFKilpXw",
+      "target": "_d25ID6t5EeqEM7mFKilpXw"
+    },
+    {
+      "id": "_d25IO6t5EeqEM7mFKilpXw",
+      "name": "Flow",
+      "source": "_d25ID6t5EeqEM7mFKilpXw",
+      "target": "_d25IDat5EeqEM7mFKilpXw"
+    },
+    {
+      "id": "_d25IPat5EeqEM7mFKilpXw",
+      "name": "Flow",
+      "source": "_d25IE6t5EeqEM7mFKilpXw",
+      "target": "_d25IFat5EeqEM7mFKilpXw"
+    },
+    {
+      "id": "_d25IP6t5EeqEM7mFKilpXw",
+      "name": "Flow",
+      "source": "_d25IEat5EeqEM7mFKilpXw",
+      "target": "_d25IFat5EeqEM7mFKilpXw"
+    },
+    {
+      "id": "_d25IQat5EeqEM7mFKilpXw",
+      "name": "Serving",
+      "source": "_d25IC6t5EeqEM7mFKilpXw",
+      "target": "_d25IDat5EeqEM7mFKilpXw"
+    },
+    {
+      "id": "_d25IQ6t5EeqEM7mFKilpXw",
+      "name": "Serving",
+      "source": "_d25IC6t5EeqEM7mFKilpXw",
+      "target": "_d25IH6t5EeqEM7mFKilpXw"
+    },
+    {
+      "id": "_d25IRat5EeqEM7mFKilpXw",
+      "name": "Serving",
+      "source": "_d25IF6t5EeqEM7mFKilpXw",
+      "target": "_d25IFat5EeqEM7mFKilpXw"
+    },
+    {
+      "id": "_d25IR6t5EeqEM7mFKilpXw",
+      "name": "Serving",
+      "source": "_d25IF6t5EeqEM7mFKilpXw",
+      "target": "_d25IIat5EeqEM7mFKilpXw"
+    },
+    {
+      "id": "_d25ISat5EeqEM7mFKilpXw",
+      "name": "Serving",
+      "source": "_d25IC6t5EeqEM7mFKilpXw",
+      "target": "_d25IGat5EeqEM7mFKilpXw"
+    },
+    {
+      "id": "_d25IS6t5EeqEM7mFKilpXw",
+      "name": "Serving",
+      "source": "_d25IF6t5EeqEM7mFKilpXw",
+      "target": "_d25IGat5EeqEM7mFKilpXw"
+    },
+    {
+      "id": "_d25ITat5EeqEM7mFKilpXw",
+      "name": "Serving",
+      "source": "_d25IF6t5EeqEM7mFKilpXw",
+      "target": "_d25II6t5EeqEM7mFKilpXw"
+    },
+    {
+      "id": "_d25IT6t5EeqEM7mFKilpXw",
+      "name": "Serving",
+      "source": "_d25IC6t5EeqEM7mFKilpXw",
+      "target": "_d25II6t5EeqEM7mFKilpXw"
+    },
+    {
+      "id": "_d25IUat5EeqEM7mFKilpXw",
+      "name": "Flow",
+      "source": "_d25IJat5EeqEM7mFKilpXw",
+      "target": "_d25IFat5EeqEM7mFKilpXw"
+    },
+    {
+      "id": "_d25IVat5EeqEM7mFKilpXw",
+      "name": "Association",
+      "source": "_d25IJ6t5EeqEM7mFKilpXw",
+      "target": "_d25IGat5EeqEM7mFKilpXw"
+    },
+    {
+      "id": "_d25IV6t5EeqEM7mFKilpXw",
+      "name": "Association",
+      "source": "_d25IJ6t5EeqEM7mFKilpXw",
+      "target": "_d25II6t5EeqEM7mFKilpXw"
+    },
+    {
+      "id": "_d25IWat5EeqEM7mFKilpXw",
+      "name": "Association",
+      "source": "_d25IJ6t5EeqEM7mFKilpXw",
+      "target": "_d25IH6t5EeqEM7mFKilpXw"
+    },
+    {
+      "id": "_d25IW6t5EeqEM7mFKilpXw",
+      "name": "Association",
+      "source": "_d25IJ6t5EeqEM7mFKilpXw",
+      "target": "_d25IIat5EeqEM7mFKilpXw"
+    },
+    {
+      "id": "_d25IXat5EeqEM7mFKilpXw",
+      "name": "Realization",
+      "source": "_d25IC6t5EeqEM7mFKilpXw",
+      "target": "_d25IFat5EeqEM7mFKilpXw"
+    },
+    {
+      "id": "_d25IX6t5EeqEM7mFKilpXw",
+      "name": "Flow",
+      "source": "_d25IKat5EeqEM7mFKilpXw",
+      "target": "_d25IFat5EeqEM7mFKilpXw"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "_d25IU6t5EeqEM7mFKilpXw",
+      "child": "_d25IF6t5EeqEM7mFKilpXw",
+      "parent": "_d25IC6t5EeqEM7mFKilpXw"
+    }
+  ]
+}

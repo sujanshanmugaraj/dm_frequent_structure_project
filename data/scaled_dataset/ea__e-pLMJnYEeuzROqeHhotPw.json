@@ -1,0 +1,244 @@
+{
+  "model_id": "ea__e-pLMJnYEeuzROqeHhotPw",
+  "classes": [
+    {
+      "id": "_e-rApJnYEeuzROqeHhotPw",
+      "name": "Zabbix Server"
+    },
+    {
+      "id": "_e-rAppnYEeuzROqeHhotPw",
+      "name": "CloudPayments"
+    },
+    {
+      "id": "_e-rAqJnYEeuzROqeHhotPw",
+      "name": "others"
+    },
+    {
+      "id": "_e-rAqpnYEeuzROqeHhotPw",
+      "name": "Software"
+    },
+    {
+      "id": "_e-rArJnYEeuzROqeHhotPw",
+      "name": "Collaboration"
+    },
+    {
+      "id": "_e-rArpnYEeuzROqeHhotPw",
+      "name": "Event Pub\\Sub Bus"
+    },
+    {
+      "id": "_e-rAsJnYEeuzROqeHhotPw",
+      "name": "MISC"
+    },
+    {
+      "id": "_e-rAspnYEeuzROqeHhotPw",
+      "name": "Collaboration"
+    },
+    {
+      "id": "_e-rAtJnYEeuzROqeHhotPw",
+      "name": "History Data Storage"
+    },
+    {
+      "id": "_e-rAtpnYEeuzROqeHhotPw",
+      "name": "Data Agregation Service"
+    },
+    {
+      "id": "_e-rAuJnYEeuzROqeHhotPw",
+      "name": "WEBSOCKET"
+    },
+    {
+      "id": "_e-rAupnYEeuzROqeHhotPw",
+      "name": "Zabbix Metric Adapter"
+    },
+    {
+      "id": "_e-rAvJnYEeuzROqeHhotPw",
+      "name": "Service"
+    },
+    {
+      "id": "_e-rAvpnYEeuzROqeHhotPw",
+      "name": "Internal Storage"
+    },
+    {
+      "id": "_e-rAwJnYEeuzROqeHhotPw",
+      "name": "API"
+    },
+    {
+      "id": "_e-rAwpnYEeuzROqeHhotPw",
+      "name": "Http Form"
+    },
+    {
+      "id": "_e-rAxJnYEeuzROqeHhotPw",
+      "name": "Proxy Service"
+    },
+    {
+      "id": "_e-rAxpnYEeuzROqeHhotPw",
+      "name": "New MISC Registration"
+    },
+    {
+      "id": "_wKuJcHwHEDmq7497hlT0Gg",
+      "name": "Proxy Service"
+    },
+    {
+      "id": "_wKuJcnwHEDmq7497hlT0Gg",
+      "name": "History Data Storage"
+    },
+    {
+      "id": "_wKuwgXwHEDmq7497hlT0Gg",
+      "name": "API"
+    },
+    {
+      "id": "_wKuwg3wHEDmq7497hlT0Gg",
+      "name": "WEBSOCKET"
+    },
+    {
+      "id": "_wKuwhXwHEDmq7497hlT0Gg",
+      "name": "Zabbix Metric Adapter"
+    },
+    {
+      "id": "_wKuwh3wHEDmq7497hlT0Gg",
+      "name": "Data Agregation Service"
+    },
+    {
+      "id": "_qshaIKlVEDu3074MHPm26A",
+      "name": "Capability"
+    },
+    {
+      "id": "_rZrbEKlVEDu3074MHPm26A",
+      "name": "Capability"
+    },
+    {
+      "id": "_t-EqcKlVEDu3074MHPm26A",
+      "name": "Actor"
+    },
+    {
+      "id": "_yv2-cKlVEDu3074MHPm26A",
+      "name": "Service"
+    },
+    {
+      "id": "_04pP4KlVEDu3074MHPm26A",
+      "name": "Capability"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_e-rAyJnYEeuzROqeHhotPw",
+      "name": "Serving",
+      "source": "_e-rApJnYEeuzROqeHhotPw",
+      "target": "_e-rAtpnYEeuzROqeHhotPw"
+    },
+    {
+      "id": "_e-rAypnYEeuzROqeHhotPw",
+      "name": "Serving",
+      "source": "_e-rAtpnYEeuzROqeHhotPw",
+      "target": "_e-rApJnYEeuzROqeHhotPw"
+    },
+    {
+      "id": "_e-rAzJnYEeuzROqeHhotPw",
+      "name": "Serving",
+      "source": "_e-rAuJnYEeuzROqeHhotPw",
+      "target": "_e-rAsJnYEeuzROqeHhotPw"
+    },
+    {
+      "id": "_e-rAzpnYEeuzROqeHhotPw",
+      "name": "Serving",
+      "source": "_e-rAupnYEeuzROqeHhotPw",
+      "target": "_e-rArpnYEeuzROqeHhotPw"
+    },
+    {
+      "id": "_e-rA0JnYEeuzROqeHhotPw",
+      "name": "Triggering",
+      "source": "_e-rAuJnYEeuzROqeHhotPw",
+      "target": "_e-rAupnYEeuzROqeHhotPw"
+    },
+    {
+      "id": "_e-rA0pnYEeuzROqeHhotPw",
+      "name": "Triggering",
+      "source": "_e-rArpnYEeuzROqeHhotPw",
+      "target": "_e-rApJnYEeuzROqeHhotPw"
+    },
+    {
+      "id": "_e-rA1JnYEeuzROqeHhotPw",
+      "name": "Triggering",
+      "source": "_e-rAvpnYEeuzROqeHhotPw",
+      "target": "_e-rAtpnYEeuzROqeHhotPw"
+    },
+    {
+      "id": "_e-rA1pnYEeuzROqeHhotPw",
+      "name": "Triggering",
+      "source": "_e-rAtpnYEeuzROqeHhotPw",
+      "target": "_e-rAtJnYEeuzROqeHhotPw"
+    },
+    {
+      "id": "_e-rA2JnYEeuzROqeHhotPw",
+      "name": "Triggering",
+      "source": "_e-rAvpnYEeuzROqeHhotPw",
+      "target": "_e-rAwJnYEeuzROqeHhotPw"
+    },
+    {
+      "id": "_e-rA2pnYEeuzROqeHhotPw",
+      "name": "Triggering",
+      "source": "_e-rApJnYEeuzROqeHhotPw",
+      "target": "_e-rAvpnYEeuzROqeHhotPw"
+    },
+    {
+      "id": "_e-rA3JnYEeuzROqeHhotPw",
+      "name": "Triggering",
+      "source": "_e-rAsJnYEeuzROqeHhotPw",
+      "target": "_e-rAxJnYEeuzROqeHhotPw"
+    },
+    {
+      "id": "_e-rA3pnYEeuzROqeHhotPw",
+      "name": "Triggering",
+      "source": "_e-rAwpnYEeuzROqeHhotPw",
+      "target": "_e-rAxJnYEeuzROqeHhotPw"
+    },
+    {
+      "id": "_e-rA4JnYEeuzROqeHhotPw",
+      "name": "Triggering",
+      "source": "_e-rAxJnYEeuzROqeHhotPw",
+      "target": "_e-rAuJnYEeuzROqeHhotPw"
+    },
+    {
+      "id": "_e-rA4pnYEeuzROqeHhotPw",
+      "name": "Triggering",
+      "source": "_e-rAxJnYEeuzROqeHhotPw",
+      "target": "_e-rAwJnYEeuzROqeHhotPw"
+    },
+    {
+      "id": "_e-rA5JnYEeuzROqeHhotPw",
+      "name": "Triggering",
+      "source": "_e-rAxpnYEeuzROqeHhotPw",
+      "target": "_e-rAxJnYEeuzROqeHhotPw"
+    },
+    {
+      "id": "_wKvXkXwHEDmq7497hlT0Gg",
+      "name": "Triggering",
+      "source": "_wKuJcHwHEDmq7497hlT0Gg",
+      "target": "_wKuwgXwHEDmq7497hlT0Gg"
+    },
+    {
+      "id": "_wKvXk3wHEDmq7497hlT0Gg",
+      "name": "Triggering",
+      "source": "_wKuJcHwHEDmq7497hlT0Gg",
+      "target": "_wKuwg3wHEDmq7497hlT0Gg"
+    },
+    {
+      "id": "_wKvXlXwHEDmq7497hlT0Gg",
+      "name": "Triggering",
+      "source": "_wKuwh3wHEDmq7497hlT0Gg",
+      "target": "_wKuJcnwHEDmq7497hlT0Gg"
+    },
+    {
+      "id": "_wKv-oXwHEDmq7497hlT0Gg",
+      "name": "Triggering",
+      "source": "_wKuwg3wHEDmq7497hlT0Gg",
+      "target": "_wKuwhXwHEDmq7497hlT0Gg"
+    },
+    {
+      "id": "_sDwS0KlVEDu3074MHPm26A",
+      "name": "Flow",
+      "source": "_qshaIKlVEDu3074MHPm26A",
+      "target": "_rZrbEKlVEDu3074MHPm26A"
+    }
+  ],
+  "generalizations": []
+}

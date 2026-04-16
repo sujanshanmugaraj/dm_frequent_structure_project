@@ -1,0 +1,749 @@
+{
+  "model_id": "ea_6b9fe962-26f9-4831-ab4f-4a784a0f2b4a",
+  "classes": [
+    {
+      "id": "7c9daf07-52ca-4b19-8ad4-56a1703450b7",
+      "name": "Uitnodiger"
+    },
+    {
+      "id": "436adcc5-ae3a-49e4-839c-4a4defc9b222",
+      "name": "Gast"
+    },
+    {
+      "id": "de05ef43-7958-4f33-9109-edbacd1eb4cf",
+      "name": "Rolbeheerder"
+    },
+    {
+      "id": "1f0accc4-d329-4a76-9cd4-6a0dca7e154e",
+      "name": "Beheren rollen"
+    },
+    {
+      "id": "id-dfb12eddc4f84071b8cf314019f8d5c1",
+      "name": "Beheren gasten"
+    },
+    {
+      "id": "id-8bd3ec7b6dc04f1daebe09eea7d23424",
+      "name": "Accepteren uitnodiging"
+    },
+    {
+      "id": "id-13f676ceacac4ee98f630b34348b56fb",
+      "name": "Inloggen"
+    },
+    {
+      "id": "cdbf4c23-052c-43ce-8426-4ffecddf365a",
+      "name": "Verwijderen rol van gast"
+    },
+    {
+      "id": "959c11ed-5af4-488e-b8c5-9c49bdfdd37e",
+      "name": "Verstuur enkele uitnodiging"
+    },
+    {
+      "id": "d97edcc8-908a-4109-9261-ebb6ab35e8b8",
+      "name": "Updaten Rolbeheerder"
+    },
+    {
+      "id": "fc0a7eb6-604d-4ed0-b5f2-2861206f90a4",
+      "name": "Opvragen gastenlijst"
+    },
+    {
+      "id": "d7c96e85-5772-4603-a9c2-772dd96bad7f",
+      "name": "Opvragen Rolbeheerders"
+    },
+    {
+      "id": "2076c478-2a8d-4e51-9de3-389507780cf0",
+      "name": "Aanmaken Rolbeheerder"
+    },
+    {
+      "id": "00fda1d4-fcc5-40f7-980c-ba2baad4b1e4",
+      "name": "Verwijderen Rol"
+    },
+    {
+      "id": "1375bd9e-f2b5-43ec-be20-3f7db8a6e4f8",
+      "name": "Verwijderen Uitnodiger"
+    },
+    {
+      "id": "586c4385-bb30-47cd-be89-df9effa484a7",
+      "name": "Update einddatum rol van gast"
+    },
+    {
+      "id": "c2e42dc1-304e-42cb-9b9e-7691d537dce1",
+      "name": "Verwijderen Rolbeheerder"
+    },
+    {
+      "id": "12208545-6e22-4e39-83a8-a32372a480a2",
+      "name": "Opvragen Rollen"
+    },
+    {
+      "id": "10172497-e3d8-4d16-8ec8-38b757aa0c6c",
+      "name": "Updaten gast-gegevens"
+    },
+    {
+      "id": "eff7ad5e-5937-4f1c-b7bd-2e5168770dbb",
+      "name": "Updaten Uitnodiger"
+    },
+    {
+      "id": "deb3e5a8-6644-49b5-be09-dc4afdbf0765",
+      "name": "Updaten Rol"
+    },
+    {
+      "id": "395fd702-e809-4b04-9527-feb167f9c1aa",
+      "name": "Opvragen beschikbare rollen"
+    },
+    {
+      "id": "4e0de3eb-4482-4a82-aeb7-64eb820e2c9f",
+      "name": "Verstuur bulk uitnodiging"
+    },
+    {
+      "id": "8a4d4894-2e5b-41d7-9e52-a366cb2bbed3",
+      "name": "Opvragen rolbeheerder"
+    },
+    {
+      "id": "b93e3cf7-4df6-4146-9653-7b3fda77bd4c",
+      "name": "Opvragen Uitnodigers"
+    },
+    {
+      "id": "876023d8-3c95-4946-9c70-5aa2fbf2f016",
+      "name": "Opvragen gast-gegevens"
+    },
+    {
+      "id": "7844b80c-5047-4032-8f9f-972c92f2bd9c",
+      "name": "Toevoegen rol aan gast"
+    },
+    {
+      "id": "0543b957-91ba-4fea-a546-81c59820678a",
+      "name": "Aanmaken Rol"
+    },
+    {
+      "id": "id-7345feda2ab74d3ea3ce3204fed20baa",
+      "name": "Aanmaken uitnodiger"
+    },
+    {
+      "id": "id-44152c54ef8340b396d6eda8dec54cd1",
+      "name": "Opvragen uitnodiger"
+    },
+    {
+      "id": "id-802a6277467e4f5da23b00e00f056227",
+      "name": "Opvragen Rol"
+    },
+    {
+      "id": "id-f720a4c45e614146ae933fc25adad403",
+      "name": "Super admin"
+    },
+    {
+      "id": "id-bb9e492b853a47edb8891e4b29bd09ef",
+      "name": "Beheren uitnodigers"
+    },
+    {
+      "id": "id-217cb08bc8ad4dabbf5148df11ebc2d8",
+      "name": "Beheren rolbeheerders"
+    },
+    {
+      "id": "9b31bc93-e0cf-4399-acf0-8164fc2a9f45",
+      "name": "Gasten applicatie backend"
+    },
+    {
+      "id": "783455af-956c-4aa6-ac3d-43eeaa0e072c",
+      "name": "REST service"
+    },
+    {
+      "id": "id-9e5d5434ed4d4f669a1bb04ec89f25c5",
+      "name": "Uitnodig portaal (SURF)"
+    },
+    {
+      "id": "id-401f6c19dae24f00832d7058905f7b25",
+      "name": "webapplicatie"
+    },
+    {
+      "id": "id-b93acdd3f248476aabf987f5d1bfc4c8",
+      "name": "Gasten applicatie"
+    },
+    {
+      "id": "id-2fb5d04471a348d1a3dec7c0769d9690",
+      "name": "SURFconext"
+    },
+    {
+      "id": "id-74eac4a0c288459fa733f91208e83c3b",
+      "name": "Attribute Aggregation"
+    },
+    {
+      "id": "id-09d96cccfefe4174b9a8e656f0d31bc6",
+      "name": "PDP"
+    },
+    {
+      "id": "id-73d8974079a9438ab0a264e4e7ab509d",
+      "name": "Uitnodig-portaal (instelling)"
+    },
+    {
+      "id": "id-dcb292bd45664583812c5c143b35e119",
+      "name": "SAML"
+    },
+    {
+      "id": "id-8193832dda1e4a989d5cefdaf7d95ae3",
+      "name": "IDM"
+    },
+    {
+      "id": "id-b6d66127a42f4572bc9baccaa7675160",
+      "name": "ESB"
+    },
+    {
+      "id": "id-d1143212c74c447196009186d1e0fddc",
+      "name": "Afschermen applicatie"
+    },
+    {
+      "id": "id-f99e6cb5121f46f099ad8a5e6258da08",
+      "name": "Rol"
+    },
+    {
+      "id": "id-00598f1211994c98bd4cec58c8c76785",
+      "name": "Gast"
+    },
+    {
+      "id": "id-c5bbb165a809401ba68bf0c5a19af555",
+      "name": "Rol-id"
+    },
+    {
+      "id": "id-948eb32ddf314f17bd62656727768298",
+      "name": "Domeinnaam Instelling"
+    },
+    {
+      "id": "id-d1fe4ffe34534a8b9060e0d1d239a9e7",
+      "name": "Applicatie"
+    },
+    {
+      "id": "id-f4e5e3f61d7345a285685b4c566139a6",
+      "name": "Rolnaam"
+    },
+    {
+      "id": "id-f089556944f548f2bfc68457806651a3",
+      "name": "Landingpage"
+    },
+    {
+      "id": "id-13db7b4b37654d8faa19a6dbae4ad1d5",
+      "name": "Provisioning target"
+    },
+    {
+      "id": "id-1c6cebab9da64bd0845f1227dbfe990a",
+      "name": "Applicatie entityID"
+    },
+    {
+      "id": "id-e614aa3648f740818e07339fca86e134",
+      "name": "Applicatie Displayname"
+    },
+    {
+      "id": "id-34ba6be675674dd18fac1caf5d1bb886",
+      "name": "Voorwaarden"
+    },
+    {
+      "id": "id-568ddf99f44348469774fdba0311c4a2",
+      "name": "Voorwaarde email-adres"
+    },
+    {
+      "id": "id-aecf3d6e7bf54de1bba75b72e3085965",
+      "name": "voorwaarde gevalideerd account"
+    },
+    {
+      "id": "id-d6e95d11d98c4615963adb8caaeacbea",
+      "name": "Uitnodiging"
+    },
+    {
+      "id": "id-01fcc55db03f4ba9bfeacd7e6f7d642c",
+      "name": "e-mail adres"
+    },
+    {
+      "id": "id-73dfbbdc05f14d71baed70d41d12379d",
+      "name": "eduPersonPrincipalName"
+    },
+    {
+      "id": "id-6470e59911de4b28be36d96519394335",
+      "name": "einddatum"
+    },
+    {
+      "id": "id-dba92b1840354f9bb6640adca21e98d1",
+      "name": "Status uitnodiging"
+    },
+    {
+      "id": "id-d5de8ee6bb914d389354e8cea3f64874",
+      "name": "Uitnodiger"
+    },
+    {
+      "id": "id-f9de9f7f65df49dc96419963be5f0e89",
+      "name": "eduID"
+    }
+  ],
+  "associations": [
+    {
+      "id": "098cfc30-edcb-4b88-a906-19f3f6d2e749",
+      "name": "Realization",
+      "source": "9b31bc93-e0cf-4399-acf0-8164fc2a9f45",
+      "target": "783455af-956c-4aa6-ac3d-43eeaa0e072c"
+    },
+    {
+      "id": "id-149b0680a2f04c72bac7d42ea5c3f7f4",
+      "name": "Serving",
+      "source": "783455af-956c-4aa6-ac3d-43eeaa0e072c",
+      "target": "id-9e5d5434ed4d4f669a1bb04ec89f25c5"
+    },
+    {
+      "id": "id-65120a26f7a94a0ab2be03feb4e6f16a",
+      "name": "Composition",
+      "source": "id-b93acdd3f248476aabf987f5d1bfc4c8",
+      "target": "783455af-956c-4aa6-ac3d-43eeaa0e072c"
+    },
+    {
+      "id": "id-3d9ba3f26e5a421882eca0d1e9cd5a4a",
+      "name": "Composition",
+      "source": "id-b93acdd3f248476aabf987f5d1bfc4c8",
+      "target": "9b31bc93-e0cf-4399-acf0-8164fc2a9f45"
+    },
+    {
+      "id": "id-e682e1907d6f4c679eb8431f6f9689e9",
+      "name": "Composition",
+      "source": "id-b93acdd3f248476aabf987f5d1bfc4c8",
+      "target": "id-9e5d5434ed4d4f669a1bb04ec89f25c5"
+    },
+    {
+      "id": "id-cfd9441a8644436699252328cffc7b3c",
+      "name": "Composition",
+      "source": "id-2fb5d04471a348d1a3dec7c0769d9690",
+      "target": "id-74eac4a0c288459fa733f91208e83c3b"
+    },
+    {
+      "id": "id-6abece1d6fd74426b4b1220ce1aebcf5",
+      "name": "Composition",
+      "source": "id-2fb5d04471a348d1a3dec7c0769d9690",
+      "target": "id-09d96cccfefe4174b9a8e656f0d31bc6"
+    },
+    {
+      "id": "id-57824a254d0045439a6595924012ac60",
+      "name": "Serving",
+      "source": "783455af-956c-4aa6-ac3d-43eeaa0e072c",
+      "target": "id-73d8974079a9438ab0a264e4e7ab509d"
+    },
+    {
+      "id": "id-c6b927d3dfe747c09581b4aff05916c2",
+      "name": "Realization",
+      "source": "id-2fb5d04471a348d1a3dec7c0769d9690",
+      "target": "id-dcb292bd45664583812c5c143b35e119"
+    },
+    {
+      "id": "id-2e9f538d10c34e50b795c2476aa0794d",
+      "name": "Triggering",
+      "source": "9b31bc93-e0cf-4399-acf0-8164fc2a9f45",
+      "target": "id-b6d66127a42f4572bc9baccaa7675160"
+    },
+    {
+      "id": "id-bd87e6b7128548dd8dc20706571d332a",
+      "name": "Triggering",
+      "source": "id-8193832dda1e4a989d5cefdaf7d95ae3",
+      "target": "id-401f6c19dae24f00832d7058905f7b25"
+    },
+    {
+      "id": "id-98aa3c7a4bbf4525ac6f2c57d4f087db",
+      "name": "Association",
+      "source": "436adcc5-ae3a-49e4-839c-4a4defc9b222",
+      "target": "id-13f676ceacac4ee98f630b34348b56fb"
+    },
+    {
+      "id": "id-ca089fafbf7d4f34af6240d39018f4cb",
+      "name": "Association",
+      "source": "436adcc5-ae3a-49e4-839c-4a4defc9b222",
+      "target": "id-8bd3ec7b6dc04f1daebe09eea7d23424"
+    },
+    {
+      "id": "id-1d1173181d0f41029da98e7608a40198",
+      "name": "Association",
+      "source": "7c9daf07-52ca-4b19-8ad4-56a1703450b7",
+      "target": "id-dfb12eddc4f84071b8cf314019f8d5c1"
+    },
+    {
+      "id": "id-4460c1c90f944cc89794343d0e8b4ba0",
+      "name": "Association",
+      "source": "de05ef43-7958-4f33-9109-edbacd1eb4cf",
+      "target": "1f0accc4-d329-4a76-9cd4-6a0dca7e154e"
+    },
+    {
+      "id": "id-9bbe242e16cb4c6896bdc17335ccbf2c",
+      "name": "Serving",
+      "source": "9b31bc93-e0cf-4399-acf0-8164fc2a9f45",
+      "target": "id-2fb5d04471a348d1a3dec7c0769d9690"
+    },
+    {
+      "id": "id-d043f9686e284566ae56f46a4c9231d2",
+      "name": "Serving",
+      "source": "id-dcb292bd45664583812c5c143b35e119",
+      "target": "id-d1143212c74c447196009186d1e0fddc"
+    },
+    {
+      "id": "id-7f41f02c688f4e8b97b1d08543328271",
+      "name": "Serving",
+      "source": "id-d1143212c74c447196009186d1e0fddc",
+      "target": "id-401f6c19dae24f00832d7058905f7b25"
+    },
+    {
+      "id": "id-0c10d3fd651f46f1b622df3317545de5",
+      "name": "Serving",
+      "source": "id-09d96cccfefe4174b9a8e656f0d31bc6",
+      "target": "id-d1143212c74c447196009186d1e0fddc"
+    },
+    {
+      "id": "id-55a7c7c0acc94d0080a8501b2022e7f2",
+      "name": "Serving",
+      "source": "id-74eac4a0c288459fa733f91208e83c3b",
+      "target": "id-09d96cccfefe4174b9a8e656f0d31bc6"
+    },
+    {
+      "id": "id-1191af052b40444a8b310d45b5467cce",
+      "name": "Serving",
+      "source": "id-9e5d5434ed4d4f669a1bb04ec89f25c5",
+      "target": "id-dfb12eddc4f84071b8cf314019f8d5c1"
+    },
+    {
+      "id": "id-39bf9774568442019734e9e908ab5c73",
+      "name": "Serving",
+      "source": "id-9e5d5434ed4d4f669a1bb04ec89f25c5",
+      "target": "1f0accc4-d329-4a76-9cd4-6a0dca7e154e"
+    },
+    {
+      "id": "id-e8882c6519aa42709509716b23ebc387",
+      "name": "Association",
+      "source": "id-13f676ceacac4ee98f630b34348b56fb",
+      "target": "id-401f6c19dae24f00832d7058905f7b25"
+    },
+    {
+      "id": "id-c123f3930c124a988518ff96879b3255",
+      "name": "Realization",
+      "source": "id-2fb5d04471a348d1a3dec7c0769d9690",
+      "target": "id-d1143212c74c447196009186d1e0fddc"
+    },
+    {
+      "id": "id-fadf5adb895848198047469c67c8f205",
+      "name": "Triggering",
+      "source": "id-b6d66127a42f4572bc9baccaa7675160",
+      "target": "id-8193832dda1e4a989d5cefdaf7d95ae3"
+    },
+    {
+      "id": "id-4932e78719bd47b28e97a9c2407e7586",
+      "name": "Serving",
+      "source": "id-9e5d5434ed4d4f669a1bb04ec89f25c5",
+      "target": "id-8bd3ec7b6dc04f1daebe09eea7d23424"
+    },
+    {
+      "id": "id-ec408bdae7fe496a83d9cbc1b5a03ad2",
+      "name": "Composition",
+      "source": "id-dfb12eddc4f84071b8cf314019f8d5c1",
+      "target": "7844b80c-5047-4032-8f9f-972c92f2bd9c"
+    },
+    {
+      "id": "id-6ab955a77a0348bcae68d34c303b110a",
+      "name": "Composition",
+      "source": "id-dfb12eddc4f84071b8cf314019f8d5c1",
+      "target": "cdbf4c23-052c-43ce-8426-4ffecddf365a"
+    },
+    {
+      "id": "id-d3510e59f97644c5b4facf99af4c0734",
+      "name": "Composition",
+      "source": "id-dfb12eddc4f84071b8cf314019f8d5c1",
+      "target": "586c4385-bb30-47cd-be89-df9effa484a7"
+    },
+    {
+      "id": "id-351bad280040475eb20c23900b9c0895",
+      "name": "Composition",
+      "source": "id-dfb12eddc4f84071b8cf314019f8d5c1",
+      "target": "10172497-e3d8-4d16-8ec8-38b757aa0c6c"
+    },
+    {
+      "id": "id-e6e97737e7f4422daad90d97242f2c27",
+      "name": "Composition",
+      "source": "id-dfb12eddc4f84071b8cf314019f8d5c1",
+      "target": "395fd702-e809-4b04-9527-feb167f9c1aa"
+    },
+    {
+      "id": "id-d261bbaf477341dc9038be382bdbbd3c",
+      "name": "Composition",
+      "source": "id-dfb12eddc4f84071b8cf314019f8d5c1",
+      "target": "fc0a7eb6-604d-4ed0-b5f2-2861206f90a4"
+    },
+    {
+      "id": "id-b5e96de2f3b5485dbdf26cae174db224",
+      "name": "Composition",
+      "source": "id-dfb12eddc4f84071b8cf314019f8d5c1",
+      "target": "876023d8-3c95-4946-9c70-5aa2fbf2f016"
+    },
+    {
+      "id": "id-17e887036fc44d36a50df938d44c7777",
+      "name": "Composition",
+      "source": "id-bb9e492b853a47edb8891e4b29bd09ef",
+      "target": "1375bd9e-f2b5-43ec-be20-3f7db8a6e4f8"
+    },
+    {
+      "id": "id-565f945888d84734adfcf372c2305f5a",
+      "name": "Composition",
+      "source": "id-bb9e492b853a47edb8891e4b29bd09ef",
+      "target": "b93e3cf7-4df6-4146-9653-7b3fda77bd4c"
+    },
+    {
+      "id": "id-dd749b7bf8734dbb8ae59be99c4c73c6",
+      "name": "Composition",
+      "source": "id-bb9e492b853a47edb8891e4b29bd09ef",
+      "target": "id-44152c54ef8340b396d6eda8dec54cd1"
+    },
+    {
+      "id": "id-6ea66facae694102b7ccc322f2016839",
+      "name": "Composition",
+      "source": "id-bb9e492b853a47edb8891e4b29bd09ef",
+      "target": "eff7ad5e-5937-4f1c-b7bd-2e5168770dbb"
+    },
+    {
+      "id": "id-faa49b1756584e70815a209cc1bfbfa0",
+      "name": "Composition",
+      "source": "id-bb9e492b853a47edb8891e4b29bd09ef",
+      "target": "id-7345feda2ab74d3ea3ce3204fed20baa"
+    },
+    {
+      "id": "id-432fd9ecde334093b58db0d5a888f5e1",
+      "name": "Association",
+      "source": "id-bb9e492b853a47edb8891e4b29bd09ef",
+      "target": "de05ef43-7958-4f33-9109-edbacd1eb4cf"
+    },
+    {
+      "id": "id-d890594f717c432cb6989b0927b87e58",
+      "name": "Composition",
+      "source": "1f0accc4-d329-4a76-9cd4-6a0dca7e154e",
+      "target": "id-802a6277467e4f5da23b00e00f056227"
+    },
+    {
+      "id": "id-206f8e29ff58426aa8dca028a339a54b",
+      "name": "Aggregation",
+      "source": "1f0accc4-d329-4a76-9cd4-6a0dca7e154e",
+      "target": "deb3e5a8-6644-49b5-be09-dc4afdbf0765"
+    },
+    {
+      "id": "id-9b22fbebbb864221840cb7f88c3b1105",
+      "name": "Composition",
+      "source": "1f0accc4-d329-4a76-9cd4-6a0dca7e154e",
+      "target": "00fda1d4-fcc5-40f7-980c-ba2baad4b1e4"
+    },
+    {
+      "id": "id-f087d98a7e0d41b2ba3eb4a60c7cf8e1",
+      "name": "Composition",
+      "source": "1f0accc4-d329-4a76-9cd4-6a0dca7e154e",
+      "target": "0543b957-91ba-4fea-a546-81c59820678a"
+    },
+    {
+      "id": "id-01c22971708c48e0b275d321c097fae3",
+      "name": "Composition",
+      "source": "1f0accc4-d329-4a76-9cd4-6a0dca7e154e",
+      "target": "12208545-6e22-4e39-83a8-a32372a480a2"
+    },
+    {
+      "id": "id-83f03a9b833148519dff490cdf6ecab3",
+      "name": "Composition",
+      "source": "id-dfb12eddc4f84071b8cf314019f8d5c1",
+      "target": "4e0de3eb-4482-4a82-aeb7-64eb820e2c9f"
+    },
+    {
+      "id": "id-f1978f8bb6db46b4980a0e6e3580c14a",
+      "name": "Composition",
+      "source": "id-dfb12eddc4f84071b8cf314019f8d5c1",
+      "target": "959c11ed-5af4-488e-b8c5-9c49bdfdd37e"
+    },
+    {
+      "id": "id-e1d2c5f3a6a440e6a6cf19307c33bee2",
+      "name": "Composition",
+      "source": "id-217cb08bc8ad4dabbf5148df11ebc2d8",
+      "target": "2076c478-2a8d-4e51-9de3-389507780cf0"
+    },
+    {
+      "id": "id-d119f23bdb2146fbac79b4596d6a9c06",
+      "name": "Composition",
+      "source": "id-217cb08bc8ad4dabbf5148df11ebc2d8",
+      "target": "d7c96e85-5772-4603-a9c2-772dd96bad7f"
+    },
+    {
+      "id": "id-0dd4c8650caf4967a0433ec489b38885",
+      "name": "Composition",
+      "source": "id-217cb08bc8ad4dabbf5148df11ebc2d8",
+      "target": "8a4d4894-2e5b-41d7-9e52-a366cb2bbed3"
+    },
+    {
+      "id": "id-046f66e39bc94f758fa3164f81afb952",
+      "name": "Composition",
+      "source": "id-217cb08bc8ad4dabbf5148df11ebc2d8",
+      "target": "d97edcc8-908a-4109-9261-ebb6ab35e8b8"
+    },
+    {
+      "id": "id-d2e70d0cfe0f4e34ac4d6c73068e715b",
+      "name": "Composition",
+      "source": "id-217cb08bc8ad4dabbf5148df11ebc2d8",
+      "target": "c2e42dc1-304e-42cb-9b9e-7691d537dce1"
+    },
+    {
+      "id": "id-ee67d99b800c4563813f00a5428bec8e",
+      "name": "Association",
+      "source": "id-f720a4c45e614146ae933fc25adad403",
+      "target": "id-217cb08bc8ad4dabbf5148df11ebc2d8"
+    },
+    {
+      "id": "id-16c6b16518a04d74aa0bb1db206553c9",
+      "name": "Serving",
+      "source": "9b31bc93-e0cf-4399-acf0-8164fc2a9f45",
+      "target": "id-217cb08bc8ad4dabbf5148df11ebc2d8"
+    },
+    {
+      "id": "id-0b129b4d8a984634be4aece0d23730ff",
+      "name": "Composition",
+      "source": "id-c5bbb165a809401ba68bf0c5a19af555",
+      "target": "id-948eb32ddf314f17bd62656727768298"
+    },
+    {
+      "id": "id-df0d0337021e46aa9cf2e22163bfa2f3",
+      "name": "Composition",
+      "source": "id-c5bbb165a809401ba68bf0c5a19af555",
+      "target": "id-d1fe4ffe34534a8b9060e0d1d239a9e7"
+    },
+    {
+      "id": "id-fe74cd44c1fa487ea32527a797b1295e",
+      "name": "Composition",
+      "source": "id-c5bbb165a809401ba68bf0c5a19af555",
+      "target": "id-f4e5e3f61d7345a285685b4c566139a6"
+    },
+    {
+      "id": "id-980b1588af034c8c8aaf2a232b288c55",
+      "name": "Composition",
+      "source": "id-f99e6cb5121f46f099ad8a5e6258da08",
+      "target": "id-c5bbb165a809401ba68bf0c5a19af555"
+    },
+    {
+      "id": "id-c9b851f0f3da490296e91bb0b0330aeb",
+      "name": "Composition",
+      "source": "id-f99e6cb5121f46f099ad8a5e6258da08",
+      "target": "id-f089556944f548f2bfc68457806651a3"
+    },
+    {
+      "id": "id-83b26e23df4545d4825b529211c79a31",
+      "name": "Composition",
+      "source": "id-f99e6cb5121f46f099ad8a5e6258da08",
+      "target": "id-13db7b4b37654d8faa19a6dbae4ad1d5"
+    },
+    {
+      "id": "id-d3427c6d97094208bcffe97f4fca7f38",
+      "name": "Composition",
+      "source": "id-d1fe4ffe34534a8b9060e0d1d239a9e7",
+      "target": "id-1c6cebab9da64bd0845f1227dbfe990a"
+    },
+    {
+      "id": "id-90b21cc468404410ada9840599ad1980",
+      "name": "Composition",
+      "source": "id-d1fe4ffe34534a8b9060e0d1d239a9e7",
+      "target": "id-e614aa3648f740818e07339fca86e134"
+    },
+    {
+      "id": "id-e3bfa6690ce449df9df286fc089ee0f5",
+      "name": "Composition",
+      "source": "id-f99e6cb5121f46f099ad8a5e6258da08",
+      "target": "id-34ba6be675674dd18fac1caf5d1bb886"
+    },
+    {
+      "id": "id-9e4e5325e6e9440e957c2eeb95435f9e",
+      "name": "Composition",
+      "source": "id-d6e95d11d98c4615963adb8caaeacbea",
+      "target": "id-f99e6cb5121f46f099ad8a5e6258da08"
+    },
+    {
+      "id": "id-e0fd6ecea2484e7792d5f5bb549e6c39",
+      "name": "Composition",
+      "source": "id-d6e95d11d98c4615963adb8caaeacbea",
+      "target": "id-00598f1211994c98bd4cec58c8c76785"
+    },
+    {
+      "id": "id-117a51f10bb74ff8ba51c4aea488a9b2",
+      "name": "Aggregation",
+      "source": "id-00598f1211994c98bd4cec58c8c76785",
+      "target": "id-73dfbbdc05f14d71baed70d41d12379d"
+    },
+    {
+      "id": "id-c13209f90d434895bd1d0b3ead4c0d7c",
+      "name": "Composition",
+      "source": "id-00598f1211994c98bd4cec58c8c76785",
+      "target": "id-01fcc55db03f4ba9bfeacd7e6f7d642c"
+    },
+    {
+      "id": "id-aade59914f6b455dbbad62a3909d30d1",
+      "name": "Composition",
+      "source": "id-d6e95d11d98c4615963adb8caaeacbea",
+      "target": "id-6470e59911de4b28be36d96519394335"
+    },
+    {
+      "id": "id-22d036231b8f4647adcf720039ec15ad",
+      "name": "Composition",
+      "source": "id-d6e95d11d98c4615963adb8caaeacbea",
+      "target": "id-dba92b1840354f9bb6640adca21e98d1"
+    },
+    {
+      "id": "id-90a76dbcdcaa45959a303f1c220b89f8",
+      "name": "Composition",
+      "source": "id-d6e95d11d98c4615963adb8caaeacbea",
+      "target": "id-d5de8ee6bb914d389354e8cea3f64874"
+    },
+    {
+      "id": "id-b69819a9d112479ab68e104c997a36f7",
+      "name": "Access",
+      "source": "1f0accc4-d329-4a76-9cd4-6a0dca7e154e",
+      "target": "id-f99e6cb5121f46f099ad8a5e6258da08"
+    },
+    {
+      "id": "id-1324d38d00054438bc6a9923872412d0",
+      "name": "Association",
+      "source": "436adcc5-ae3a-49e4-839c-4a4defc9b222",
+      "target": "id-00598f1211994c98bd4cec58c8c76785"
+    },
+    {
+      "id": "id-2889595a67c84e66b5dbb8516021f51e",
+      "name": "Access",
+      "source": "id-8bd3ec7b6dc04f1daebe09eea7d23424",
+      "target": "id-d6e95d11d98c4615963adb8caaeacbea"
+    },
+    {
+      "id": "id-b49aa36a3d98445eb0e88301dfb202a1",
+      "name": "Access",
+      "source": "id-dfb12eddc4f84071b8cf314019f8d5c1",
+      "target": "id-d6e95d11d98c4615963adb8caaeacbea"
+    },
+    {
+      "id": "id-6c6e0e6967394ff98a2da2693042bb0e",
+      "name": "Association",
+      "source": "de05ef43-7958-4f33-9109-edbacd1eb4cf",
+      "target": "id-f99e6cb5121f46f099ad8a5e6258da08"
+    },
+    {
+      "id": "id-0c388592aa9940fe89acd4c89c0928b0",
+      "name": "Association",
+      "source": "7c9daf07-52ca-4b19-8ad4-56a1703450b7",
+      "target": "id-d6e95d11d98c4615963adb8caaeacbea"
+    },
+    {
+      "id": "id-8bd57d52db4b415d86826726b9ce6598",
+      "name": "Aggregation",
+      "source": "id-2fb5d04471a348d1a3dec7c0769d9690",
+      "target": "id-f9de9f7f65df49dc96419963be5f0e89"
+    },
+    {
+      "id": "id-a038a1967c894fb3bd9aa127ed0c0820",
+      "name": "Serving",
+      "source": "id-f9de9f7f65df49dc96419963be5f0e89",
+      "target": "id-dcb292bd45664583812c5c143b35e119"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "id-7219ab5e8a9749b29a77adcab06ce70d",
+      "child": "id-568ddf99f44348469774fdba0311c4a2",
+      "parent": "id-34ba6be675674dd18fac1caf5d1bb886"
+    },
+    {
+      "id": "id-87bd507b246b4960850c8601b58ad172",
+      "child": "id-aecf3d6e7bf54de1bba75b72e3085965",
+      "parent": "id-34ba6be675674dd18fac1caf5d1bb886"
+    }
+  ]
+}

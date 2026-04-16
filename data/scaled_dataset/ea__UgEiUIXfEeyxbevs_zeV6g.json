@@ -1,0 +1,122 @@
+{
+  "model_id": "ea__UgEiUIXfEeyxbevs_zeV6g",
+  "classes": [
+    {
+      "id": "_809PMGgOEDqXTcHVZdv_yg",
+      "name": "Google Scholar"
+    },
+    {
+      "id": "_9GuUoGgOEDqXTcHVZdv_yg",
+      "name": "PubMed"
+    },
+    {
+      "id": "_AQxOwGgPEDqXTcHVZdv_yg",
+      "name": "JAMA"
+    },
+    {
+      "id": "_SRawwGgPEDqXTcHVZdv_yg",
+      "name": "Knowledge base"
+    },
+    {
+      "id": "_roLksGgPEDqXTcHVZdv_yg",
+      "name": "Object"
+    },
+    {
+      "id": "_a_A9kGgQEDqXTcHVZdv_yg",
+      "name": "Triplets Formation"
+    },
+    {
+      "id": "_cA7tkGgQEDqXTcHVZdv_yg",
+      "name": "Information Ranking"
+    },
+    {
+      "id": "_ck2S8GgQEDqXTcHVZdv_yg",
+      "name": "Normalizaiton"
+    },
+    {
+      "id": "_tftRkGgQEDqXTcHVZdv_yg",
+      "name": "Knowledge Graph"
+    },
+    {
+      "id": "_AU91cGgTEDqXTcHVZdv_yg",
+      "name": "Preprocessing"
+    },
+    {
+      "id": "_Zl2q4GgTEDqXTcHVZdv_yg",
+      "name": "Grouping"
+    },
+    {
+      "id": "_QAlEoGgREDqXTcHVZdv_yg",
+      "name": "Network Embedding"
+    },
+    {
+      "id": "_UsDVQGgREDqXTcHVZdv_yg",
+      "name": "Link Prediciton"
+    },
+    {
+      "id": "_9kGa4GgTEDqXTcHVZdv_yg",
+      "name": "Repurposed Drug"
+    }
+  ],
+  "associations": [
+    {
+      "id": "_dnROsGgPEDqXTcHVZdv_yg",
+      "name": "Serving",
+      "source": "_809PMGgOEDqXTcHVZdv_yg",
+      "target": "_SRawwGgPEDqXTcHVZdv_yg"
+    },
+    {
+      "id": "_eJhAIGgPEDqXTcHVZdv_yg",
+      "name": "Serving",
+      "source": "_9GuUoGgOEDqXTcHVZdv_yg",
+      "target": "_SRawwGgPEDqXTcHVZdv_yg"
+    },
+    {
+      "id": "_ghqjQGgPEDqXTcHVZdv_yg",
+      "name": "Serving",
+      "source": "_AQxOwGgPEDqXTcHVZdv_yg",
+      "target": "_SRawwGgPEDqXTcHVZdv_yg"
+    },
+    {
+      "id": "_PVvtAGgTEDqXTcHVZdv_yg",
+      "name": "Triggering",
+      "source": "_SRawwGgPEDqXTcHVZdv_yg",
+      "target": "_AU91cGgTEDqXTcHVZdv_yg"
+    },
+    {
+      "id": "_VpHIgGgTEDqXTcHVZdv_yg",
+      "name": "Triggering",
+      "source": "_AU91cGgTEDqXTcHVZdv_yg",
+      "target": "_tftRkGgQEDqXTcHVZdv_yg"
+    },
+    {
+      "id": "_nxPLgGgTEDqXTcHVZdv_yg",
+      "name": "Triggering",
+      "source": "_tftRkGgQEDqXTcHVZdv_yg",
+      "target": "_Zl2q4GgTEDqXTcHVZdv_yg"
+    },
+    {
+      "id": "_BBRFUGgUEDqXTcHVZdv_yg",
+      "name": "Influence",
+      "source": "_Zl2q4GgTEDqXTcHVZdv_yg",
+      "target": "_9kGa4GgTEDqXTcHVZdv_yg"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "_oitMEGgQEDqXTcHVZdv_yg",
+      "child": "_cA7tkGgQEDqXTcHVZdv_yg",
+      "parent": "_ck2S8GgQEDqXTcHVZdv_yg"
+    },
+    {
+      "id": "_p8gQkGgQEDqXTcHVZdv_yg",
+      "child": "_a_A9kGgQEDqXTcHVZdv_yg",
+      "parent": "_cA7tkGgQEDqXTcHVZdv_yg"
+    },
+    {
+      "id": "_kMDqAGgSEDqXTcHVZdv_yg",
+      "child": "_QAlEoGgREDqXTcHVZdv_yg",
+      "parent": "_UsDVQGgREDqXTcHVZdv_yg"
+    }
+  ]
+}

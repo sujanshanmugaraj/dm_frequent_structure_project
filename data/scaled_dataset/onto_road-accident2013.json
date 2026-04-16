@@ -1,0 +1,161 @@
+{
+  "model_id": "onto_road-accident2013",
+  "classes": [
+    {
+      "id": "5HJb3OGFS_j2pBFr",
+      "name": "Unnamed"
+    },
+    {
+      "id": "9nJb3OGFS_j2pBFv",
+      "name": "Unnamed"
+    },
+    {
+      "id": "7nJb3OGFS_j2pBFx",
+      "name": "Unnamed"
+    },
+    {
+      "id": "PnJb3OGFS_j2pBFz",
+      "name": "Unnamed"
+    },
+    {
+      "id": "fnJb3OGFS_j2pBF0",
+      "name": "Unnamed"
+    },
+    {
+      "id": "_nJb3OGFS_j2pBF1",
+      "name": "Unnamed"
+    },
+    {
+      "id": "AXJb3OGFS_j2pBF2",
+      "name": "Unnamed"
+    },
+    {
+      "id": "gXJb3OGFS_j2pBF3",
+      "name": "Unnamed"
+    },
+    {
+      "id": "IXJb3OGFS_j2pBF4",
+      "name": "Unnamed"
+    },
+    {
+      "id": "YXJb3OGFS_j2pBF5",
+      "name": "Unnamed"
+    },
+    {
+      "id": "A3Jb3OGFS_j2pBF8",
+      "name": "Unnamed"
+    },
+    {
+      "id": "g3Jb3OGFS_j2pBF9",
+      "name": "Unnamed"
+    },
+    {
+      "id": "U3Jb3OGFS_j2pBF_",
+      "name": "Unnamed"
+    },
+    {
+      "id": "M3Jb3OGFS_j2pBGA",
+      "name": "Unnamed"
+    },
+    {
+      "id": "c3Jb3OGFS_j2pBGB",
+      "name": "Unnamed"
+    }
+  ],
+  "associations": [
+    {
+      "id": "y3Jb3OGFS_j2pBGD",
+      "name": "occurs on",
+      "source": "5HJb3OGFS_j2pBFr",
+      "target": "YXJb3OGFS_j2pBF5"
+    },
+    {
+      "id": "V3Jb3OGFS_j2pBGK",
+      "name": "made by",
+      "source": "PnJb3OGFS_j2pBFz",
+      "target": "9nJb3OGFS_j2pBFv"
+    },
+    {
+      "id": "N3Jb3OGFS_j2pBGP",
+      "name": "has",
+      "source": "PnJb3OGFS_j2pBFz",
+      "target": "M3Jb3OGFS_j2pBGA"
+    },
+    {
+      "id": "d3Jb3OGFS_j2pBGV",
+      "name": "has",
+      "source": "PnJb3OGFS_j2pBFz",
+      "target": "c3Jb3OGFS_j2pBGB"
+    },
+    {
+      "id": "D3Jb3OGFS_j2pBGa",
+      "name": "crashes on",
+      "source": "fnJb3OGFS_j2pBF0",
+      "target": "YXJb3OGFS_j2pBF5"
+    },
+    {
+      "id": "X3Jb3OGFS_j2pBGl",
+      "name": "has",
+      "source": "5HJb3OGFS_j2pBFr",
+      "target": "IXJb3OGFS_j2pBF4"
+    },
+    {
+      "id": "P3Jb3OGFS_j2pBGs",
+      "name": "involves",
+      "source": "5HJb3OGFS_j2pBFr",
+      "target": "fnJb3OGFS_j2pBF0"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "83Jb3OGFS_j2pBGC",
+      "parent": "9nJb3OGFS_j2pBFv",
+      "child": "fnJb3OGFS_j2pBF0"
+    },
+    {
+      "id": "l3Jb3OGFS_j2pBGJ",
+      "parent": "7nJb3OGFS_j2pBFx",
+      "child": "9nJb3OGFS_j2pBFv"
+    },
+    {
+      "id": "d3Jb3OGFS_j2pBGU",
+      "parent": "gXJb3OGFS_j2pBF3",
+      "child": "YXJb3OGFS_j2pBF5"
+    },
+    {
+      "id": "b3Jb3OGFS_j2pBGg",
+      "parent": "5HJb3OGFS_j2pBFr",
+      "child": "_nJb3OGFS_j2pBF1"
+    },
+    {
+      "id": "73Jb3OGFS_j2pBGh",
+      "parent": "A3Jb3OGFS_j2pBF8",
+      "child": "g3Jb3OGFS_j2pBF9"
+    },
+    {
+      "id": "H3Jb3OGFS_j2pBGi",
+      "parent": "A3Jb3OGFS_j2pBF8",
+      "child": "AXJb3OGFS_j2pBF2"
+    },
+    {
+      "id": "n3Jb3OGFS_j2pBGj",
+      "parent": "A3Jb3OGFS_j2pBF8",
+      "child": "U3Jb3OGFS_j2pBF_"
+    },
+    {
+      "id": "n3Jb3OGFS_j2pBGk",
+      "parent": "AXJb3OGFS_j2pBF2",
+      "child": "IXJb3OGFS_j2pBF4"
+    },
+    {
+      "id": "33Jb3OGFS_j2pBGq",
+      "parent": "AXJb3OGFS_j2pBF2",
+      "child": "M3Jb3OGFS_j2pBGA"
+    },
+    {
+      "id": "P3Jb3OGFS_j2pBGr",
+      "parent": "AXJb3OGFS_j2pBF2",
+      "child": "c3Jb3OGFS_j2pBGB"
+    }
+  ]
+}

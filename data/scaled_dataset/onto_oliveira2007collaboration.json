@@ -1,0 +1,254 @@
+{
+  "model_id": "onto_oliveira2007collaboration",
+  "classes": [
+    {
+      "id": "XVgos06GAqACHQxa",
+      "name": "Unnamed"
+    },
+    {
+      "id": "JOwos06GAqACHQxm",
+      "name": "Unnamed"
+    },
+    {
+      "id": "CMYos06GAqACHQxy",
+      "name": "Unnamed"
+    },
+    {
+      "id": "EE4os06GAqACHQx.",
+      "name": "Unnamed"
+    },
+    {
+      "id": "OTkos06GAqACHQyS",
+      "name": "Unnamed"
+    },
+    {
+      "id": "hE6ks06GAqACHQ2x",
+      "name": "Unnamed"
+    },
+    {
+      "id": "Fvmks06GAqACHQ29",
+      "name": "Unnamed"
+    },
+    {
+      "id": "n0Eyk06GAqACHRdu",
+      "name": "Unnamed"
+    },
+    {
+      "id": "NVqyk06GAqACHRe8",
+      "name": "Unnamed"
+    },
+    {
+      "id": "HcGyk06GAqACHRfI",
+      "name": "Unnamed"
+    },
+    {
+      "id": "euzyk06GAqACHRgR",
+      "name": "Unnamed"
+    },
+    {
+      "id": "Ibnyk06GAqACHRgo",
+      "name": "Unnamed"
+    },
+    {
+      "id": "JJPyk06GAqACHRg6",
+      "name": "Unnamed"
+    },
+    {
+      "id": "Tvvyk06GAqACHRhG",
+      "name": "Unnamed"
+    },
+    {
+      "id": "2YL7M06GAqACHQk8",
+      "name": "Unnamed"
+    },
+    {
+      "id": "aM2_M06GAqACHQoi",
+      "name": "Unnamed"
+    },
+    {
+      "id": "ugeQs06GAqACHQrQ",
+      "name": "Unnamed"
+    },
+    {
+      "id": "OBUws06GAqACHQtb",
+      "name": "Unnamed"
+    },
+    {
+      "id": "daq0._6AUB1CShVq",
+      "name": "Unnamed"
+    },
+    {
+      "id": "_oYyk06GAqACHRdc",
+      "name": "Unnamed"
+    }
+  ],
+  "associations": [
+    {
+      "id": "1zREs06GAqACHQ0R",
+      "name": "caused by",
+      "source": "EE4os06GAqACHQx.",
+      "target": "CMYos06GAqACHQxy"
+    },
+    {
+      "id": "0DVEs06GAqACHQ0s",
+      "name": "has",
+      "source": "CMYos06GAqACHQxy",
+      "target": "JOwos06GAqACHQxm"
+    },
+    {
+      "id": "HodEs06GAqACHQ0_",
+      "name": "has",
+      "source": "EE4os06GAqACHQx.",
+      "target": "JOwos06GAqACHQxm"
+    },
+    {
+      "id": "txrEs06GAqACHQ1S",
+      "name": "{essential=true}",
+      "source": "OTkos06GAqACHQyS",
+      "target": "CMYos06GAqACHQxy"
+    },
+    {
+      "id": "HJHEs06GAqACHQ1j",
+      "name": "{essential=true}",
+      "source": "OTkos06GAqACHQyS",
+      "target": "EE4os06GAqACHQx."
+    },
+    {
+      "id": "zz0Us06GAqACHQ4K",
+      "name": "encoded",
+      "source": "JOwos06GAqACHQxm",
+      "target": "XVgos06GAqACHQxa"
+    },
+    {
+      "id": "lt2yk06GAqACHRfb",
+      "name": "executes",
+      "source": "n0Eyk06GAqACHRdu",
+      "target": "NVqyk06GAqACHRe8"
+    },
+    {
+      "id": "K0.Kk06GAqACHRic",
+      "name": "happens in",
+      "source": "euzyk06GAqACHRgR",
+      "target": "Ibnyk06GAqACHRgo"
+    },
+    {
+      "id": "fuVKk06GAqACHRix",
+      "name": null,
+      "source": "euzyk06GAqACHRgR",
+      "target": "NVqyk06GAqACHRe8"
+    },
+    {
+      "id": "NDV_M06GAqACHQpA",
+      "name": "uses",
+      "source": "NVqyk06GAqACHRe8",
+      "target": "aM2_M06GAqACHQoi"
+    },
+    {
+      "id": "7jygs06GAqACHQpT",
+      "name": "knows",
+      "source": "n0Eyk06GAqACHRdu",
+      "target": "aM2_M06GAqACHQoi"
+    },
+    {
+      "id": "sd0Qs06GAqACHQqG",
+      "name": "consumes",
+      "source": "euzyk06GAqACHRgR",
+      "target": "2YL7M06GAqACHQk8"
+    },
+    {
+      "id": "g6cQs06GAqACHQqV",
+      "name": "generates",
+      "source": "euzyk06GAqACHRgR",
+      "target": "2YL7M06GAqACHQk8"
+    },
+    {
+      "id": "doTQs06GAqACHQso",
+      "name": "moreImportantThan",
+      "source": "daq0._6AUB1CShVq",
+      "target": "daq0._6AUB1CShVq"
+    },
+    {
+      "id": "nBPQs06GAqACHQs.",
+      "name": "depend on",
+      "source": "daq0._6AUB1CShVq",
+      "target": "daq0._6AUB1CShVq"
+    },
+    {
+      "id": "DBUws06GAqACHQtg",
+      "name": null,
+      "source": "daq0._6AUB1CShVq",
+      "target": "OBUws06GAqACHQtb"
+    },
+    {
+      "id": "HrKws06GAqACHQt9",
+      "name": "higherThan",
+      "source": "OBUws06GAqACHQtb",
+      "target": "OBUws06GAqACHQtb"
+    },
+    {
+      "id": "XuF0._6AUB1CShW2",
+      "name": "uses",
+      "source": "euzyk06GAqACHRgR",
+      "target": "aM2_M06GAqACHQoi"
+    },
+    {
+      "id": "Z_z0._6AUB1CShXm",
+      "name": "aimed at",
+      "source": "euzyk06GAqACHRgR",
+      "target": "daq0._6AUB1CShVq"
+    },
+    {
+      "id": "_qpks06GAqACHQ3v",
+      "name": "knows",
+      "source": "_oYyk06GAqACHRdc",
+      "target": "XVgos06GAqACHQxa"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "CzBks06GAqACHQ3V",
+      "parent": "XVgos06GAqACHQxa",
+      "child": "hE6ks06GAqACHQ2x"
+    },
+    {
+      "id": "lLhks06GAqACHQ3g",
+      "parent": "XVgos06GAqACHQxa",
+      "child": "Fvmks06GAqACHQ29"
+    },
+    {
+      "id": "E8Gyk06GAqACHRfN",
+      "parent": "NVqyk06GAqACHRe8",
+      "child": "HcGyk06GAqACHRfI"
+    },
+    {
+      "id": "6hwKk06GAqACHRhp",
+      "parent": "Ibnyk06GAqACHRgo",
+      "child": "JJPyk06GAqACHRg6"
+    },
+    {
+      "id": "8eIKk06GAqACHRh4",
+      "parent": "Ibnyk06GAqACHRgo",
+      "child": "Tvvyk06GAqACHRhG"
+    },
+    {
+      "id": "VyxQs06GAqACHQr0",
+      "parent": "ugeQs06GAqACHQrQ",
+      "child": "2YL7M06GAqACHQk8"
+    },
+    {
+      "id": "TEOos06GAqACHQzF",
+      "parent": "NVqyk06GAqACHRe8",
+      "child": "CMYos06GAqACHQxy"
+    },
+    {
+      "id": "qquos06GAqACHQzQ",
+      "parent": "NVqyk06GAqACHRe8",
+      "child": "EE4os06GAqACHQx."
+    },
+    {
+      "id": "eLsyk06GAqACHRd_",
+      "parent": "_oYyk06GAqACHRdc",
+      "child": "n0Eyk06GAqACHRdu"
+    }
+  ]
+}

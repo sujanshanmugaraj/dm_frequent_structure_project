@@ -1,0 +1,83 @@
+{
+  "model_id": "onto_valaski2020medical-appointment",
+  "classes": [
+    {
+      "id": "avTHiX6GAqAAbxPI",
+      "name": "Unnamed"
+    },
+    {
+      "id": "8GLHiX6GAqAAbxPT",
+      "name": "Unnamed"
+    },
+    {
+      "id": "9arHiX6GAqAAbxPe",
+      "name": "Unnamed"
+    },
+    {
+      "id": "ACbHiX6GAqAAbxPp",
+      "name": "Unnamed"
+    },
+    {
+      "id": "WYHHiX6GAqAAbxP0",
+      "name": "Unnamed"
+    },
+    {
+      "id": "DYnHiX6GAqAAbxP_",
+      "name": "Unnamed"
+    },
+    {
+      "id": "F83HiX6GAqAAbxQK",
+      "name": "Unnamed"
+    }
+  ],
+  "associations": [
+    {
+      "id": "EG8niX6GAqAAbxSb",
+      "name": null,
+      "source": "avTHiX6GAqAAbxPI",
+      "target": "ACbHiX6GAqAAbxPp"
+    },
+    {
+      "id": "MGyniX6GAqAAbxS3",
+      "name": null,
+      "source": "avTHiX6GAqAAbxPI",
+      "target": "9arHiX6GAqAAbxPe"
+    },
+    {
+      "id": "hW6niX6GAqAAbxTX",
+      "name": "gera",
+      "source": "avTHiX6GAqAAbxPI",
+      "target": "8GLHiX6GAqAAbxPT"
+    },
+    {
+      "id": "5NuniX6GAqAAbxT5",
+      "name": "trata",
+      "source": "ACbHiX6GAqAAbxPp",
+      "target": "9arHiX6GAqAAbxPe"
+    },
+    {
+      "id": "DCDniX6GAqAAbxVC",
+      "name": "trabalhaEm",
+      "source": "ACbHiX6GAqAAbxPp",
+      "target": "DYnHiX6GAqAAbxP_"
+    },
+    {
+      "id": "b.rniX6GAqAAbxVk",
+      "name": "estaLocalizada",
+      "source": "DYnHiX6GAqAAbxP_",
+      "target": "F83HiX6GAqAAbxQK"
+    }
+  ],
+  "generalizations": [
+    {
+      "id": "aSoniX6GAqAAbxRP",
+      "parent": "WYHHiX6GAqAAbxP0",
+      "child": "9arHiX6GAqAAbxPe"
+    },
+    {
+      "id": "NZoniX6GAqAAbxRV",
+      "parent": "WYHHiX6GAqAAbxP0",
+      "child": "ACbHiX6GAqAAbxPp"
+    }
+  ]
+}
